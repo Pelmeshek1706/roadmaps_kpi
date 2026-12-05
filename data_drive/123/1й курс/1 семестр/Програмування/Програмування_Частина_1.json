@@ -28,8 +28,417 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Мета й завдання курсу",
+      "source_type": "syllabus",
+      "source_title": "Силабус Програмування.pdf",
+      "evidence_text": "с. 1, 2. Курс розвиває вміння самостійно програмувати на Python, використовувати структури даних, функції та файловий ввід-вивід."
+    },
+    {
+      "claim": "Зв’язок з іншими дисциплінами",
+      "source_type": "syllabus",
+      "source_title": "Силабус Програмування.pdf",
+      "evidence_text": "с. 3. Розділ 2 називає пов’язані дисципліни, але не вказує мінімальних рівнів або вимоги завершити їх до початку курсу."
+    },
+    {
+      "claim": "Лабораторні роботи",
+      "source_type": "syllabus",
+      "source_title": "Силабус Програмування.pdf",
+      "evidence_text": "с. 9, 10, 11, 12. Сім робіт виконуються самостійно. Восьма робота з tkinter має бонусний характер."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає писати й налагоджувати програми на Python, використовуючи колекції, функції, класи та роботу з файлами.",
+    "short_summary": "Обов’язкові лабораторні охоплюють базові типи й оператори, текст і байти, колекції, функції, ООП та обробку файлів. Регулярні вирази й мережеві програми розглядаються в теоретичних темах, а інтерфейс на tkinter є бонусним завданням.",
+    "discipline_positioning": [
+      "Вступний курс прикладного програмування в програмі комп’ютерної інженерії.",
+      "Зміст пов’язаний з алгоритмами й структурами даних, комп’ютерною логікою та математикою і використовується в наступних дисциплінах."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_science",
+      "domain_label": "Computer Science",
+      "score": 0.87
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Із силабуса використано мету, зміст, перелік пов’язаних дисциплін, програму лабораторного циклу і вимоги до захисту."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "синтаксис і базові типи Python",
+      "розгалуження й цикли",
+      "функції, модулі та пакети",
+      "класи й об’єкти",
+      "винятки",
+      "регулярні вирази",
+      "основи мережевої взаємодії"
+    ],
+    "methods_models": [
+      "обробка рядків і байтів",
+      "операції над колекціями",
+      "налагодження коду",
+      "читання, запис і модифікація файлів"
+    ],
+    "data_modalities": [
+      "str, bytes і bytearray",
+      "списки, кортежі, множини, діапазони та словники",
+      "файли"
+    ],
+    "problem_types": [
+      "математичні задачі",
+      "обробка структурованих і текстових даних",
+      "прості графічні інтерфейси"
+    ],
+    "application_domains": [
+      "прикладне програмне забезпечення"
+    ],
+    "engineering_aspects": [
+      "розбиття програми на функції, класи та модулі",
+      "перевірка й налагодження індивідуальних реалізацій"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "PyCharm",
+      "Anaconda",
+      "Jupyter Notebook",
+      "IDLE",
+      "tkinter",
+      "pickle",
+      "SocketServer (назва в силабусі)"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "re",
+      "socket"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 3. У §2 курс прямо позначено як пов’язаний за змістом. Для реалізації типових алгоритмів корисне початкове знайомство."
+      ]
+    },
+    {
+      "skill_id": "higher_mathematics",
+      "skill_label": "Higher Mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Вища математика"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 2, 3. У §2 вказано зв’язок зі змістом математики, а мета курсу включає програмне розв’язування математичних задач."
+      ]
+    },
+    {
+      "skill_id": "digital_logic_basics",
+      "skill_label": "Digital Logic Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Комп’ютерна логіка"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 3, 9. У §2 вказано зв’язок з комп’ютерною логікою. Початкова лабораторна охоплює пристрій і програмне забезпечення комп’ютера."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові типи даних, оператори управління програмою та функції"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 2, 9, 10, 12. Сім обов’язкових самостійних лабораторних робіт закріплюють базові конструкції та декомпозицію коду."
+      ]
+    },
+    {
+      "skill_id": "python_programming",
+      "skill_label": "Python Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "уміння створювати програми мовою Python"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 2, 9, 10, 12. Самостійні лабораторні задачі вимагають створювати робочі програми з різними типами даних, функціями й файлами."
+      ]
+    },
+    {
+      "skill_id": "python_collections",
+      "skill_label": "Python Collections",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "списки, кортежі, множини, діапазони та словники"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 9, 10, 12. Обов’язкові лабораторні №4 і №5 містять завдання на створення, перетворення та обробку колекцій."
+      ]
+    },
+    {
+      "skill_id": "string_processing",
+      "skill_label": "String Processing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "робота з даними типу str, bytes та bytearray"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 9, 10. Лабораторна №3 охоплює створення, форматування й методи обробки рядків та байтів."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "класи та екземпляри класів"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 9, 10. Лабораторна №6 вимагає використовувати атрибути й методи класів у простій програмі."
+      ]
+    },
+    {
+      "skill_id": "file_io",
+      "skill_label": "File I/O",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "запис у файл, зчитування з файлу, модифікація"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 2, 10, 12. Лабораторна №7 передбачає самостійно реалізувати операції з файлами."
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Exception Handling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "виключення користувача"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 6, 10. Основні способи обробки винятків наведені в навчальних і лабораторних темах."
+      ]
+    },
+    {
+      "skill_id": "debugging",
+      "skill_label": "Debugging",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "налагодження програм в PyCharm"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 2, 6. Серед результатів згадано налагодження програм, а тематичний блок пояснює вбудовані інструменти PyCharm."
+      ]
+    },
+    {
+      "skill_id": "regular_expressions",
+      "skill_label": "Regular Expressions",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "регулярні вирази та їх застосування в Python"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 7, 8. Окремі теоретичні теми охоплюють створення шаблонів і пошук збігів."
+      ]
+    },
+    {
+      "skill_id": "socket_programming",
+      "skill_label": "Socket Programming",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "створення TCP-клієнта та TCP-сервера"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 8. Тема пояснює протоколи, принципи TCP-клієнта і сервера та обмін даними."
+      ]
+    },
+    {
+      "skill_id": "desktop_gui_development",
+      "skill_label": "Desktop GUI Development",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "графічний інтерфейс на основі бібліотеки tkinter"
+      ],
+      "evidence": [
+        "Силабус Програмування.pdf, с. 7, 10. Віджети розглянуто в теорії, реалізація програми є бонусною лабораторною №8."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "file_io",
+      "relation": "supports",
+      "reason": "Конструкції керування та функції застосовуються в програмах обробки файлів.",
+      "from_label": "Programming Fundamentals",
+      "to_label": "File I/O"
+    },
+    {
+      "from_id": "python_programming",
+      "to_id": "object_oriented_programming",
+      "relation": "supports",
+      "reason": "Розроблення класів у лабораторній роботі спирається на базовий синтаксис Python.",
+      "from_label": "Python Programming",
+      "to_label": "Object-Oriented Programming"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "обов’язкові самостійні лабораторні роботи",
+      "бонусна лабораторна з tkinter"
+    ],
+    "expected_artifacts": [
+      "програми на Python",
+      "звіти з доданим кодом"
+    ],
+    "implementation_tasks": [
+      "установлення середовища",
+      "обробка тексту, байтів і колекцій",
+      "створення власних функцій та класів",
+      "читання й запис файлів",
+      "бонусний графічний інтерфейс"
+    ],
+    "engineering_practices": [
+      "налагодження коду",
+      "пояснення та захист індивідуальної реалізації"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати типи Python, оператори керування, функції, модулі, класи та винятки.",
+      "Розпізнавати синтаксис регулярних виразів і принципи мережевої взаємодії TCP."
+    ],
+    "practical_implementation": [
+      "Писати програми на Python з функціями й колекціями, обробляти текст і байти.",
+      "Створювати класи та застосовувати читання, запис і модифікацію файлів."
+    ],
+    "analysis_validation": [
+      "Налагоджувати й коригувати програми та пояснювати результати на захисті лабораторної роботи."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як у Python працюють базові типи, колекції, функції, класи та обробка помилок"
+    ],
+    "what_student_can_build": [
+      "прикладні програми для обробки даних і файлів"
+    ],
+    "what_student_can_apply": [
+      "можливості середовища розробки для написання й налагодження коду"
+    ]
+  },
+  "evidence_legacy": [
     "The course explicitly covers Python programming fundamentals, OOP, data structures, file handling, GUI development using tkinter, regular expressions, and basic network programming.",
     "Technologies explicitly named in the syllabus include Python, PyCharm, Anaconda, Jupyter Notebook, IDLE, and tkinter.",
     "The document explicitly links the course material to prerequisites/co-requisites: Computer Logic, Algorithms and Data Structures, and Higher Mathematics (Section 2)."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус Програмування.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ]
+  }
 }

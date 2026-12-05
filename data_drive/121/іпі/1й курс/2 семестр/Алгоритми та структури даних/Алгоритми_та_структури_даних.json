@@ -24,10 +24,402 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course covers sorting (insertion, merge, quick, linear-time), heaps, hash tables, binary search trees, red-black trees, greedy algorithms, dynamic programming, and NP-completeness.",
-    "Prerequisites explicitly listed: 'Комп'ютерна дискретна математика', 'Дискретні структури', 'Математичний аналіз', 'Алгоритмізація та програмування', 'Алгоритми та структури даних'.",
-    "Software tools explicitly mentioned: 'бібліотеки R та Python, bigml.com, spmf'.",
-    "Primary textbook is Cormen et al. 'Introduction to Algorithms' (CLRS), with Kleinberg & Tardos and Dasgupta et al. as supplementary.",
-    "Complexity theory section covers P, NP, NP-complete problems, SAT, Hamiltonian cycles, and PSPACE."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Алгоритми_та_структури_даних.json",
+      "evidence_text": "The course covers sorting (insertion, merge, quick, linear-time), heaps, hash tables, binary search trees, red-black trees, greedy algorithms, dynamic programming, and NP-completeness."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Алгоритми_та_структури_даних.json",
+      "evidence_text": "Prerequisites explicitly listed: 'Комп'ютерна дискретна математика', 'Дискретні структури', 'Математичний аналіз', 'Алгоритмізація та програмування', 'Алгоритми та структури даних'."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Алгоритми_та_структури_даних.json",
+      "evidence_text": "Software tools explicitly mentioned: 'бібліотеки R та Python, bigml.com, spmf'."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Алгоритми_та_структури_даних.json",
+      "evidence_text": "Primary textbook is Cormen et al. 'Introduction to Algorithms' (CLRS), with Kleinberg & Tardos and Dasgupta et al. as supplementary."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Алгоритми_та_структури_даних.json",
+      "evidence_text": "Complexity theory section covers P, NP, NP-complete problems, SAT, Hamiltonian cycles, and PSPACE."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "ASD_24_25_1_2_denna.pdf, с. 9, 11, 12",
+      "evidence_text": "Дев’ять лабораторних робіт на алгоритми й структури даних, з оцінюванням виконання, звітів і захисту."
+    },
+    {
+      "claim": "Навчальні засоби",
+      "source_type": "syllabus",
+      "source_title": "ASD_24_25_1_2_denna.pdf, с. 4",
+      "evidence_text": "Python, R, BigML та SPMF перелічені у вимогах до ПЗ. Java, WEKA та IBM Intelligent Miner згадані в додатковій літературі."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає реалізовувати й порівнювати алгоритми сортування, пошуку, роботи з графами та структурами даних, а також застосовувати жадібні методи й динамічне програмування.",
+    "short_summary": "Лабораторні охоплюють сортування злиттям і швидке сортування, прикладні задачі на графах, дерева пошуку, піраміди та хеш-таблиці. Теоретична частина включає аналіз часу й пам’яті, класи складності та зведення задач.",
+    "discipline_positioning": [
+      "Algorithms and Data Structures",
+      "Theory of Computation"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус ASD_24_25_1_2_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms_and_data_structures",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 1
+    },
+    {
+      "domain_id": "theory_of_computation",
+      "domain_label": "Theory of Computation",
+      "score": 0.45
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Піраміди",
+      "Хеш-таблиці",
+      "Бінарні дерева пошуку",
+      "Червоно-чорні дерева",
+      "Складність за часом і пам’яттю",
+      "Класи P, NP та PSPACE"
+    ],
+    "methods_models": [
+      "Сортування злиттям",
+      "Швидке сортування",
+      "Сортування підрахунком",
+      "Відкрита адресація",
+      "Жадібні алгоритми",
+      "Динамічне програмування",
+      "Зведення задач"
+    ],
+    "data_modalities": [
+      "Масиви",
+      "Графи",
+      "Дерева",
+      "Послідовності"
+    ],
+    "problem_types": [
+      "Пошук",
+      "Порядкові статистики",
+      "Задача про рюкзак",
+      "Вирівнювання послідовностей",
+      "SAT"
+    ],
+    "application_domains": [
+      "Проєктування алгоритмів"
+    ],
+    "engineering_aspects": [
+      "Експериментальна оцінка алгоритмів"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "R"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "SPMF"
+    ],
+    "systems_platforms_explicit": [
+      "Moodle",
+      "Google Classroom",
+      "BigML"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Java",
+      "WEKA",
+      "IBM Intelligent Miner"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна дискретна математика і дискретні структури"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Комп’ютерна дискретна математика і дискретні структури»."
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Математичний аналіз"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Математичний аналіз»."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритмізація та програмування"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Алгоритмізація та програмування»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Алгоритми та структури даних»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "sorting_algorithms",
+      "skill_label": "Sorting algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проектування і аналіз алгоритмів внутрішнього сортування",
+        "Сортування злиттям",
+        "Quick_Sort"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 5, 6, 9. Три лабораторні з внутрішнього сортування, сортування злиттям і Quick_Sort."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теоретично та експериментально досліджувати методи, алгоритми",
+        "Швидкість роботи, пам’ять"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 2, 5, 6, 9. Результати й вправи включають теоретичний та експериментальний аналіз алгоритмів."
+      ]
+    },
+    {
+      "skill_id": "tree_and_heap_data_structures",
+      "skill_label": "Search trees and heaps",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Деревовидні структури даних",
+        "Піраміди",
+        "Бінарні дерева пошуку"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 7, 9. Окремі практикуми з деревовидних структур, пірамід і бінарних дерев пошуку."
+      ]
+    },
+    {
+      "skill_id": "hash_tables",
+      "skill_label": "Hash tables",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Хеш-таблиці",
+        "Проектування і аналіз алгоритмів пошуку"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 7, 9. Практикум з алгоритмів пошуку й хеш-таблиць."
+      ]
+    },
+    {
+      "skill_id": "graph_algorithms",
+      "skill_label": "Graph algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фундаментальні алгоритми на графах та деревах",
+        "Прикладні задачі теорії графів"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 2, 9. Заявлені результати та окремий практикум з графових задач."
+      ]
+    },
+    {
+      "skill_id": "greedy_algorithms",
+      "skill_label": "Greedy algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Жадібні алгоритми"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 7, 9. Окрема лекційна тема і лабораторна робота."
+      ]
+    },
+    {
+      "skill_id": "dynamic_programming",
+      "skill_label": "Dynamic programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Динамічне програмування",
+        "Задача про рюкзак",
+        "Вирівнювання послідовностей"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 8, 9. Окремі лекція й лабораторна з динамічного програмування."
+      ]
+    },
+    {
+      "skill_id": "computational_complexity_classes",
+      "skill_label": "Computational complexity classes",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Складність NP",
+        "Редукція",
+        "3-SAT",
+        "PSPACE"
+      ],
+      "evidence": [
+        "ASD_24_25_1_2_denna.pdf, с. 8. Лекційні теми включають клас NP, зведення, SAT та PSPACE."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Програмні реалізації алгоритмів",
+      "Звіти лабораторних робіт"
+    ],
+    "implementation_tasks": [
+      "Реалізація сортування та структур даних",
+      "Розв’язання графових задач",
+      "Підрахунок інверсій"
+    ],
+    "engineering_practices": [
+      "Аналіз швидкості та пам’яті",
+      "Захист лабораторних робіт"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати структури даних, стратегії побудови алгоритмів і основні класи обчислювальної складності."
+    ],
+    "practical_implementation": [
+      "Реалізовувати сортування і пошук, операції з деревами, пірамідами й хеш-таблицями, жадібні алгоритми та динамічне програмування."
+    ],
+    "analysis_validation": [
+      "Порівнювати алгоритми за часом і пам’яттю та експериментально досліджувати їхню роботу."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати структури даних, стратегії побудови алгоритмів і основні класи обчислювальної складності."
+    ],
+    "what_student_can_build": [
+      "Програмні реалізації алгоритмів",
+      "Звіти лабораторних робіт"
+    ],
+    "what_student_can_apply": [
+      "Реалізовувати сортування і пошук, операції з деревами, пірамідами й хеш-таблицями, жадібні алгоритми та динамічне програмування.",
+      "Порівнювати алгоритми за часом і пам’яттю та експериментально досліджувати їхню роботу."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "ASD_24_25_1_2_denna.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12
+        ]
+      }
+    ]
+  }
 }

@@ -24,8 +24,326 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The document covers requirements engineering, business analysis based on BABOK, and requirements lifecycle management.",
-    "Explicitly mentions modeling notations and tools such as BPMN 2.0, UML, JIRA, and Confluence.",
-    "Prerequisites explicitly list Object-Oriented Programming (Об'єктно-орієнтоване програмування), Web-oriented software development (Веб-орієнтована розробка програмного забезпечення), and Database Modeling (Моделювання Баз Даних)."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "компоненти_програмної_інженерії_частина_2_моделювання_та_аналіз_вимог_до_програмного_забезпечення.json",
+      "evidence_text": "The document covers requirements engineering, business analysis based on BABOK, and requirements lifecycle management."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "компоненти_програмної_інженерії_частина_2_моделювання_та_аналіз_вимог_до_програмного_забезпечення.json",
+      "evidence_text": "Explicitly mentions modeling notations and tools such as BPMN 2.0, UML, JIRA, and Confluence."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "компоненти_програмної_інженерії_частина_2_моделювання_та_аналіз_вимог_до_програмного_забезпечення.json",
+      "evidence_text": "Prerequisites explicitly list Object-Oriented Programming (Об'єктно-орієнтоване програмування), Web-oriented software development (Веб-орієнтована розробка програмного забезпечення), and Database Modeling (Моделювання Баз Даних)."
+    },
+    {
+      "claim": "Зміст і практикуми",
+      "source_type": "syllabus",
+      "source_title": "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 5, 6, 7, 8",
+      "evidence_text": "П’ять практикумів із моделями варіантів використання, процесів, вимог до форм, даних і User Stories."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає виявляти вимоги до ПЗ, моделювати бізнес-процеси та варіанти використання і складати специфікації для розробників та тестувальників.",
+    "short_summary": "Курс спирається на BABOK. Студенти працюють зі стейкхолдерами, аналізують функціональні й нефункціональні вимоги та створюють узгоджені моделі й специфікації для прикладної системи.",
+    "discipline_positioning": [
+      "Requirements Engineering",
+      "Business Analysis",
+      "Software Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "requirements_engineering",
+      "domain_label": "Requirements Engineering",
+      "score": 1
+    },
+    {
+      "domain_id": "business_analysis",
+      "domain_label": "Business Analysis",
+      "score": 0.85
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.65
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Життєвий цикл вимог",
+      "Стейкхолдери",
+      "Функціональні та нефункціональні вимоги",
+      "Бізнес-аналіз"
+    ],
+    "methods_models": [
+      "BABOK",
+      "BPMN 2.0",
+      "UML",
+      "Моделі варіантів використання",
+      "User Stories",
+      "Моделі даних"
+    ],
+    "data_modalities": [
+      "Вимоги, процеси й специфікації"
+    ],
+    "problem_types": [
+      "Виявлення, пріоритизація та оцінювання вимог",
+      "Вимоги до інтерфейсу"
+    ],
+    "application_domains": [
+      "Інформаційні системи",
+      "Бізнес-процеси"
+    ],
+    "engineering_aspects": [
+      "Погодження зі стейкхолдерами",
+      "Трасування і керування змінами вимог"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "BPMN 2.0",
+      "UML",
+      "Jira",
+      "Confluence"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об’єктно-орієнтоване програмування"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3. Названо в розділі пререквізитів: «Об’єктно-орієнтоване програмування»."
+      ]
+    },
+    {
+      "skill_id": "web_development_basics",
+      "skill_label": "Web development basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Веб-орієнтована розробка програмного забезпечення"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3. Названо в розділі пререквізитів: «Веб-орієнтована розробка програмного забезпечення»."
+      ]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Relational database design",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання баз даних"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3. Названо в розділі пререквізитів: «Моделювання баз даних»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "requirements_elicitation",
+      "skill_label": "Requirements elicitation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Виявляти вимоги стейкхолдерів",
+        "Техніки виявлення вимог"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 2, 3, 5. Силабус ставить результат виявлення вимог і описує техніки взаємодії зі стейкхолдерами."
+      ]
+    },
+    {
+      "skill_id": "bpmn_process_modeling",
+      "skill_label": "BPMN process modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання бізнес процесів на основі нотації BPMN 2.0"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 5, 6, 8. Лекційні теми і практикум з моделювання бізнес-процесів."
+      ]
+    },
+    {
+      "skill_id": "use_case_modeling",
+      "skill_label": "Use case modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка моделей Варіантів використання"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 6, 8. Графічні моделі вимог та окремий практикум з варіантів використання."
+      ]
+    },
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Requirements specification",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Складати детальні специфікації вимог",
+        "Специфікації вимог до екранних форм",
+        "User Stories"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 6, 8. Окремі практикуми з вимог до форм і User Stories, із заявленою підготовкою специфікацій для команди."
+      ]
+    },
+    {
+      "skill_id": "requirements_data_modeling",
+      "skill_label": "Requirements data modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделі даних"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 6, 8. Заявлені графічні моделі даних і окремий практикум."
+      ]
+    },
+    {
+      "skill_id": "requirements_lifecycle_management",
+      "skill_label": "Requirements lifecycle management",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління Життєвим Циклом Вимог",
+        "JIRA",
+        "Confluence"
+      ],
+      "evidence": [
+        "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf, с. 3, 7. Лекційні теми охоплюють трасування, пріоритизацію й керування змінами вимог."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми",
+      "Розрахунково-графічна робота"
+    ],
+    "expected_artifacts": [
+      "Діаграми варіантів використання і BPMN",
+      "Специфікації екранних форм",
+      "Моделі даних і User Stories"
+    ],
+    "implementation_tasks": [
+      "Розроблення вимог до прикладної інформаційної системи за одним із трьох варіантів"
+    ],
+    "engineering_practices": [
+      "Обговорення і документування вимог"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати процеси виявлення, аналізу, специфікування та керування життєвим циклом вимог."
+    ],
+    "practical_implementation": [
+      "Виявляти вимоги стейкхолдерів, моделювати варіанти використання, процеси й дані та формулювати User Stories і специфікації екранних форм."
+    ],
+    "analysis_validation": [
+      "Аналізувати нефункціональні вимоги й обговорювати специфікації з учасниками проєкту."
+    ],
+    "architecture_design": [
+      "Готувати графічні моделі вимог і специфікації для розробників та тестувальників."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати процеси виявлення, аналізу, специфікування та керування життєвим циклом вимог."
+    ],
+    "what_student_can_build": [
+      "Діаграми варіантів використання і BPMN",
+      "Специфікації екранних форм",
+      "Моделі даних і User Stories"
+    ],
+    "what_student_can_apply": [
+      "Виявляти вимоги стейкхолдерів, моделювати варіанти використання, процеси й дані та формулювати User Stories і специфікації екранних форм.",
+      "Аналізувати нефункціональні вимоги й обговорювати специфікації з учасниками проєкту."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "Sylabus-Modelyuvannya-vymog-do-PZ-2025-Ochna.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
 }

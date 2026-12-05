@@ -533,22 +533,6 @@
   },
   "curricular_relations": [
     {
-      "from_id": "course_programming_part_2_data_structures_and_algorithms",
-      "to_id": "course_programming_part_1_fundamentals",
-      "from_label": "Programming. Part 2. Data Structures and Algorithms",
-      "to_label": "Programming. Part 1. Fundamentals of Programming",
-      "relation": "requires",
-      "reason": "Section 2 explicitly names Programming Part 1 as the prerequisite course."
-    },
-    {
-      "from_id": "course_programming_part_2_data_structures_and_algorithms",
-      "to_id": "course_databases",
-      "from_label": "Programming. Part 2. Data Structures and Algorithms",
-      "to_label": "Databases",
-      "relation": "supports",
-      "reason": "Section 2 explicitly identifies the course's competencies as necessary for subsequent study of Databases; it does not identify a particular database technology."
-    },
-    {
       "from_id": "sequence_collection_usage",
       "to_id": "linq_querying",
       "from_label": "Use lists, linked lists, stacks, and queues",
@@ -763,6 +747,18 @@
       "evidence_text": "Lecture 13 covers indexers and partial classes. The examination appendix additionally names structures, properties, static members, the Object class, IComparable, and ICloneable."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "curricular_relations"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_1курс_Програмування 2 2026 (1).pdf",
+        "pages": [
+          2
+        ]
+      }
+    ]
+  }
 }
-

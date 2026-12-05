@@ -20,10 +20,310 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course covers software engineering fundamentals: lifecycle modeling (processes, products, resources), forward/reverse/empirical engineering, software metrics, maturity models (CMM, CMMI, P-CMM), and software economics (COCOMO, COCOMO II, SLIM).",
-    "Lab work includes lifecycle modeling, reverse engineering of software components, empirical metrics analysis, cost estimation, and ecosystem modeling using i* framework.",
-    "Prerequisites explicitly listed: 'Об'єктно-орієнтоване програмування'.",
-    "References include SWEBOK Guide V3.0, ISO/IEC 19501:2005 (UML), NATO 1968 conference report, and Lehman's laws of software evolution.",
-    "The course covers software ecosystem modeling as a distinct topic with dedicated lectures and lab work."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Компоненти_програмної_інженерії.json",
+      "evidence_text": "The course covers software engineering fundamentals: lifecycle modeling (processes, products, resources), forward/reverse/empirical engineering, software metrics, maturity models (CMM, CMMI, P-CMM), and software economics (COCOMO, COCOMO II, SLIM)."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Компоненти_програмної_інженерії.json",
+      "evidence_text": "Lab work includes lifecycle modeling, reverse engineering of software components, empirical metrics analysis, cost estimation, and ecosystem modeling using i* framework."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Компоненти_програмної_інженерії.json",
+      "evidence_text": "Prerequisites explicitly listed: 'Об'єктно-орієнтоване програмування'."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Компоненти_програмної_інженерії.json",
+      "evidence_text": "References include SWEBOK Guide V3.0, ISO/IEC 19501:2005 (UML), NATO 1968 conference report, and Lehman's laws of software evolution."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Компоненти_програмної_інженерії.json",
+      "evidence_text": "The course covers software ecosystem modeling as a distinct topic with dedicated lectures and lab work."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "VPI_24_25_1_2_denna.pdf, с. 5, 6, 7",
+      "evidence_text": "Шість лабораторних робіт із моделювання, аналізу, оцінювання вартості та звітування."
+    },
+    {
+      "claim": "Навчальні засоби",
+      "source_type": "syllabus",
+      "source_title": "VPI_24_25_1_2_denna.pdf, с. 3, 5",
+      "evidence_text": "UML наведено в списку літератури, а Costar Estimation названо в темі оцінки вартості."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс знайомить із життєвим циклом ПЗ і навчає моделювати його процеси, відновлювати відомості про компоненти, оцінювати метрики та вартість.",
+    "short_summary": "Студенти моделюють продукти, процеси й ресурси життєвого циклу, застосовують методи прямої, зворотної та емпіричної інженерії, оцінюють вартість і моделюють програмні екосистеми.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Software Economics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус VPI_24_25_1_2_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 1
+    },
+    {
+      "domain_id": "software_economics",
+      "domain_label": "Software Economics",
+      "score": 0.55
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Життєвий цикл ПЗ",
+      "Продукт, процес і ресурс",
+      "Пряма, зворотна та емпірична інженерія",
+      "Програмні екосистеми"
+    ],
+    "methods_models": [
+      "COCOMO і COCOMO II",
+      "SLIM",
+      "CMM, CMMI та P-CMM",
+      "i*",
+      "Метрики програмного забезпечення"
+    ],
+    "data_modalities": [
+      "Вимоги, код і документація"
+    ],
+    "problem_types": [
+      "Оцінювання вартості",
+      "Моделювання зрілості процесів",
+      "Відновлення відомостей про компоненти"
+    ],
+    "application_domains": [
+      "Інженерія програмного забезпечення"
+    ],
+    "engineering_aspects": [
+      "Супровід і повторне використання ПЗ",
+      "Документування",
+      "Керування якістю"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Costar Estimation"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "UML"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об’єктно-орієнтоване програмування"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 2. Названо в розділі пререквізитів: «Об’єктно-орієнтоване програмування»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_lifecycle_modeling",
+      "skill_label": "Software lifecycle modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання життєвого циклу програмного забезпечення і його складових"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 1, 2, 4, 5. Мета, результати та лабораторна робота з моделювання процесів і продуктів ЖЦ."
+      ]
+    },
+    {
+      "skill_id": "software_component_analysis",
+      "skill_label": "Software component analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Відновлення інформації про компоненти програмних систем методами зворотної інженерії"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 1, 4, 5. Лабораторні присвячені відновленню відомостей і дослідженню компонентів."
+      ]
+    },
+    {
+      "skill_id": "software_metrics",
+      "skill_label": "Software metrics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження метричних характеристик програмного забезпечення"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 1, 2, 4, 5. Лабораторна з визначення метрик методами емпіричної інженерії."
+      ]
+    },
+    {
+      "skill_id": "software_cost_estimation",
+      "skill_label": "Software cost estimation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Оцінка вартості програмного забезпечення",
+        "COCOMO",
+        "SLIM"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 2, 5. Окрема лекційна тема і лабораторна робота з оцінювання вартості."
+      ]
+    },
+    {
+      "skill_id": "software_ecosystem_modeling",
+      "skill_label": "Software ecosystem modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання екосистем програмного забезпечення"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 2, 5. Окремий результат навчання і лабораторна робота."
+      ]
+    },
+    {
+      "skill_id": "software_process_maturity",
+      "skill_label": "Software process maturity",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "СММ",
+        "СММІ",
+        "P-СMM"
+      ],
+      "evidence": [
+        "VPI_24_25_1_2_denna.pdf, с. 2, 5. Моделі зрілості наведено в результатах і лекційній темі."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Модель життєвого циклу ПЗ",
+      "Звіти про дослідження компонентів",
+      "Оцінка вартості",
+      "Модель екосистеми ПЗ"
+    ],
+    "implementation_tasks": [
+      "Відновлення відомостей про компоненти",
+      "Оцінювання метрик і вартості",
+      "Моделювання екосистеми"
+    ],
+    "engineering_practices": [
+      "Підготовка і захист звітів"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати складові життєвого циклу ПЗ, види програмної інженерії та моделі зрілості процесів."
+    ],
+    "practical_implementation": [
+      "Відновлювати відомості про компоненти програмних систем методами зворотної інженерії та будувати моделі екосистем."
+    ],
+    "analysis_validation": [
+      "Визначати метричні характеристики компонентів і оцінювати вартість створення та супроводу ПЗ."
+    ],
+    "architecture_design": [
+      "Моделювати продукти та процеси життєвого циклу ПЗ."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати складові життєвого циклу ПЗ, види програмної інженерії та моделі зрілості процесів."
+    ],
+    "what_student_can_build": [
+      "Модель життєвого циклу ПЗ",
+      "Звіти про дослідження компонентів",
+      "Оцінка вартості",
+      "Модель екосистеми ПЗ"
+    ],
+    "what_student_can_apply": [
+      "Відновлювати відомості про компоненти програмних систем методами зворотної інженерії та будувати моделі екосистем.",
+      "Визначати метричні характеристики компонентів і оцінювати вартість створення та супроводу ПЗ."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "VPI_24_25_1_2_denna.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  }
 }

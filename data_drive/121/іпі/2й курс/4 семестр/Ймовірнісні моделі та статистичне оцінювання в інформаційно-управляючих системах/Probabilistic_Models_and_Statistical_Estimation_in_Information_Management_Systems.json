@@ -302,32 +302,7 @@
       "Transition graph visualization"
     ]
   },
-  "curricular_relations": [
-    {
-      "from_id": "probability_theory",
-      "to_id": "course",
-      "from_label": "Probability Theory",
-      "to_label": "Probabilistic Models and Statistical Estimation",
-      "relation": "requires",
-      "reason": "Explicitly listed as a prerequisite (Пререквізити: Теорія ймовірностей)."
-    },
-    {
-      "from_id": "course",
-      "to_id": "optimization_methods",
-      "from_label": "Probabilistic Models and Statistical Estimation",
-      "to_label": "Optimization Methods and Decision Making",
-      "relation": "enables",
-      "reason": "Explicitly listed as a post-requisite (Постреквізити: Методи оптимізації та прийняття рішень)."
-    },
-    {
-      "from_id": "course",
-      "to_id": "data_analysis_systems",
-      "from_label": "Probabilistic Models and Statistical Estimation",
-      "to_label": "Data Analysis in Information Systems",
-      "relation": "enables",
-      "reason": "Explicitly listed as a post-requisite (Постреквізити: Аналіз даних в інформаційних системах)."
-    }
-  ],
+  "curricular_relations": [],
   "student_takeaway": {
     "what_student_can_understand": [
       "The underlying behavior of random sequences and Markov chains.",
@@ -375,7 +350,27 @@
       "source_type": "syllabus",
       "source_title": "Силабус",
       "evidence_text": "записати систему диференціальних рівнянь Колмогорова та знайти граничні безумовні ймовірності станів ОРΜΠ."
+    },
+    {
+      "claim": "Пререквізит і постреквізити на рівні освітніх компонентів",
+      "source_type": "syllabus",
+      "source_title": "sylabus_JMSOIUS_ochna_2025.pdf, с. 2",
+      "evidence_text": "Пререквізит: «Теорія ймовірностей». Постреквізити: «Методи оптимізації та прийняття рішень» і «Аналіз даних в інформаційних системах». Розділ описує зв’язки між дисциплінами."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "curricular_relations",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "sylabus_JMSOIUS_ochna_2025.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ]
+  }
 }

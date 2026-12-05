@@ -306,6 +306,23 @@
         "працювати с Hard Ware, зневаджувачами та прошивати плати",
         "налагоджувати програми для STM32 з використанням інтерфейсу JTAG"
       ]
+    },
+    {
+      "skill_id": "microcontroller_architecture",
+      "skill_label": "Microcontroller Architecture",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "архітектура і програмна модель процесора ARM Cortex-M4",
+        "архітектура пам’яті та режими роботи процесора",
+        "робота портів GPIO"
+      ],
+      "evidence": [
+        "arkhitektura_komp_yuteriv_3_mikroprotsesorni_zasoby.pdf, с. 2, 4. Заявлені знання охоплюють модель програміста, регістри, пам’ять, адресний простір і порти введення-виведення Cortex-M4 та STM32F4.",
+        "arkhitektura_komp_yuteriv_3_mikroprotsesorni_zasoby.pdf, с. 7. Студенти застосовують ці знання у лабораторних із системи команд, пам’яті та режимів процесора і керування GPIO."
+      ]
     }
   ],
   "learning_outcomes": {
@@ -420,5 +437,21 @@
       "evidence_text": "Вивід інформації на монохромний дисплей через інтерфейс I2C... Вивід зображень на кольоровий дисплей через SPI... роботи з акселерометром."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "output_skills_normalized"
+    ],
+    "sources": [
+      {
+        "file": "arkhitektura_komp_yuteriv_3_mikroprotsesorni_zasoby.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          7
+        ]
+      }
+    ]
+  }
 }

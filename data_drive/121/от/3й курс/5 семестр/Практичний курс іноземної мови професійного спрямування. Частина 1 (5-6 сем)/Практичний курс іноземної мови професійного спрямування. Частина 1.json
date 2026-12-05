@@ -1,54 +1,238 @@
 {
-  "status": "need_access",
-  "course_name": null,
-  "course_profile": null,
-  "domain_scores": [],
+  "status": "ok",
+  "course_name": "Практичний курс іноземної мови професійного спрямування. Частина 1",
+  "course_profile": {
+    "one_sentence_summary": "Курс розвиває професійне спілкування іноземною мовою до рівня B2, зокрема читання фахових текстів і підготовку презентацій на теми ІТ.",
+    "short_summary": "Студенти обговорюють професійні теми, працюють з документацією та термінологією й готують виступи. Доступний силабус англійської гілки охоплює архітектуру комп’ютера, ОС, інтерфейси, прикладні програми та мережі як теми мовної практики.",
+    "discipline_positioning": [
+      "Professional Communication",
+      "Foreign Languages"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 1
+    },
+    {
+      "domain_id": "foreign_languages",
+      "domain_label": "Foreign Languages",
+      "score": 0.95
+    }
+  ],
   "source_coverage": {
     "analysis_mode": "single_document",
-    "single_document_used": false,
-    "syllabus_used": false,
+    "single_document_used": true,
+    "syllabus_used": true,
     "lab_works_used_count": 0,
     "lectures_used_count": 0,
     "extra_materials_used_count": 0,
-    "coverage_comment": "No syllabus found for 'Практичний курс іноземної мови професійного спрямування. Частина 1' (semesters 5-6) on the ОТ site or foreign-language department pages. Please provide readable course text or an accessible file."
+    "coverage_comment": "Використано силабус д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf. Силабус прямо поширюється на цю освітню програму ОТ та семестри 5–6. Доступна англійська гілка, зміст інших мовних гілок потребує їхніх силабусів."
   },
-  "discipline_tags": [],
+  "discipline_tags": [
+    "Foreign Languages",
+    "Professional Communication",
+    "Technical Reading",
+    "Presentation Skills"
+  ],
   "topic_tags": {
-    "core_concepts": [],
-    "methods_models": [],
-    "data_modalities": [],
+    "core_concepts": [
+      "Іншомовна професійна комунікація",
+      "Фахова термінологія",
+      "Рівень B2"
+    ],
+    "methods_models": [
+      "Читання та обговорення технічних текстів",
+      "Структурування професійного виступу",
+      "Візуальні матеріали презентації"
+    ],
+    "data_modalities": [
+      "Технічні тексти",
+      "Професійна документація",
+      "Діаграми та графіки"
+    ],
     "problem_types": [],
-    "application_domains": [],
+    "application_domains": [
+      "Професійна комунікація в ІТ"
+    ],
     "engineering_aspects": []
   },
   "technology_tags": {
     "programming_languages": [],
     "libraries_frameworks_tools_explicit": [],
-    "systems_platforms_explicit": [],
+    "systems_platforms_explicit": [
+      "Сікорський"
+    ],
     "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
-  "input_skills_normalized": [],
-  "output_skills_normalized": [],
+  "input_skills_normalized": [
+    {
+      "skill_id": "professional_foreign_language_communication",
+      "skill_label": "Professional foreign-language communication",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рівень володіння іноземною мовою не нижче В1+"
+      ],
+      "evidence": [
+        "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 2. Заявлено вступний рівень B1+ після практичного курсу іноземної мови."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "professional_foreign_language_communication",
+      "skill_label": "Professional foreign-language communication",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Іншомовна комунікативна компетентність на рівні не нижчому ніж В2"
+      ],
+      "evidence": [
+        "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 1, 2, 3, 4. Мета охоплює самостійне професійне спілкування на рівні B2. Підтверджена англійська гілка."
+      ]
+    },
+    {
+      "skill_id": "foreign_language_technical_reading",
+      "skill_label": "Foreign-language technical reading",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Читання текстів за технічною та фаховою тематикою",
+        "Використовувати документацію"
+      ],
+      "evidence": [
+        "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 2, 3. Заявлене використання фахової термінології, документації і джерел. Підтверджена англійська гілка."
+      ]
+    },
+    {
+      "skill_id": "foreign_language_technical_presentation",
+      "skill_label": "Foreign-language technical presentation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Виступи з презентаціями на професійні теми"
+      ],
+      "evidence": [
+        "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 2, 3, 4, 5. Практична підготовка та виконання професійної презентації з взаємооцінюванням. Підтверджена англійська гілка."
+      ]
+    }
+  ],
   "learning_outcomes": {
-    "theoretical_understanding": [],
-    "practical_implementation": [],
-    "analysis_validation": [],
+    "theoretical_understanding": [
+      "Розуміти фахову термінологію, структуру презентації та засади усної й письмової професійної комунікації."
+    ],
+    "practical_implementation": [
+      "Спілкуватися на загальнопрофесійні теми, читати технічну документацію, шукати фахові матеріали та презентувати професійну тему."
+    ],
+    "analysis_validation": [
+      "Знаходити потрібну інформацію у фахових текстах та інтерпретувати графіки і діаграми в презентаціях."
+    ],
     "architecture_design": [],
     "research_and_prototyping": []
   },
   "practical_components": {
-    "lab_formats": [],
-    "expected_artifacts": [],
-    "implementation_tasks": [],
-    "engineering_practices": []
+    "lab_formats": [
+      "Мовні практичні заняття",
+      "Професійні презентації"
+    ],
+    "expected_artifacts": [
+      "Усна презентація на професійну тему"
+    ],
+    "implementation_tasks": [
+      "Обговорення професійних тем",
+      "Опис графіків та діаграм",
+      "Структурування виступу"
+    ],
+    "engineering_practices": [
+      "Взаємооцінювання презентацій"
+    ]
   },
   "curricular_relations": [],
   "student_takeaway": {
-    "what_student_can_understand": [],
-    "what_student_can_build": [],
-    "what_student_can_apply": []
+    "what_student_can_understand": [
+      "Розуміти фахову термінологію, структуру презентації та засади усної й письмової професійної комунікації."
+    ],
+    "what_student_can_build": [
+      "Усна презентація на професійну тему"
+    ],
+    "what_student_can_apply": [
+      "Спілкуватися на загальнопрофесійні теми, читати технічну документацію, шукати фахові матеріали та презентувати професійну тему.",
+      "Знаходити потрібну інформацію у фахових текстах та інтерпретувати графіки і діаграми в презентаціях."
+    ]
   },
-  "evidence": [],
-  "confidence": "low"
+  "evidence": [
+    {
+      "claim": "Початковий стан доступу до джерела",
+      "source_type": "legacy_record",
+      "source_title": "Практичний курс іноземної мови професійного спрямування. Частина 1.json",
+      "evidence_text": "No syllabus found for 'Практичний курс іноземної мови професійного спрямування. Частина 1' (semesters 5-6) on the ОТ site or foreign-language department pages. Please provide readable course text or an accessible file."
+    },
+    {
+      "claim": "Застосовність силабусу",
+      "source_type": "syllabus",
+      "source_title": "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 1, 2",
+      "evidence_text": "Англійська гілка для 121 прямо вказує ОП «Інженерія програмного забезпечення комп’ютерних систем» та 5–6 семестри. Результати підтверджено для англійської гілки."
+    },
+    {
+      "claim": "Матеріали англійської гілки",
+      "source_type": "syllabus",
+      "source_title": "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 2, 3, 4",
+      "evidence_text": "Тематика: Computer Architecture, Operating Systems, Graphical User Interfaces, Computing Support, Networks, Internet та World Wide Web. Це теми мовної практики."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf, с. 3, 4, 5",
+      "evidence_text": "Вправи з підготовки виступу та візуалізацій, презентація професійної теми з обговоренням і взаємооцінюванням."
+    }
+  ],
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "status",
+      "course_name",
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "confidence"
+    ],
+    "sources": [
+      {
+        "file": "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  }
 }

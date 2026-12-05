@@ -18,7 +18,266 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Результати навчання",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ.pdf",
+      "evidence_text": "с. 1. Заявлено раціональне харчування, рухову активність, контроль та самоконтроль організму."
+    },
+    {
+      "claim": "Передумови",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ.pdf",
+      "evidence_text": "с. 1. У розділі 2 зазначено обов’язковий статус курсу загальної підготовки, конкретних вхідних навичок не наведено."
+    },
+    {
+      "claim": "Практична програма",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ.pdf",
+      "evidence_text": "с. 5, 6, 7, 8. Практичні теми охоплюють харчування, стрес, фізичні навантаження й самоконтроль. Оцінюються відповіді на заняттях та модульна робота."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс пояснює принципи здорового способу життя, харчування й рухової активності та навчає основ самоконтролю під час навантажень.",
+    "short_summary": "Студенти вивчають компоненти здоров’я, вікові особливості, стрес і харчування та розглядають, як добирати рухову активність і стежити за своїм станом. Практичні заняття закріплюють матеріал через обговорення й експрес-опитування.",
+    "discipline_positioning": [
+      "Загальноосвітній обов’язковий компонент.",
+      "Орієнтований на особисте здоров’я, рухову активність і працездатність."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "health_education",
+      "domain_label": "Health Education",
+      "score": 0.96
+    },
+    {
+      "domain_id": "physical_education",
+      "domain_label": "Physical Education",
+      "score": 0.82
+    },
+    {
+      "domain_id": "nutrition_literacy",
+      "domain_label": "Nutrition Literacy",
+      "score": 0.54
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Із силабуса використано програмні результати, перелік тем і формат практичних занять та оцінювання."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "фізичне, психічне та соціальне здоров’я",
+      "вікові особливості й працездатність",
+      "раціональне харчування",
+      "стрес і психосоматичний стан",
+      "індивідуальні програми рухової активності"
+    ],
+    "methods_models": [
+      "самоконтроль стану організму",
+      "принципи оздоровчого тренування",
+      "методики розвитку сили, витривалості, гнучкості та координації"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "добір рухового навантаження",
+      "профілактика перевтоми",
+      "формування збалансованого режиму харчування"
+    ],
+    "application_domains": [
+      "особисте здоров’я",
+      "фізична активність та оздоровлення"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "healthy_lifestyle_application",
+      "skill_label": "Healthy Lifestyle Application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати складові здорового способу життя"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 1, 4, 5. Результати курсу передбачають базове застосування принципів здорового способу життя до особистих і професійних цілей."
+      ]
+    },
+    {
+      "skill_id": "balanced_nutrition_literacy",
+      "skill_label": "Balanced Nutrition Literacy",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "принципи раціонального харчування"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 1, 5. Практичні теми охоплюють склад харчових продуктів, режим харчування, енергетичну цінність і роль води."
+      ]
+    },
+    {
+      "skill_id": "physical_activity_planning",
+      "skill_label": "Physical Activity Planning",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "індивідуальні програми рухової активності"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 1, 2, 6. Лекція й практичні заняття розбирають структуру тренування, типи навантажень та урахування індивідуальних особливостей."
+      ]
+    },
+    {
+      "skill_id": "physical_activity_self_monitoring",
+      "skill_label": "Physical Activity Self-Monitoring",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "контроль та самоконтроль за станом організму"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 1, 6. У програмних результатах і занятті №19 прямо зазначено контроль стану під час рухових навантажень."
+      ]
+    },
+    {
+      "skill_id": "stress_and_fatigue_awareness",
+      "skill_label": "Stress and Fatigue Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "стомлення, перевтома, стресові фактори"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 5, 7. На заняттях з експрес-опитуванням розглядають чинники стресу, ознаки втоми й профілактику перевтоми."
+      ]
+    },
+    {
+      "skill_id": "physical_conditioning_methods",
+      "skill_label": "Physical Conditioning Methods",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "методики розвитку фізичних якостей людини"
+      ],
+      "evidence": [
+        "Силабус ОЗСЖ.pdf, с. 1, 6. Курс передбачає базове використання засобів рухової активності та розбирає методики розвитку витривалості, сили, гнучкості й координації."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "physical_activity_self_monitoring",
+      "to_id": "physical_activity_planning",
+      "relation": "supports",
+      "reason": "Засоби самоконтролю допомагають добирати навантаження відповідно до стану людини.",
+      "from_label": "Physical Activity Self-Monitoring",
+      "to_label": "Physical Activity Planning"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "практичні заняття з експрес-опитуванням і дискусією"
+    ],
+    "expected_artifacts": [
+      "аргументовані усні відповіді",
+      "аналітична робота за погодженою темою для додаткових балів"
+    ],
+    "implementation_tasks": [
+      "розглянути режими харчування й склад продуктів",
+      "розібрати структуру оздоровчого тренування",
+      "обговорити добір навантажень і засоби самоконтролю"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати компоненти здоров’я, роль харчування та рухової активності.",
+      "Розпізнавати чинники стресу й перевтоми та пояснювати базову профілактику."
+    ],
+    "practical_implementation": [
+      "Застосовувати принципи раціонального харчування й добирати рухову активність з урахуванням індивідуальних особливостей.",
+      "Використовувати основні способи розвитку фізичних якостей."
+    ],
+    "analysis_validation": [
+      "Здійснювати базовий самоконтроль стану організму при фізичних навантаженнях."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як харчування, стрес, вік і рухова активність пов’язані зі здоров’ям та працездатністю"
+    ],
+    "what_student_can_build": [],
+    "what_student_can_apply": [
+      "принципи збалансованого харчування, добору навантаження й самоконтролю"
+    ]
+  },
+  "evidence_legacy": [
     "Topics include general health, nutrition, physical activity, aging theories (biomarkers), and various health systems like Pilates, yoga, and interval fasting.",
     "The course is a general education component for all specialties, implying foundational knowledge in biology and physical safety is required."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус ОЗСЖ.pdf",
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
 }

@@ -36,9 +36,424 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course focuses on web development technologies, specifically HTML, CSS, and JavaScript.",
-    "It covers client-server interaction and mentions establishing and configuring Node.js.",
-    "The literature and requirements sections explicitly list Git, Angular, Vue, React, ExpressJS, and the Apache web server.",
-    "Explicitly listed prerequisites are Computer Discrete Mathematics, Algorithms and Data Structures, Programming Fundamentals, Computer Systems and Networks, and Databases."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "програмування_веб-застосувань.json",
+      "evidence_text": "The course focuses on web development technologies, specifically HTML, CSS, and JavaScript."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "програмування_веб-застосувань.json",
+      "evidence_text": "It covers client-server interaction and mentions establishing and configuring Node.js."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "програмування_веб-застосувань.json",
+      "evidence_text": "The literature and requirements sections explicitly list Git, Angular, Vue, React, ExpressJS, and the Apache web server."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "програмування_веб-застосувань.json",
+      "evidence_text": "Explicitly listed prerequisites are Computer Discrete Mathematics, Algorithms and Data Structures, Programming Fundamentals, Computer Systems and Networks, and Databases."
+    },
+    {
+      "claim": "Фреймворки в навчальних матеріалах",
+      "source_type": "syllabus",
+      "source_title": "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 4, 7, 9",
+      "evidence_text": "Практикум вимагає бібліотеку чи фреймворк без конкретного продукту. Angular, Vue, React та Express.js перелічено у ресурсах і посиланнях для читання."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 2, 8, 9",
+      "evidence_text": "Дев’ять практикумів охоплюють структуру, дизайн, JavaScript, API, фреймворки, ігровий клієнт, сховища і захист."
+    },
+    {
+      "claim": "Середовище практикумів",
+      "source_type": "syllabus",
+      "source_title": "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 5, 6",
+      "evidence_text": "Apache та редактор коду зазначено у вимогах до робочих станцій, Git — серед засобів виконання завдань."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає створювати інтерактивні вебзастосунки на HTML, CSS і JavaScript, під’єднувати їх до API та працювати з даними.",
+    "short_summary": "Практикуми охоплюють структуру і дизайн вебдокументів, керування інтерфейсом з JavaScript, обмін даними з API, клієнтські фреймворки та під’єднання сховища. Курс також розглядає клієнт-серверну взаємодію, оптимізацію й захист застосунків.",
+    "discipline_positioning": [
+      "Frontend Development",
+      "Backend Development (Node.js)",
+      "Web Security"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "frontend_development",
+      "domain_label": "Frontend Development",
+      "score": 1
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development (Node.js)",
+      "score": 0.45
+    },
+    {
+      "domain_id": "web_security",
+      "domain_label": "Web Security",
+      "score": 0.4
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Вебстандарти",
+      "Клієнт-серверна взаємодія",
+      "API",
+      "Клієнтські сховища"
+    ],
+    "methods_models": [
+      "Асинхронний обмін даними",
+      "Маніпуляція елементами вебдокумента",
+      "Повторне використання коду",
+      "Візуалізація даних"
+    ],
+    "data_modalities": [
+      "Вебдокументи",
+      "Дані API",
+      "Дані зі сховищ"
+    ],
+    "problem_types": [
+      "Проєктування інтерфейсів",
+      "Розроблення інтерактивних застосунків",
+      "Оптимізація",
+      "Захист персональних даних"
+    ],
+    "application_domains": [
+      "Веброзробка"
+    ],
+    "engineering_aspects": [
+      "Git",
+      "Автоматизація",
+      "Клієнтські бібліотеки та фреймворки"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "HTML",
+      "CSS",
+      "Git",
+      "Canvas API",
+      "Notepad++"
+    ],
+    "systems_platforms_explicit": [
+      "Node.js",
+      "Apache"
+    ],
+    "technologies_inferred_strong": [
+      "DOM API"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Angular",
+      "Vue",
+      "React",
+      "Express.js",
+      "Google Web Toolkit",
+      "Bootstrap",
+      "PHP",
+      "MySQL"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна дискретна математика"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3. Названо в розділі пререквізитів: «Комп’ютерна дискретна математика»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3. Названо в розділі пререквізитів: «Алгоритми та структури даних»."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування та курсова робота"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3. Названо в розділі пререквізитів: «Основи програмування та курсова робота»."
+      ]
+    },
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Computer systems and networking basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи комп’ютерних систем і мереж"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3. Названо в розділі пререквізитів: «Основи комп’ютерних систем і мереж»."
+      ]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Relational database design",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3. Названо в розділі пререквізитів: «Бази даних»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "web_development_basics",
+      "skill_label": "Web development basics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології веброзробки",
+        "Створення сучасних вебзастосунків"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 2, 8, 9. Практична інтеграція структури, клієнтського коду та взаємодії з API."
+      ]
+    },
+    {
+      "skill_id": "web_interface_development",
+      "skill_label": "Web interface development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "HTML",
+        "CSS",
+        "Розробка дизайну вебзастосунку"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 2, 8. Очікується розробка вебдокументів за стандартами, закріплена практикумами з CSS та дизайну."
+      ]
+    },
+    {
+      "skill_id": "javascript_dom_manipulation",
+      "skill_label": "JavaScript DOM manipulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Маніпуляції елементами структури клієнтського застосунку"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 2, 8. Окремий практикум з маніпуляції елементами вебдокумента."
+      ]
+    },
+    {
+      "skill_id": "async_http_requests",
+      "skill_label": "Asynchronous API requests",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обмін даними в синхронному та асинхронному режимах",
+        "Програмування клієнта на JavaScript для відомого API"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 2, 7, 9. Курс охоплює асинхронність та практичне програмування клієнта для наданого API."
+      ]
+    },
+    {
+      "skill_id": "frontend_framework_usage",
+      "skill_label": "Frontend framework usage",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Клієнтське програмування на JavaScript з використанням бібліотек та фреймворків"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 7, 9. Лекція про повторне використання коду й окремий практикум на обраному фреймворку."
+      ]
+    },
+    {
+      "skill_id": "web_application_persistence",
+      "skill_label": "Web application persistence",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Прикладне застосування баз даних та сховищ даних"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 8, 9. Лекція і практикум з використання бази даних у вебзастосунку."
+      ]
+    },
+    {
+      "skill_id": "web_application_security_basics",
+      "skill_label": "Web application security fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка безпечних вебзастосунків",
+        "Захист персональних даних"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 3, 8, 9. Є окремі заняття з безпеки та вибору захисних заходів."
+      ]
+    },
+    {
+      "skill_id": "nodejs_server_fundamentals",
+      "skill_label": "Node.js server fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Встановлення та налаштування Node.js"
+      ],
+      "evidence": [
+        "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf, с. 8. Лекція про серверне застосування JavaScript та налаштування Node.js."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Інтерактивний вебдокумент",
+      "Клієнт для API",
+      "Ігровий вебзастосунок"
+    ],
+    "implementation_tasks": [
+      "Стилізація і маніпуляція вебінтерфейсом",
+      "Під’єднання API та сховища",
+      "Повторне використання коду"
+    ],
+    "engineering_practices": [
+      "Контроль версій",
+      "Перевірка захисту вебзастосунку"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати вебстандарти, клієнт-серверну взаємодію, обмін даними та принципи безпечної розробки."
+    ],
+    "practical_implementation": [
+      "Створювати вебдокументи й інтерактивні вебзастосунки на HTML, CSS і JavaScript, звертатися до API та під’єднувати сховище."
+    ],
+    "analysis_validation": [
+      "Аналізувати роботу інтерфейсів і обміну із сервером, виявляти помилки та оцінювати потребу в оптимізації."
+    ],
+    "architecture_design": [
+      "Проєктувати структуру та інтерфейс вебзастосунку за заданими критеріями."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати вебстандарти, клієнт-серверну взаємодію, обмін даними та принципи безпечної розробки."
+    ],
+    "what_student_can_build": [
+      "Інтерактивний вебдокумент",
+      "Клієнт для API",
+      "Ігровий вебзастосунок"
+    ],
+    "what_student_can_apply": [
+      "Створювати вебдокументи й інтерактивні вебзастосунки на HTML, CSS і JavaScript, звертатися до API та під’єднувати сховище.",
+      "Аналізувати роботу інтерфейсів і обміну із сервером, виявляти помилки та оцінювати потребу в оптимізації."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
 }

@@ -643,30 +643,6 @@
       "to_label": "Explain process synchronization algorithms",
       "relation": "supports",
       "reason": "Inferred connection between the explicit programming prerequisite and lecture 8's software synchronization algorithms; it does not imply a coding assignment."
-    },
-    {
-      "from_id": "course_operating_systems",
-      "to_id": "course_computer_networks",
-      "from_label": "Operating Systems",
-      "to_label": "Computer Networks",
-      "relation": "supports",
-      "reason": "Section 2, p. 2 explicitly lists Computer Networks as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
-    },
-    {
-      "from_id": "course_operating_systems",
-      "to_id": "course_computer_systems_architecture",
-      "from_label": "Operating Systems",
-      "to_label": "Computer Systems Architecture",
-      "relation": "supports",
-      "reason": "Section 2, p. 2 explicitly lists Computer Systems Architecture as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
-    },
-    {
-      "from_id": "course_operating_systems",
-      "to_id": "course_information_systems_security",
-      "from_label": "Operating Systems",
-      "to_label": "Information Systems Security",
-      "relation": "supports",
-      "reason": "Section 2, p. 2 explicitly lists Information Systems Security as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
     }
   ],
   "student_takeaway": {
@@ -769,5 +745,18 @@
       "evidence_text": "The description requires command-line work, monitoring the local host name and TCP/IP settings, «Перегляд та редагування таблиці маршрутизації», and displaying connection status and statistics for TCP/IP or UDP."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "curricular_relations"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_1курс_ОС_Анікін_26-27.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ]
+  }
 }

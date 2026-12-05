@@ -13,8 +13,285 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Мовна мета",
+      "source_type": "syllabus",
+      "source_title": "Англійська мова силабус.docx",
+      "evidence_text": "розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Цільовий перехід до B1+ описано окремо для говоріння, аудіювання, читання й письма."
+    },
+    {
+      "claim": "Передумова",
+      "source_type": "syllabus",
+      "source_title": "Англійська мова силабус.docx",
+      "evidence_text": "розділ «Пререквізити та постреквізити дисципліни (місце в структурно-логічній схемі навчання за відповідною освітньою програмою)». Курс вимагає B1 за CEFR. Після курсу передбачено професійну англійську з орієнтиром B2."
+    },
+    {
+      "claim": "Мовні завдання в ІТ-контексті",
+      "source_type": "syllabus",
+      "source_title": "Англійська мова силабус.docx",
+      "evidence_text": "розділ «Методика опанування навчальної дисципліни». Мовні вправи, презентації й мініпроєкти виконують на теми прикладної математики, ІТ, розробки ПЗ, системного аналізу й кібербезпеки."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс розвиває англійську для навчання та спілкування в ІТ і допомагає перейти від рівня B1 до B1+.",
+    "short_summary": "Студенти практикують говоріння, аудіювання, читання технічних текстів і письмо. Лексичний контекст охоплює розроблення ПЗ, комп’ютерну інженерію, аналіз систем і кібербезпеку. Практичні заняття включають вправи, презентації та тематичні мініпроєкти.",
+    "discipline_positioning": [
+      "Соціально-гуманітарний курс англійської для ІТ-спеціальностей на першому курсі.",
+      "Готує до подальшого курсу англійської професійного спрямування з орієнтиром на B2."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "english_for_specific_purposes",
+      "domain_label": "English for Specific Purposes",
+      "score": 0.98
+    },
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 0.85
+    },
+    {
+      "domain_id": "academic_writing",
+      "domain_label": "Academic Writing & Integrity",
+      "score": 0.48
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано розділи DOCX про результати, пререквізити, зміст і методику опанування. Теми ІТ є контекстом мовної практики."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "професійна й міжкультурна комунікація англійською",
+      "англомовна термінологія ІТ",
+      "читання технічних текстів",
+      "письмова аргументація"
+    ],
+    "methods_models": [
+      "узагальнення й оцінювання інформації",
+      "встановлення значення термінів за контекстом",
+      "підготовка презентації та інтерв’ю"
+    ],
+    "data_modalities": [
+      "фахова документація",
+      "автентичні тексти",
+      "аудіоматеріали й навчальні інструкції"
+    ],
+    "problem_types": [
+      "пошук інформації в англомовних джерелах",
+      "представлення та обговорення технічних тем"
+    ],
+    "application_domains": [
+      "лексика з прикладної математики, життєвого циклу ПЗ, Agile й тестування",
+      "лексика з архітектури комп’ютерів, вбудованих систем, ШІ, системного аналізу та кібербезпеки"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "english_b1",
+      "skill_label": "English Proficiency (CEFR B1)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "рівень володіння іноземною мовою не нижче B1"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Пререквізити та постреквізити дисципліни (місце в структурно-логічній схемі навчання за відповідною освітньою програмою)». B1 за CEFR прямо визначено як мінімальний рівень вступу. Числовий рівень є внутрішньою шкалою навички."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "english_b1_plus",
+      "skill_label": "English Proficiency (CEFR B1+)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "перспективний перехід на рівень B1+"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Дескриптори передбачають самостійну роботу зі знайомими соціальними й навчально-професійними ситуаціями в усіх чотирьох мовних уміннях."
+      ]
+    },
+    {
+      "skill_id": "technical_english_speaking",
+      "skill_label": "Technical English Speaking",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "спілкування з фахівцями, опис процесу та підготовлене інтерв’ю"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Заявлено здатність висловлювати власну думку, підтримувати дискусію та описувати процес з інструкціями."
+      ]
+    },
+    {
+      "skill_id": "english_listening_comprehension",
+      "skill_label": "English Listening Comprehension",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "загальний зміст і конкретні деталі аудіоматеріалів"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Вимагається самостійно розуміти основне повідомлення й деталі лекцій та інструкцій у знайомому контексті."
+      ]
+    },
+    {
+      "skill_id": "technical_english_reading",
+      "skill_label": "Technical English Reading",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "читання текстів за технічною та фаховою тематикою"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Вимагається самостійно знаходити інформацію в одному чи кількох автентичних текстах та тлумачити значення з контексту."
+      ]
+    },
+    {
+      "skill_id": "english_argumentative_writing",
+      "skill_label": "Argumentative Writing in English",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "послідовні зв’язні тексти й розвинена аргументація"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання». Заявлено самостійне написання аргументованого повідомлення або твору з аргументами за й проти та узагальненням кількох джерел."
+      ]
+    },
+    {
+      "skill_id": "technical_english_presentation",
+      "skill_label": "Technical Presentation in English",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Effective presentation skills та тематичні Mini-Projects"
+      ],
+      "evidence": [
+        "Англійська мова силабус.docx, розділ «Методика опанування навчальної дисципліни». Практичний план включає заняття з навичок презентації, вправи й серію тематичних мініпроєктів."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "technical_english_reading",
+      "to_id": "english_argumentative_writing",
+      "relation": "supports",
+      "reason": "Опрацювання фахових джерел підтримує письмовий синтез інформації й аргументів.",
+      "from_label": "Technical English Reading",
+      "to_label": "Argumentative Writing in English"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "практичні заняття з мовними вправами",
+      "тематичні мініпроєкти",
+      "вхідне й діагностичне тестування"
+    ],
+    "expected_artifacts": [
+      "зв’язні англомовні тексти",
+      "усні презентації та тематичні мініпроєкти"
+    ],
+    "implementation_tasks": [
+      "практикувати усне обговорення, академічне письмо й презентацію",
+      "знаходити та опрацьовувати інформацію у фахових матеріалах",
+      "виконувати тематичні вправи та мініпроєкти англійською"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розрізняти англомовну термінологію у фахових текстах про ІТ та встановлювати значення слів за контекстом."
+    ],
+    "practical_implementation": [
+      "Підтримувати дискусію на знайому тему, описувати процес, давати інструкції й проводити підготовлене інтерв’ю.",
+      "Складати зв’язні тексти англійською з аргументами за й проти та висновками за кількома джерелами."
+    ],
+    "analysis_validation": [
+      "Визначати загальний зміст і деталі лекцій та інструкцій.",
+      "Знаходити потрібну інформацію у фаховій документації та автентичних текстах, оцінювати й узагальнювати аргументи."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "головний зміст і деталі англомовних інструкцій та фахових текстів у знайомому контексті"
+    ],
+    "what_student_can_build": [
+      "аргументований зв’язний текст і коротку тематичну презентацію англійською"
+    ],
+    "what_student_can_apply": [
+      "англійську для читання документації, пошуку фахової інформації та обговорення ІТ-тем"
+    ]
+  },
+  "evidence_legacy": [
     "The course covers English for IT specialties including Software Engineering, Computer Science, and Cybersecurity.",
     "Specific topics include Mathematical Modelling, Software Development Life Cycle (SDLC), Agile methodology, AI, and Network Security.",
     "Prerequisites explicitly state a basic level of foreign language proficiency not lower than B1."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Англійська мова силабус.docx",
+        "sections": [
+          "Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання",
+          "Пререквізити та постреквізити дисципліни (місце в структурно-логічній схемі навчання за відповідною освітньою програмою)",
+          "Зміст навчальної дисципліни",
+          "Методика опанування навчальної дисципліни"
+        ]
+      }
+    ]
+  }
 }

@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Інженерія програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає проєктувати програмне забезпечення за допомогою UML і шаблонів, збирати застосунки та працювати з Git.",
+    "short_summary": "Лекції охоплюють вимоги, життєвий цикл, архітектуру, якість ПЗ й управління проєктами. На практикумах студенти збирають програмний застосунок, документують його та реалізують шаблони проєктування.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Software Architecture",
+      "Software Quality"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.98
+    },
+    {
+      "domain_id": "software_architecture",
+      "domain_label": "Software Architecture",
+      "score": 0.87
+    },
+    {
+      "domain_id": "software_quality",
+      "domain_label": "Software Quality",
+      "score": 0.59
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
   "discipline_tags": [
     "Software Engineering",
     "Design Patterns",
@@ -9,8 +52,372 @@
     "Project Management",
     "CI/CD",
     "GUI Design",
-    "Software Modeling"
+    "Software Modeling",
+    "Requirements Engineering"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Software development lifecycle",
+      "Functional and nonfunctional requirements",
+      "Software architecture",
+      "Software quality",
+      "Project management"
+    ],
+    "methods_models": [
+      "UML",
+      "Structural, behavioral and creational design patterns",
+      "MVC",
+      "SADT",
+      "IDEF",
+      "DFD"
+    ],
+    "data_modalities": [
+      "Source code",
+      "UML diagrams",
+      "Requirements"
+    ],
+    "problem_types": [
+      "Requirements validation",
+      "Software modeling",
+      "Refactoring",
+      "Build automation"
+    ],
+    "application_domains": [
+      "Client-server software",
+      "Software projects"
+    ],
+    "engineering_aspects": [
+      "Version control",
+      "Build automation",
+      "Code documentation",
+      "Software testing",
+      "Team roles and risk management"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Ant",
+      "Git",
+      "CVS",
+      "SVN",
+      "Maven",
+      "Gradle",
+      "JavaDoc",
+      "JUnit",
+      "Selenium",
+      "JMeter",
+      "Swing",
+      "Django"
+    ],
+    "systems_platforms_explicit": [
+      "Java SDK"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування 1 та Програмування 2"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 2 — Програмування 1 та Програмування 2"
+      ]
+    },
+    {
+      "skill_id": "data_structures",
+      "skill_label": "Data Structures",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 2 — Структури даних та алгоритми"
+      ]
+    },
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Algorithm Design",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 2 — Структури даних та алгоритми"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "requirements_analysis",
+      "skill_label": "Requirements Analysis",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз, специфікація, верифікація та валідація вимог до ПЗ"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 2 — Аналіз, специфікація, верифікація та валідація вимог до ПЗ. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Графічна нотація UML"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 7 — Графічна нотація UML. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "software_design_patterns",
+      "skill_label": "Software Design Patterns",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Індивідуальні практичні роботи зі структурними, поведінковими та породжувальними шаблонами"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 7, 9 — Індивідуальні практичні роботи зі структурними, поведінковими та породжувальними шаблонами. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "build_automation",
+      "skill_label": "Build Automation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Збірка проекту за допомогою Ant"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 7 — Збірка проекту за допомогою Ant. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "code_documentation",
+      "skill_label": "Code Documentation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Документування за допомогою JavaDoc"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 7 — Документування за допомогою JavaDoc. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "git_version_control",
+      "skill_label": "Git Version Control",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розгортання програмного оточення та робота з системою контролю версій Git"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 7 — Розгортання програмного оточення та робота з системою контролю версій Git. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "software_testing",
+      "skill_label": "Software Testing",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування ПЗ та інструменти автоматизації тестування"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 3 — Тестування ПЗ та інструменти автоматизації тестування. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "software_project_planning",
+      "skill_label": "Software Project Planning",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління ресурсами, графіком, ризиками та станом проєкту"
+      ],
+      "evidence": [
+        "Інженерія програмного забезпечення 2025 денна.pdf, с. 3 — Управління ресурсами, графіком, ризиками та станом проєкту. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "software_design_patterns",
+      "from_label": "Programming Basics",
+      "to_label": "Software Design Patterns",
+      "relation": "supports",
+      "reason": "Реалізація шаблонів у практикумі потребує базового програмування."
+    },
+    {
+      "from_id": "uml_modeling",
+      "to_id": "software_design_patterns",
+      "from_label": "UML Modeling",
+      "to_label": "Software Design Patterns",
+      "relation": "supports",
+      "reason": "Графічна нотація використовується для подання будови шаблонів."
+    },
+    {
+      "from_id": "programming_basics",
+      "to_id": "build_automation",
+      "from_label": "Programming Basics",
+      "to_label": "Build Automation",
+      "relation": "supports",
+      "reason": "Ant збирає програмний застосунок із вихідного коду."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми з індивідуальними завданнями",
+      "Захист практичних робіт"
+    ],
+    "expected_artifacts": [
+      "Зібраний програмний застосунок",
+      "Документація JavaDoc і UML-моделі",
+      "Реалізації шаблонів проєктування",
+      "Протоколи практичних робіт"
+    ],
+    "implementation_tasks": [
+      "Зібрати проєкт через Ant",
+      "Підготувати UML і JavaDoc",
+      "Реалізувати шаблони трьох категорій"
+    ],
+    "engineering_practices": [
+      "Контроль версій Git",
+      "Відтворювана збірка",
+      "Документування коду"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати аналіз, специфікацію та перевірку вимог.",
+      "Описувати роль тестування, верифікації та валідації ПЗ.",
+      "Пояснювати обмеження проєкту й основні способи планування та контролю."
+    ],
+    "practical_implementation": [
+      "Самостійно застосовувати шаблони проєктування до заданих програмних задач.",
+      "Збирати застосунок за допомогою Ant.",
+      "Документувати програмний код за допомогою JavaDoc.",
+      "Користуватися Git під час виконання практичних робіт."
+    ],
+    "analysis_validation": [],
+    "architecture_design": [
+      "Подавати структуру та поведінку ПЗ у нотації UML.",
+      "Самостійно застосовувати шаблони проєктування до заданих програмних задач."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати аналіз, специфікацію та перевірку вимог.",
+      "Описувати роль тестування, верифікації та валідації ПЗ.",
+      "Пояснювати обмеження проєкту й основні способи планування та контролю."
+    ],
+    "what_student_can_build": [
+      "Зібраний програмний застосунок",
+      "Документація JavaDoc і UML-моделі",
+      "Реалізації шаблонів проєктування"
+    ],
+    "what_student_can_apply": [
+      "Самостійно застосовувати шаблони проєктування до заданих програмних задач.",
+      "Збирати застосунок за допомогою Ant.",
+      "Подавати структуру та поведінку ПЗ у нотації UML."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Пояснювати аналіз, специфікацію та перевірку вимог.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 2 — Аналіз, специфікація, верифікація та валідація вимог до ПЗ."
+    },
+    {
+      "claim": "Подавати структуру та поведінку ПЗ у нотації UML.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 7 — Графічна нотація UML."
+    },
+    {
+      "claim": "Самостійно застосовувати шаблони проєктування до заданих програмних задач.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 7, 9 — Індивідуальні практичні роботи зі структурними, поведінковими та породжувальними шаблонами."
+    },
+    {
+      "claim": "Збирати застосунок за допомогою Ant.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 7 — Збірка проекту за допомогою Ant."
+    },
+    {
+      "claim": "Документувати програмний код за допомогою JavaDoc.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 7 — Документування за допомогою JavaDoc."
+    },
+    {
+      "claim": "Користуватися Git під час виконання практичних робіт.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 7 — Розгортання програмного оточення та робота з системою контролю версій Git."
+    },
+    {
+      "claim": "Описувати роль тестування, верифікації та валідації ПЗ.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 3 — Тестування ПЗ та інструменти автоматизації тестування."
+    },
+    {
+      "claim": "Пояснювати обмеження проєкту й основні способи планування та контролю.",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 3 — Управління ресурсами, графіком, ризиками та станом проєкту."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Інженерія програмного забезпечення 2025 денна.pdf",
+      "evidence_text": "с. 2 — Програмування 1 та Програмування 2; Структури даних та алгоритми; Структури даних та алгоритми."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
   "technology_tags_explicit": [
     "Java",
     "Git",
@@ -32,10 +439,43 @@
     "Programming Fundamentals",
     "Data Structures and Algorithms"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course explicitly covers the software development life cycle [cite: 35], GOF design patterns [cite: 47], MVC [cite: 58], client-server architecture [cite: 55], software quality assurance [cite: 63], and project management[cite: 76].",
     "The document explicitly mentions tools and frameworks such as Java [cite: 97], Git [cite: 41], SVN [cite: 41], Maven [cite: 42], Gradle [cite: 42], JUnit [cite: 69], Selenium [cite: 69], JMeter [cite: 69], Tomcat [cite: 129], Spring MVC [cite: 129], Django [cite: 155], Jenkins [cite: 129], and GitHub Actions[cite: 129].",
     "Explicit prerequisites listed in the document are 'Programming 1' [cite: 26], 'Programming 2' [cite: 27], and 'Data Structures and Algorithms'[cite: 28]."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Інженерія програмного забезпечення 2025 денна.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
 }

@@ -24,9 +24,333 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course explicitly covers relational models, ER-modeling, normalization, and relational algebra.",
-    "Topics explicitly include Transact-SQL (T-SQL) programming, including DDL, DML, DCL, TCL, stored procedures, triggers, and cursors.",
-    "The syllabus explicitly requires Microsoft SQL Server Express for laboratory work.",
-    "Prerequisites are explicitly listed as Computer Discrete Mathematics, Algorithms and Data Structures, and Programming Fundamentals."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "бази_даних.json",
+      "evidence_text": "The course explicitly covers relational models, ER-modeling, normalization, and relational algebra."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "бази_даних.json",
+      "evidence_text": "Topics explicitly include Transact-SQL (T-SQL) programming, including DDL, DML, DCL, TCL, stored procedures, triggers, and cursors."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "бази_даних.json",
+      "evidence_text": "The syllabus explicitly requires Microsoft SQL Server Express for laboratory work."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "бази_даних.json",
+      "evidence_text": "Prerequisites are explicitly listed as Computer Discrete Mathematics, Algorithms and Data Structures, and Programming Fundamentals."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_bd_denna.pdf, с. 4, 8, 11",
+      "evidence_text": "П’ять лабораторних із ER-моделювання, SQL-запитів, адміністрування доступу і програмування в Microsoft SQL Server Express."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає проєктувати реляційні бази даних, нормалізувати таблиці й писати запити та програмні об’єкти на SQL і Transact-SQL.",
+    "short_summary": "Студенти аналізують предметну область, будують ER-модель і переводять її у фізичну схему. Практика в SQL Server охоплює запити, ролі та права, представлення, збережені процедури, курсори й тригери.",
+    "discipline_positioning": [
+      "Databases and DBMS",
+      "Data Modeling"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус Syllabus_bd_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases and DBMS",
+      "score": 1
+    },
+    {
+      "domain_id": "data_modeling",
+      "domain_label": "Data Modeling",
+      "score": 0.85
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "ER-модель",
+      "Реляційна модель",
+      "Реляційна алгебра",
+      "Нормальні форми",
+      "Індекси",
+      "Транзакції"
+    ],
+    "methods_models": [
+      "Нормалізація",
+      "Перетворення ER-моделі на реляційну",
+      "SQL DDL, DML, DCL та TCL",
+      "JOIN і підзапити",
+      "Агрегатні й аналітичні функції"
+    ],
+    "data_modalities": [
+      "Табличні дані",
+      "Схеми баз даних"
+    ],
+    "problem_types": [
+      "Проєктування баз даних",
+      "Вибірка, агрегування та модифікація даних"
+    ],
+    "application_domains": [
+      "Реляційні бази даних"
+    ],
+    "engineering_aspects": [
+      "Представлення",
+      "Тригери, курсори та процедури",
+      "Користувачі, ролі та права доступу"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "SQL",
+      "Transact-SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "Microsoft SQL Server Express"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна дискретна математика"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 3. Названо в розділі пререквізитів: «Комп’ютерна дискретна математика»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 3. Названо в розділі пререквізитів: «Алгоритми та структури даних»."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування та курсова робота"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 3. Названо в розділі пререквізитів: «Основи програмування та курсова робота»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Relational database design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Побудова ER-моделі",
+        "Проектувати логічні та фізичні моделі баз даних"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 2, 4, 11. Результати і перші дві лабораторні охоплюють ER-моделювання та створення бази даних."
+      ]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Database normalization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосовувати нормалізацію таблиць",
+        "Форми нормалізації"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 2, 4. Очікуваний практичний результат проєктування реляційної схеми."
+      ]
+    },
+    {
+      "skill_id": "sql_queries",
+      "skill_label": "SQL queries",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "SQL-запити",
+        "Підзапити та з’єднання",
+        "Аналітичні функції"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 2, 4, 11. Окремі практикуми з вибірок, підзапитів, з’єднань, агрегування та аналітичних функцій."
+      ]
+    },
+    {
+      "skill_id": "tsql_programming",
+      "skill_label": "Transact-SQL programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Збережені процедури",
+        "Курсори",
+        "Тригери"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 4, 11. Теми та лабораторна з програмування процедур, курсорів і тригерів."
+      ]
+    },
+    {
+      "skill_id": "database_access_control",
+      "skill_label": "Database access control",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Користувачі, ролі, права",
+        "DCL"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 2, 4, 11. Створення бази даних із налаштуванням ролей і прав."
+      ]
+    },
+    {
+      "skill_id": "database_transactions",
+      "skill_label": "Database transactions",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Транзакції",
+        "TCL"
+      ],
+      "evidence": [
+        "Syllabus_bd_denna.pdf, с. 2, 4. Транзакції в змісті курсу, транзакційні скрипти серед очікуваних результатів."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "ER-діаграма",
+      "Схема реляційної бази даних",
+      "Скрипти та запити SQL",
+      "Звіти лабораторних робіт"
+    ],
+    "implementation_tasks": [
+      "Моделювання предметної області",
+      "Створення БД та налаштування доступу",
+      "Написання складних запитів і програмування в Transact-SQL"
+    ],
+    "engineering_practices": [
+      "Захист і оформлення звітів"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати структуру реляційної моделі, реляційну алгебру, нормальні форми та призначення транзакцій."
+    ],
+    "practical_implementation": [
+      "Створювати базу даних та SQL-запити різної складності, налаштовувати доступ, програмувати представлення, процедури, курсори й тригери."
+    ],
+    "analysis_validation": [
+      "Аналізувати предметну область, обґрунтовувати зв’язки і нормалізувати таблиці."
+    ],
+    "architecture_design": [
+      "Проєктувати концептуальні, логічні та фізичні моделі реляційних баз даних."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати структуру реляційної моделі, реляційну алгебру, нормальні форми та призначення транзакцій."
+    ],
+    "what_student_can_build": [
+      "ER-діаграма",
+      "Схема реляційної бази даних",
+      "Скрипти та запити SQL",
+      "Звіти лабораторних робіт"
+    ],
+    "what_student_can_apply": [
+      "Створювати базу даних та SQL-запити різної складності, налаштовувати доступ, програмувати представлення, процедури, курсори й тригери.",
+      "Аналізувати предметну область, обґрунтовувати зв’язки і нормалізувати таблиці."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "Syllabus_bd_denna.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          11
+        ]
+      }
+    ]
+  }
 }

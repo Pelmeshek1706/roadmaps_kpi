@@ -1,54 +1,255 @@
 {
-  "status": "need_access",
-  "course_name": null,
-  "course_profile": null,
-  "domain_scores": [],
+  "status": "ok",
+  "course_name": "Історія науки і техніки",
+  "course_profile": {
+    "one_sentence_summary": "Курс розглядає розвиток науки й техніки від давніх цивілізацій до інформаційної епохи та навчає аналізувати його за історичними джерелами.",
+    "short_summary": "Студенти простежують зміни від аграрної до індустріальної та інформаційної епох, порівнюють зарубіжний і український досвід та обговорюють розвиток інженерної освіти. Семінари передбачають доповіді, презентації й аргументовані дискусії.",
+    "discipline_positioning": [
+      "History of Science",
+      "History of Technology"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "history_of_science",
+      "domain_label": "History of Science",
+      "score": 1
+    },
+    {
+      "domain_id": "history_of_technology",
+      "domain_label": "History of Technology",
+      "score": 0.95
+    }
+  ],
   "source_coverage": {
     "analysis_mode": "single_document",
-    "single_document_used": false,
-    "syllabus_used": false,
+    "single_document_used": true,
+    "syllabus_used": true,
     "lab_works_used_count": 0,
     "lectures_used_count": 0,
     "extra_materials_used_count": 0,
-    "coverage_comment": "No accessible syllabus for 'Історія науки і техніки': the ОТ-site file (comsys.kpi.ua/upload/) returns 404. Please provide readable course text or an accessible file."
+    "coverage_comment": "Використано силабус Силабус Історія науки і техніки.pdf. Загальноуніверситетський силабус кафедри історії ФСП поширюється на всі освітні програми 1-го курсу."
   },
-  "discipline_tags": [],
+  "discipline_tags": [
+    "History of Science",
+    "History of Technology",
+    "Historical Analysis",
+    "Engineering Education"
+  ],
   "topic_tags": {
-    "core_concepts": [],
-    "methods_models": [],
-    "data_modalities": [],
+    "core_concepts": [
+      "Історія науки й техніки",
+      "Історіографія",
+      "Періодизація"
+    ],
+    "methods_models": [
+      "Історико-культурний аналіз",
+      "Порівняння історичних джерел"
+    ],
+    "data_modalities": [
+      "Історичні, наукові та навчальні публікації"
+    ],
     "problem_types": [],
-    "application_domains": [],
+    "application_domains": [
+      "Аграрна, індустріальна й інформаційна епохи",
+      "Історія інженерної освіти",
+      "Наука і техніка в Україні"
+    ],
     "engineering_aspects": []
   },
   "technology_tags": {
     "programming_languages": [],
     "libraries_frameworks_tools_explicit": [],
-    "systems_platforms_explicit": [],
+    "systems_platforms_explicit": [
+      "Moodle",
+      "Google Classroom",
+      "Сікорський"
+    ],
     "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
-  "input_skills_normalized": [],
-  "output_skills_normalized": [],
+  "input_skills_normalized": [
+    {
+      "skill_id": "world_history_fundamentals",
+      "skill_label": "World history fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові знання з всесвітньої історії"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.pdf, с. 2. Названо в розділі пререквізитів: «Базові знання з всесвітньої історії»."
+      ]
+    },
+    {
+      "skill_id": "ukrainian_history_fundamentals",
+      "skill_label": "Ukrainian history fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Історія України в межах загальної середньої освіти"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.pdf, с. 2. Названо в розділі пререквізитів: «Історія України в межах загальної середньої освіти»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "science_and_technology_history",
+      "skill_label": "History of science and technology",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Історія науки і техніки",
+        "Моделі періодизації",
+        "Історія виникнення та розвитку інженерної освіти"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.pdf, с. 1, 2, 7, 8, 9. Зміст і семінари охоплюють етапи розвитку науки, техніки та інженерної освіти."
+      ]
+    },
+    {
+      "skill_id": "historical_source_analysis",
+      "skill_label": "Historical source analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Працювати з історичною, суспільно-політичною, науковою та навчально-методичною літературою",
+        "Критично осмислювати"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.pdf, с. 7, 8. Мета семінарів включає опрацювання джерел та оцінку історико-культурного досвіду."
+      ]
+    },
+    {
+      "skill_id": "evidence_based_presentation",
+      "skill_label": "Evidence-based presentation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Готувати виступи",
+        "Формулювати та відстоювати свою позицію"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.pdf, с. 7, 8, 9. Семінари передбачають доповідь або презентацію, аргументування позиції та дискусію."
+      ]
+    }
+  ],
   "learning_outcomes": {
-    "theoretical_understanding": [],
-    "practical_implementation": [],
-    "analysis_validation": [],
+    "theoretical_understanding": [
+      "Пояснювати основні етапи розвитку науки й техніки, їхній зв’язок із суспільством та історією інженерної освіти."
+    ],
+    "practical_implementation": [
+      "Готувати доповіді й презентації, аргументувати висновки та брати участь у дискусіях."
+    ],
+    "analysis_validation": [
+      "Працювати з історичною літературою та критично оцінювати історико-культурний досвід у різні епохи."
+    ],
     "architecture_design": [],
     "research_and_prototyping": []
   },
   "practical_components": {
-    "lab_formats": [],
-    "expected_artifacts": [],
-    "implementation_tasks": [],
-    "engineering_practices": []
+    "lab_formats": [
+      "Семінарські заняття",
+      "Дискусії"
+    ],
+    "expected_artifacts": [
+      "Доповіді та презентації"
+    ],
+    "implementation_tasks": [
+      "Аналіз джерел і обговорення історичних питань"
+    ],
+    "engineering_practices": [
+      "Обґрунтування та захист позиції"
+    ]
   },
   "curricular_relations": [],
   "student_takeaway": {
-    "what_student_can_understand": [],
-    "what_student_can_build": [],
-    "what_student_can_apply": []
+    "what_student_can_understand": [
+      "Пояснювати основні етапи розвитку науки й техніки, їхній зв’язок із суспільством та історією інженерної освіти."
+    ],
+    "what_student_can_build": [
+      "Доповіді та презентації"
+    ],
+    "what_student_can_apply": [
+      "Готувати доповіді й презентації, аргументувати висновки та брати участь у дискусіях.",
+      "Працювати з історичною літературою та критично оцінювати історико-культурний досвід у різні епохи."
+    ]
   },
-  "evidence": [],
-  "confidence": "low"
+  "evidence": [
+    {
+      "claim": "Початковий стан доступу до джерела",
+      "source_type": "legacy_record",
+      "source_title": "Історія науки і техніки.json",
+      "evidence_text": "No accessible syllabus for 'Історія науки і техніки': the ОТ-site file (comsys.kpi.ua/upload/) returns 404. Please provide readable course text or an accessible file."
+    },
+    {
+      "claim": "Застосовність силабусу",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.pdf, с. 1, 2",
+      "evidence_text": "Силабус кафедри історії ФСП є нормативним для всіх спеціальностей та освітньо-професійних програм, осіннього або весняного семестру 1-го курсу."
+    },
+    {
+      "claim": "Вхідні навички",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.pdf, с. 2",
+      "evidence_text": "Освітні компоненти ЗВО не є пререквізитами. Потрібні базові шкільні знання, зокрема всесвітньої історії та історії України."
+    },
+    {
+      "claim": "Семінарська робота",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.pdf, с. 7, 8, 9, 12",
+      "evidence_text": "Підготовка доповідей і презентацій, обґрунтування позиції та обговорення джерел."
+    }
+  ],
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "status",
+      "course_name",
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "confidence"
+    ],
+    "sources": [
+      {
+        "file": "Силабус Історія науки і техніки.pdf",
+        "pages": [
+          1,
+          2,
+          7,
+          8,
+          9,
+          12
+        ]
+      }
+    ]
+  }
 }

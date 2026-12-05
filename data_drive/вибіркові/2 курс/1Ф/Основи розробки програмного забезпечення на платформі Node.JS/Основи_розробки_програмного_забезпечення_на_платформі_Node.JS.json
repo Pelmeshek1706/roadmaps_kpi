@@ -1,14 +1,15 @@
-```json
 {
+  "course": 2,
+  "discipline_kind": "elective",
   "status": "ok",
   "course_name": "Основи розробки програмного забезпечення на платформі Node.JS",
   "course_profile": {
-    [cite_start]"one_sentence_summary": "Курс надає базові знання та практичні навички для створення масштабованих серверних застосунків та API з використанням платформи Node.js, фреймворку Express.js та NoSQL бази даних MongoDB[cite: 1].",
-    [cite_start]"short_summary": "Дисципліна охоплює розробку серверної частини (backend) за допомогою середовища Node.js[cite: 1]. [cite_start]Студенти вивчають принципи асинхронного програмування, створення веб-серверів на базі фреймворку Express.js, роботу з NoSQL базами даних через Mongoose ORM, побудову REST API та GraphQL, механізми автентифікації JWT, а також розгортання додатків за допомогою Docker та налаштування CI/CD[cite: 1].",
+    "one_sentence_summary": "Курс навчає програмувати на JavaScript для Node.js, створювати вебсервіси на Express і підключати бази даних через Sequelize.",
+    "short_summary": "Студенти пишуть синхронний та асинхронний JavaScript, реалізують серверні маршрути і REST-сервіси, працюють із базами даних, логуванням і тестуванням.",
     "discipline_positioning": [
-      "Бекенд-розробка",
-      "Інженерія програмного забезпечення",
-      "Веб-розробка"
+      "Backend Development",
+      "Web Development",
+      "Database Integration"
     ],
     "course_nature": {
       "theory_level": "medium",
@@ -21,371 +22,836 @@
     {
       "domain_id": "backend_development",
       "domain_label": "Backend Development",
-      "score": 0.95
+      "score": 0.96
     },
     {
       "domain_id": "web_development",
       "domain_label": "Web Development",
-      "score": 0.9
+      "score": 0.89
     },
     {
       "domain_id": "database_integration",
       "domain_label": "Database Integration",
-      "score": 0.8
+      "score": 0.64
     }
   ],
   "source_coverage": {
     "analysis_mode": "single_document",
     "single_document_used": true,
     "syllabus_used": true,
-    "lab_works_used_count": 6,
-    "lectures_used_count": 0,
+    "lab_works_used_count": 12,
+    "lectures_used_count": 16,
     "extra_materials_used_count": 0,
-    [cite_start]"coverage_comment": "Оцінка базується на офіційній робочій програмі (силабусі), яка містить мету курсу, пререквізити, перелік 4 модулів лекційного матеріалу та 6 лабораторних робіт[cite: 1]."
+    "coverage_comment": "Використано теми, пререквізити й 12 лабораторних робіт очної форми. Лекційні теми й завдання є частиною силабуса."
   },
   "discipline_tags": [
     "Бекенд-розробка",
     "Node.js",
     "Розробка API",
-    "NoSQL Бази даних",
-    "Веб-технології"
+    "Веб-технології",
+    "Server-side JavaScript",
+    "REST Services"
   ],
   "topic_tags": {
     "core_concepts": [
-      "Асинхронне програмування",
+      "Node.js runtime",
+      "JavaScript syntax",
       "Event Loop",
-      "Архітектура клієнт-сервер",
-      "REST",
-      "Автентифікація та авторизація"
+      "Asynchronous programming",
+      "HTTP and REST",
+      "ORM"
     ],
     "methods_models": [
-      "MVC (Model-View-Controller)",
-      "ORM (Object-Relational Mapping)",
-      "Middleware",
-      "Безперервна інтеграція та розгортання (CI/CD)"
+      "Callbacks, Promise and async/await",
+      "Express routing",
+      "Server-side rendering",
+      "Relational mapping and CRUD",
+      "Logging and testing"
     ],
     "data_modalities": [
-      "JSON",
-      "NoSQL документи"
+      "JavaScript objects",
+      "HTTP requests and responses",
+      "Relational records"
     ],
     "problem_types": [
-      "Проєктування API",
-      "Взаємодія з базою даних",
-      "Маршрутизація (Routing)",
-      "Обробка запитів та відповідей"
+      "Web-service development",
+      "Database access",
+      "Routing and request processing",
+      "Testing server software"
     ],
     "application_domains": [
-      "Веб-застосунки",
-      "Мережеві сервіси"
+      "Server-side web development",
+      "Web APIs"
     ],
     "engineering_aspects": [
-      "Контейнеризація",
-      "Автоматизоване тестування",
-      "Автоматизація розгортання",
-      "Логування"
+      "Node.js modules and npm",
+      "Request validation",
+      "Authentication and authorization",
+      "File I/O"
     ]
   },
   "technology_tags": {
     "programming_languages": [
-      "JavaScript",
-      "Node.js"
+      "JavaScript"
     ],
     "libraries_frameworks_tools_explicit": [
-      "Express.js",
-      "MongoDB",
-      "Mongoose",
-      "GraphQL",
-      "Apollo",
-      "JWT",
-      "Docker",
-      "GitHub Actions",
-      "PM2"
+      "Express",
+      "npm",
+      "Pug",
+      "Sequelize",
+      "pino",
+      "Jest",
+      "Postman",
+      "Swagger"
     ],
     "systems_platforms_explicit": [
-      "Node.js Platform"
+      "Node.js"
     ],
-    "technologies_inferred_strong": [
-      "REST",
-      "Git"
-    ],
+    "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
   "input_skills_normalized": [
     {
-      "skill_id": "programming_basics",
-      "skill_label": "Основи програмування",
-      "min_level_required": 2,
+      "skill_id": "computer_literacy",
+      "skill_label": "Computer Literacy",
+      "min_level_required": 1,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Основи програмування"
+        "Користуватися комп’ютером на рівні користувача та адміністратора, працювати з офісними пакетами"
       ],
       "evidence": [
-        [cite_start]"Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: «Основи програмування»[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2 — Користуватися комп’ютером на рівні користувача та адміністратора, працювати з офісними пакетами"
       ]
     },
     {
-      "skill_id": "algorithms_and_data_structures",
-      "skill_label": "Алгоритми та структури даних",
-      "min_level_required": 2,
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 1,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Алгоритми та структури даних"
+        "Базові принципи структурного програмування"
       ],
       "evidence": [
-        [cite_start]"Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Алгоритми та структури даних»[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2 — Базові принципи структурного програмування"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові принципи об’єктно-орієнтованого програмування"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2 — Базові принципи об’єктно-орієнтованого програмування"
       ]
     },
     {
       "skill_id": "database_fundamentals",
-      "skill_label": "Основи баз даних",
-      "min_level_required": 1,
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Бази даних"
+        "Мати досвід роботи з СУБД"
       ],
       "evidence": [
-        [cite_start]"Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Бази даних»[cite: 1]."
-      ]
-    },
-    {
-      "skill_id": "frontend_development_basics",
-      "skill_label": "Основи клієнтської розробки",
-      "min_level_required": 1,
-      "importance": "recommended",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "Основи клієнтської розробки"
-      ],
-      "evidence": [
-        [cite_start]"Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Основи клієнтської розробки»[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2 — Мати досвід роботи з СУБД"
       ]
     }
   ],
   "output_skills_normalized": [
     {
-      "skill_id": "nodejs_backend_development",
-      "skill_label": "Бекенд-розробка на Node.js",
-      "result_level": 3,
+      "skill_id": "javascript_programming",
+      "skill_label": "JavaScript Programming",
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "розробки серверної частини веб-додатків із використанням платформи Node.js",
-        "Створення серверних застосунків"
+        "Основи JavaScript, функції, масиви й об’єкти, ООП у JavaScript"
       ],
       "evidence": [
-        [cite_start]"Дисципліна розвиває та удосконалює професійні навички створення серверної частини веб-додатків із використанням платформи Node.js[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 1, 2, 3, 4 — Основи JavaScript, функції, масиви й об’єкти, ООП у JavaScript. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "nodejs_backend_development",
+      "skill_label": "Node.js Backend Development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Платформа Node.js, базові модулі й лабораторний запуск програм"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 1, 2, 4 — Платформа Node.js, базові модулі й лабораторний запуск програм. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "async_programming",
+      "skill_label": "Asynchronous Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Асинхронні виклики функцій; Event Loop, Promise та async/await"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2, 4 — Асинхронні виклики функцій; Event Loop, Promise та async/await. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
       "skill_id": "express_web_servers",
-      "skill_label": "Створення веб-серверів на Express.js",
-      "result_level": 3,
+      "skill_label": "Express Web Servers",
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Фреймворк Express.js",
-        "Створення веб-сервера на Express.js"
+        "Лабораторна зі створення вебзастосунків з Express, маршрутизації й оброблення запитів"
       ],
       "evidence": [
-        "Лабораторна робота 2. Створення веб-сервера на Express.js. [cite_start]Маршрутизація та middleware[cite: 1]."
-      ]
-    },
-    {
-      "skill_id": "nosql_database_integration",
-      "skill_label": "Інтеграція NoSQL баз даних",
-      "result_level": 3,
-      "importance": "core",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "робота з NoSQL базами даних",
-        "MongoDB",
-        "Mongoose ORM"
-      ],
-      "evidence": [
-        "Лабораторна робота 3. Робота з базою даних NoSQL. Інтеграція MongoDB через Mongoose. [cite_start]CRUD операції[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2, 4 — Лабораторна зі створення вебзастосунків з Express, маршрутизації й оброблення запитів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
       "skill_id": "rest_api_development",
-      "skill_label": "Розробка REST API",
-      "result_level": 3,
+      "skill_label": "REST API Development",
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Створення REST API"
+        "Лабораторна зі створення RESTful вебсервісів; HTTP-методи"
       ],
       "evidence": [
-        [cite_start]"Лабораторна робота 4. Створення REST API та аутентифікація[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2, 4 — Лабораторна зі створення RESTful вебсервісів; HTTP-методи. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
-      "skill_id": "jwt_authentication",
-      "skill_label": "JWT Автентифікація",
-      "result_level": 3,
+      "skill_id": "web_authentication",
+      "skill_label": "Web Authentication",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сесії, JWT, автентифікація та авторизація у змісті лекції"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 4 — Сесії, JWT, автентифікація та авторизація у змісті лекції. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "orm_database_access",
+      "skill_label": "ORM Database Access",
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Реалізація JWT аутентифікації та авторизації"
+        "Робота з БД і ORM; Sequelize, CRUD і зв’язки між сутностями"
       ],
       "evidence": [
-        "Лабораторна робота 4. Створення REST API та аутентифікація. [cite_start]Реалізація JWT аутентифікації та авторизації[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2, 5 — Робота з БД і ORM; Sequelize, CRUD і зв’язки між сутностями. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
-      "skill_id": "graphql_integration",
-      "skill_label": "Інтеграція GraphQL",
+      "skill_id": "software_testing",
+      "skill_label": "Software Testing",
       "result_level": 2,
-      "importance": "secondary",
+      "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Інтеграція GraphQL"
+        "Логування та тестування; налагодження і тестування коду вебзастосунків"
       ],
       "evidence": [
-        "Лабораторна робота 5. Інтеграція GraphQL. Налаштування Apollo Server. [cite_start]Створення схем та резолверів[cite: 1]."
-      ]
-    },
-    {
-      "skill_id": "application_deployment",
-      "skill_label": "Розгортання та контейнеризація",
-      "result_level": 2,
-      "importance": "secondary",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "Розгортання та підтримка застосунків",
-        "Docker",
-        "CI/CD"
-      ],
-      "evidence": [
-        "Лабораторна робота 6. Тестування та розгортання застосунків. Написання базових тестів. [cite_start]Контейнеризація за допомогою Docker[cite: 1]."
+        "Основи розробки програмного забезпечення на платформі Node.JS.pdf, с. 2, 5 — Логування та тестування; налагодження і тестування коду вебзастосунків. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     }
   ],
-  "learning_outcomes": {
-    "theoretical_understanding": [
-      [cite_start]"Розуміння парадигми асинхронного програмування, роботи Event Loop та ядра Node.js[cite: 1].",
-      [cite_start]"Знання принципів клієнт-серверної архітектури, REST та шаблону MVC (Model-View-Controller)[cite: 1]."
-    ],
-    "practical_implementation": [
-      [cite_start]"Розробка масштабованих мережевих додатків за допомогою Node.js та фреймворку Express.js[cite: 1].",
-      [cite_start]"Побудова REST API та GraphQL API для обміну даними між клієнтом та сервером[cite: 1].",
-      [cite_start]"Робота з NoSQL базою даних MongoDB, включаючи використання Mongoose ORM для CRUD операцій[cite: 1].",
-      [cite_start]"Реалізація механізмів безпеки, зокрема автентифікації та авторизації за допомогою JWT[cite: 1]."
-    ],
-    "analysis_validation": [
-      [cite_start]"Написання базових тестів для перевірки роботоздатності серверних застосунків[cite: 1]."
-    ],
-    "architecture_design": [
-      [cite_start]"Проєктування архітектури серверної частини веб-застосунків із використанням сучасних підходів до маршрутизації та middleware[cite: 1]."
-    ],
-    "research_and_prototyping": [
-      [cite_start]"Самостійне створення контейнерів Docker та налаштування автоматизованих пайплайнів CI/CD за допомогою GitHub Actions[cite: 1]."
-    ]
-  },
-  "practical_components": {
-    "lab_formats": [
-      [cite_start]"Комп'ютерні практикуми (лабораторні роботи) із розробки серверних компонентів програмного забезпечення[cite: 1].",
-      [cite_start]"Поетапний захист коду та демонстрація працездатності результатів роботи[cite: 1]."
-    ],
-    "expected_artifacts": [
-      [cite_start]"Веб-сервер на базі Express.js з налаштованою маршрутизацією[cite: 1].",
-      [cite_start]"REST API та GraphQL сервіси[cite: 1].",
-      [cite_start]"Інтегрована база даних MongoDB із налаштованими схемами даних[cite: 1].",
-      [cite_start]"Контейнеризований додаток (Docker) з налаштованим CI/CD[cite: 1]."
-    ],
-    "implementation_tasks": [
-      [cite_start]"Налаштування оточення, пакетного менеджера npm та ініціалізація проєкту[cite: 1].",
-      [cite_start]"Обробка HTTP-запитів, робота з формами, завантаженням файлів та middleware[cite: 1].",
-      [cite_start]"Створення CRUD операцій для бази даних NoSQL через Mongoose[cite: 1].",
-      [cite_start]"Генерація та валідація токенів доступу JWT[cite: 1]."
-    ],
-    "engineering_practices": [
-      [cite_start]"Використання патерну MVC та ORM технологій[cite: 1].",
-      [cite_start]"Контейнеризація серверного середовища[cite: 1].",
-      [cite_start]"Логування та моніторинг застосунків за допомогою PM2[cite: 1]."
-    ]
-  },
   "curricular_relations": [
     {
-      "from_id": "programming_basics",
+      "from_id": "javascript_programming",
       "to_id": "nodejs_backend_development",
-      "from_label": "Основи програмування",
-      "to_label": "Бекенд-розробка на Node.js",
-      "relation": "supports",
-      [cite_start]"reason": "Базові знання програмування необхідні для розуміння синтаксису JavaScript та написання серверної логіки[cite: 1]."
+      "from_label": "JavaScript Programming",
+      "to_label": "Node.js Backend Development",
+      "relation": "enables",
+      "reason": "Програми для Node.js написані JavaScript."
     },
     {
-      "from_id": "database_fundamentals",
-      "to_id": "nosql_database_integration",
-      "from_label": "Основи баз даних",
-      "to_label": "Інтеграція NoSQL баз даних",
-      "relation": "enables",
-      [cite_start]"reason": "Попередні знання принципів роботи баз даних дозволяють ефективно опанувати специфіку NoSQL систем та ORM Mongoose[cite: 1]."
+      "from_id": "async_programming",
+      "to_id": "nodejs_backend_development",
+      "from_label": "Asynchronous Programming",
+      "to_label": "Node.js Backend Development",
+      "relation": "supports",
+      "reason": "Асинхронна модель є основою виконання Node.js."
     },
     {
       "from_id": "express_web_servers",
       "to_id": "rest_api_development",
-      "from_label": "Створення веб-серверів на Express.js",
-      "to_label": "Розробка REST API",
-      "relation": "culminates_in",
-      [cite_start]"reason": "Навички налаштування маршрутів та обробників в Express.js є основою для побудови повноцінного REST API[cite: 1]."
+      "from_label": "Express Web Servers",
+      "to_label": "REST API Development",
+      "relation": "enables",
+      "reason": "Сервіс REST використовує HTTP-маршрути Express."
     },
     {
-      "from_id": "nodejs_backend_development",
-      "to_id": "application_deployment",
-      "from_label": "Бекенд-розробка на Node.js",
-      "to_label": "Розгортання та контейнеризація",
-      "relation": "extends",
-      [cite_start]"reason": "Розроблений Node.js додаток потребує подальшого розгортання на сервері із застосуванням Docker та CI/CD практик[cite: 1]."
+      "from_id": "database_fundamentals",
+      "to_id": "orm_database_access",
+      "from_label": "Database Fundamentals",
+      "to_label": "ORM Database Access",
+      "relation": "supports",
+      "reason": "CRUD та відображення зв’язків спираються на базові знання про СУБД."
     }
   ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерний практикум із серверної розробки"
+    ],
+    "expected_artifacts": [
+      "Програма на Node.js",
+      "Вебзастосунок і REST-сервіс на Express",
+      "Взаємодія із СУБД через Sequelize"
+    ],
+    "implementation_tasks": [
+      "Реалізувати асинхронні виклики",
+      "Створити REST-сервіси",
+      "Реалізувати операції CRUD",
+      "Виконати логування та тестування"
+    ],
+    "engineering_practices": [
+      "Маршрутизація і валідація запитів",
+      "Налагодження та тестування серверного коду"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Створювати та запускати серверні програми з модулями Node.js.",
+      "Пояснювати принципи автентифікації та авторизації у вебзастосунках."
+    ],
+    "practical_implementation": [
+      "Писати програми мовою JavaScript із функціями, масивами та об’єктами.",
+      "Створювати та запускати серверні програми з модулями Node.js.",
+      "Застосовувати асинхронні виклики й пояснювати роботу циклу подій.",
+      "Реалізовувати HTTP-сервер і маршрути на Express.",
+      "Створювати REST-сервіси та використовувати відповідні HTTP-методи.",
+      "Підключати базу даних та виконувати CRUD через Sequelize."
+    ],
+    "analysis_validation": [
+      "Використовувати журнали й тести для перевірки серверної програми."
+    ],
+    "architecture_design": [
+      "Створювати REST-сервіси та використовувати відповідні HTTP-методи."
+    ],
+    "research_and_prototyping": []
+  },
   "student_takeaway": {
     "what_student_can_understand": [
-      [cite_start]"Механізми роботи асинхронного програмування та архітектуру середовища Node.js[cite: 1].",
-      [cite_start]"Принципи проєктування масштабованих клієнт-серверних систем та RESTful архітектури[cite: 1]."
+      "Створювати та запускати серверні програми з модулями Node.js.",
+      "Пояснювати принципи автентифікації та авторизації у вебзастосунках."
     ],
     "what_student_can_build": [
-      [cite_start]"Серверні додатки (backend) та API-сервіси за допомогою Express.js, GraphQL та MongoDB[cite: 1].",
-      [cite_start]"Захищені ендпоінти із використанням автентифікації на базі JWT[cite: 1]."
+      "Програма на Node.js",
+      "Вебзастосунок і REST-сервіс на Express",
+      "Взаємодія із СУБД через Sequelize"
     ],
     "what_student_can_apply": [
-      [cite_start]"Сучасні інструменти DevOps, такі як Docker для контейнеризації та GitHub Actions для автоматизації розгортання[cite: 1]."
+      "Писати програми мовою JavaScript із функціями, масивами та об’єктами.",
+      "Створювати та запускати серверні програми з модулями Node.js.",
+      "Використовувати журнали й тести для перевірки серверної програми.",
+      "Створювати REST-сервіси та використовувати відповідні HTTP-методи."
     ]
   },
   "evidence": [
     {
-      "claim": "Курс фокусується на розробці серверної частини за допомогою Node.js та Express.js.",
+      "claim": "Писати програми мовою JavaScript із функціями, масивами та об’єктами.",
       "source_type": "syllabus",
       "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
-      "evidence_text": "Дисципліна розвиває та удосконалює професійні навички створення серверної частини веб-додатків із використанням платформи Node.js. [cite_start]... Розділ 2. Фреймворк Express.js. [cite: 1]"
+      "evidence_text": "с. 1, 2, 3, 4 — Основи JavaScript, функції, масиви й об’єкти, ООП у JavaScript."
     },
     {
-      "claim": "Студенти повинні мати базові знання програмування та баз даних перед початком курсу.",
+      "claim": "Створювати та запускати серверні програми з модулями Node.js.",
       "source_type": "syllabus",
       "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
-      [cite_start]"evidence_text": "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: «Основи програмування», «Алгоритми та структури даних», «Бази даних», «Основи клієнтської розробки». [cite: 1]"
+      "evidence_text": "с. 1, 2, 4 — Платформа Node.js, базові модулі й лабораторний запуск програм."
     },
     {
-      "claim": "Програма включає роботу з MongoDB, JWT, GraphQL та Docker.",
+      "claim": "Застосовувати асинхронні виклики й пояснювати роботу циклу подій.",
       "source_type": "syllabus",
       "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
-      "evidence_text": "Лабораторна робота 3. Робота з базою даних NoSQL. Інтеграція MongoDB через Mongoose... Лабораторна робота 4. Створення REST API та аутентифікація. [cite_start]Реалізація JWT... Лабораторна робота 5. Інтеграція GraphQL... Лабораторна робота 6. Тестування та розгортання застосунків... Контейнеризація за допомогою Docker. [cite: 1]"
+      "evidence_text": "с. 2, 4 — Асинхронні виклики функцій; Event Loop, Promise та async/await."
+    },
+    {
+      "claim": "Реалізовувати HTTP-сервер і маршрути на Express.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 2, 4 — Лабораторна зі створення вебзастосунків з Express, маршрутизації й оброблення запитів."
+    },
+    {
+      "claim": "Створювати REST-сервіси та використовувати відповідні HTTP-методи.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 2, 4 — Лабораторна зі створення RESTful вебсервісів; HTTP-методи."
+    },
+    {
+      "claim": "Пояснювати принципи автентифікації та авторизації у вебзастосунках.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 4 — Сесії, JWT, автентифікація та авторизація у змісті лекції."
+    },
+    {
+      "claim": "Підключати базу даних та виконувати CRUD через Sequelize.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 2, 5 — Робота з БД і ORM; Sequelize, CRUD і зв’язки між сутностями."
+    },
+    {
+      "claim": "Використовувати журнали й тести для перевірки серверної програми.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 2, 5 — Логування та тестування; налагодження і тестування коду вебзастосунків."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+      "evidence_text": "с. 2 — Користуватися комп’ютером на рівні користувача та адміністратора, працювати з офісними пакетами; Базові принципи структурного програмування; Базові принципи об’єктно-орієнтованого програмування; Мати досвід роботи з СУБД."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "legacy_recovery": {
+    "note": "Відновлюваний JSON був у Markdown-огорожі та мав позастрокові маркери [cite_start]. Відновлений об’єкт збережено дослівно за значеннями. Дані фактичного силабуса в канонічних полях замінюють первісні непідтверджені твердження про MongoDB, GraphQL і розгортання.",
+    "recovered": {
+      "status": "ok",
+      "course_name": "Основи розробки програмного забезпечення на платформі Node.JS",
+      "course_profile": {
+        "one_sentence_summary": "Курс надає базові знання та практичні навички для створення масштабованих серверних застосунків та API з використанням платформи Node.js, фреймворку Express.js та NoSQL бази даних MongoDB[cite: 1].",
+        "short_summary": "Дисципліна охоплює розробку серверної частини (backend) за допомогою середовища Node.js[cite: 1]. [cite_start]Студенти вивчають принципи асинхронного програмування, створення веб-серверів на базі фреймворку Express.js, роботу з NoSQL базами даних через Mongoose ORM, побудову REST API та GraphQL, механізми автентифікації JWT, а також розгортання додатків за допомогою Docker та налаштування CI/CD[cite: 1].",
+        "discipline_positioning": [
+          "Бекенд-розробка",
+          "Інженерія програмного забезпечення",
+          "Веб-розробка"
+        ],
+        "course_nature": {
+          "theory_level": "medium",
+          "implementation_level": "high",
+          "research_orientation": "low",
+          "software_engineering_orientation": "high"
+        }
+      },
+      "domain_scores": [
+        {
+          "domain_id": "backend_development",
+          "domain_label": "Backend Development",
+          "score": 0.95
+        },
+        {
+          "domain_id": "web_development",
+          "domain_label": "Web Development",
+          "score": 0.9
+        },
+        {
+          "domain_id": "database_integration",
+          "domain_label": "Database Integration",
+          "score": 0.8
+        }
+      ],
+      "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 6,
+        "lectures_used_count": 0,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "Оцінка базується на офіційній робочій програмі (силабусі), яка містить мету курсу, пререквізити, перелік 4 модулів лекційного матеріалу та 6 лабораторних робіт[cite: 1]."
+      },
+      "discipline_tags": [
+        "Бекенд-розробка",
+        "Node.js",
+        "Розробка API",
+        "NoSQL Бази даних",
+        "Веб-технології"
+      ],
+      "topic_tags": {
+        "core_concepts": [
+          "Асинхронне програмування",
+          "Event Loop",
+          "Архітектура клієнт-сервер",
+          "REST",
+          "Автентифікація та авторизація"
+        ],
+        "methods_models": [
+          "MVC (Model-View-Controller)",
+          "ORM (Object-Relational Mapping)",
+          "Middleware",
+          "Безперервна інтеграція та розгортання (CI/CD)"
+        ],
+        "data_modalities": [
+          "JSON",
+          "NoSQL документи"
+        ],
+        "problem_types": [
+          "Проєктування API",
+          "Взаємодія з базою даних",
+          "Маршрутизація (Routing)",
+          "Обробка запитів та відповідей"
+        ],
+        "application_domains": [
+          "Веб-застосунки",
+          "Мережеві сервіси"
+        ],
+        "engineering_aspects": [
+          "Контейнеризація",
+          "Автоматизоване тестування",
+          "Автоматизація розгортання",
+          "Логування"
+        ]
+      },
+      "technology_tags": {
+        "programming_languages": [
+          "JavaScript",
+          "Node.js"
+        ],
+        "libraries_frameworks_tools_explicit": [
+          "Express.js",
+          "MongoDB",
+          "Mongoose",
+          "GraphQL",
+          "Apollo",
+          "JWT",
+          "Docker",
+          "GitHub Actions",
+          "PM2"
+        ],
+        "systems_platforms_explicit": [
+          "Node.js Platform"
+        ],
+        "technologies_inferred_strong": [
+          "REST",
+          "Git"
+        ],
+        "technologies_mentioned_in_resources_only": []
+      },
+      "input_skills_normalized": [
+        {
+          "skill_id": "programming_basics",
+          "skill_label": "Основи програмування",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Основи програмування"
+          ],
+          "evidence": [
+            "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: «Основи програмування»[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "algorithms_and_data_structures",
+          "skill_label": "Алгоритми та структури даних",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Алгоритми та структури даних"
+          ],
+          "evidence": [
+            "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Алгоритми та структури даних»[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "database_fundamentals",
+          "skill_label": "Основи баз даних",
+          "min_level_required": 1,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Бази даних"
+          ],
+          "evidence": [
+            "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Бази даних»[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "frontend_development_basics",
+          "skill_label": "Основи клієнтської розробки",
+          "min_level_required": 1,
+          "importance": "recommended",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Основи клієнтської розробки"
+          ],
+          "evidence": [
+            "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: ... «Основи клієнтської розробки»[cite: 1]."
+          ]
+        }
+      ],
+      "output_skills_normalized": [
+        {
+          "skill_id": "nodejs_backend_development",
+          "skill_label": "Бекенд-розробка на Node.js",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "розробки серверної частини веб-додатків із використанням платформи Node.js",
+            "Створення серверних застосунків"
+          ],
+          "evidence": [
+            "Дисципліна розвиває та удосконалює професійні навички створення серверної частини веб-додатків із використанням платформи Node.js[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "express_web_servers",
+          "skill_label": "Створення веб-серверів на Express.js",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Фреймворк Express.js",
+            "Створення веб-сервера на Express.js"
+          ],
+          "evidence": [
+            "Лабораторна робота 2. Створення веб-сервера на Express.js. [cite_start]Маршрутизація та middleware[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "nosql_database_integration",
+          "skill_label": "Інтеграція NoSQL баз даних",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "робота з NoSQL базами даних",
+            "MongoDB",
+            "Mongoose ORM"
+          ],
+          "evidence": [
+            "Лабораторна робота 3. Робота з базою даних NoSQL. Інтеграція MongoDB через Mongoose. [cite_start]CRUD операції[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "rest_api_development",
+          "skill_label": "Розробка REST API",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Створення REST API"
+          ],
+          "evidence": [
+            "Лабораторна робота 4. Створення REST API та аутентифікація[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "jwt_authentication",
+          "skill_label": "JWT Автентифікація",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Реалізація JWT аутентифікації та авторизації"
+          ],
+          "evidence": [
+            "Лабораторна робота 4. Створення REST API та аутентифікація. [cite_start]Реалізація JWT аутентифікації та авторизації[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "graphql_integration",
+          "skill_label": "Інтеграція GraphQL",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Інтеграція GraphQL"
+          ],
+          "evidence": [
+            "Лабораторна робота 5. Інтеграція GraphQL. Налаштування Apollo Server. [cite_start]Створення схем та резолверів[cite: 1]."
+          ]
+        },
+        {
+          "skill_id": "application_deployment",
+          "skill_label": "Розгортання та контейнеризація",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Розгортання та підтримка застосунків",
+            "Docker",
+            "CI/CD"
+          ],
+          "evidence": [
+            "Лабораторна робота 6. Тестування та розгортання застосунків. Написання базових тестів. [cite_start]Контейнеризація за допомогою Docker[cite: 1]."
+          ]
+        }
+      ],
+      "learning_outcomes": {
+        "theoretical_understanding": [
+          "Розуміння парадигми асинхронного програмування, роботи Event Loop та ядра Node.js[cite: 1].",
+          "Знання принципів клієнт-серверної архітектури, REST та шаблону MVC (Model-View-Controller)[cite: 1]."
+        ],
+        "practical_implementation": [
+          "Розробка масштабованих мережевих додатків за допомогою Node.js та фреймворку Express.js[cite: 1].",
+          "Побудова REST API та GraphQL API для обміну даними між клієнтом та сервером[cite: 1].",
+          "Робота з NoSQL базою даних MongoDB, включаючи використання Mongoose ORM для CRUD операцій[cite: 1].",
+          "Реалізація механізмів безпеки, зокрема автентифікації та авторизації за допомогою JWT[cite: 1]."
+        ],
+        "analysis_validation": [
+          "Написання базових тестів для перевірки роботоздатності серверних застосунків[cite: 1]."
+        ],
+        "architecture_design": [
+          "Проєктування архітектури серверної частини веб-застосунків із використанням сучасних підходів до маршрутизації та middleware[cite: 1]."
+        ],
+        "research_and_prototyping": [
+          "Самостійне створення контейнерів Docker та налаштування автоматизованих пайплайнів CI/CD за допомогою GitHub Actions[cite: 1]."
+        ]
+      },
+      "practical_components": {
+        "lab_formats": [
+          "Комп'ютерні практикуми (лабораторні роботи) із розробки серверних компонентів програмного забезпечення[cite: 1].",
+          "Поетапний захист коду та демонстрація працездатності результатів роботи[cite: 1]."
+        ],
+        "expected_artifacts": [
+          "Веб-сервер на базі Express.js з налаштованою маршрутизацією[cite: 1].",
+          "REST API та GraphQL сервіси[cite: 1].",
+          "Інтегрована база даних MongoDB із налаштованими схемами даних[cite: 1].",
+          "Контейнеризований додаток (Docker) з налаштованим CI/CD[cite: 1]."
+        ],
+        "implementation_tasks": [
+          "Налаштування оточення, пакетного менеджера npm та ініціалізація проєкту[cite: 1].",
+          "Обробка HTTP-запитів, робота з формами, завантаженням файлів та middleware[cite: 1].",
+          "Створення CRUD операцій для бази даних NoSQL через Mongoose[cite: 1].",
+          "Генерація та валідація токенів доступу JWT[cite: 1]."
+        ],
+        "engineering_practices": [
+          "Використання патерну MVC та ORM технологій[cite: 1].",
+          "Контейнеризація серверного середовища[cite: 1].",
+          "Логування та моніторинг застосунків за допомогою PM2[cite: 1]."
+        ]
+      },
+      "curricular_relations": [
+        {
+          "from_id": "programming_basics",
+          "to_id": "nodejs_backend_development",
+          "from_label": "Основи програмування",
+          "to_label": "Бекенд-розробка на Node.js",
+          "relation": "supports",
+          "reason": "Базові знання програмування необхідні для розуміння синтаксису JavaScript та написання серверної логіки[cite: 1]."
+        },
+        {
+          "from_id": "database_fundamentals",
+          "to_id": "nosql_database_integration",
+          "from_label": "Основи баз даних",
+          "to_label": "Інтеграція NoSQL баз даних",
+          "relation": "enables",
+          "reason": "Попередні знання принципів роботи баз даних дозволяють ефективно опанувати специфіку NoSQL систем та ORM Mongoose[cite: 1]."
+        },
+        {
+          "from_id": "express_web_servers",
+          "to_id": "rest_api_development",
+          "from_label": "Створення веб-серверів на Express.js",
+          "to_label": "Розробка REST API",
+          "relation": "culminates_in",
+          "reason": "Навички налаштування маршрутів та обробників в Express.js є основою для побудови повноцінного REST API[cite: 1]."
+        },
+        {
+          "from_id": "nodejs_backend_development",
+          "to_id": "application_deployment",
+          "from_label": "Бекенд-розробка на Node.js",
+          "to_label": "Розгортання та контейнеризація",
+          "relation": "extends",
+          "reason": "Розроблений Node.js додаток потребує подальшого розгортання на сервері із застосуванням Docker та CI/CD практик[cite: 1]."
+        }
+      ],
+      "student_takeaway": {
+        "what_student_can_understand": [
+          "Механізми роботи асинхронного програмування та архітектуру середовища Node.js[cite: 1].",
+          "Принципи проєктування масштабованих клієнт-серверних систем та RESTful архітектури[cite: 1]."
+        ],
+        "what_student_can_build": [
+          "Серверні додатки (backend) та API-сервіси за допомогою Express.js, GraphQL та MongoDB[cite: 1].",
+          "Захищені ендпоінти із використанням автентифікації на базі JWT[cite: 1]."
+        ],
+        "what_student_can_apply": [
+          "Сучасні інструменти DevOps, такі як Docker для контейнеризації та GitHub Actions для автоматизації розгортання[cite: 1]."
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Курс фокусується на розробці серверної частини за допомогою Node.js та Express.js.",
+          "source_type": "syllabus",
+          "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+          "evidence_text": "Дисципліна розвиває та удосконалює професійні навички створення серверної частини веб-додатків із використанням платформи Node.js. [cite_start]... Розділ 2. Фреймворк Express.js. [cite: 1]"
+        },
+        {
+          "claim": "Студенти повинні мати базові знання програмування та баз даних перед початком курсу.",
+          "source_type": "syllabus",
+          "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+          "evidence_text": "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з дисциплін: «Основи програмування», «Алгоритми та структури даних», «Бази даних», «Основи клієнтської розробки». [cite: 1]"
+        },
+        {
+          "claim": "Програма включає роботу з MongoDB, JWT, GraphQL та Docker.",
+          "source_type": "syllabus",
+          "source_title": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+          "evidence_text": "Лабораторна робота 3. Робота з базою даних NoSQL. Інтеграція MongoDB через Mongoose... Лабораторна робота 4. Створення REST API та аутентифікація. [cite_start]Реалізація JWT... Лабораторна робота 5. Інтеграція GraphQL... Лабораторна робота 6. Тестування та розгортання застосунків... Контейнеризація за допомогою Docker. [cite: 1]"
+        }
+      ],
+      "confidence": "high"
+    }
+  },
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "legacy_recovery"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки програмного забезпечення на платформі Node.JS.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  }
 }
-
-```

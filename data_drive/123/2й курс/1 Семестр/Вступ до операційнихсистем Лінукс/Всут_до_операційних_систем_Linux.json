@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Вступ до операційних систем Linux",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає встановлювати й налаштовувати GNU/Linux, працювати з командним рядком та адмініструвати процеси, користувачів, мережу й диски.",
+    "short_summary": "Лабораторні роботи виконуються у віртуальній машині. Студенти працюють із текстовими потоками, конвеєрами, менеджерами пакетів, дозволами та файловими системами.",
+    "discipline_positioning": [
+      "Operating Systems",
+      "Systems Administration",
+      "Network Administration"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "operating_systems",
+      "domain_label": "Operating Systems",
+      "score": 0.98
+    },
+    {
+      "domain_id": "systems_administration",
+      "domain_label": "Systems Administration",
+      "score": 0.91
+    },
+    {
+      "domain_id": "network_administration",
+      "domain_label": "Network Administration",
+      "score": 0.48
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати та лабораторні завдання зі сканованого PDF з розпізнаванням тексту; сторінки наведено за порядком у PDF."
+  },
   "discipline_tags": [
     "Operating Systems",
     "Linux Administration",
@@ -11,6 +54,389 @@
     "File Systems",
     "Process Management"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Operating system architecture",
+      "Filesystem hierarchy",
+      "Processes",
+      "Users and groups",
+      "Package management",
+      "Linux permissions"
+    ],
+    "methods_models": [
+      "Shell pipelines",
+      "Regular expressions",
+      "Input-output redirection",
+      "Process priority",
+      "Logical Volume Manager"
+    ],
+    "data_modalities": [
+      "Text streams",
+      "Files and directories",
+      "Disk partitions"
+    ],
+    "problem_types": [
+      "System installation",
+      "System configuration",
+      "Network diagnostics",
+      "Storage management"
+    ],
+    "application_domains": [
+      "GNU/Linux systems",
+      "System administration"
+    ],
+    "engineering_aspects": [
+      "Shell scripting",
+      "Virtual machines",
+      "Software package management"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Bash"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "VirtualBox",
+      "grep",
+      "sed",
+      "apt",
+      "dpkg",
+      "rpm",
+      "yum",
+      "ip",
+      "LVM",
+      "fdisk",
+      "mkfs"
+    ],
+    "systems_platforms_explicit": [
+      "GNU/Linux",
+      "Ubuntu",
+      "Debian",
+      "Red Hat",
+      "CentOS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Попередньо оволодіти знаннями з дисципліни «Програмування»"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 3 — Попередньо оволодіти знаннями з дисципліни «Програмування»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "linux_cli",
+      "skill_label": "Linux Command Line",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні команди GNU/Linux, змінні середовища, довідка, пошук файлів"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 3, 8 — Основні команди GNU/Linux, змінні середовища, довідка, пошук файлів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "text_stream_processing",
+      "skill_label": "Text Stream Processing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробка текстових файлів за допомогою команд фільтрації, потоки, конвеєри і перенаправлення"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 8 — Обробка текстових файлів за допомогою команд фільтрації, потоки, конвеєри і перенаправлення. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "bash_scripting",
+      "skill_label": "Bash Scripting",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Написання скриптів у Bash; оператори, цикли й умови"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 3, 7 — Написання скриптів у Bash; оператори, цикли й умови. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "linux_installation",
+      "skill_label": "Linux Installation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Підготовка віртуальної машини та встановлення GNU/Linux"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 7, 8 — Підготовка віртуальної машини та встановлення GNU/Linux. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "linux_process_management",
+      "skill_label": "Linux Process Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з процесами; top, ps, kill, nice, renice"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 3, 8 — Робота з процесами; top, ps, kill, nice, renice. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "linux_user_permissions",
+      "skill_label": "Linux User and Permission Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Керування обліковими записами, правами доступу, chown, chgrp і chmod"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 8 — Керування обліковими записами, правами доступу, chown, chgrp і chmod. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "linux_package_management",
+      "skill_label": "Linux Package Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системи управління пакетами Debian/Ubuntu і Red Hat/CentOS, робота зі спільними бібліотеками"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 8 — Системи управління пакетами Debian/Ubuntu і Red Hat/CentOS, робота зі спільними бібліотеками. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "network_configuration",
+      "skill_label": "Network Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налаштування мережних параметрів, ip, ping, traceroute та dig"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 8 — Налаштування мережних параметрів, ip, ping, traceroute та dig. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "linux_storage_management",
+      "skill_label": "Linux Storage Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розмітка носіїв, створення та монтування файлових систем, LVM"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 2, 8, 9 — Розмітка носіїв, створення та монтування файлових систем, LVM. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "operating_systems_fundamentals",
+      "skill_label": "Operating Systems Fundamentals",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура GNU/Linux, функції компонентів ОС та життєвий цикл процесів"
+      ],
+      "evidence": [
+        "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf, с. 1, 2 — Архітектура GNU/Linux, функції компонентів ОС та життєвий цикл процесів. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "bash_scripting",
+      "from_label": "Programming Basics",
+      "to_label": "Bash Scripting",
+      "relation": "supports",
+      "reason": "Сценарії оболонки використовують умови та цикли."
+    },
+    {
+      "from_id": "linux_cli",
+      "to_id": "text_stream_processing",
+      "from_label": "Linux Command Line",
+      "to_label": "Text Stream Processing",
+      "relation": "supports",
+      "reason": "Фільтри, перенаправлення і конвеєри запускаються з командного рядка."
+    },
+    {
+      "from_id": "linux_cli",
+      "to_id": "linux_process_management",
+      "from_label": "Linux Command Line",
+      "to_label": "Linux Process Management",
+      "relation": "supports",
+      "reason": "Керування процесами виконується командами системи."
+    },
+    {
+      "from_id": "linux_installation",
+      "to_id": "linux_storage_management",
+      "from_label": "Linux Installation",
+      "to_label": "Linux Storage Management",
+      "relation": "supports",
+      "reason": "Встановлена віртуальна машина є робочим середовищем лабораторних робіт."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерний практикум у віртуальній машині",
+      "Демонстрація результатів"
+    ],
+    "expected_artifacts": [
+      "Віртуальна машина з GNU/Linux",
+      "Сценарії Bash",
+      "Налаштовані облікові записи, мережа й диски"
+    ],
+    "implementation_tasks": [
+      "Встановити GNU/Linux",
+      "Виконувати текстові конвеєри",
+      "Керувати пакетами й процесами",
+      "Налаштовувати мережу та файлові системи"
+    ],
+    "engineering_practices": [
+      "Застосування довідки",
+      "Перевірка мережі діагностичними командами",
+      "Демонстрація роботи за варіантом"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати функції компонентів операційної системи й життєвий цикл процесів."
+    ],
+    "practical_implementation": [
+      "Виконувати типові операції з файлами в командному рядку й користуватися вбудованою довідкою.",
+      "Обробляти текстові потоки командами фільтрації та будувати конвеєри.",
+      "Писати й налагоджувати базові сценарії Bash.",
+      "Встановлювати GNU/Linux у віртуальній машині.",
+      "Спостерігати за процесами, завершувати їх і змінювати пріоритет.",
+      "Налаштовувати користувачів, групи й права доступу до файлів.",
+      "Встановлювати, оновлювати й видаляти пакети.",
+      "Розмічати диски, використовувати LVM і монтувати файлові системи."
+    ],
+    "analysis_validation": [
+      "Налаштовувати мережеві інтерфейси й перевіряти підключення."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати функції компонентів операційної системи й життєвий цикл процесів."
+    ],
+    "what_student_can_build": [
+      "Віртуальна машина з GNU/Linux",
+      "Сценарії Bash",
+      "Налаштовані облікові записи, мережа й диски"
+    ],
+    "what_student_can_apply": [
+      "Виконувати типові операції з файлами в командному рядку й користуватися вбудованою довідкою.",
+      "Обробляти текстові потоки командами фільтрації та будувати конвеєри.",
+      "Налаштовувати мережеві інтерфейси й перевіряти підключення."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Виконувати типові операції з файлами в командному рядку й користуватися вбудованою довідкою.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 3, 8 — Основні команди GNU/Linux, змінні середовища, довідка, пошук файлів."
+    },
+    {
+      "claim": "Обробляти текстові потоки командами фільтрації та будувати конвеєри.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 8 — Обробка текстових файлів за допомогою команд фільтрації, потоки, конвеєри і перенаправлення."
+    },
+    {
+      "claim": "Писати й налагоджувати базові сценарії Bash.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 3, 7 — Написання скриптів у Bash; оператори, цикли й умови."
+    },
+    {
+      "claim": "Встановлювати GNU/Linux у віртуальній машині.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 7, 8 — Підготовка віртуальної машини та встановлення GNU/Linux."
+    },
+    {
+      "claim": "Спостерігати за процесами, завершувати їх і змінювати пріоритет.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 3, 8 — Робота з процесами; top, ps, kill, nice, renice."
+    },
+    {
+      "claim": "Налаштовувати користувачів, групи й права доступу до файлів.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 8 — Керування обліковими записами, правами доступу, chown, chgrp і chmod."
+    },
+    {
+      "claim": "Встановлювати, оновлювати й видаляти пакети.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 8 — Системи управління пакетами Debian/Ubuntu і Red Hat/CentOS, робота зі спільними бібліотеками."
+    },
+    {
+      "claim": "Налаштовувати мережеві інтерфейси й перевіряти підключення.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 8 — Налаштування мережних параметрів, ip, ping, traceroute та dig."
+    },
+    {
+      "claim": "Розмічати диски, використовувати LVM і монтувати файлові системи.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 2, 8, 9 — Розмітка носіїв, створення та монтування файлових систем, LVM."
+    },
+    {
+      "claim": "Пояснювати функції компонентів операційної системи й життєвий цикл процесів.",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 1, 2 — Архітектура GNU/Linux, функції компонентів ОС та життєвий цикл процесів."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+      "evidence_text": "с. 3 — Попередньо оволодіти знаннями з дисципліни «Програмування»."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
   "technology_tags_explicit": [
     "GNU/Linux",
     "Bash",
@@ -38,11 +464,44 @@
     "Computer Architecture",
     "Data Structures"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course covers GNU/Linux architecture, command line tools, bash scripting, and system administration[cite: 17, 49, 57, 80].",
     "Explicitly mentions Debian and Red Hat package managers, LVM, systemd, and X11[cite: 60, 61, 91, 122, 123].",
     "Prerequisites explicitly state that knowledge of 'Programming' is required for successful completion[cite: 46].",
     "The course is part of the 'Computer Engineering' specialty, implying foundational computer architecture knowledge[cite: 5]."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Вступ.до.операційної.системи.Linux.Силабус.Б123.Д.2025.pdf - Nextcloud.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  }
 }

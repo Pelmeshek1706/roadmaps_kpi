@@ -18,8 +18,309 @@
     ],
     "confidence": "high",
     "evidence": [
-    "The document explicitly outlines the course 'Higher Mathematics. Part 1', focusing heavily on mathematical analysis, specifically differential and integral calculus of functions of one variable, limits, and complex numbers.",
-    "Prerequisites explicitly state that the course is based on knowledge obtained from the high school course of mathematics, specifically algebra and geometry.",
-    "No specific software, programming languages, or domain-specific IT technologies are studied in this fundamental mathematics course"
-    ]
+        {
+            "claim": "Результати навчання",
+            "source_type": "syllabus",
+            "source_title": "Силабус Вища Математика.pdf",
+            "evidence_text": "с. 2, 3. Заявлено володіння основними поняттями математичного аналізу, обчислення похідних та інтегралів і дослідження функцій."
+        },
+        {
+            "claim": "Підтверджена передумова",
+            "source_type": "syllabus",
+            "source_title": "Силабус Вища Математика.pdf",
+            "evidence_text": "с. 3. Курс базується на шкільній алгебрі та геометрії."
+        },
+        {
+            "claim": "Самостійна практика",
+            "source_type": "syllabus",
+            "source_title": "Силабус Вища Математика.pdf",
+            "evidence_text": "с. 7, 8, 9, 11. Розрахунково-графічна робота розбита на тематичні частини з письмовим виконанням і захистом."
+        }
+    ],
+    "course_profile": {
+        "one_sentence_summary": "Курс навчає обчислювати границі, похідні та інтеграли функцій однієї змінної й застосовувати їх у задачах.",
+        "short_summary": "Математичний аналіз починається з елементарних функцій, послідовностей і комплексних чисел. Студенти досліджують функції, будують графіки та застосовують інтеграл до геометричних задач на практичних заняттях і в розрахунково-графічній роботі.",
+        "discipline_positioning": [
+            "Базовий модуль математичного аналізу.",
+            "Передує численню багатьох змінних, фізиці та низці інших інженерних дисциплін."
+        ],
+        "course_nature": {
+            "theory_level": "high",
+            "implementation_level": "medium",
+            "research_orientation": "low",
+            "software_engineering_orientation": "low"
+        }
+    },
+    "domain_scores": [
+        {
+            "domain_id": "mathematics",
+            "domain_label": "Mathematics",
+            "score": 0.99
+        },
+        {
+            "domain_id": "calculus",
+            "domain_label": "Calculus",
+            "score": 0.98
+        }
+    ],
+    "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 0,
+        "lectures_used_count": 0,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "Із силабуса використано результати навчання, передумови, теми лекцій і практичних робіт та оцінювання розрахунково-графічної роботи."
+    },
+    "topic_tags": {
+        "core_concepts": [
+            "комплексні числа",
+            "послідовності, границі та неперервність",
+            "похідна й диференціал",
+            "невизначений, визначений і невласний інтеграли"
+        ],
+        "methods_models": [
+            "правило Лопіталя",
+            "формули Тейлора та Маклорена",
+            "заміна змінної",
+            "інтегрування частинами",
+            "формула Ньютона–Лейбніца"
+        ],
+        "data_modalities": [
+            "дійсні й комплексні числа",
+            "функції однієї змінної"
+        ],
+        "problem_types": [
+            "класифікація розривів",
+            "пошук екстремумів та асимптот",
+            "наближені обчислення",
+            "обчислення площ і довжин"
+        ],
+        "application_domains": [],
+        "engineering_aspects": []
+    },
+    "technology_tags": {
+        "programming_languages": [],
+        "libraries_frameworks_tools_explicit": [],
+        "systems_platforms_explicit": [],
+        "technologies_inferred_strong": [],
+        "technologies_mentioned_in_resources_only": []
+    },
+    "input_skills_normalized": [
+        {
+            "skill_id": "high_school_mathematics",
+            "skill_label": "High School Mathematics",
+            "min_level_required": 2,
+            "importance": "required",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "шкільний курс математики (алгебра та геометрія)"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3. У розділі 2 шкільна алгебра й геометрія прямо зазначені як база курсу."
+            ]
+        }
+    ],
+    "output_skills_normalized": [
+        {
+            "skill_id": "higher_mathematics",
+            "skill_label": "Higher Mathematics",
+            "result_level": 2,
+            "importance": "secondary",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "вища математика"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 2, 3, 8. Курс дає фундаментальну практику з математичного аналізу однієї змінної."
+            ]
+        },
+        {
+            "skill_id": "single_variable_calculus",
+            "skill_label": "Single Variable Calculus",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "диференціальне та інтегральне числення функцій однієї змінної"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 2, 3, 8, 9, 11. Розрахунково-графічну роботу й модульні задачі з тем курсу студент виконує самостійно."
+            ]
+        },
+        {
+            "skill_id": "limits_and_continuity_analysis",
+            "skill_label": "Limits and Continuity Analysis",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "границя функції, неперервність"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3, 7, 8, 11. Самостійна розрахунково-графічна робота і практичні задачі вимагають визначати границі та досліджувати неперервність."
+            ]
+        },
+        {
+            "skill_id": "differential_calculus",
+            "skill_label": "Differential Calculus",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "похідні та диференціали функцій однієї змінної"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3, 8, 11. Силабус вимагає диференціювати різні типи функцій та застосовувати похідну до наближень і дослідження функцій."
+            ]
+        },
+        {
+            "skill_id": "single_variable_function_analysis",
+            "skill_label": "Single-Variable Function Analysis",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "дослідження функцій і побудова графіків"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3, 8. Практична програма вимагає знаходити екстремуми, визначати монотонність, опуклість і асимптоти, будувати графіки."
+            ]
+        },
+        {
+            "skill_id": "integral_calculus",
+            "skill_label": "Integral Calculus",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "обчислювати визначений інтеграл та застосовувати до прикладних задач"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3, 8, 9, 11. Вправи й окрема частина розрахунково-графічної роботи охоплюють пошук первісних, основні техніки інтегрування та геометричні застосування."
+            ]
+        },
+        {
+            "skill_id": "complex_number_operations",
+            "skill_label": "Complex Number Operations",
+            "result_level": 2,
+            "importance": "secondary",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "комплексні числа та дії над ними"
+            ],
+            "evidence": [
+                "Силабус Вища Математика.pdf, с. 3, 8. Практичне заняття та результати вимагають виконувати дії з числами в алгебраїчній, тригонометричній і показниковій формах."
+            ]
+        }
+    ],
+    "curricular_relations": [
+        {
+            "from_id": "limits_and_continuity_analysis",
+            "to_id": "differential_calculus",
+            "relation": "supports",
+            "reason": "Границя й неперервність закладають основу поняття похідної.",
+            "from_label": "Limits and Continuity Analysis",
+            "to_label": "Differential Calculus"
+        },
+        {
+            "from_id": "differential_calculus",
+            "to_id": "single_variable_function_analysis",
+            "relation": "supports",
+            "reason": "Похідну застосовують для пошуку екстремумів і побудови графіків.",
+            "from_label": "Differential Calculus",
+            "to_label": "Single-Variable Function Analysis"
+        }
+    ],
+    "practical_components": {
+        "lab_formats": [
+            "практичні заняття з розв’язування задач",
+            "домашні завдання",
+            "індивідуальна розрахунково-графічна робота"
+        ],
+        "expected_artifacts": [
+            "письмові розв’язання",
+            "графіки функцій",
+            "захист частин розрахунково-графічної роботи"
+        ],
+        "implementation_tasks": [
+            "знаходження границь і дослідження неперервності",
+            "диференціювання",
+            "дослідження функцій і побудова графіків",
+            "невизначені та визначені інтеграли"
+        ],
+        "engineering_practices": []
+    },
+    "learning_outcomes": {
+        "theoretical_understanding": [
+            "Пояснювати границю, неперервність, похідну, первісну та зміст визначеного інтеграла."
+        ],
+        "practical_implementation": [
+            "Обчислювати границі, похідні та диференціали функцій однієї змінної.",
+            "Знаходити первісні й обчислювати визначені інтеграли заміною змінної, частинами та іншими базовими методами.",
+            "Виконувати дії з комплексними числами в трьох формах."
+        ],
+        "analysis_validation": [
+            "Класифікувати точки розриву, знаходити екстремуми й асимптоти та будувати графіки.",
+            "Використовувати диференціали для наближених обчислень і визначений інтеграл для обчислення геометричних величин."
+        ],
+        "architecture_design": [],
+        "research_and_prototyping": []
+    },
+    "student_takeaway": {
+        "what_student_can_understand": [
+            "як границі, похідні та інтеграли описують поведінку функцій і накопичення величин"
+        ],
+        "what_student_can_build": [
+            "графік функції за результатами її дослідження"
+        ],
+        "what_student_can_apply": [
+            "диференціал для наближень і визначений інтеграл для геометричних задач"
+        ]
+    },
+    "evidence_legacy": [
+        "The document explicitly outlines the course 'Higher Mathematics. Part 1', focusing heavily on mathematical analysis, specifically differential and integral calculus of functions of one variable, limits, and complex numbers.",
+        "Prerequisites explicitly state that the course is based on knowledge obtained from the high school course of mathematics, specifically algebra and geometry.",
+        "No specific software, programming languages, or domain-specific IT technologies are studied in this fundamental mathematics course"
+    ],
+    "modified": {
+        "attributes": [
+            "evidence",
+            "course_profile",
+            "domain_scores",
+            "source_coverage",
+            "topic_tags",
+            "technology_tags",
+            "input_skills_normalized",
+            "output_skills_normalized",
+            "curricular_relations",
+            "practical_components",
+            "learning_outcomes",
+            "student_takeaway",
+            "evidence_legacy"
+        ],
+        "sources": [
+            {
+                "file": "Силабус Вища Математика.pdf",
+                "pages": [
+                    2,
+                    3,
+                    4,
+                    6,
+                    7,
+                    8,
+                    9,
+                    11
+                ]
+            }
+        ]
+    }
 }

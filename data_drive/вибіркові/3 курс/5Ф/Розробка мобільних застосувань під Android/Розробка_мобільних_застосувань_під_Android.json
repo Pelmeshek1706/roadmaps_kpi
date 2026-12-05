@@ -1,18 +1,20 @@
 {
+  "course": 3,
+  "discipline_kind": "elective",
   "status": "ok",
   "course_name": "Mobile Application Development for Android",
   "course_profile": {
-    "one_sentence_summary": "A comprehensive course on designing, developing, and maintaining native mobile applications for the Android operating system using modern tools and Java.",
-    "short_summary": "This third-year course equips students with practical skills in Android app development. It covers fundamental components like Activities and Fragments, user interface design, data storage mechanisms including Room and SharedPreferences, hardware integration (sensors, camera, GPS), background processing, and network interactions using libraries like Retrofit.",
+    "one_sentence_summary": "Курс навчає створювати Android-застосунки на Java, працювати з інтерфейсом, збереженням даних, медіа й датчиками.",
+    "short_summary": "Студенти створюють застосунки в Android Studio, налаштовують Activity та Fragment, обирають спосіб локального збереження, обробляють медіа й дані датчиків і працюють із бібліотеками для вебконтенту.",
     "discipline_positioning": [
-      "Software Engineering",
       "Mobile Development",
-      "Information Systems"
+      "Software Engineering",
+      "Human–Computer Interaction"
     ],
     "course_nature": {
       "theory_level": "medium",
       "implementation_level": "high",
-      "research_orientation": "low",
+      "research_orientation": "medium",
       "software_engineering_orientation": "high"
     }
   },
@@ -20,17 +22,17 @@
     {
       "domain_id": "mobile_development",
       "domain_label": "Mobile Development",
-      "score": 0.95
+      "score": 0.98
     },
     {
       "domain_id": "software_engineering",
       "domain_label": "Software Engineering",
-      "score": 0.80
+      "score": 0.8
     },
     {
-      "domain_id": "user_interface_design",
-      "domain_label": "User Interface Design",
-      "score": 0.60
+      "domain_id": "human_computer_interaction",
+      "domain_label": "Human–Computer Interaction",
+      "score": 0.58
     }
   ],
   "source_coverage": {
@@ -40,52 +42,51 @@
     "lab_works_used_count": 6,
     "lectures_used_count": 18,
     "extra_materials_used_count": 0,
-    "coverage_comment": "Extracted from the official syllabus detailing prerequisites, lecture topics, laboratory works, and learning outcomes."
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
   },
   "discipline_tags": [
     "Mobile Development",
     "Android Development",
     "Software Engineering",
-    "Mobile UI/UX"
+    "Mobile UI/UX",
+    "Mobile User Interfaces",
+    "Device Sensors"
   ],
   "topic_tags": {
     "core_concepts": [
-      "Android lifecycle",
-      "Activity",
-      "Fragment",
+      "Android components",
+      "Activity and Fragment lifecycle",
       "Intents",
-      "Background services",
-      "Broadcast Receivers"
+      "Permissions",
+      "Services and Broadcast Receivers"
     ],
     "methods_models": [
-      "Declarative UI",
-      "Imperative programming",
-      "Asynchronous processing",
-      "Event-driven programming"
+      "Android navigation",
+      "Event handling",
+      "Local persistence",
+      "Sensor data acquisition",
+      "Media playback"
     ],
     "data_modalities": [
-      "Key-value pairs",
-      "SQLite data",
-      "Audio and video media",
-      "Sensor data",
-      "Geolocation data"
+      "Key-value data",
+      "SQL data",
+      "Audio and video",
+      "Sensor readings",
+      "Web content"
     ],
     "problem_types": [
-      "User interface management",
-      "Local data persistence",
-      "Network API requests",
-      "Hardware resource access"
+      "Building native mobile apps",
+      "Managing UI state",
+      "Mobile data persistence",
+      "Hardware integration"
     ],
     "application_domains": [
-      "Mobile applications",
-      "Location-based services",
-      "Multimedia applications"
+      "Android mobile applications"
     ],
     "engineering_aspects": [
-      "Application compilation and building",
-      "Permissions management",
-      "API integration",
-      "Debugging on emulators and devices"
+      "Android Studio development",
+      "Lab verification",
+      "Technical documentation"
     ]
   },
   "technology_tags": {
@@ -100,57 +101,52 @@
       "Retrofit"
     ],
     "systems_platforms_explicit": [
-      "Android",
-      "Google Classroom"
+      "Android"
     ],
-    "technologies_inferred_strong": [
-      "Android SDK",
-      "SQLite",
-      "XML"
-    ],
+    "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
   "input_skills_normalized": [
     {
       "skill_id": "programming_basics",
       "skill_label": "Programming Basics",
-      "min_level_required": 2,
+      "min_level_required": 1,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "базові знання з основ програмування та алгоритмізації"
+        "Базові знання з основ програмування та алгоритмізації"
       ],
       "evidence": [
-        "Пререквізити. Для вивчення дисципліни... необхідними є базові знання з основ програмування та алгоритмізації"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2 — Базові знання з основ програмування та алгоритмізації"
       ]
     },
     {
       "skill_id": "data_structures",
       "skill_label": "Data Structures",
-      "min_level_required": 2,
+      "min_level_required": 1,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "структур даних та принципів їх використання"
+        "Базові знання структур даних та принципів їх використання"
       ],
       "evidence": [
-        "необхідними є базові знання з... структур даних та принципів їх використання"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2 — Базові знання структур даних та принципів їх використання"
       ]
     },
     {
-      "skill_id": "database_design",
-      "skill_label": "Database Design",
-      "min_level_required": 2,
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 1,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "організації та використання баз даних"
+        "Базові знання організації та використання баз даних"
       ],
       "evidence": [
-        "необхідними є базові знання з... організації та використання баз даних"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2 — Базові знання організації та використання баз даних"
       ]
     },
     {
@@ -161,24 +157,24 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "основ функціонування комп'ютерних мереж"
+        "Основи функціонування комп’ютерних мереж"
       ],
       "evidence": [
-        "необхідними є базові знання з... основ функціонування комп'ютерних мереж"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2 — Основи функціонування комп’ютерних мереж"
       ]
     },
     {
-      "skill_id": "java_programming",
-      "skill_label": "Java Programming",
-      "min_level_required": 2,
-      "importance": "inferred",
-      "source": "inferred",
+      "skill_id": "information_systems_basics",
+      "skill_label": "Information Systems Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "мови Java"
+        "Загальні принципи побудови інформаційних систем"
       ],
       "evidence": [
-        "практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань."
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2 — Загальні принципи побудови інформаційних систем"
       ]
     }
   ],
@@ -191,245 +187,754 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "розробки мобільних застосувань під Android",
-        "Середовище розробки застосунків під Android"
+        "Створити простий Android-застосунок за обраним завданням, самостійно підготувати програму й перевірити працездатність під час захисту"
       ],
       "evidence": [
-        "Метою навчальної дисципліни є оволодіння принципами проектування, засобами створення та супроводу мобільних додатків під операційну систему Android"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 1, 5, 7 — Створити простий Android-застосунок за обраним завданням, самостійно підготувати програму й перевірити працездатність під час захисту. Підстава рівня 3 — самостійне виконання індивідуального завдання."
       ]
     },
     {
       "skill_id": "mobile_ui_development",
       "skill_label": "Mobile UI Development",
-      "result_level": 3,
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "базові елементи інтерфейсу користувача",
-        "Керування інтерфейсом користувача та обробка подій"
+        "Елементи керування, події, компонування та фрагменти"
       ],
       "evidence": [
-        "Тема 2.2. Керування інтерфейсом користувача та обробка подій в Android-застосунках"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 4, 5, 6 — Елементи керування, події, компонування та фрагменти. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
       "skill_id": "android_lifecycle_management",
       "skill_label": "Android Lifecycle Management",
-      "result_level": 3,
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "життєвий цикл Activity",
-        "Створення та інтеграція фрагментів"
+        "Життєвий цикл Activity, створення та керування фрагментами"
       ],
       "evidence": [
-        "Тема 1.1. Основні компоненти Android-додатку та життєвий цикл Activity... Тема 3.1. Створення та інтеграція фрагментів у Android-застосунку"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 3, 5, 6 — Життєвий цикл Activity, створення та керування фрагментами. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
       "skill_id": "mobile_data_persistence",
       "skill_label": "Mobile Data Persistence",
-      "result_level": 3,
+      "result_level": 2,
       "importance": "core",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Збереження та керування даними",
-        "SharedPreferences",
-        "бібліотека Room"
+        "Збереження пар ключ-значення, файлів або даних у SQL; Room є одним із варіантів"
       ],
       "evidence": [
-        "Тема 5.1... розглядаються способи збереження даних: у вигляді пар «ключ-значення» (SharedPreferences), робота з файлами та базами даних, бібліотека Room."
-      ]
-    },
-    {
-      "skill_id": "mobile_sensor_integration",
-      "skill_label": "Mobile Sensor Integration",
-      "result_level": 2,
-      "importance": "secondary",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "Сенсори та системні апаратні ресурси",
-        "Камера та геолокаційні сервіси"
-      ],
-      "evidence": [
-        "Тема 11.1. Камера та геолокаційні сервіси Android... Тема 10.1. Сенсори та системні апаратні ресурси"
-      ]
-    },
-    {
-      "skill_id": "background_service_management",
-      "skill_label": "Background Service Management",
-      "result_level": 2,
-      "importance": "secondary",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "Service та Broadcast Receiver",
-        "Виконання задач у фоновому потоці"
-      ],
-      "evidence": [
-        "Тема 9.1. Service та Broadcast Receiver: фонові механізми Android"
-      ]
-    },
-    {
-      "skill_id": "rest_api_integration",
-      "skill_label": "REST API Integration",
-      "result_level": 2,
-      "importance": "secondary",
-      "source": "explicit",
-      "confidence": "high",
-      "raw_mentions": [
-        "мережевої взаємодії",
-        "Retrofit"
-      ],
-      "evidence": [
-        "Лекція 18. Робота з бібліотеками призначеними для створення та зручного відображення веб-контенту: Navigation, WebView, Retrofit."
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 4, 6 — Збереження пар ключ-значення, файлів або даних у SQL; Room є одним із варіантів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     },
     {
       "skill_id": "mobile_multimedia_processing",
       "skill_label": "Mobile Multimedia Processing",
       "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробка аудіо та відео з внутрішнього чи зовнішнього сховища або мережі"
+      ],
+      "evidence": [
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 5, 6 — Обробка аудіо та відео з внутрішнього чи зовнішнього сховища або мережі. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "mobile_sensor_integration",
+      "skill_label": "Mobile Sensor Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосунок для оброблення даних із вбудованих датчиків"
+      ],
+      "evidence": [
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 5, 6 — Застосунок для оброблення даних із вбудованих датчиків. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "background_service_management",
+      "skill_label": "Background Service Management",
+      "result_level": 1,
       "importance": "secondary",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Робота з мультимедійними даними: аудіо та відео",
-        "Графічні можливості Android: плеєри, канва та анімація"
+        "Service та Broadcast Receiver як фонові механізми Android"
       ],
       "evidence": [
-        "Тема 7.1. Робота з мультимедійними даними: аудіо та відео в Android"
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 5 — Service та Broadcast Receiver як фонові механізми Android. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "mobile_web_content_integration",
+      "skill_label": "Mobile Web Content Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Navigation, WebView, Retrofit; вільна тема для роботи з бібліотеками вебконтенту"
+      ],
+      "evidence": [
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 5, 6 — Navigation, WebView, Retrofit; вільна тема для роботи з бібліотеками вебконтенту. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "software_testing",
+      "skill_label": "Software Testing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Під час лабораторних робіт студенти перевіряють працездатність підготовлених програм"
+      ],
+      "evidence": [
+        "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf, с. 2, 7 — Під час лабораторних робіт студенти перевіряють працездатність підготовлених програм. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
       ]
     }
   ],
-  "learning_outcomes": {
-    "theoretical_understanding": [
-      "Understand the architecture and fundamental components of the Android operating system.",
-      "Comprehend the application lifecycle, including Activities and Fragments state management.",
-      "Understand mechanisms for background processing via Services and Broadcast Receivers."
-    ],
-    "practical_implementation": [
-      "Develop native Android applications using Java and Android Studio.",
-      "Design interactive and responsive mobile user interfaces utilizing standard UI elements and fragments.",
-      "Implement local data storage using SharedPreferences and the Room database library.",
-      "Integrate RESTful APIs into mobile applications using the Retrofit library."
-    ],
-    "analysis_validation": [
-      "Test and debug Android applications using integrated emulators and physical devices.",
-      "Manage application permissions securely."
-    ],
-    "architecture_design": [
-      "Structure multi-screen mobile applications adhering to modern Android navigation principles.",
-      "Design robust data exchange patterns between the UI layer, local storage, and remote web services."
-    ],
-    "research_and_prototyping": [
-      "Prototype applications that actively utilize hardware sensors, camera inputs, and geolocation services."
-    ]
-  },
-  "practical_components": {
-    "lab_formats": [
-      "Hands-on coding assignments",
-      "Practical software development in Android Studio",
-      "In-class defense of lab results with technical protocols"
-    ],
-    "expected_artifacts": [
-      "Android application projects",
-      "Technical documentation and laboratory protocols"
-    ],
-    "implementation_tasks": [
-      "Creating basic UI layouts and linking control elements",
-      "Managing Activity and Fragment lifecycles and interactions",
-      "Persisting data via SharedPreferences and Room",
-      "Handling audio/video files with Android media players",
-      "Capturing and processing data from built-in device sensors and cameras",
-      "Executing network requests using Retrofit and displaying web content"
-    ],
-    "engineering_practices": [
-      "Utilizing IDE tools (Android Studio) effectively",
-      "Debugging on software emulators and physical devices",
-      "Writing technical documentation for written software",
-      "Applying asynchronous operations for network and database access"
-    ]
-  },
   "curricular_relations": [
     {
-      "from_id": "database_design",
-      "to_id": "mobile_data_persistence",
-      "from_label": "Database Design",
-      "to_label": "Mobile Data Persistence",
+      "from_id": "programming_basics",
+      "to_id": "android_app_development",
+      "from_label": "Programming Basics",
+      "to_label": "Android Application Development",
       "relation": "supports",
-      "reason": "Knowledge of relational databases is necessary to implement local storage solutions using SQLite and the Room library."
+      "reason": "Android-застосунки реалізуються на Java."
     },
     {
-      "from_id": "java_programming",
-      "to_id": "android_app_development",
-      "from_label": "Java Programming",
-      "to_label": "Android Application Development",
-      "relation": "enables",
-      "reason": "Java programming is the primary language utilized in this course for developing Android applications."
+      "from_id": "database_fundamentals",
+      "to_id": "mobile_data_persistence",
+      "from_label": "Database Fundamentals",
+      "to_label": "Mobile Data Persistence",
+      "relation": "supports",
+      "reason": "Один із запропонованих способів локального збереження даних використовує SQL."
     },
     {
       "from_id": "android_lifecycle_management",
       "to_id": "mobile_ui_development",
       "from_label": "Android Lifecycle Management",
       "to_label": "Mobile UI Development",
-      "relation": "applies_to",
-      "reason": "Proper UI updates and resource management depend heavily on understanding and reacting to Activity and Fragment lifecycle events."
+      "relation": "supports",
+      "reason": "Фрагменти прив’язані до Activity та налаштовуються для взаємодії в UI."
     },
     {
-      "from_id": "computer_networks_basics",
-      "to_id": "rest_api_integration",
-      "from_label": "Computer Networks Basics",
-      "to_label": "REST API Integration",
-      "relation": "supports",
-      "reason": "Fundamental understanding of networking is necessary to effectively utilize Retrofit for REST API requests."
+      "from_id": "android_app_development",
+      "to_id": "mobile_sensor_integration",
+      "from_label": "Android Application Development",
+      "to_label": "Mobile Sensor Integration",
+      "relation": "extends",
+      "reason": "Лабораторна використовує застосунок для роботи з датчиками."
     }
   ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні лабораторні з розробки Android-застосунків",
+      "Захист коду й протоколів"
+    ],
+    "expected_artifacts": [
+      "Прості проєкти Android Studio",
+      "Протоколи технічної документації",
+      "Застосунки з локальними даними, медіа або датчиками"
+    ],
+    "implementation_tasks": [
+      "Розробити Activity й Fragment",
+      "Реалізувати локальне збереження",
+      "Відтворити медіа",
+      "Отримати дані датчиків",
+      "Дослідити бібліотеку вебконтенту"
+    ],
+    "engineering_practices": [
+      "Перевірка працездатності програм",
+      "Технічне оформлення протоколів"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Застосовувати знання життєвого циклу Activity та керувати Fragment.",
+      "Пояснювати роль Service та Broadcast Receiver."
+    ],
+    "practical_implementation": [
+      "Самостійно створювати й перевіряти прості Android-застосунки в Android Studio.",
+      "Будувати мобільний інтерфейс і налаштовувати взаємодію елементів керування.",
+      "Застосовувати знання життєвого циклу Activity та керувати Fragment.",
+      "Реалізовувати один зі способів локального збереження даних за вибором.",
+      "Додавати відтворення аудіо й відео до мобільного застосунку.",
+      "Прототипувати застосунок, що зчитує й обробляє дані датчиків.",
+      "Досліджувати бібліотеки та відображати вебконтент у мобільному інтерфейсі."
+    ],
+    "analysis_validation": [
+      "Перевіряти працездатність написаних Android-програм під час лабораторних занять."
+    ],
+    "architecture_design": [
+      "Самостійно створювати й перевіряти прості Android-застосунки в Android Studio."
+    ],
+    "research_and_prototyping": [
+      "Прототипувати застосунок, що зчитує й обробляє дані датчиків."
+    ]
+  },
   "student_takeaway": {
     "what_student_can_understand": [
-      "The internal architecture, component lifecycle, and execution mechanisms of Android applications."
+      "Застосовувати знання життєвого циклу Activity та керувати Fragment.",
+      "Пояснювати роль Service та Broadcast Receiver."
     ],
     "what_student_can_build": [
-      "Fully functional, multi-screen Android applications integrating local databases, network calls, and hardware features."
+      "Прості проєкти Android Studio",
+      "Протоколи технічної документації",
+      "Застосунки з локальними даними, медіа або датчиками"
     ],
     "what_student_can_apply": [
-      "Modern Android development tools (Android Studio), Java programming tailored for mobile, and popular libraries like Room and Retrofit."
+      "Самостійно створювати й перевіряти прості Android-застосунки в Android Studio.",
+      "Будувати мобільний інтерфейс і налаштовувати взаємодію елементів керування.",
+      "Перевіряти працездатність написаних Android-програм під час лабораторних занять."
     ]
   },
   "evidence": [
     {
-      "claim": "The course is taught using the Java programming language.",
+      "claim": "Самостійно створювати й перевіряти прості Android-застосунки в Android Studio.",
       "source_type": "syllabus",
-      "source_title": "Мета навчальної дисципліни",
-      "evidence_text": "практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань."
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 1, 5, 7 — Створити простий Android-застосунок за обраним завданням, самостійно підготувати програму й перевірити працездатність під час захисту."
     },
     {
-      "claim": "Students learn to build UIs, handle data persistence, and use standard components like Fragments and Activities.",
-      "source_type": "lecture",
-      "source_title": "Зміст навчальної дисципліни",
-      "evidence_text": "Тема 1.1. Основні компоненти Android-додатку та життєвий цикл Activity... Тема 3.1. Створення та інтеграція фрагментів у Android-застосунку... Тема 5.1. Збереження та керування даними в Android-застосунках"
+      "claim": "Будувати мобільний інтерфейс і налаштовувати взаємодію елементів керування.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 4, 5, 6 — Елементи керування, події, компонування та фрагменти."
     },
     {
-      "claim": "Advanced libraries such as Room, Navigation, WebView, and Retrofit are covered.",
-      "source_type": "lecture",
-      "source_title": "Лекція 8 та Лекція 18",
-      "evidence_text": "розглядаються способи збереження даних: у вигляді пар «ключ-значення» (SharedPreferences), робота з файлами та базами даних, бібліотека Room. ... робота з бібліотеками призначеними для створення та зручного відображення веб-контенту: Navigation, WebView, Retrofit."
+      "claim": "Застосовувати знання життєвого циклу Activity та керувати Fragment.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 3, 5, 6 — Життєвий цикл Activity, створення та керування фрагментами."
     },
     {
-      "claim": "Practical implementation includes hands-on labs with Android Studio.",
-      "source_type": "lab",
-      "source_title": "Лабораторна робота 1",
-      "evidence_text": "здобути досвід роботи з інтегрованим середовищем розробки Android Studio при створенні простого Android застосунку"
+      "claim": "Реалізовувати один зі способів локального збереження даних за вибором.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 4, 6 — Збереження пар ключ-значення, файлів або даних у SQL; Room є одним із варіантів."
     },
     {
-      "claim": "Hardware integration covers camera, sensors, and GPS.",
-      "source_type": "lecture",
-      "source_title": "Розділ 11. Робота з обладнанням",
-      "evidence_text": "11.1. Сенсори та системні апаратні ресурси. 11.2. Камера та геолокаційні сервіси Android"
+      "claim": "Додавати відтворення аудіо й відео до мобільного застосунку.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 5, 6 — Обробка аудіо та відео з внутрішнього чи зовнішнього сховища або мережі."
+    },
+    {
+      "claim": "Прототипувати застосунок, що зчитує й обробляє дані датчиків.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 5, 6 — Застосунок для оброблення даних із вбудованих датчиків."
+    },
+    {
+      "claim": "Пояснювати роль Service та Broadcast Receiver.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 5 — Service та Broadcast Receiver як фонові механізми Android."
+    },
+    {
+      "claim": "Досліджувати бібліотеки та відображати вебконтент у мобільному інтерфейсі.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 5, 6 — Navigation, WebView, Retrofit; вільна тема для роботи з бібліотеками вебконтенту."
+    },
+    {
+      "claim": "Перевіряти працездатність написаних Android-програм під час лабораторних занять.",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 2, 7 — Під час лабораторних робіт студенти перевіряють працездатність підготовлених програм."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+      "evidence_text": "с. 2 — Базові знання з основ програмування та алгоритмізації; Базові знання структур даних та принципів їх використання; Базові знання організації та використання баз даних; Основи функціонування комп’ютерних мереж; Загальні принципи побудови інформаційних систем."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "legacy_recovery": {
+    "note": "Первісний JSON був читабельним, але importance=inferred не є значенням шкали важливості. Силабус наводить Java як мову курсу, а не як обов’язковий пререквізит. Первісну картку збережено в legacy; канонічні поля уточнено за силабусом.",
+    "recovered": {
+      "status": "ok",
+      "course_name": "Mobile Application Development for Android",
+      "course_profile": {
+        "one_sentence_summary": "A comprehensive course on designing, developing, and maintaining native mobile applications for the Android operating system using modern tools and Java.",
+        "short_summary": "This third-year course equips students with practical skills in Android app development. It covers fundamental components like Activities and Fragments, user interface design, data storage mechanisms including Room and SharedPreferences, hardware integration (sensors, camera, GPS), background processing, and network interactions using libraries like Retrofit.",
+        "discipline_positioning": [
+          "Software Engineering",
+          "Mobile Development",
+          "Information Systems"
+        ],
+        "course_nature": {
+          "theory_level": "medium",
+          "implementation_level": "high",
+          "research_orientation": "low",
+          "software_engineering_orientation": "high"
+        }
+      },
+      "domain_scores": [
+        {
+          "domain_id": "mobile_development",
+          "domain_label": "Mobile Development",
+          "score": 0.95
+        },
+        {
+          "domain_id": "software_engineering",
+          "domain_label": "Software Engineering",
+          "score": 0.8
+        },
+        {
+          "domain_id": "user_interface_design",
+          "domain_label": "User Interface Design",
+          "score": 0.6
+        }
+      ],
+      "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 6,
+        "lectures_used_count": 18,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "Extracted from the official syllabus detailing prerequisites, lecture topics, laboratory works, and learning outcomes."
+      },
+      "discipline_tags": [
+        "Mobile Development",
+        "Android Development",
+        "Software Engineering",
+        "Mobile UI/UX"
+      ],
+      "topic_tags": {
+        "core_concepts": [
+          "Android lifecycle",
+          "Activity",
+          "Fragment",
+          "Intents",
+          "Background services",
+          "Broadcast Receivers"
+        ],
+        "methods_models": [
+          "Declarative UI",
+          "Imperative programming",
+          "Asynchronous processing",
+          "Event-driven programming"
+        ],
+        "data_modalities": [
+          "Key-value pairs",
+          "SQLite data",
+          "Audio and video media",
+          "Sensor data",
+          "Geolocation data"
+        ],
+        "problem_types": [
+          "User interface management",
+          "Local data persistence",
+          "Network API requests",
+          "Hardware resource access"
+        ],
+        "application_domains": [
+          "Mobile applications",
+          "Location-based services",
+          "Multimedia applications"
+        ],
+        "engineering_aspects": [
+          "Application compilation and building",
+          "Permissions management",
+          "API integration",
+          "Debugging on emulators and devices"
+        ]
+      },
+      "technology_tags": {
+        "programming_languages": [
+          "Java"
+        ],
+        "libraries_frameworks_tools_explicit": [
+          "Android Studio",
+          "Room",
+          "Navigation",
+          "WebView",
+          "Retrofit"
+        ],
+        "systems_platforms_explicit": [
+          "Android",
+          "Google Classroom"
+        ],
+        "technologies_inferred_strong": [
+          "Android SDK",
+          "SQLite",
+          "XML"
+        ],
+        "technologies_mentioned_in_resources_only": []
+      },
+      "input_skills_normalized": [
+        {
+          "skill_id": "programming_basics",
+          "skill_label": "Programming Basics",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "базові знання з основ програмування та алгоритмізації"
+          ],
+          "evidence": [
+            "Пререквізити. Для вивчення дисципліни... необхідними є базові знання з основ програмування та алгоритмізації"
+          ]
+        },
+        {
+          "skill_id": "data_structures",
+          "skill_label": "Data Structures",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "структур даних та принципів їх використання"
+          ],
+          "evidence": [
+            "необхідними є базові знання з... структур даних та принципів їх використання"
+          ]
+        },
+        {
+          "skill_id": "database_design",
+          "skill_label": "Database Design",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "організації та використання баз даних"
+          ],
+          "evidence": [
+            "необхідними є базові знання з... організації та використання баз даних"
+          ]
+        },
+        {
+          "skill_id": "computer_networks_basics",
+          "skill_label": "Computer Networks Basics",
+          "min_level_required": 1,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "основ функціонування комп'ютерних мереж"
+          ],
+          "evidence": [
+            "необхідними є базові знання з... основ функціонування комп'ютерних мереж"
+          ]
+        },
+        {
+          "skill_id": "java_programming",
+          "skill_label": "Java Programming",
+          "min_level_required": 2,
+          "importance": "inferred",
+          "source": "inferred",
+          "confidence": "high",
+          "raw_mentions": [
+            "мови Java"
+          ],
+          "evidence": [
+            "практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань."
+          ]
+        }
+      ],
+      "output_skills_normalized": [
+        {
+          "skill_id": "android_app_development",
+          "skill_label": "Android Application Development",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "розробки мобільних застосувань під Android",
+            "Середовище розробки застосунків під Android"
+          ],
+          "evidence": [
+            "Метою навчальної дисципліни є оволодіння принципами проектування, засобами створення та супроводу мобільних додатків під операційну систему Android"
+          ]
+        },
+        {
+          "skill_id": "mobile_ui_development",
+          "skill_label": "Mobile UI Development",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "базові елементи інтерфейсу користувача",
+            "Керування інтерфейсом користувача та обробка подій"
+          ],
+          "evidence": [
+            "Тема 2.2. Керування інтерфейсом користувача та обробка подій в Android-застосунках"
+          ]
+        },
+        {
+          "skill_id": "android_lifecycle_management",
+          "skill_label": "Android Lifecycle Management",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "життєвий цикл Activity",
+            "Створення та інтеграція фрагментів"
+          ],
+          "evidence": [
+            "Тема 1.1. Основні компоненти Android-додатку та життєвий цикл Activity... Тема 3.1. Створення та інтеграція фрагментів у Android-застосунку"
+          ]
+        },
+        {
+          "skill_id": "mobile_data_persistence",
+          "skill_label": "Mobile Data Persistence",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Збереження та керування даними",
+            "SharedPreferences",
+            "бібліотека Room"
+          ],
+          "evidence": [
+            "Тема 5.1... розглядаються способи збереження даних: у вигляді пар «ключ-значення» (SharedPreferences), робота з файлами та базами даних, бібліотека Room."
+          ]
+        },
+        {
+          "skill_id": "mobile_sensor_integration",
+          "skill_label": "Mobile Sensor Integration",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Сенсори та системні апаратні ресурси",
+            "Камера та геолокаційні сервіси"
+          ],
+          "evidence": [
+            "Тема 11.1. Камера та геолокаційні сервіси Android... Тема 10.1. Сенсори та системні апаратні ресурси"
+          ]
+        },
+        {
+          "skill_id": "background_service_management",
+          "skill_label": "Background Service Management",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Service та Broadcast Receiver",
+            "Виконання задач у фоновому потоці"
+          ],
+          "evidence": [
+            "Тема 9.1. Service та Broadcast Receiver: фонові механізми Android"
+          ]
+        },
+        {
+          "skill_id": "rest_api_integration",
+          "skill_label": "REST API Integration",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "мережевої взаємодії",
+            "Retrofit"
+          ],
+          "evidence": [
+            "Лекція 18. Робота з бібліотеками призначеними для створення та зручного відображення веб-контенту: Navigation, WebView, Retrofit."
+          ]
+        },
+        {
+          "skill_id": "mobile_multimedia_processing",
+          "skill_label": "Mobile Multimedia Processing",
+          "result_level": 2,
+          "importance": "secondary",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Робота з мультимедійними даними: аудіо та відео",
+            "Графічні можливості Android: плеєри, канва та анімація"
+          ],
+          "evidence": [
+            "Тема 7.1. Робота з мультимедійними даними: аудіо та відео в Android"
+          ]
+        }
+      ],
+      "learning_outcomes": {
+        "theoretical_understanding": [
+          "Understand the architecture and fundamental components of the Android operating system.",
+          "Comprehend the application lifecycle, including Activities and Fragments state management.",
+          "Understand mechanisms for background processing via Services and Broadcast Receivers."
+        ],
+        "practical_implementation": [
+          "Develop native Android applications using Java and Android Studio.",
+          "Design interactive and responsive mobile user interfaces utilizing standard UI elements and fragments.",
+          "Implement local data storage using SharedPreferences and the Room database library.",
+          "Integrate RESTful APIs into mobile applications using the Retrofit library."
+        ],
+        "analysis_validation": [
+          "Test and debug Android applications using integrated emulators and physical devices.",
+          "Manage application permissions securely."
+        ],
+        "architecture_design": [
+          "Structure multi-screen mobile applications adhering to modern Android navigation principles.",
+          "Design robust data exchange patterns between the UI layer, local storage, and remote web services."
+        ],
+        "research_and_prototyping": [
+          "Prototype applications that actively utilize hardware sensors, camera inputs, and geolocation services."
+        ]
+      },
+      "practical_components": {
+        "lab_formats": [
+          "Hands-on coding assignments",
+          "Practical software development in Android Studio",
+          "In-class defense of lab results with technical protocols"
+        ],
+        "expected_artifacts": [
+          "Android application projects",
+          "Technical documentation and laboratory protocols"
+        ],
+        "implementation_tasks": [
+          "Creating basic UI layouts and linking control elements",
+          "Managing Activity and Fragment lifecycles and interactions",
+          "Persisting data via SharedPreferences and Room",
+          "Handling audio/video files with Android media players",
+          "Capturing and processing data from built-in device sensors and cameras",
+          "Executing network requests using Retrofit and displaying web content"
+        ],
+        "engineering_practices": [
+          "Utilizing IDE tools (Android Studio) effectively",
+          "Debugging on software emulators and physical devices",
+          "Writing technical documentation for written software",
+          "Applying asynchronous operations for network and database access"
+        ]
+      },
+      "curricular_relations": [
+        {
+          "from_id": "database_design",
+          "to_id": "mobile_data_persistence",
+          "from_label": "Database Design",
+          "to_label": "Mobile Data Persistence",
+          "relation": "supports",
+          "reason": "Knowledge of relational databases is necessary to implement local storage solutions using SQLite and the Room library."
+        },
+        {
+          "from_id": "java_programming",
+          "to_id": "android_app_development",
+          "from_label": "Java Programming",
+          "to_label": "Android Application Development",
+          "relation": "enables",
+          "reason": "Java programming is the primary language utilized in this course for developing Android applications."
+        },
+        {
+          "from_id": "android_lifecycle_management",
+          "to_id": "mobile_ui_development",
+          "from_label": "Android Lifecycle Management",
+          "to_label": "Mobile UI Development",
+          "relation": "applies_to",
+          "reason": "Proper UI updates and resource management depend heavily on understanding and reacting to Activity and Fragment lifecycle events."
+        },
+        {
+          "from_id": "computer_networks_basics",
+          "to_id": "rest_api_integration",
+          "from_label": "Computer Networks Basics",
+          "to_label": "REST API Integration",
+          "relation": "supports",
+          "reason": "Fundamental understanding of networking is necessary to effectively utilize Retrofit for REST API requests."
+        }
+      ],
+      "student_takeaway": {
+        "what_student_can_understand": [
+          "The internal architecture, component lifecycle, and execution mechanisms of Android applications."
+        ],
+        "what_student_can_build": [
+          "Fully functional, multi-screen Android applications integrating local databases, network calls, and hardware features."
+        ],
+        "what_student_can_apply": [
+          "Modern Android development tools (Android Studio), Java programming tailored for mobile, and popular libraries like Room and Retrofit."
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "The course is taught using the Java programming language.",
+          "source_type": "syllabus",
+          "source_title": "Мета навчальної дисципліни",
+          "evidence_text": "практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань."
+        },
+        {
+          "claim": "Students learn to build UIs, handle data persistence, and use standard components like Fragments and Activities.",
+          "source_type": "lecture",
+          "source_title": "Зміст навчальної дисципліни",
+          "evidence_text": "Тема 1.1. Основні компоненти Android-додатку та життєвий цикл Activity... Тема 3.1. Створення та інтеграція фрагментів у Android-застосунку... Тема 5.1. Збереження та керування даними в Android-застосунках"
+        },
+        {
+          "claim": "Advanced libraries such as Room, Navigation, WebView, and Retrofit are covered.",
+          "source_type": "lecture",
+          "source_title": "Лекція 8 та Лекція 18",
+          "evidence_text": "розглядаються способи збереження даних: у вигляді пар «ключ-значення» (SharedPreferences), робота з файлами та базами даних, бібліотека Room. ... робота з бібліотеками призначеними для створення та зручного відображення веб-контенту: Navigation, WebView, Retrofit."
+        },
+        {
+          "claim": "Practical implementation includes hands-on labs with Android Studio.",
+          "source_type": "lab",
+          "source_title": "Лабораторна робота 1",
+          "evidence_text": "здобути досвід роботи з інтегрованим середовищем розробки Android Studio при створенні простого Android застосунку"
+        },
+        {
+          "claim": "Hardware integration covers camera, sensors, and GPS.",
+          "source_type": "lecture",
+          "source_title": "Розділ 11. Робота з обладнанням",
+          "evidence_text": "11.1. Сенсори та системні апаратні ресурси. 11.2. Камера та геолокаційні сервіси Android"
+        }
+      ],
+      "confidence": "high"
+    }
+  },
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "legacy_recovery"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Розробка_мобільних_застосувань_під_Android.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  }
 }

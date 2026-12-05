@@ -20,6 +20,12 @@ class ValidationIssue:
 
 def validate_raw_course_dict(payload: dict, path: str) -> tuple[RawCourse | None, list[ValidationIssue]]:
     issues: list[ValidationIssue] = []
+    if isinstance(payload.get("modified"), dict):
+        # Enriched Drive files retain earlier extraction formats alongside the strict
+        # teaching profile. The raw payload remains available to audit each edit.
+        audit_fields = {"modified", "legacy_recovery", "evidence_legacy", "legacy_evidence",
+                        "technology_tags_explicit", "technology_tags_inferred", "prerequisite_tags"}
+        payload = {name: value for name, value in payload.items() if name not in audit_fields}
     schema = RawCourse.model_json_schema()
     schema_errors = sorted(Draft202012Validator(schema).iter_errors(payload), key=str)
     for error in schema_errors:

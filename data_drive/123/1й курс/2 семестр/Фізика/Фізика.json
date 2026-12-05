@@ -289,12 +289,12 @@
       "reason": "Integral calculus is required to apply Gauss's Law and calculate electric/magnetic flux and fields for continuous charge distributions."
     },
     {
-      "from_id": "electrostatics_calculation",
+      "from_id": "electromagnetic_field_modeling",
       "to_id": "dc_circuit_analysis",
-      "from_label": "Electrostatics Calculation",
+      "from_label": "Electromagnetic Field Modeling",
       "to_label": "DC Circuit Analysis",
       "relation": "supports",
-      "reason": "Understanding of electric fields and potentials provides the foundational theory for voltage, current, and resistance in DC circuits."
+      "reason": "The electric-field and potential component of electromagnetic field modeling supports analysis of voltage in simple DC circuits (Фізика.pdf, pp. 2, 5, 7)."
     },
     {
       "from_id": "classical_mechanics_analysis",
@@ -340,5 +340,20 @@
       "evidence_text": "Визначення опору провідника за допомогою моста сталого струму. Визначення ємності конденсатора методом балістичного гальванометра."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "curricular_relations"
+    ],
+    "sources": [
+      {
+        "file": "Фізика.pdf",
+        "pages": [
+          2,
+          5,
+          7
+        ]
+      }
+    ]
+  }
 }

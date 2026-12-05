@@ -16,8 +16,402 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Мета і зміст",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.docx.pdf",
+      "evidence_text": "с. 1, 2. Курс формує цілісне уявлення про науку й техніку як історико-культурне явище, від ранніх суспільств до інформаційної доби."
+    },
+    {
+      "claim": "Вхідна підготовка",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.docx.pdf",
+      "evidence_text": "с. 2. Передумовами є шкільні базові знання з всесвітньої історії, історії України та інших загальноосвітніх предметів."
+    },
+    {
+      "claim": "Семінарські завдання",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки.docx.pdf",
+      "evidence_text": "с. 7, 9, 10, 11. Вимагають роботи з джерелами, доповіді з посиланнями й участі в аргументованому обговоренні."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс простежує розвиток науки й техніки від ранніх цивілізацій до інформаційної епохи та навчає аналізувати історичні джерела.",
+    "short_summary": "На лекціях і семінарах студенти зіставляють наукові відкриття, технічні зміни й суспільний контекст різних епох. Семінари передбачають доповіді з посиланнями, власний аналіз і аргументовану дискусію.",
+    "discipline_positioning": [
+      "Загальноосвітня історико-гуманітарна дисципліна.",
+      "Розглядає світовий та український розвиток науки, технологій і технічної освіти."
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "history_of_science_and_technology",
+      "domain_label": "History of Science and Technology",
+      "score": 0.99
+    },
+    {
+      "domain_id": "humanities",
+      "domain_label": "Humanities",
+      "score": 0.88
+    },
+    {
+      "domain_id": "academic_communication",
+      "domain_label": "Academic Communication",
+      "score": 0.48
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано мету, передумови, лекційні та семінарські теми, самостійну роботу й вимоги до доповідей зі силабуса."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "аграрна, індустріальна й інформаційна епохи",
+      "неолітична революція",
+      "наукова революція XVII століття",
+      "промислова революція",
+      "історія інженерної освіти"
+    ],
+    "methods_models": [
+      "періодизація",
+      "історіографія",
+      "порівняльний аналіз науково-технічних змін"
+    ],
+    "data_modalities": [
+      "історичні джерела та наукова література"
+    ],
+    "problem_types": [
+      "зв’язок наукових і технічних змін із суспільством",
+      "порівняння здобутків цивілізацій та епох"
+    ],
+    "application_domains": [
+      "історія науки і техніки",
+      "історія технічної освіти в Україні та світі"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "world_history_basics",
+      "skill_label": "World History Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з всесвітньої історії"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 2. Прямо названо основою вивчення дисципліни."
+      ]
+    },
+    {
+      "skill_id": "ukrainian_history_basics",
+      "skill_label": "History of Ukraine Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з історії України"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 2. Прямо названо основою вивчення дисципліни."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "science_technology_history_analysis",
+      "skill_label": "Historical Analysis of Science and Technology",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розвиток науки і техніки як історико-культурного явища"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 2, 5, 6, 7, 8, 9. Теми семінарів вимагають зіставити наукові й технічні досягнення різних періодів та пояснити їхній суспільний вплив."
+      ]
+    },
+    {
+      "skill_id": "historical_source_evaluation",
+      "skill_label": "Historical Source Evaluation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "джерела та історіографія, критичне осмислення історико-культурного досвіду"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 7, 10, 11. Студенти готують доповіді на основі джерел і літератури, використовуючи надійні джерела та перевіряючи їхню придатність."
+      ]
+    },
+    {
+      "skill_id": "historical_periodization",
+      "skill_label": "Historical Periodization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "історичні етапи розвитку науки і техніки"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 2, 5, 6, 7. Дисципліна й теми семінарів структурують розвиток науки в аграрну, індустріальну й інформаційну епохи."
+      ]
+    },
+    {
+      "skill_id": "evidence_based_argumentation",
+      "skill_label": "Evidence-Based Argumentation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обґрунтовувати і відстоювати свою позицію"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 7, 10, 11. На семінарах аргументують власні позиції, узагальнюють інформацію та беруть участь у дискусіях."
+      ]
+    },
+    {
+      "skill_id": "academic_presentation",
+      "skill_label": "Academic Presentation",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "готувати доповіді за власним планом"
+      ],
+      "evidence": [
+        "Силабус Історія науки і техніки.docx.pdf, с. 7, 9, 10, 11. Передбачені самостійно підготовлені усні доповіді з обов’язковими посиланнями та можливим візуальним супроводом."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "historical_source_evaluation",
+      "to_id": "evidence_based_argumentation",
+      "relation": "supports",
+      "reason": "Аргументи в семінарській доповіді мають спиратися на опрацьовані джерела.",
+      "from_label": "Historical Source Evaluation",
+      "to_label": "Evidence-Based Argumentation"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "проблемні семінари",
+      "групові дискусії",
+      "творчі або експрес-контрольні завдання"
+    ],
+    "expected_artifacts": [
+      "усна доповідь з посиланнями",
+      "презентація за потреби"
+    ],
+    "implementation_tasks": [
+      "знайти й опрацювати джерела",
+      "зіставити історичні епохи та явища",
+      "представити висновки й обґрунтувати позицію"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Описувати ключові етапи світової та української історії науки й техніки.",
+      "Пояснювати зв’язки наукових відкриттів, технологій та суспільних змін."
+    ],
+    "practical_implementation": [
+      "Готувати усну доповідь за власним планом із посиланнями на джерела.",
+      "Формулювати й захищати позицію у семінарській дискусії."
+    ],
+    "analysis_validation": [
+      "К",
+      "р",
+      "и",
+      "т",
+      "и",
+      "ч",
+      "н",
+      "о",
+      " ",
+      "о",
+      "п",
+      "р",
+      "а",
+      "ц",
+      "ь",
+      "о",
+      "в",
+      "у",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "і",
+      "с",
+      "т",
+      "о",
+      "р",
+      "и",
+      "ч",
+      "н",
+      "у",
+      " ",
+      "й",
+      " ",
+      "н",
+      "а",
+      "у",
+      "к",
+      "о",
+      "в",
+      "у",
+      " ",
+      "л",
+      "і",
+      "т",
+      "е",
+      "р",
+      "а",
+      "т",
+      "у",
+      "р",
+      "у",
+      ",",
+      " ",
+      "п",
+      "о",
+      "р",
+      "і",
+      "в",
+      "н",
+      "ю",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "д",
+      "о",
+      "с",
+      "я",
+      "г",
+      "н",
+      "е",
+      "н",
+      "н",
+      "я",
+      " ",
+      "р",
+      "і",
+      "з",
+      "н",
+      "и",
+      "х",
+      " ",
+      "е",
+      "п",
+      "о",
+      "х",
+      " ",
+      "і",
+      " ",
+      "с",
+      "и",
+      "н",
+      "т",
+      "е",
+      "з",
+      "у",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "в",
+      "и",
+      "с",
+      "н",
+      "о",
+      "в",
+      "к",
+      "и",
+      "."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як суспільний контекст впливав на виникнення відкриттів і технологій"
+    ],
+    "what_student_can_build": [
+      "аргументовану доповідь на основі джерел"
+    ],
+    "what_student_can_apply": [
+      "історичне порівняння й критичний аналіз джерел у дискусіях про науку та техніку"
+    ]
+  },
+  "evidence_legacy": [
     "The course covers the genesis and development of world science and technology from ancient times to the present.",
     "Specific historical topics include the Neolithic revolution, Industrial Revolution, Scientific Revolution of the 17th century, and the Information Age.",
     "Prerequisites are explicitly stated as basic knowledge of world history, history of Ukraine, and other humanities and natural science disciplines acquired in general secondary education."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус Історія науки і техніки.docx.pdf",
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  }
 }

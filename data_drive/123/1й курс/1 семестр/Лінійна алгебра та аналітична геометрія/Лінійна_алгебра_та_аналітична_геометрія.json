@@ -14,7 +14,435 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Матричні та векторні результати",
+      "source_type": "syllabus",
+      "source_title": "Силабус ЛААГ.pdf",
+      "evidence_text": "с. 2, 3. Силабус прямо називає операції над матрицями, обчислення визначників, системи рівнянь і три види векторних добутків."
+    },
+    {
+      "claim": "Передумови",
+      "source_type": "syllabus",
+      "source_title": "Силабус ЛААГ.pdf",
+      "evidence_text": "с. 4. Дисципліна базується на шкільному курсі алгебри та геометрії."
+    },
+    {
+      "claim": "Практична програма",
+      "source_type": "syllabus",
+      "source_title": "Силабус ЛААГ.pdf",
+      "evidence_text": "с. 7, 8. Перелік занять охоплює матриці, вектори, прямі й площини, криві, власні числа та квадратичні форми."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає розв’язувати системи лінійних рівнянь, виконувати матричні й векторні обчислення та досліджувати геометричні об’єкти за рівняннями.",
+    "short_summary": "Основні блоки охоплюють матриці, визначники, системи рівнянь, векторну алгебру та аналітичну геометрію. Практичні заняття закріплюють ці методи й охоплюють власні числа, власні вектори та квадратичні форми.",
+    "discipline_positioning": [
+      "Математичний фундамент інженерної підготовки.",
+      "У силабусі зазначено подальше використання в математичному аналізі та технологіях штучного інтелекту."
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematics",
+      "domain_label": "Mathematics",
+      "score": 0.98
+    },
+    {
+      "domain_id": "linear_algebra",
+      "domain_label": "Linear Algebra",
+      "score": 0.95
+    },
+    {
+      "domain_id": "analytic_geometry",
+      "domain_label": "Analytic Geometry",
+      "score": 0.86
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано цілі й результати курсу, передумови та теми лекцій і практичних занять у силабусі."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "матриці та визначники",
+      "ранг і обернені матриці",
+      "системи лінійних алгебраїчних рівнянь",
+      "вектори, лінійна незалежність і базис",
+      "власні числа та власні вектори",
+      "квадратичні форми"
+    ],
+    "methods_models": [
+      "метод Гаусса",
+      "теорема Кронекера–Капеллі",
+      "скалярний, векторний і мішаний добутки",
+      "канонічні рівняння кривих другого порядку"
+    ],
+    "data_modalities": [
+      "матриці",
+      "координатні вектори",
+      "лінійні рівняння"
+    ],
+    "problem_types": [
+      "розв’язування лінійних систем",
+      "взаємне розташування прямих і площин",
+      "дослідження кривих та поверхонь другого порядку"
+    ],
+    "application_domains": [
+      "інженерні розрахунки",
+      "геометричні задачі фізики та механіки"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "high_school_mathematics",
+      "skill_label": "High School Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "шкільний курс математики (алгебра та геометрія)"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 4. У розділі 2 шкільна алгебра й геометрія прямо зазначені як база курсу."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "матриці, визначники та системи лінійних рівнянь"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 2, 5, 6, 7, 8. Результати вимагають практично володіти матричними операціями та кількома методами розв’язування систем."
+      ]
+    },
+    {
+      "skill_id": "matrix_operations",
+      "skill_label": "Matrix Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обернені матриці, матричні рівняння, ранг матриці"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 2, 5, 6, 7, 8. Практична програма й самостійні вправи охоплюють матричні операції, визначники, ранг та обернену матрицю."
+      ]
+    },
+    {
+      "skill_id": "linear_system_solving",
+      "skill_label": "Linear System Solving",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "метод Гаусса, однорідні системи"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 2, 6, 8. Студент розв’язує системи різними методами та визначає сумісність."
+      ]
+    },
+    {
+      "skill_id": "vector_algebra_operations",
+      "skill_label": "Vector Algebra Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "скалярний, векторний, мішаний добуток"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 3, 6, 8. Практичні та самостійні задачі вимагають обчислювати добутки й застосовувати їх у геометрії."
+      ]
+    },
+    {
+      "skill_id": "analytic_geometry_modeling",
+      "skill_label": "Analytic Geometry Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "рівняння прямої та площини, криві та поверхні другого порядку"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 3, 7, 8. Заявлено складання рівнянь прямих і площин та розв’язування геометричних задач на практиці."
+      ]
+    },
+    {
+      "skill_id": "eigenvalue_eigenvector_computation",
+      "skill_label": "Eigenvalue and Eigenvector Computation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "власні числа та власні вектори лінійного оператора"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 7, 8. Метод відпрацьовується в окремому практичному занятті та домашніх задачах."
+      ]
+    },
+    {
+      "skill_id": "quadratic_form_analysis",
+      "skill_label": "Quadratic Form Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "квадратичні форми"
+      ],
+      "evidence": [
+        "Силабус ЛААГ.pdf, с. 7, 8. Окреме практичне заняття та самостійні вправи закріплюють матеріал."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "matrix_operations",
+      "to_id": "linear_system_solving",
+      "relation": "supports",
+      "reason": "Ранг матриці та її перетворення використовуються під час перевірки сумісності й розв’язування систем.",
+      "from_label": "Matrix Operations",
+      "to_label": "Linear System Solving"
+    },
+    {
+      "from_id": "vector_algebra_operations",
+      "to_id": "analytic_geometry_modeling",
+      "relation": "supports",
+      "reason": "Векторні операції дають змогу будувати та аналізувати рівняння прямих і площин.",
+      "from_label": "Vector Algebra Operations",
+      "to_label": "Analytic Geometry Modeling"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "аудиторне розв’язування задач",
+      "самостійні та контрольні завдання"
+    ],
+    "expected_artifacts": [
+      "письмові розв’язання математичних задач",
+      "тематичні роботи"
+    ],
+    "implementation_tasks": [
+      "матричні операції й лінійні системи",
+      "операції над векторами",
+      "рівняння прямих і площин",
+      "власні числа, власні вектори й квадратичні форми"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати зміст рангу, лінійної незалежності, базису, власних чисел і власних векторів.",
+      "Розрізняти типи рівнянь прямої, площини та кривих другого порядку."
+    ],
+    "practical_implementation": [
+      "Виконувати матричні перетворення, знаходити визначники, обернену матрицю й розв’язувати лінійні системи.",
+      "Обчислювати скалярний, векторний і мішаний добутки та складати рівняння прямих і площин."
+    ],
+    "analysis_validation": [
+      "П",
+      "е",
+      "р",
+      "е",
+      "в",
+      "і",
+      "р",
+      "я",
+      "т",
+      "и",
+      " ",
+      "с",
+      "у",
+      "м",
+      "і",
+      "с",
+      "н",
+      "і",
+      "с",
+      "т",
+      "ь",
+      " ",
+      "с",
+      "и",
+      "с",
+      "т",
+      "е",
+      "м",
+      ",",
+      " ",
+      "а",
+      "н",
+      "а",
+      "л",
+      "і",
+      "з",
+      "у",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "в",
+      "з",
+      "а",
+      "є",
+      "м",
+      "н",
+      "е",
+      " ",
+      "р",
+      "о",
+      "з",
+      "т",
+      "а",
+      "ш",
+      "у",
+      "в",
+      "а",
+      "н",
+      "н",
+      "я",
+      " ",
+      "г",
+      "е",
+      "о",
+      "м",
+      "е",
+      "т",
+      "р",
+      "и",
+      "ч",
+      "н",
+      "и",
+      "х",
+      " ",
+      "о",
+      "б",
+      "’",
+      "є",
+      "к",
+      "т",
+      "і",
+      "в",
+      " ",
+      "і",
+      " ",
+      "р",
+      "о",
+      "з",
+      "п",
+      "і",
+      "з",
+      "н",
+      "а",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "к",
+      "р",
+      "и",
+      "в",
+      "і",
+      " ",
+      "д",
+      "р",
+      "у",
+      "г",
+      "о",
+      "г",
+      "о",
+      " ",
+      "п",
+      "о",
+      "р",
+      "я",
+      "д",
+      "к",
+      "у",
+      "."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як матриці, вектори й рівняння описують лінійні та геометричні задачі"
+    ],
+    "what_student_can_build": [
+      "рівняння прямих і площин за вихідними даними"
+    ],
+    "what_student_can_apply": [
+      "матричні та векторні методи в розрахунках"
+    ]
+  },
+  "evidence_legacy": [
     "The course explicitly covers elements of linear algebra (matrices, determinants, systems of linear equations), vector algebra, and analytic geometry (lines, planes, curves, and surfaces of the second order).",
     "Prerequisites are explicitly stated as the high school mathematics course, specifically algebra and geometry."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус ЛААГ.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      }
+    ]
+  }
 }

@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Практична електроніка",
+  "course_profile": {
+    "one_sentence_summary": "Курс пояснює роботу аналогових, імпульсних і цифрових схем та навчає досліджувати електронні пристрої й реалізовувати окремі схеми на Arduino.",
+    "short_summary": "Студенти досліджують транзистори, операційні підсилювачі, імпульсні пристрої та перетворювачі, аналізують цифрові вузли й реалізують ключі та компаратор з Arduino.",
+    "discipline_positioning": [
+      "Electronics",
+      "Digital Electronics",
+      "Embedded Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "electronics",
+      "domain_label": "Electronics",
+      "score": 0.98
+    },
+    {
+      "domain_id": "digital_electronics",
+      "domain_label": "Digital Electronics",
+      "score": 0.8
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.55
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
   "discipline_tags": [
     "Analog Electronics",
     "Digital Electronics",
@@ -8,8 +51,286 @@
     "Circuit Design",
     "Electronic Device Modeling",
     "Signal Converters",
-    "Boolean Algebra"
+    "Boolean Algebra",
+    "Embedded Systems"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Diodes",
+      "Transistors",
+      "Thyristors",
+      "Operational amplifiers",
+      "Analog comparators",
+      "Logic gates",
+      "ADC and DAC"
+    ],
+    "methods_models": [
+      "Boolean algebra",
+      "Circuit simulation",
+      "Analog signal filtering",
+      "Pulse generation"
+    ],
+    "data_modalities": [
+      "Analog signals",
+      "Pulse signals",
+      "Digital signals"
+    ],
+    "problem_types": [
+      "Circuit analysis",
+      "Circuit synthesis",
+      "Device characterization"
+    ],
+    "application_domains": [
+      "Computer electronics",
+      "Microprocessor systems"
+    ],
+    "engineering_aspects": [
+      "Circuit debugging",
+      "Laboratory measurements",
+      "Arduino prototyping"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "Arduino"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_literacy",
+      "skill_label": "Computer Literacy",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вміти користуватися комп’ютером"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 2 — Вміти користуватися комп’ютером"
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Знати архітектуру обчислювальної машини"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 2 — Знати архітектуру обчислювальної машини"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "analog_circuit_analysis",
+      "skill_label": "Analog Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розрахунки електронних пристроїв; дослідження біполярних і польових транзисторів"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 3, 12 — Розрахунки електронних пристроїв; дослідження біполярних і польових транзисторів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "op_amp_circuit_analysis",
+      "skill_label": "Operational Amplifier Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження операційних підсилювачів"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 3, 12 — Дослідження операційних підсилювачів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "pulse_circuit_analysis",
+      "skill_label": "Pulse Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження ключів, імпульсних тригерів і генераторів"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 3, 12 — Дослідження ключів, імпульсних тригерів і генераторів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "adc_dac_characterization",
+      "skill_label": "ADC and DAC Characterization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження цифро-аналогових та аналого-цифрових перетворювачів"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 4, 12 — Дослідження цифро-аналогових та аналого-цифрових перетворювачів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "digital_circuit_design",
+      "skill_label": "Digital Circuit Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз і синтез цифрових електронних пристроїв, застосування булевої алгебри"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 3, 4 — Аналіз і синтез цифрових електронних пристроїв, застосування булевої алгебри. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "arduino_prototyping",
+      "skill_label": "Arduino Prototyping",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація транзисторних ключів і аналогового компаратора на Arduino"
+      ],
+      "evidence": [
+        "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf, с. 12 — Реалізація транзисторних ключів і аналогового компаратора на Arduino. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "analog_circuit_analysis",
+      "to_id": "op_amp_circuit_analysis",
+      "from_label": "Analog Circuit Analysis",
+      "to_label": "Operational Amplifier Circuit Analysis",
+      "relation": "applies_to",
+      "reason": "Операційні підсилювачі досліджуються як окремий вид аналогових схем."
+    },
+    {
+      "from_id": "pulse_circuit_analysis",
+      "to_id": "arduino_prototyping",
+      "from_label": "Pulse Circuit Analysis",
+      "to_label": "Arduino Prototyping",
+      "relation": "supports",
+      "reason": "Практикум переносить досліджені ключі й компаратори на Arduino."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Лабораторні дослідження електронних схем",
+      "Практична реалізація на Arduino"
+    ],
+    "expected_artifacts": [
+      "Схема транзисторного ключа для Arduino",
+      "Аналоговий компаратор на Arduino"
+    ],
+    "implementation_tasks": [
+      "Дослідити транзистори, підсилювачі, ключі та генератори",
+      "Дослідити АЦП і ЦАП"
+    ],
+    "engineering_practices": [
+      "Експериментальне дослідження характеристик схем"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Досліджувати ключі, тригери й генератори імпульсів."
+    ],
+    "practical_implementation": [
+      "Реалізовувати транзисторний ключ і аналоговий компаратор на базі Arduino."
+    ],
+    "analysis_validation": [
+      "Аналізувати роботу й характеристики транзисторних кіл.",
+      "Досліджувати роботу схем з операційними підсилювачами.",
+      "Досліджувати ключі, тригери й генератори імпульсів.",
+      "Досліджувати роботу АЦП і ЦАП."
+    ],
+    "architecture_design": [
+      "Застосовувати булеву алгебру для аналізу та синтезу цифрових схем."
+    ],
+    "research_and_prototyping": [
+      "Реалізовувати транзисторний ключ і аналоговий компаратор на базі Arduino."
+    ]
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Досліджувати ключі, тригери й генератори імпульсів."
+    ],
+    "what_student_can_build": [
+      "Схема транзисторного ключа для Arduino",
+      "Аналоговий компаратор на Arduino"
+    ],
+    "what_student_can_apply": [
+      "Реалізовувати транзисторний ключ і аналоговий компаратор на базі Arduino.",
+      "Аналізувати роботу й характеристики транзисторних кіл.",
+      "Досліджувати роботу схем з операційними підсилювачами.",
+      "Застосовувати булеву алгебру для аналізу та синтезу цифрових схем."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Аналізувати роботу й характеристики транзисторних кіл.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 3, 12 — Розрахунки електронних пристроїв; дослідження біполярних і польових транзисторів."
+    },
+    {
+      "claim": "Досліджувати роботу схем з операційними підсилювачами.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 3, 12 — Дослідження операційних підсилювачів."
+    },
+    {
+      "claim": "Досліджувати ключі, тригери й генератори імпульсів.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 3, 12 — Дослідження ключів, імпульсних тригерів і генераторів."
+    },
+    {
+      "claim": "Досліджувати роботу АЦП і ЦАП.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 4, 12 — Дослідження цифро-аналогових та аналого-цифрових перетворювачів."
+    },
+    {
+      "claim": "Застосовувати булеву алгебру для аналізу та синтезу цифрових схем.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 3, 4 — Аналіз і синтез цифрових електронних пристроїв, застосування булевої алгебри."
+    },
+    {
+      "claim": "Реалізовувати транзисторний ключ і аналоговий компаратор на базі Arduino.",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 12 — Реалізація транзисторних ключів і аналогового компаратора на Arduino."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+      "evidence_text": "с. 2 — Вміти користуватися комп’ютером; Знати архітектуру обчислювальної машини."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
   "technology_tags_explicit": [
     "Arduino",
     "FPGA",
@@ -26,12 +347,44 @@
     "Computer Fundamentals",
     "Computer Architecture"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course covers analog, pulse, and digital electronic devices, including operational amplifiers, transistors, logic gates, and ADC/DAC converters. [cite: 26, 68, 69]",
     "Laboratory works explicitly mention 'Реалізація транзисторних ключів для Arduino' (Realization of transistor switches for Arduino) and 'Реалізація аналогового компаратора на базі Arduino' (Realization of an analog comparator based on Arduino). [cite: 78, 79]",
     "The competencies section mentions designing on modern element bases like FPGA (ПЛІС). [cite: 16]",
     "The syllabus names specific chips like AD571, MAX154, AD7520, and MAX506 for ADC/DAC calculations. [cite: 306, 307, 309]",
     "Explicit prerequisites listed: ability to use a computer (Computer Fundamentals) and knowledge of computer architecture. [cite: 28]"
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "ПРАКТИЧНА ЕЛЕКТРОНІКА_ІО_силабус.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ]
+      }
+    ]
+  }
 }

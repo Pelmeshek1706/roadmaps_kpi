@@ -19,8 +19,332 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course topics explicitly include external sorting algorithms, state-space search, adversarial search, complex data structures, and metaheuristic algorithms.",
-    "The document mentions C++ and Python but explicitly adds 'та ін.' (etc.), making the laboratory work language-agnostic.",
-    "The prerequisites section explicitly requires basic knowledge in 'Основи програмування', 'Комп'ютерна дискретна математика', and 'Алгоритми і структури даних'."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "проєктування_алгоритмів.json",
+      "evidence_text": "The course topics explicitly include external sorting algorithms, state-space search, adversarial search, complex data structures, and metaheuristic algorithms."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "проєктування_алгоритмів.json",
+      "evidence_text": "The document mentions C++ and Python but explicitly adds 'та ін.' (etc.), making the laboratory work language-agnostic."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "проєктування_алгоритмів.json",
+      "evidence_text": "The prerequisites section explicitly requires basic knowledge in 'Основи програмування', 'Комп'ютерна дискретна математика', and 'Алгоритми і структури даних'."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 4, 5, 7",
+      "evidence_text": "Шість лабораторних робіт. Серед дозволених мов прямо названі C++ та Python."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає проєктувати алгоритми зовнішнього сортування, пошуку у просторі станів, ігор, складних структур даних та метаевристичної оптимізації.",
+    "short_summary": "Студенти реалізують багатошляхове злиття, алгоритми пошуку й мінімакс, опрацьовують індексовані файли та збалансовані дерева і застосовують генетичні, мурашині та бджолині алгоритми.",
+    "discipline_positioning": [
+      "Algorithms and Data Structures",
+      "Artificial Intelligence",
+      "Optimization"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус Proyektuvannya_algorytmiv_Sylabus_25.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms_and_data_structures",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 1
+    },
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence",
+      "score": 0.65
+    },
+    {
+      "domain_id": "optimization",
+      "domain_label": "Optimization",
+      "score": 0.55
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Зовнішнє сортування",
+      "Простір станів",
+      "Евристичні функції",
+      "Теорія ігор",
+      "Індексні структури",
+      "АВЛ-, червоно-чорні та B-дерева"
+    ],
+    "methods_models": [
+      "Багатошляхове злиття",
+      "Пошук у ширину і глибину",
+      "A*",
+      "Локальний пошук",
+      "Імітація відпалу",
+      "Мінімакс і альфа-бета відсікання",
+      "Генетичні, мурашині й бджолині алгоритми"
+    ],
+    "data_modalities": [
+      "Індексовані файли",
+      "Дерева",
+      "Графи станів"
+    ],
+    "problem_types": [
+      "Пошук та оптимізація",
+      "Ігри з повною й неповною інформацією",
+      "Обробка даних, що не вміщуються в пам’яті"
+    ],
+    "application_domains": [
+      "Проєктування алгоритмів",
+      "Евристична оптимізація"
+    ],
+    "engineering_aspects": [
+      "Відображення файлів у пам’ять",
+      "Організація зовнішнього зберігання"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C++",
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "Google Classroom",
+      "Telegram"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2. Названо в розділі пререквізитів: «Основи програмування»."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна дискретна математика"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2. Названо в розділі пререквізитів: «Комп’ютерна дискретна математика»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми і структури даних"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2. Названо в розділі пререквізитів: «Алгоритми і структури даних»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "external_sorting",
+      "skill_label": "External sorting",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Зовнішні алгоритми сортування",
+        "Збалансоване багатошляхове злиття"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 3, 4. Лекції і лабораторна зі способів зовнішнього сортування."
+      ]
+    },
+    {
+      "skill_id": "state_space_search",
+      "skill_label": "State-space search",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Неінформативний, інформативний та локальний пошук",
+        "A*"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 3, 4. Послідовність лекцій та окремий практикум з пошуку в просторі станів."
+      ]
+    },
+    {
+      "skill_id": "adversarial_search",
+      "skill_label": "Adversarial search",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мінімакс",
+        "Альфа-бета відсікання",
+        "Ігри з неповною інформацією"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 4. Практикум із пошуку в іграх з повною та неповною інформацією та випадковістю."
+      ]
+    },
+    {
+      "skill_id": "balanced_search_trees",
+      "skill_label": "Balanced search trees",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Червоно-чорне та АВЛ-дерево",
+        "В-дерево"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 4. Лекції та лабораторна з алгоритмічної обробки складних структур."
+      ]
+    },
+    {
+      "skill_id": "indexed_file_structures",
+      "skill_label": "Indexed file structures",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Індексно-прямі та індексно-послідовні структури"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 4. Лекційна тема з індексованих файлів та операцій із ними."
+      ]
+    },
+    {
+      "skill_id": "metaheuristic_optimization",
+      "skill_label": "Metaheuristic optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Генетичні алгоритми",
+        "Мурашині алгоритми",
+        "Бджолині алгоритми"
+      ],
+      "evidence": [
+        "Proyektuvannya_algorytmiv_Sylabus_25.pdf, с. 2, 4, 5. Три лекційні теми і дві лабораторні із сучасних евристик."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Програмні реалізації алгоритмів",
+      "Лабораторні звіти"
+    ],
+    "implementation_tasks": [
+      "Сортування файлів",
+      "Реалізація пошуку у просторі станів",
+      "Побудова алгоритмів для ігор",
+      "Реалізація операцій у структурах даних",
+      "Розроблення евристик"
+    ],
+    "engineering_practices": [
+      "Захист лабораторних робіт"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати відмінності між інформативним, неінформативним і локальним пошуком, іграми та видами індексних структур."
+    ],
+    "practical_implementation": [
+      "Реалізовувати алгоритми зовнішнього сортування, пошуку, ігор, операцій над складними структурами й метаевристики."
+    ],
+    "analysis_validation": [
+      "Вибирати спосіб пошуку та структуру даних відповідно до задачі."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати відмінності між інформативним, неінформативним і локальним пошуком, іграми та видами індексних структур."
+    ],
+    "what_student_can_build": [
+      "Програмні реалізації алгоритмів",
+      "Лабораторні звіти"
+    ],
+    "what_student_can_apply": [
+      "Реалізовувати алгоритми зовнішнього сортування, пошуку, ігор, операцій над складними структурами й метаевристики.",
+      "Вибирати спосіб пошуку та структуру даних відповідно до задачі."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "Proyektuvannya_algorytmiv_Sylabus_25.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    ]
+  }
 }

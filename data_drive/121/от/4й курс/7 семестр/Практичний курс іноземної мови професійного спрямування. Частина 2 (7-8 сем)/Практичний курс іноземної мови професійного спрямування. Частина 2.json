@@ -1,54 +1,243 @@
 {
-  "status": "need_access",
-  "course_name": null,
-  "course_profile": null,
-  "domain_scores": [],
+  "status": "ok",
+  "course_name": "Практичний курс іноземної мови професійного спрямування. Частина 2",
+  "course_profile": {
+    "one_sentence_summary": "Курс розвиває професійне усне й письмове спілкування іноземною мовою до рівня B2 за англійською, німецькою або французькою програмою.",
+    "short_summary": "Спільні цілі охоплюють фахову термінологію, документообіг, ділове листування й переговори та представлення професійних результатів. Теми мовної практики різняться за гілками.",
+    "discipline_positioning": [
+      "Professional Communication",
+      "Foreign Languages"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 1
+    },
+    {
+      "domain_id": "foreign_languages",
+      "domain_label": "Foreign Languages",
+      "score": 0.95
+    }
+  ],
   "source_coverage": {
     "analysis_mode": "single_document",
-    "single_document_used": false,
-    "syllabus_used": false,
+    "single_document_used": true,
+    "syllabus_used": true,
     "lab_works_used_count": 0,
     "lectures_used_count": 0,
     "extra_materials_used_count": 0,
-    "coverage_comment": "No syllabus found for 'Практичний курс іноземної мови професійного спрямування. Частина 2' (semesters 7-8) on the ОТ site or foreign-language department pages. Please provide readable course text or an accessible file."
+    "coverage_comment": "Використано силабус Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf. Три сторінки скану містять титул, результати, пререквізити й тематичний план трьох гілок. Детальний перелік практичних робіт відсутній у доступному фрагменті."
   },
-  "discipline_tags": [],
+  "discipline_tags": [
+    "Foreign Languages",
+    "Professional Communication",
+    "Intercultural Communication",
+    "Business Correspondence"
+  ],
   "topic_tags": {
-    "core_concepts": [],
-    "methods_models": [],
-    "data_modalities": [],
+    "core_concepts": [
+      "Іншомовна професійна комунікація",
+      "Фахова термінологія",
+      "Рівень B2",
+      "Міжкультурна комунікація"
+    ],
+    "methods_models": [
+      "Ділове листування",
+      "Професійні переговори",
+      "Документування і презентація результатів"
+    ],
+    "data_modalities": [
+      "Професійна документація",
+      "Довідкові ресурси"
+    ],
     "problem_types": [],
-    "application_domains": [],
+    "application_domains": [
+      "Професійна комунікація в інженерії програмного забезпечення"
+    ],
     "engineering_aspects": []
   },
   "technology_tags": {
     "programming_languages": [],
     "libraries_frameworks_tools_explicit": [],
-    "systems_platforms_explicit": [],
+    "systems_platforms_explicit": [
+      "Сікорський"
+    ],
     "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
-  "input_skills_normalized": [],
-  "output_skills_normalized": [],
+  "input_skills_normalized": [
+    {
+      "skill_id": "professional_foreign_language_communication",
+      "skill_label": "Professional foreign-language communication",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рівень володіння іноземною мовою не нижче В1+"
+      ],
+      "evidence": [
+        "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2. Названо вступний рівень B1+ після практичного курсу та частини 1 професійної іноземної мови."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "professional_foreign_language_communication",
+      "skill_label": "Professional foreign-language communication",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Не нижче ніж В2",
+        "Ефективно спілкуватися у типових навчальних і професійних ситуаціях"
+      ],
+      "evidence": [
+        "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 1, 2. Спільна для трьох гілок мета B2 включає усне й письмове професійне спілкування."
+      ]
+    },
+    {
+      "skill_id": "foreign_language_business_correspondence",
+      "skill_label": "Foreign-language business correspondence",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ділова переписка",
+        "Документообіг"
+      ],
+      "evidence": [
+        "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2. Сфера застосування прямо охоплює базові потреби ділового листування й документообігу."
+      ]
+    },
+    {
+      "skill_id": "foreign_language_professional_negotiation",
+      "skill_label": "Foreign-language professional negotiation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Виробничі переговори іноземною мовою"
+      ],
+      "evidence": [
+        "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2. Базові виробничі переговори прямо названі серед комунікативних задач."
+      ]
+    },
+    {
+      "skill_id": "foreign_language_technical_presentation",
+      "skill_label": "Foreign-language technical presentation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Документувати та презентувати результати розробки програмного забезпечення",
+        "Presentation on the major"
+      ],
+      "evidence": [
+        "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2, 3. Спільні результати включають документування та презентацію професійних результатів, англійська гілка прямо називає фаховий виступ."
+      ]
+    }
+  ],
   "learning_outcomes": {
-    "theoretical_understanding": [],
-    "practical_implementation": [],
-    "analysis_validation": [],
+    "theoretical_understanding": [
+      "Пояснювати роль культурних норм і професійної етики у спілкуванні іноземною мовою."
+    ],
+    "practical_implementation": [
+      "Використовувати фахову термінологію для спілкування, ділового листування, переговорів та представлення результатів роботи."
+    ],
+    "analysis_validation": [
+      "Знаходити й відбирати інформаційні та довідкові джерела для професійних завдань."
+    ],
     "architecture_design": [],
     "research_and_prototyping": []
   },
   "practical_components": {
-    "lab_formats": [],
+    "lab_formats": [
+      "Мовна практика за обраною гілкою"
+    ],
     "expected_artifacts": [],
-    "implementation_tasks": [],
+    "implementation_tasks": [
+      "Обговорення професійних тем іноземною мовою"
+    ],
     "engineering_practices": []
   },
   "curricular_relations": [],
   "student_takeaway": {
-    "what_student_can_understand": [],
+    "what_student_can_understand": [
+      "Пояснювати роль культурних норм і професійної етики у спілкуванні іноземною мовою."
+    ],
     "what_student_can_build": [],
-    "what_student_can_apply": []
+    "what_student_can_apply": [
+      "Використовувати фахову термінологію для спілкування, ділового листування, переговорів та представлення результатів роботи.",
+      "Знаходити й відбирати інформаційні та довідкові джерела для професійних завдань."
+    ]
   },
-  "evidence": [],
-  "confidence": "low"
+  "evidence": [
+    {
+      "claim": "Початковий стан доступу до джерела",
+      "source_type": "legacy_record",
+      "source_title": "Практичний курс іноземної мови професійного спрямування. Частина 2.json",
+      "evidence_text": "No syllabus found for 'Практичний курс іноземної мови професійного спрямування. Частина 2' (semesters 7-8) on the ОТ site or foreign-language department pages. Please provide readable course text or an accessible file."
+    },
+    {
+      "claim": "Застосовність силабусу",
+      "source_type": "syllabus",
+      "source_title": "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 1",
+      "evidence_text": "Названо ОП «Інженерія програмного забезпечення комп’ютерних систем», 4-й курс і 7–8 семестри, три мовні гілки. У реквізитах є розбіжність між кодом 121 і словесною назвою спеціальності. Застосовність підтверджують назви ОП і курсу та вказані семестри."
+    },
+    {
+      "claim": "Спільні цілі й пререквізити",
+      "source_type": "syllabus",
+      "source_title": "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2",
+      "evidence_text": "Вхід B1+, ціль B2, спілкування у типових професійних ситуаціях, ділове листування та переговори."
+    },
+    {
+      "claim": "Тематичні гілки",
+      "source_type": "syllabus",
+      "source_title": "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf, с. 2, 3",
+      "evidence_text": "Англійська: вебсайти, ІТ-підтримка й безпека даних. Німецька: професійне й культурне життя, наука й технології. Французька: термінологія електроніки та граматичні теми."
+    }
+  ],
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "status",
+      "course_name",
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "confidence"
+    ],
+    "sources": [
+      {
+        "file": "Практичний курс іноземної (англійської,німецької, французької) мови професійного спрямування. Частина 2.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  }
 }

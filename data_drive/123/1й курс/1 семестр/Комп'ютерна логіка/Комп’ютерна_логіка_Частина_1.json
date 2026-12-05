@@ -19,8 +19,299 @@
   "prerequisite_tags": [],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Мета курсу",
+      "source_type": "syllabus",
+      "source_title": "Силабус Комп'ютерна Логіка.pdf",
+      "evidence_text": "с. 1, 2. Самостійний розробник комбінаційних схем і цифрових автоматів з пам’яттю має вміти аналізувати їхні характеристики."
+    },
+    {
+      "claim": "Початкова підготовка",
+      "source_type": "syllabus",
+      "source_title": "Силабус Комп'ютерна Логіка.pdf",
+      "evidence_text": "с. 2. Необхідну початкову інформацію надають на лекціях, попередніх університетських дисциплін не вимагають."
+    },
+    {
+      "claim": "Самостійна лабораторна робота",
+      "source_type": "syllabus",
+      "source_title": "Силабус Комп'ютерна Логіка.pdf",
+      "evidence_text": "с. 6, 7. П’ять робіт із синтезу та мінімізації виконуються самостійно на стендах або за допомогою моделювання."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає мінімізувати булеві функції, синтезувати комбінаційні схеми та проєктувати цифрові автомати з пам’яттю.",
+    "short_summary": "Студенти подають перемикальні функції в різних алгебрах, перетворюють і мінімізують їх, проєктують логічні схеми та автомати на тригерах. Лабораторні роботи виконують на стендах або в комп’ютерному симуляторі.",
+    "discipline_positioning": [
+      "Перший модуль комп’ютерної логіки для комп’ютерної інженерії.",
+      "Дає фундамент для комп’ютерної арифметики, практичної електроніки, цифрової схемотехніки та архітектури комп’ютерів."
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "digital_logic",
+      "domain_label": "Digital Logic and Hardware",
+      "score": 0.99
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.7
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems & FPGAs",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано мету, перелік тем і програму самостійних лабораторних робіт зі силабуса. Окремі матеріали лабораторій не використовувалися."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "булеві та перемикальні функції",
+      "функціональна повнота",
+      "комбінаційні схеми",
+      "цифрові автомати з пам’яттю",
+      "тригери, регістри й лічильники",
+      "програмовані логічні інтегральні схеми"
+    ],
+    "methods_models": [
+      "карти Карно",
+      "метод Квайна–Мак-Класкі",
+      "декомпозиція Шеннона",
+      "автомати Мілі та Мура",
+      "часові функції"
+    ],
+    "data_modalities": [
+      "булеві вирази",
+      "таблиці істинності",
+      "графи й таблиці станів"
+    ],
+    "problem_types": [
+      "мінімізація частково визначених функцій",
+      "синтез схем у заданому елементному базисі",
+      "кодування станів автомата"
+    ],
+    "application_domains": [
+      "цифрова схемотехніка",
+      "апаратні засоби комп’ютерних систем"
+    ],
+    "engineering_aspects": [
+      "моделювання цифрових схем",
+      "аналіз ризику збоїв логічних схем"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "системи моделювання та автоматизованого проєктування цифрових схем"
+    ],
+    "systems_platforms_explicit": [
+      "ПЛІС (FPGA/PLD)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "digital_logic_basics",
+      "skill_label": "Digital Logic Basics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основні положення комп’ютерної логіки"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 3, 4, 6. Лабораторні роботи застосовують представлення функцій у різних системах та базові методи аналізу цифрових схем."
+      ]
+    },
+    {
+      "skill_id": "boolean_function_minimization",
+      "skill_label": "Boolean Function Minimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мінімізація перемикальних функцій та їхніх частково визначених систем"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 4, 6, 7. Дві самостійні лабораторні роботи присвячені мінімізації функцій і систем."
+      ]
+    },
+    {
+      "skill_id": "digital_circuit_synthesis",
+      "skill_label": "Digital Circuit Synthesis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "самостійно розроблювати комбінаційні схеми та цифрові автомати"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 2, 5, 6, 7. Синтез у заданому елементному базисі є метою курсу та закріплюється самостійною лабораторною практикою."
+      ]
+    },
+    {
+      "skill_id": "finite_state_machine_design",
+      "skill_label": "Finite State Machine Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "синтез цифрових автоматів на тригерах"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 2, 5, 6, 7. Лабораторні роботи вимагають самостійного синтезу автоматів на тригерах і з використанням часових функцій."
+      ]
+    },
+    {
+      "skill_id": "digital_circuit_simulation",
+      "skill_label": "Digital Circuit Simulation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "моделюючі системи на комп’ютерах"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 2, 6. Комп’ютерне моделювання передбачене як один зі способів виконання лабораторного циклу."
+      ]
+    },
+    {
+      "skill_id": "programmable_logic_fundamentals",
+      "skill_label": "Programmable Logic Fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПЛІС, програмовні мікросхеми"
+      ],
+      "evidence": [
+        "Силабус Комп'ютерна Логіка.pdf, с. 3, 5. Лекція і завдання на самостійне опрацювання охоплюють приклади та сфери застосування ПЛІС."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "boolean_function_minimization",
+      "to_id": "digital_circuit_synthesis",
+      "relation": "supports",
+      "reason": "Мінімізовані форми перемикальних функцій застосовують при реалізації в заданому базисі.",
+      "from_label": "Boolean Function Minimization",
+      "to_label": "Digital Circuit Synthesis"
+    },
+    {
+      "from_id": "digital_logic_basics",
+      "to_id": "finite_state_machine_design",
+      "relation": "supports",
+      "reason": "Булеві функції потрібні для побудови логіки переходів і виходів автомата.",
+      "from_label": "Digital Logic Basics",
+      "to_label": "Finite State Machine Design"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "самостійні лабораторні роботи на стенді чи в симуляторі",
+      "розрахунково-графічна робота"
+    ],
+    "expected_artifacts": [
+      "схеми цифрових автоматів",
+      "розрахунково-графічна робота"
+    ],
+    "implementation_tasks": [
+      "синтез перемикальних функцій",
+      "мінімізація функцій та систем",
+      "синтез автоматів на тригерах і через часові функції"
+    ],
+    "engineering_practices": [
+      "аналіз характеристик цифрової схеми",
+      "моделювання або перевірка на стенді"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати функціональну повноту, способи задання булевих функцій і різницю між автоматами Мілі та Мура.",
+      "Розрізняти типові комбінаційні схеми, тригери, регістри та лічильники."
+    ],
+    "practical_implementation": [
+      "Мінімізувати перемикальні функції та системи частково визначених функцій.",
+      "Будувати графи й таблиці переходів автоматів."
+    ],
+    "analysis_validation": [
+      "Аналізувати характеристики цифрових схем і ризики короткочасних збоїв."
+    ],
+    "architecture_design": [
+      "Синтезувати комбінаційні схеми в заданому елементному базисі.",
+      "Проєктувати цифрові автомати з пам’яттю на тригерах і за допомогою часових функцій."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як булеві функції, логічні елементи та елементи пам’яті задають поведінку цифрової системи"
+    ],
+    "what_student_can_build": [
+      "комбінаційні схеми й автомати з пам’яттю в заданому елементному базисі"
+    ],
+    "what_student_can_apply": [
+      "мінімізацію функцій, аналіз схем і моделювання цифрових вузлів"
+    ]
+  },
+  "evidence_legacy": [
     "The course covers boolean algebra, minimization of switching functions (Karnaugh maps, Quine-McCluskey), abstract digital automata (Mealy and Moore machines), and the design of combinational and sequential circuits.",
     "The syllabus explicitly mentions programmable logic integrated circuits (ПЛІС - FPGA/PLD) and programmable logic arrays (ПЛМ).",
     "The document explicitly states that the course is taught in the first semester of the first year and does not rely on previous university disciplines, implying only basic high school level knowledge is required."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус Комп'ютерна Логіка.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
 }

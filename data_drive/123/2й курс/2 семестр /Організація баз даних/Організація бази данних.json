@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Організація бази данних",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає проєктувати реляційну базу даних у PostgreSQL, писати транзакційні й аналітичні SQL-запити та виконувати міграції схеми з Prisma.",
+    "short_summary": "Серія лабораторних веде від збору вимог і ER-діаграми до робочої схеми PostgreSQL, CRUD і аналітичних запитів, нормалізації та міграцій.",
+    "discipline_positioning": [
+      "Databases",
+      "Data Modeling",
+      "Data Analytics"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases",
+      "score": 0.99
+    },
+    {
+      "domain_id": "data_modeling",
+      "domain_label": "Data Modeling",
+      "score": 0.9
+    },
+    {
+      "domain_id": "data_analytics",
+      "domain_label": "Data Analytics",
+      "score": 0.64
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "multi_source",
+    "single_document_used": false,
+    "syllabus_used": false,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано шість послідовних лабораторних робіт до одного проєкту PostgreSQL. Окремого силабуса і загальних пререквізитів немає."
+  },
   "discipline_tags": [
     "Database Design",
     "Relational Databases",
@@ -11,6 +54,348 @@
     "Schema Migration",
     "OLAP & OLTP"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Relations",
+      "Primary and foreign keys",
+      "Cardinality",
+      "Referential integrity",
+      "Functional dependencies",
+      "OLTP and OLAP"
+    ],
+    "methods_models": [
+      "ER modeling",
+      "DDL",
+      "DML",
+      "SQL aggregation",
+      "Normalization to 3NF",
+      "Schema migration"
+    ],
+    "data_modalities": [
+      "Requirements documents",
+      "ER diagrams",
+      "Relational tables",
+      "SQL scripts"
+    ],
+    "problem_types": [
+      "Schema design",
+      "CRUD",
+      "Analytical querying",
+      "Data normalization",
+      "Schema evolution"
+    ],
+    "application_domains": [
+      "Relational databases",
+      "Operational data processing",
+      "Data analytics"
+    ],
+    "engineering_aspects": [
+      "Schema verification",
+      "Versioned migrations",
+      "ORM mapping"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "pgAdmin",
+      "draw.io",
+      "DbDiagram",
+      "Prisma ORM",
+      "Prisma Studio",
+      "npm"
+    ],
+    "systems_platforms_explicit": [
+      "PostgreSQL"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "requirements_analysis",
+      "skill_label": "Requirements Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Самостійно зібрати вимоги до обраного проєкту, визначити користувачів, дані й операції"
+      ],
+      "evidence": [
+        "Lab 1 Requirements Gathering and ER Diagram Design uk.pdf, с. 1, 2, 3 — Самостійно зібрати вимоги до обраного проєкту, визначити користувачів, дані й операції. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "er_modeling",
+      "skill_label": "Entity–Relationship Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Побудувати ER-діаграму власного проєкту, визначити сутності, зв’язки та кратність"
+      ],
+      "evidence": [
+        "Lab 1 Requirements Gathering and ER Diagram Design uk.pdf, с. 1, 2, 3 — Побудувати ER-діаграму власного проєкту, визначити сутності, зв’язки та кратність. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "database_design",
+      "skill_label": "Database Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворити власну ER-діаграму на таблиці PostgreSQL із ключами й обмеженнями та перевірити створену схему"
+      ],
+      "evidence": [
+        "Lab 2 Converting ER Diagram to a PostgreSQL Schema uk.pdf, с. 1, 2, 4 — Перетворити власну ER-діаграму на таблиці PostgreSQL із ключами й обмеженнями та перевірити створену схему. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "sql_dml",
+      "skill_label": "SQL Data Manipulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції DML і транзакційні запити для окремих записів; перевірка результатів у власній базі"
+      ],
+      "evidence": [
+        "Lab 3 SQL Data Manipulation OLTP uk.pdf, с. 1, 2, 3 — Операції DML і транзакційні запити для окремих записів; перевірка результатів у власній базі. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "sql_analytical_queries",
+      "skill_label": "Analytical SQL Queries",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналітичні запити OLAP, об’єднання, групування та агрегування"
+      ],
+      "evidence": [
+        "Lab 4 Analytical SQL Queries OLAP uk.pdf, с. 1, 2, 3 — Аналітичні запити OLAP, об’єднання, групування та агрегування. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Database Normalization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перевірити функціональні залежності в кожній таблиці власного проєкту та перетворити схему до 3НФ"
+      ],
+      "evidence": [
+        "Lab 5 Database Normalization uk.pdf, с. 1, 2, 3 — Перевірити функціональні залежності в кожній таблиці власного проєкту та перетворити схему до 3НФ. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "database_schema_migrations",
+      "skill_label": "Database Schema Migrations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтроспекція PostgreSQL у Prisma, створення та застосування міграцій"
+      ],
+      "evidence": [
+        "Lab 6 Schema Migrations with Prisma ORM uk.pdf, с. 1, 2, 4 — Інтроспекція PostgreSQL у Prisma, створення та застосування міграцій. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "orm_database_access",
+      "skill_label": "ORM Database Access",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Запити та вставляння даних із Prisma для перевірки змін"
+      ],
+      "evidence": [
+        "Lab 6 Schema Migrations with Prisma ORM uk.pdf, с. 1, 3, 4 — Запити та вставляння даних із Prisma для перевірки змін. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "requirements_analysis",
+      "to_id": "er_modeling",
+      "from_label": "Requirements Analysis",
+      "to_label": "Entity–Relationship Modeling",
+      "relation": "enables",
+      "reason": "ER-діаграма моделює сутності та операції, визначені у вимогах лабораторної 1."
+    },
+    {
+      "from_id": "er_modeling",
+      "to_id": "database_design",
+      "from_label": "Entity–Relationship Modeling",
+      "to_label": "Database Design",
+      "relation": "culminates_in",
+      "reason": "У лабораторній 2 власна ER-діаграма стає реляційною схемою."
+    },
+    {
+      "from_id": "database_design",
+      "to_id": "sql_dml",
+      "from_label": "Database Design",
+      "to_label": "SQL Data Manipulation",
+      "relation": "enables",
+      "reason": "Запити лабораторної 3 виконуються на створених таблицях."
+    },
+    {
+      "from_id": "database_design",
+      "to_id": "sql_analytical_queries",
+      "from_label": "Database Design",
+      "to_label": "Analytical SQL Queries",
+      "relation": "enables",
+      "reason": "Аналітичні запити виконуються над тією самою схемою."
+    },
+    {
+      "from_id": "database_design",
+      "to_id": "database_normalization",
+      "from_label": "Database Design",
+      "to_label": "Database Normalization",
+      "relation": "extends",
+      "reason": "Для стану схеми після лабораторної 2 перевіряються функціональні залежності й нормальні форми."
+    },
+    {
+      "from_id": "database_normalization",
+      "to_id": "database_schema_migrations",
+      "from_label": "Database Normalization",
+      "to_label": "Database Schema Migrations",
+      "relation": "supports",
+      "reason": "Практикум Prisma починається зі схеми, підготовленої під час попередніх робіт."
+    },
+    {
+      "from_id": "database_schema_migrations",
+      "to_id": "orm_database_access",
+      "from_label": "Database Schema Migrations",
+      "to_label": "ORM Database Access",
+      "relation": "enables",
+      "reason": "Базові запити Prisma використовуються для перевірки результатів міграції."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Шість лабораторних, що розвивають один проєкт бази даних"
+    ],
+    "expected_artifacts": [
+      "Вимоги та ER-діаграма",
+      "SQL-скрипти створення схеми й запитів",
+      "Звіт про нормалізацію",
+      "Prisma schema, міграції й звіт про зміни"
+    ],
+    "implementation_tasks": [
+      "Перенести ER-діаграму в PostgreSQL",
+      "Написати DML і аналітичні запити",
+      "Нормалізувати таблиці",
+      "Створити й застосувати міграції"
+    ],
+    "engineering_practices": [
+      "Перевірка зовнішніх ключів і обмежень",
+      "Перевірка результатів запитів",
+      "Фіксація змін схеми у репозиторії"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Реалізовувати реляційну схему у PostgreSQL та перевіряти її цілісність.",
+      "Виконувати SQL-операції створення, читання, зміни та видалення даних.",
+      "Змінювати схему через Prisma і перевіряти застосовані міграції.",
+      "Виконувати базові запити через Prisma ORM."
+    ],
+    "analysis_validation": [
+      "Визначати та документувати вимоги до власного проєкту бази даних.",
+      "Будувати агреговані SQL-запити та перевіряти їхні результати.",
+      "Виявляти порушення нормальних форм і нормалізувати таблиці до 3НФ."
+    ],
+    "architecture_design": [
+      "Визначати та документувати вимоги до власного проєкту бази даних.",
+      "Створювати ER-діаграму з ключами та кратністю зв’язків.",
+      "Реалізовувати реляційну схему у PostgreSQL та перевіряти її цілісність.",
+      "Виявляти порушення нормальних форм і нормалізувати таблиці до 3НФ."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [],
+    "what_student_can_build": [
+      "Вимоги та ER-діаграма",
+      "SQL-скрипти створення схеми й запитів",
+      "Звіт про нормалізацію"
+    ],
+    "what_student_can_apply": [
+      "Реалізовувати реляційну схему у PostgreSQL та перевіряти її цілісність.",
+      "Виконувати SQL-операції створення, читання, зміни та видалення даних.",
+      "Визначати та документувати вимоги до власного проєкту бази даних.",
+      "Будувати агреговані SQL-запити та перевіряти їхні результати.",
+      "Створювати ER-діаграму з ключами та кратністю зв’язків."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Визначати та документувати вимоги до власного проєкту бази даних.",
+      "source_type": "lab",
+      "source_title": "Lab 1 Requirements Gathering and ER Diagram Design uk.pdf",
+      "evidence_text": "с. 1, 2, 3 — Самостійно зібрати вимоги до обраного проєкту, визначити користувачів, дані й операції."
+    },
+    {
+      "claim": "Створювати ER-діаграму з ключами та кратністю зв’язків.",
+      "source_type": "lab",
+      "source_title": "Lab 1 Requirements Gathering and ER Diagram Design uk.pdf",
+      "evidence_text": "с. 1, 2, 3 — Побудувати ER-діаграму власного проєкту, визначити сутності, зв’язки та кратність."
+    },
+    {
+      "claim": "Реалізовувати реляційну схему у PostgreSQL та перевіряти її цілісність.",
+      "source_type": "lab",
+      "source_title": "Lab 2 Converting ER Diagram to a PostgreSQL Schema uk.pdf",
+      "evidence_text": "с. 1, 2, 4 — Перетворити власну ER-діаграму на таблиці PostgreSQL із ключами й обмеженнями та перевірити створену схему."
+    },
+    {
+      "claim": "Виконувати SQL-операції створення, читання, зміни та видалення даних.",
+      "source_type": "lab",
+      "source_title": "Lab 3 SQL Data Manipulation OLTP uk.pdf",
+      "evidence_text": "с. 1, 2, 3 — Операції DML і транзакційні запити для окремих записів; перевірка результатів у власній базі."
+    },
+    {
+      "claim": "Будувати агреговані SQL-запити та перевіряти їхні результати.",
+      "source_type": "lab",
+      "source_title": "Lab 4 Analytical SQL Queries OLAP uk.pdf",
+      "evidence_text": "с. 1, 2, 3 — Аналітичні запити OLAP, об’єднання, групування та агрегування."
+    },
+    {
+      "claim": "Виявляти порушення нормальних форм і нормалізувати таблиці до 3НФ.",
+      "source_type": "lab",
+      "source_title": "Lab 5 Database Normalization uk.pdf",
+      "evidence_text": "с. 1, 2, 3 — Перевірити функціональні залежності в кожній таблиці власного проєкту та перетворити схему до 3НФ."
+    },
+    {
+      "claim": "Змінювати схему через Prisma і перевіряти застосовані міграції.",
+      "source_type": "lab",
+      "source_title": "Lab 6 Schema Migrations with Prisma ORM uk.pdf",
+      "evidence_text": "с. 1, 2, 4 — Інтроспекція PostgreSQL у Prisma, створення та застосування міграцій."
+    },
+    {
+      "claim": "Виконувати базові запити через Prisma ORM.",
+      "source_type": "lab",
+      "source_title": "Lab 6 Schema Migrations with Prisma ORM uk.pdf",
+      "evidence_text": "с. 1, 3, 4 — Запити та вставляння даних із Prisma для перевірки змін."
+    }
+  ],
+  "confidence": "high",
+  "semester": 2,
   "technology_tags_explicit": [
     "PostgreSQL",
     "pgAdmin",
@@ -30,10 +415,81 @@
     "Version Control (Git)",
     "Command Line Basics"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The document is a sequence of 6 labs covering requirements gathering, ER diagrams, PostgreSQL schema creation, SQL DML/DDL, OLTP/OLAP queries, normalization up to 3NF, and Prisma ORM migrations.",
     "PostgreSQL, pgAdmin, Prisma ORM, Node.js, Docker Compose, and Git are explicitly mentioned as tools required to complete and submit the assignments.",
     "The labs require students to commit code to a Git repository, run Prisma CLI commands, and write a Node.js database script, which strongly implies foundational prerequisites in programming and basic command-line usage."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Lab 1 Requirements Gathering and ER Diagram Design uk.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "file": "Lab 2 Converting ER Diagram to a PostgreSQL Schema uk.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "file": "Lab 3 SQL Data Manipulation OLTP uk.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "file": "Lab 4 Analytical SQL Queries OLAP uk.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "file": "Lab 5 Database Normalization uk.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "file": "Lab 6 Schema Migrations with Prisma ORM uk.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  }
 }

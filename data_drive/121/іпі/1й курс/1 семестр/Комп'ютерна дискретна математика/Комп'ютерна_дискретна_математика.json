@@ -17,10 +17,288 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The syllabus covers seven major sections: Sets, Relations, Algebraic Structures, Boolean Functions, Mathematical Logic, Graph Theory, and Automata.",
-    "Topics include Karnaugh maps, Quine-McCluskey minimization, predicate logic, Euler/Hamilton graphs, Dijkstra/Floyd algorithms, network flows, Moore/Mealy automata, and Chomsky hierarchy.",
-    "Prerequisites are explicitly stated as none: 'Пререквізити – відсутні, дисципліна є базовою.'",
-    "Post-requisites listed are Algorithms and Data Structures, Data Analysis in Information Systems, and Probabilistic Models, confirming this is a foundational course.",
-    "No programming languages, tools, or software platforms are mentioned anywhere in the syllabus."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Комп'ютерна_дискретна_математика.json",
+      "evidence_text": "The syllabus covers seven major sections: Sets, Relations, Algebraic Structures, Boolean Functions, Mathematical Logic, Graph Theory, and Automata."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Комп'ютерна_дискретна_математика.json",
+      "evidence_text": "Topics include Karnaugh maps, Quine-McCluskey minimization, predicate logic, Euler/Hamilton graphs, Dijkstra/Floyd algorithms, network flows, Moore/Mealy automata, and Chomsky hierarchy."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Комп'ютерна_дискретна_математика.json",
+      "evidence_text": "Prerequisites are explicitly stated as none: 'Пререквізити – відсутні, дисципліна є базовою.'"
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Комп'ютерна_дискретна_математика.json",
+      "evidence_text": "Post-requisites listed are Algorithms and Data Structures, Data Analysis in Information Systems, and Probabilistic Models, confirming this is a foundational course."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Комп'ютерна_дискретна_математика.json",
+      "evidence_text": "No programming languages, tools, or software platforms are mentioned anywhere in the syllabus."
+    },
+    {
+      "claim": "Вхідні навички",
+      "source_type": "syllabus",
+      "source_title": "KDM_24_25_1_1_denna_zaochna.pdf, с. 2",
+      "evidence_text": "Силабус прямо визначає курс як базовий та не встановлює пререквізитів."
+    },
+    {
+      "claim": "Результати та зміст",
+      "source_type": "syllabus",
+      "source_title": "KDM_24_25_1_1_denna_zaochna.pdf, с. 2, 3",
+      "evidence_text": "Сім розділів охоплюють множини, відношення, алгебраїчні структури, булеві функції, логіку, графи й автомати."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає описувати дискретні об’єкти множинами, відношеннями, логічними формулами, графами й автоматами та аналізувати отримані моделі.",
+    "short_summary": "Студенти формалізують задачі, обирають відповідну математичну модель та перетворюють її за заданим критерієм. Практичні заняття закріплюють операції над множинами і відношеннями, мінімізацію булевих функцій, розв’язання задач на графах і побудову автоматів.",
+    "discipline_positioning": [
+      "Discrete Mathematics",
+      "Theory of Computation"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус KDM_24_25_1_1_denna_zaochna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "discrete_mathematics",
+      "domain_label": "Discrete Mathematics",
+      "score": 1
+    },
+    {
+      "domain_id": "theory_of_computation",
+      "domain_label": "Theory of Computation",
+      "score": 0.55
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Множини",
+      "Бінарні відношення",
+      "Алгебраїчні структури",
+      "Булеві функції",
+      "Логіка висловлень і предикатів",
+      "Графи",
+      "Скінченні автомати",
+      "Формальні граматики"
+    ],
+    "methods_models": [
+      "Алгебра множин",
+      "Нормальні форми булевих функцій",
+      "Алгебра Жегалкіна",
+      "Логічний висновок",
+      "Мінімізація автоматів"
+    ],
+    "data_modalities": [
+      "Дискретні множини",
+      "Графи та дерева",
+      "Формальні мови"
+    ],
+    "problem_types": [
+      "Розфарбування графа",
+      "Найкоротші шляхи",
+      "Мережеві потоки",
+      "Розпізнавання мов"
+    ],
+    "application_domains": [
+      "Математичне моделювання"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "set_and_relation_operations",
+      "skill_label": "Set and relation operations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції на множинах",
+        "Операції над відношеннями"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 2, 7. Зміст і практичні задачі включають операції над множинами та відношеннями, аналіз властивостей відношень."
+      ]
+    },
+    {
+      "skill_id": "boolean_algebra",
+      "skill_label": "Boolean algebra",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мінімізація булевих функцій",
+        "Нормальні форми"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 3, 7. Теми та практичні задачі охоплюють нормальні форми й мінімізацію булевих функцій."
+      ]
+    },
+    {
+      "skill_id": "predicate_logic",
+      "skill_label": "Propositional and predicate logic",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Логіка висловлень",
+        "Логіка предикатів",
+        "Квантори"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 3, 8. Практична частина охоплює задавання та перетворення логічних формул."
+      ]
+    },
+    {
+      "skill_id": "graph_theory",
+      "skill_label": "Graph theory",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія графів",
+        "Розфарбування графа",
+        "Найкоротші відстані та шляхи"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 3, 8. Вивчаються та відпрацьовуються операції над графами і розв’язання графових задач."
+      ]
+    },
+    {
+      "skill_id": "finite_automata",
+      "skill_label": "Finite automata",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Скінченні автомати",
+        "Мінімізація автоматів",
+        "Формальні граматики"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 3, 8, 9. Матеріал і практичні заняття охоплюють автомати, формальні мови та граматики."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Формалізувати математичну задачу і вибрати модель",
+        "Провести аналіз моделі"
+      ],
+      "evidence": [
+        "KDM_24_25_1_1_denna_zaochna.pdf, с. 1, 2, 3. Заявлені вміння включають формалізацію, аналіз та перетворення дискретних моделей."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Практичні заняття"
+    ],
+    "expected_artifacts": [
+      "Розв’язки задач з дискретної математики"
+    ],
+    "implementation_tasks": [
+      "Перетворення булевих формул",
+      "Аналіз графів",
+      "Конструювання скінченних автоматів"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати властивості множин, відношень, логічних формул, графів і автоматів."
+    ],
+    "practical_implementation": [
+      "Виконувати операції над множинами і відношеннями, мінімізувати булеві функції, розв’язувати стандартні задачі на графах та будувати автомати."
+    ],
+    "analysis_validation": [
+      "Обирати модель дискретної задачі, оцінювати її складність та аналізувати результати перетворень."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати властивості множин, відношень, логічних формул, графів і автоматів."
+    ],
+    "what_student_can_build": [
+      "Розв’язки задач з дискретної математики"
+    ],
+    "what_student_can_apply": [
+      "Виконувати операції над множинами і відношеннями, мінімізувати булеві функції, розв’язувати стандартні задачі на графах та будувати автомати.",
+      "Обирати модель дискретної задачі, оцінювати її складність та аналізувати результати перетворень."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "KDM_24_25_1_1_denna_zaochna.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
 }

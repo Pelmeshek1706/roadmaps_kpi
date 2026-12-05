@@ -31,9 +31,372 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course covers OSI model, TCP/IP stack, IP addressing (classful/classless, IPv6), routing algorithms, Ethernet/Fast Ethernet/Gigabit Ethernet, Token Ring, and FDDI.",
-    "Lab work uses Cisco Packet Tracer for network simulation, Cisco IOS CLI, and covers DHCP, DNS, RIP, EIGRP, OSPF, ACL, NAT, and wireless networks.",
-    "Prerequisites explicitly listed: 'Теорія графів', 'Архітектура комп'ютера', 'Теорія ймовірностей та математична статистика', 'Теорія алгоритмів'.",
-    "Cisco academy certifications (Introduction to Packet Tracer, Networking Essentials) can substitute for some lab work or the exam."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_комп'ютерних_систем_і_мереж.json",
+      "evidence_text": "The course covers OSI model, TCP/IP stack, IP addressing (classful/classless, IPv6), routing algorithms, Ethernet/Fast Ethernet/Gigabit Ethernet, Token Ring, and FDDI."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_комп'ютерних_систем_і_мереж.json",
+      "evidence_text": "Lab work uses Cisco Packet Tracer for network simulation, Cisco IOS CLI, and covers DHCP, DNS, RIP, EIGRP, OSPF, ACL, NAT, and wireless networks."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_комп'ютерних_систем_і_мереж.json",
+      "evidence_text": "Prerequisites explicitly listed: 'Теорія графів', 'Архітектура комп'ютера', 'Теорія ймовірностей та математична статистика', 'Теорія алгоритмів'."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_комп'ютерних_систем_і_мереж.json",
+      "evidence_text": "Cisco academy certifications (Introduction to Packet Tracer, Networking Essentials) can substitute for some lab work or the exam."
+    },
+    {
+      "claim": "Моделювання і лабораторні роботи",
+      "source_type": "syllabus",
+      "source_title": "OKSM_24_25_1_2_denna.pdf, с. 2, 5, 6, 7, 8, 10",
+      "evidence_text": "Курс використовує Cisco Packet Tracer для моделювання й діагностики. Рейтингова система передбачає звіти і захист десяти лабораторних робіт."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає моделювати комп’ютерні мережі в Cisco Packet Tracer, налаштовувати адресацію й маршрутизацію та виявляти помилки у взаємодії вузлів.",
+    "short_summary": "Студенти вивчають моделі OSI і TCP/IP, технології локальних мереж та IP-адресацію. На лабораторних вони моделюють топології, налаштовують маршрутизатори, DHCP, DNS, трансляцію адрес, списки доступу й бездротові мережі.",
+    "discipline_positioning": [
+      "Computer Networks",
+      "Network Administration"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус OKSM_24_25_1_2_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 1
+    },
+    {
+      "domain_id": "network_administration",
+      "domain_label": "Network Administration",
+      "score": 0.8
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Моделі OSI і TCP/IP",
+      "Мережеві топології",
+      "IPv4 та IPv6",
+      "Локальні і глобальні мережі",
+      "Комутація",
+      "Ethernet"
+    ],
+    "methods_models": [
+      "Адресація та підмережі",
+      "Статична і динамічна маршрутизація",
+      "RIP",
+      "EIGRP",
+      "OSPF",
+      "NAT",
+      "ACL"
+    ],
+    "data_modalities": [
+      "Мережеві пакети і кадри"
+    ],
+    "problem_types": [
+      "Побудова та діагностика локальних мереж"
+    ],
+    "application_domains": [
+      "Мережева інфраструктура"
+    ],
+    "engineering_aspects": [
+      "Cisco Packet Tracer",
+      "Конфігурація Cisco IOS",
+      "DHCP і DNS",
+      "Бездротові мережі Wi-Fi"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Cisco Packet Tracer"
+    ],
+    "systems_platforms_explicit": [
+      "Cisco IOS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "graph_theory",
+      "skill_label": "Graph theory",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія графів"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Теорія графів»."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп’ютера"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Архітектура комп’ютера»."
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability and statistics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірностей та математична статистика"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Теорія ймовірностей та математична статистика»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія алгоритмів"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Теорія алгоритмів»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Computer systems and networking basics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мережеві протоколи і стандарти",
+        "Топології комп’ютерних мереж",
+        "Моделювання мережі"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 2, 3, 5. Пояснення моделей і топологій поєднано з базовими налаштуваннями та моделюванням мережі."
+      ]
+    },
+    {
+      "skill_id": "network_simulation",
+      "skill_label": "Network simulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Cisco Packet Tracer",
+        "Розробка та моделювання комп’ютерної мережі"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 2, 5. Побудова й аналіз моделей мереж у Packet Tracer, зокрема моделювання топології «зірка»."
+      ]
+    },
+    {
+      "skill_id": "network_layer_diagnostics",
+      "skill_label": "Layered network diagnostics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "На базі взаємодії рівнів моделі OSI вміти аналізувати роботу та виявляти помилки"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 2, 5. Аналіз мережевої взаємодії та виявлення помилок прямо заявлені в результатах."
+      ]
+    },
+    {
+      "skill_id": "ip_addressing_and_subnetting",
+      "skill_label": "IP addressing and subnetting",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Адресація в сучасних комп’ютерних мережах",
+        "IP-адреси"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 5, 6. Комп’ютерні практикуми передбачають налаштування IP-адрес мережевих пристроїв і перевірку зв’язності."
+      ]
+    },
+    {
+      "skill_id": "network_routing_configuration",
+      "skill_label": "Network routing configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи маршрутизації",
+        "RIP",
+        "EIGRP",
+        "OSPF"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 5, 6. Лабораторні з Cisco IOS і динамічної маршрутизації."
+      ]
+    },
+    {
+      "skill_id": "dhcp_dns_configuration",
+      "skill_label": "DHCP and DNS configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Cisco Server",
+        "DHCP",
+        "DNS"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 6. Практична робота з налаштування мережевих служб."
+      ]
+    },
+    {
+      "skill_id": "network_access_and_nat_configuration",
+      "skill_label": "Network access controls and NAT",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Списки доступу ACL",
+        "NAT"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 7. Дві лабораторні з конфігурації ACL і статичної та динамічної трансляції адрес."
+      ]
+    },
+    {
+      "skill_id": "wireless_network_configuration",
+      "skill_label": "Wireless network configuration",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення та налаштування безпроводової мережі"
+      ],
+      "evidence": [
+        "OKSM_24_25_1_2_denna.pdf, с. 7. Практична побудова мережі з точкою доступу та налаштування Wi-Fi."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Лабораторні з мережевого моделювання"
+    ],
+    "expected_artifacts": [
+      "Моделі мереж Packet Tracer",
+      "Звіти лабораторних робіт"
+    ],
+    "implementation_tasks": [
+      "Адресація мережі",
+      "Конфігурація маршрутизаторів та серверів",
+      "Налаштування ACL, NAT і Wi-Fi"
+    ],
+    "engineering_practices": [
+      "Перевірка зв’язності й поведінки мережі"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати моделі OSI і TCP/IP, принципи адресації, комутації, маршрутизації та побудови локальних мереж."
+    ],
+    "practical_implementation": [
+      "Моделювати топології мереж, налаштовувати маршрутизацію, DHCP і DNS, NAT, ACL та бездротові з’єднання в Cisco Packet Tracer."
+    ],
+    "analysis_validation": [
+      "Аналізувати роботу мереж за рівнями OSI та виявляти помилки у симуляції."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати моделі OSI і TCP/IP, принципи адресації, комутації, маршрутизації та побудови локальних мереж."
+    ],
+    "what_student_can_build": [
+      "Моделі мереж Packet Tracer",
+      "Звіти лабораторних робіт"
+    ],
+    "what_student_can_apply": [
+      "Моделювати топології мереж, налаштовувати маршрутизацію, DHCP і DNS, NAT, ACL та бездротові з’єднання в Cisco Packet Tracer.",
+      "Аналізувати роботу мереж за рівнями OSI та виявляти помилки у симуляції."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "OKSM_24_25_1_2_denna.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      }
+    ]
+  }
 }

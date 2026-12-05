@@ -19,8 +19,473 @@
   ],
   "confidence": "high",
   "evidence": [
+    {
+      "claim": "Мета курсу",
+      "source_type": "syllabus",
+      "source_title": "Силабус СДА.pdf",
+      "evidence_text": "с. 1. Сформувати навички застосування C для базових алгоритмів і оцінювання складності."
+    },
+    {
+      "claim": "Підтверджені передумови",
+      "source_type": "syllabus",
+      "source_title": "Силабус СДА.pdf",
+      "evidence_text": "с. 2. Математика на рівні середньої школи та англійська щонайменше A1."
+    },
+    {
+      "claim": "Обов’язкова практика",
+      "source_type": "syllabus",
+      "source_title": "Силабус СДА.pdf",
+      "evidence_text": "с. 6, 7. Перелік практичних завдань доповнений вимогою індивідуальної реалізації, звітності та захисту."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає реалізовувати мовою C алгоритми для масивів, пошуку й сортування та оцінювати їхню складність.",
+    "short_summary": "Студенти переходять від типів, керування потоком і функцій C до алгоритмів над масивами та матрицями. Індивідуальні завдання передбачають програмування, випробування, роботу з Git та захист звіту.",
+    "discipline_positioning": [
+      "Вступний курс з алгоритмічного програмування для комп’ютерної інженерії.",
+      "Знання застосовуються в подальшому програмуванні, архітектурі комп’ютерів та обчислювальних методах."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 0.96
+    },
+    {
+      "domain_id": "computer_science",
+      "domain_label": "Computer Science",
+      "score": 0.76
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.46
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано цілі, передумови, теми лекцій і програму практичних робіт зі силабуса. Окремі матеріали робіт не використовувалися."
+  },
+  "topic_tags": {
+    "core_concepts": [
+      "структурне програмування на C",
+      "абстрактні типи даних",
+      "часова та просторова складність",
+      "рекурсивні та ітеративні алгоритми"
+    ],
+    "methods_models": [
+      "динамічне програмування",
+      "лінійний пошук",
+      "двійковий пошук",
+      "сортування вставками, вибором, швидке, злиттям і підрахунком",
+      "пошук підрядка Кнута–Морріса–Пратта та Рабіна–Карпа"
+    ],
+    "data_modalities": [
+      "масиви",
+      "двовимірні матриці",
+      "рядки C",
+      "структури та об’єднання C"
+    ],
+    "problem_types": [
+      "обхід і зсув матриць",
+      "пошук і сортування елементів",
+      "оцінка ресурсів алгоритму"
+    ],
+    "application_domains": [
+      "алгоритмічне прикладне програмування"
+    ],
+    "engineering_aspects": [
+      "структурування коду у функції",
+      "експериментальна перевірка реалізації",
+      "контроль версій Git"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Git"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "FPGA"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "high_school_mathematics",
+      "skill_label": "High School Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математична підготовка рівня середньої школи"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 2. Прямо зазначена передумова у розділі 2."
+      ]
+    },
+    {
+      "skill_id": "english_a1",
+      "skill_label": "English Proficiency (CEFR A1)",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "англійська мова не нижче A1"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 2. Силабус прямо визначає мінімум A1."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "c_programming",
+      "skill_label": "C Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування базових алгоритмів мовою C"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 1, 3, 6, 7. Індивідуальні завдання з розгалужень, циклів і масивів виконуються з програмною реалізацією та захистом."
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 3, 6. Курс дає практику представлення даних і добору базових алгоритмів для масивів."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm Complexity Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "часова складність, просторова складність"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 3, 4, 5. У лекціях наведено моделі оцінювання та приклади розрахунку складності програм на C."
+      ]
+    },
+    {
+      "skill_id": "array_matrix_traversal",
+      "skill_label": "Array and Matrix Traversal",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритми обходу двовимірних матриць"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 3, 6, 7. Обхід матриць є окремою практичною роботою з індивідуальним завданням."
+      ]
+    },
+    {
+      "skill_id": "search_algorithm_implementation",
+      "skill_label": "Search Algorithm Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "двійкові алгоритми пошуку"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 5, 6, 7. Окрема індивідуальна практична робота вимагає запрограмувати й випробувати двійковий пошук."
+      ]
+    },
+    {
+      "skill_id": "sorting_algorithm_implementation",
+      "skill_label": "Sorting Algorithm Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритми сортування"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 3, 5, 6, 7. Кілька методів розглядаються на лекціях і застосовуються в індивідуальній практичній роботі."
+      ]
+    },
+    {
+      "skill_id": "dynamic_programming",
+      "skill_label": "Dynamic Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "циклічні алгоритми та динамічне програмування"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 5, 6. Метод розглядається в лекції з оптимізації та в окремому практичному завданні."
+      ]
+    },
+    {
+      "skill_id": "recursive_algorithm_design",
+      "skill_label": "Recursive Algorithm Design",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "рекурсивні алгоритми та їх програмування"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 3, 6. Окрема лекція охоплює виклик і повернення рекурсивної функції та порівняння з ітерацією."
+      ]
+    },
+    {
+      "skill_id": "git_version_control",
+      "skill_label": "Git Version Control",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "робота з системою контролю версій Git"
+      ],
+      "evidence": [
+        "Силабус СДА.pdf, с. 7. Методика самостійної підготовки практичних робіт прямо передбачає роботу з Git."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "c_programming",
+      "to_id": "array_matrix_traversal",
+      "relation": "supports",
+      "reason": "Обхід матриць реалізується мовою C.",
+      "from_label": "C Programming",
+      "to_label": "Array and Matrix Traversal"
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "sorting_algorithm_implementation",
+      "relation": "supports",
+      "reason": "Часова і просторова оцінка потрібні для порівняння реалізацій сортування.",
+      "from_label": "Algorithm Complexity Analysis",
+      "to_label": "Sorting Algorithm Implementation"
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "індивідуальні практичні роботи з лабораторним захистом"
+    ],
+    "expected_artifacts": [
+      "вихідний код реалізації C",
+      "електронний звіт або протокол практичної роботи"
+    ],
+    "implementation_tasks": [
+      "розгалужені та циклічні алгоритми",
+      "динамічне програмування",
+      "обхід двовимірних матриць",
+      "двійковий пошук",
+      "сортування"
+    ],
+    "engineering_practices": [
+      "випробування алгоритмів",
+      "робота з Git",
+      "захист індивідуальної реалізації"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розрізняти статичні та динамічні структури даних, рекурсивні та ітеративні алгоритми.",
+      "Пояснювати часову й просторову складність та умови застосування двійкового пошуку."
+    ],
+    "practical_implementation": [
+      "Писати структуровані програми C з функціями, розгалуженнями та циклами.",
+      "Реалізовувати обхід матриць, двійковий пошук і сортування.",
+      "Застосовувати динамічне програмування в навчальній задачі."
+    ],
+    "analysis_validation": [
+      "О",
+      "ц",
+      "і",
+      "н",
+      "ю",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "с",
+      "к",
+      "л",
+      "а",
+      "д",
+      "н",
+      "і",
+      "с",
+      "т",
+      "ь",
+      " ",
+      "б",
+      "а",
+      "з",
+      "о",
+      "в",
+      "и",
+      "х",
+      " ",
+      "а",
+      "л",
+      "г",
+      "о",
+      "р",
+      "и",
+      "т",
+      "м",
+      "і",
+      "в",
+      ",",
+      " ",
+      "в",
+      "и",
+      "п",
+      "р",
+      "о",
+      "б",
+      "о",
+      "в",
+      "у",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "р",
+      "е",
+      "а",
+      "л",
+      "і",
+      "з",
+      "а",
+      "ц",
+      "і",
+      "ї",
+      " ",
+      "т",
+      "а",
+      " ",
+      "о",
+      "б",
+      "ґ",
+      "р",
+      "у",
+      "н",
+      "т",
+      "о",
+      "в",
+      "у",
+      "в",
+      "а",
+      "т",
+      "и",
+      " ",
+      "о",
+      "т",
+      "р",
+      "и",
+      "м",
+      "а",
+      "н",
+      "і",
+      " ",
+      "р",
+      "е",
+      "з",
+      "у",
+      "л",
+      "ь",
+      "т",
+      "а",
+      "т",
+      "и",
+      "."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "як обирають представлення даних і порівнюють вартість алгоритмів"
+    ],
+    "what_student_can_build": [
+      "C-програми для пошуку, сортування та обробки масивів"
+    ],
+    "what_student_can_apply": [
+      "оцінку складності й динамічне програмування у типових задачах"
+    ]
+  },
+  "evidence_legacy": [
     "The course explicitly covers the C programming language, structural programming, time and space complexity, dynamic programming, and data structures such as arrays and matrices.",
     "Topics also include linear and binary search, pattern matching (KMP, Rabin-Karp), various sorting algorithms (quicksort, merge sort, counting sort), and recursion.",
     "Prerequisites explicitly list A1 English proficiency and high school level mathematical preparation."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "evidence",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence_legacy"
+    ],
+    "sources": [
+      {
+        "file": "Силабус СДА.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  }
 }

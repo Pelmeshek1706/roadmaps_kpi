@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Філософія",
+  "course_profile": {
+    "one_sentence_summary": "Курс знайомить з історією світової та української філософії і навчає аналізувати й обговорювати питання буття, свідомості, пізнання та суспільства.",
+    "short_summary": "На лекціях розглядаються філософські школи, методологія науки та людське буття. На семінарах студенти аналізують філософські проблеми й аргументують свою позицію.",
+    "discipline_positioning": [
+      "Philosophy",
+      "Humanities",
+      "Philosophy of Science"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "philosophy",
+      "domain_label": "Philosophy",
+      "score": 0.98
+    },
+    {
+      "domain_id": "humanities",
+      "domain_label": "Humanities",
+      "score": 0.88
+    },
+    {
+      "domain_id": "philosophy_of_science",
+      "domain_label": "Philosophy of Science",
+      "score": 0.65
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
   "discipline_tags": [
     "Introduction to Philosophy",
     "History of Philosophy",
@@ -9,8 +52,280 @@
     "Philosophical Anthropology",
     "Social Philosophy",
     "Philosophy of Science",
-    "Ukrainian Philosophy"
+    "Ukrainian Philosophy",
+    "Critical Thinking",
+    "Consciousness"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Ontology",
+      "Epistemology",
+      "Consciousness",
+      "Philosophical anthropology",
+      "Social being"
+    ],
+    "methods_models": [
+      "Historical comparison",
+      "Philosophical argumentation",
+      "Methodology of scientific cognition"
+    ],
+    "data_modalities": [
+      "Philosophical texts",
+      "Discussion questions"
+    ],
+    "problem_types": [
+      "Comparison of schools of thought",
+      "Analysis of values and arguments",
+      "Distinguishing science from pseudoscience"
+    ],
+    "application_domains": [
+      "History of philosophy",
+      "Ukrainian philosophy",
+      "Philosophy of science"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_science_basics",
+      "skill_label": "School Science Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Природничо-наукові знання в межах програми середньої школи"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2 — Природничо-наукові знання в межах програми середньої школи"
+      ]
+    },
+    {
+      "skill_id": "world_history_basics",
+      "skill_label": "World History Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Суспільні проблеми основних етапів всесвітньої історії"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2 — Суспільні проблеми основних етапів всесвітньої історії"
+      ]
+    },
+    {
+      "skill_id": "literary_awareness",
+      "skill_label": "Literary Awareness",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ознайомлення з творами світової та вітчизняної художньої літератури"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2 — Ознайомлення з творами світової та вітчизняної художньої літератури"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "history_of_philosophy",
+      "skill_label": "History of Philosophy",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Антична, середньовічна, новочасна, класична та некласична філософія"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2, 4, 6, 7 — Антична, середньовічна, новочасна, класична та некласична філософія. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "ontology_and_consciousness",
+      "skill_label": "Ontology and Consciousness",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проблема буття, специфіка людського буття та філософське поняття свідомості"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2, 4, 5 — Проблема буття, специфіка людського буття та філософське поняття свідомості. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "epistemology_basics",
+      "skill_label": "Epistemology Basics",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Види, рівні й форми пізнання, методологія наукового пізнання та проблема істини"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 5, 7 — Види, рівні й форми пізнання, методологія наукового пізнання та проблема істини. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "critical_argumentation",
+      "skill_label": "Critical Argumentation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Критичне мислення, обґрунтування власної позиції та семінарське обговорення"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 1, 5, 8 — Критичне мислення, обґрунтування власної позиції та семінарське обговорення. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "ukrainian_philosophy",
+      "skill_label": "Ukrainian Philosophy",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Українська філософія: традиції та сучасність"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2, 8 — Українська філософія: традиції та сучасність. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "social_philosophy",
+      "skill_label": "Social Philosophy",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Філософське осмислення соціального буття та суспільство як система"
+      ],
+      "evidence": [
+        "Syllabus_Vstup-do-filosofii_denna_25-26.pdf, с. 2, 5 — Філософське осмислення соціального буття та суспільство як система. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "world_history_basics",
+      "to_id": "history_of_philosophy",
+      "from_label": "World History Basics",
+      "to_label": "History of Philosophy",
+      "relation": "supports",
+      "reason": "Історичний контекст допомагає зіставити філософські традиції різних періодів."
+    },
+    {
+      "from_id": "epistemology_basics",
+      "to_id": "critical_argumentation",
+      "from_label": "Epistemology Basics",
+      "to_label": "Critical Argumentation",
+      "relation": "supports",
+      "reason": "Теми пізнання й критеріїв наукового знання дають рамку для перевірки тверджень."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Семінарські заняття",
+      "Обговорення питань до семінарів"
+    ],
+    "expected_artifacts": [],
+    "implementation_tasks": [
+      "Порівнювати філософські концепції",
+      "Аргументувати власну позицію щодо питань семінару"
+    ],
+    "engineering_practices": [
+      "Аналіз понять, тверджень та історичного контексту"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розрізняти основні школи, напрями й історичні періоди філософії.",
+      "Пояснювати поняття буття, свідомості та людського існування.",
+      "Пояснювати види пізнання, питання істини й принципи наукового знання.",
+      "Описувати традиції української філософії та їхній історичний розвиток.",
+      "Пояснювати філософські підходи до суспільства й соціального буття."
+    ],
+    "practical_implementation": [],
+    "analysis_validation": [
+      "Аналізувати філософські питання та аргументовано відстоювати позицію під час обговорення."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Розрізняти основні школи, напрями й історичні періоди філософії.",
+      "Пояснювати поняття буття, свідомості та людського існування.",
+      "Пояснювати види пізнання, питання істини й принципи наукового знання."
+    ],
+    "what_student_can_build": [],
+    "what_student_can_apply": [
+      "Аналізувати філософські питання та аргументовано відстоювати позицію під час обговорення."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Розрізняти основні школи, напрями й історичні періоди філософії.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 2, 4, 6, 7 — Антична, середньовічна, новочасна, класична та некласична філософія."
+    },
+    {
+      "claim": "Пояснювати поняття буття, свідомості та людського існування.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 2, 4, 5 — Проблема буття, специфіка людського буття та філософське поняття свідомості."
+    },
+    {
+      "claim": "Пояснювати види пізнання, питання істини й принципи наукового знання.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 5, 7 — Види, рівні й форми пізнання, методологія наукового пізнання та проблема істини."
+    },
+    {
+      "claim": "Аналізувати філософські питання та аргументовано відстоювати позицію під час обговорення.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 1, 5, 8 — Критичне мислення, обґрунтування власної позиції та семінарське обговорення."
+    },
+    {
+      "claim": "Описувати традиції української філософії та їхній історичний розвиток.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 2, 8 — Українська філософія: традиції та сучасність."
+    },
+    {
+      "claim": "Пояснювати філософські підходи до суспільства й соціального буття.",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 2, 5 — Філософське осмислення соціального буття та суспільство як система."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+      "evidence_text": "с. 2 — Природничо-наукові знання в межах програми середньої школи; Суспільні проблеми основних етапів всесвітньої історії; Ознайомлення з творами світової та вітчизняної художньої літератури."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
   "technology_tags_explicit": [],
   "technology_tags_inferred": [],
   "prerequisite_tags": [
@@ -18,11 +333,45 @@
     "World History",
     "World Literature"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course topics explicitly include the essence of philosophy, ancient philosophy, Middle Ages and Renaissance, Modern time and German classical philosophy, non-classical philosophy, ontology (problem of being), epistemology (foundations of cognition), and Ukrainian philosophy.",
     "Prerequisites explicitly mentioned: natural-science knowledge within the high school program (природничо-наукові знання в межах програми середньої школи).",
     "Prerequisites explicitly mentioned: knowledge of world history and social problems (основних етапів всесвітньої історії).",
     "Prerequisites explicitly mentioned: familiarity with world and national literature (творами світової та вітчизняної художньої літератури)."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Syllabus_Vstup-do-filosofii_denna_25-26.pdf",
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
 }

@@ -1,29 +1,443 @@
 {
-"status": "ok",
-"course_name": "Алгоритми та методи обчислень",
-"discipline_tags": [
-"Theory of Computation",
-"Algorithm Analysis",
-"Numerical Analysis",
-"Interpolation",
-"Numerical Integration",
-"Numerical Linear Algebra",
-"Differential Equations"
-],
-"technology_tags_explicit": [
-],
-"technology_tags_inferred": [
-],
-"prerequisite_tags": [
-"Calculus",
-"Linear Algebra",
-"Programming Fundamentals",
-"Discrete Mathematics"
-],
-"confidence": "high",
-"evidence": [
-"The document explicitly lists 'Higher Mathematics: Differential Calculus, Linear Algebra', 'Programming', and 'Discrete Mathematics' as prerequisites.",
-"Course topics explicitly include Turing machines, Markov normal algorithms, algorithm complexity, interpolation, numerical integration, and numerical solving of linear, nonlinear, and differential equations.",
-"Laboratory work requires writing software programs using commonly used programming languages and developing graphical user interfaces."
-]
+  "course": 2,
+  "discipline_kind": "mandatory",
+  "status": "ok",
+  "course_name": "Алгоритми та методи обчислень",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає оцінювати складність алгоритмів і реалізовувати чисельні методи для інтерполяції, рівнянь та систем рівнянь.",
+    "short_summary": "Студенти вивчають формальні моделі обчислень, похибки та чисельні методи. На лабораторних роботах вони будують блок-схеми, програмують алгоритми й порівнюють виміряні результати з теоретичними оцінками.",
+    "discipline_positioning": [
+      "Algorithms",
+      "Numerical Computing",
+      "Theoretical Computer Science"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms",
+      "score": 0.97
+    },
+    {
+      "domain_id": "numerical_computing",
+      "domain_label": "Numerical Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "theoretical_computer_science",
+      "domain_label": "Theoretical Computer Science",
+      "score": 0.72
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
+  "discipline_tags": [
+    "Theory of Computation",
+    "Algorithm Analysis",
+    "Numerical Analysis",
+    "Interpolation",
+    "Numerical Integration",
+    "Numerical Linear Algebra",
+    "Differential Equations",
+    "Numerical Methods",
+    "Computational Complexity"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Algorithm representation",
+      "Computational complexity",
+      "P and NP",
+      "Computability",
+      "Numerical error"
+    ],
+    "methods_models": [
+      "Turing machines",
+      "Markov algorithms",
+      "Lagrange, Newton and Aitken interpolation",
+      "Bisection, chord and tangent methods",
+      "Linear system solvers",
+      "Finite differences"
+    ],
+    "data_modalities": [
+      "Arrays",
+      "Tabulated functions",
+      "Linear systems"
+    ],
+    "problem_types": [
+      "Sorting benchmark",
+      "Approximation error estimation",
+      "Nonlinear equations",
+      "Ordinary and partial differential equations"
+    ],
+    "application_domains": [
+      "Numerical computation",
+      "Algorithm design"
+    ],
+    "engineering_aspects": [
+      "Flowcharts",
+      "Empirical benchmarking",
+      "Testing approximate solutions"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "differential_calculus",
+      "skill_label": "Differential Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика: диференціальні обчислення"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 3 — Вища математика: диференціальні обчислення"
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика: лінійна алгебра"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 3 — Вища математика: лінійна алгебра"
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 3 — Програмування"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 3 — Дискретна математика"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Algorithm Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Самостійно побудувати блок-схему конкретного алгоритму за варіантом і розробити програму"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 6, 8 — Самостійно побудувати блок-схему конкретного алгоритму за варіантом і розробити програму. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm Complexity Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Самостійно реалізувати сортування, виміряти час і порівняти графік із теоретичною складністю"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 6, 8 — Самостійно реалізувати сортування, виміряти час і порівняти графік із теоретичною складністю. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "polynomial_interpolation",
+      "skill_label": "Polynomial Interpolation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтерполяційні многочлени Лагранжа, Ньютона й Ейткена, оцінка похибки"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 6 — Інтерполяційні многочлени Лагранжа, Ньютона й Ейткена, оцінка похибки. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "numerical_root_finding",
+      "skill_label": "Numerical Root Finding",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи хорд, дотичних, половинного ділення й ітерацій"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 6 — Методи хорд, дотичних, половинного ділення й ітерацій. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "numerical_linear_systems",
+      "skill_label": "Numerical Linear Systems",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Самостійно скласти блок-схему за індивідуальним варіантом і реалізувати розв’язання СЛАР"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 6, 8 — Самостійно скласти блок-схему за індивідуальним варіантом і реалізувати розв’язання СЛАР. Підстава рівня 3 — самостійне виконання індивідуального завдання."
+      ]
+    },
+    {
+      "skill_id": "computability_models",
+      "skill_label": "Computability Models",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рекурсивні функції, машини Тьюринга й нормальні алгоритми Маркова; бонусна лабораторна з машини Тьюринга"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 3, 7 — Рекурсивні функції, машини Тьюринга й нормальні алгоритми Маркова; бонусна лабораторна з машини Тьюринга. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "numerical_differential_equations",
+      "skill_label": "Numerical Differential Equations",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Чисельні методи крайових задач для ЗДР і рівнянь з частинними похідними"
+      ],
+      "evidence": [
+        "Novotarskyi_AMO_ 2025_2026UA.pdf, с. 4 — Чисельні методи крайових задач для ЗДР і рівнянь з частинними похідними. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "algorithm_design",
+      "from_label": "Programming Basics",
+      "to_label": "Algorithm Design",
+      "relation": "supports",
+      "reason": "Результатом блок-схеми є робоча програма."
+    },
+    {
+      "from_id": "algorithm_design",
+      "to_id": "algorithm_complexity_analysis",
+      "from_label": "Algorithm Design",
+      "to_label": "Algorithm Complexity Analysis",
+      "relation": "supports",
+      "reason": "Для порівняння складності спочатку реалізується алгоритм сортування."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "numerical_linear_systems",
+      "from_label": "Linear Algebra",
+      "to_label": "Numerical Linear Systems",
+      "relation": "supports",
+      "reason": "Матричні представлення потрібні для розв’язання систем лінійних рівнянь."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "П’ять самостійних індивідуальних лабораторних робіт",
+      "Бонусна лабораторна з машини Тьюринга"
+    ],
+    "expected_artifacts": [
+      "Блок-схеми й програмні реалізації",
+      "Графік порівняння часу сортування",
+      "Звіти практикуму"
+    ],
+    "implementation_tasks": [
+      "Реалізувати сортування та заміряти його час",
+      "Розрахувати інтерполяцію",
+      "Розв’язувати рівняння чисельно"
+    ],
+    "engineering_practices": [
+      "Аналіз похибок",
+      "Порівняння експерименту з теоретичною складністю"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати роль формальних моделей обчислень.",
+      "Розпізнавати чисельні підходи до диференціальних рівнянь."
+    ],
+    "practical_implementation": [
+      "Самостійно перетворювати індивідуальну задачу на блок-схему й програму.",
+      "Інтерполювати табличні значення функцій та оцінювати похибку.",
+      "Програмувати наближене розв’язання нелінійних рівнянь.",
+      "Самостійно реалізовувати алгоритм розв’язання заданої системи лінійних рівнянь."
+    ],
+    "analysis_validation": [
+      "Вимірювати час виконання сортування та порівнювати його зі складністю алгоритму.",
+      "Інтерполювати табличні значення функцій та оцінювати похибку."
+    ],
+    "architecture_design": [
+      "Самостійно перетворювати індивідуальну задачу на блок-схему й програму."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати роль формальних моделей обчислень.",
+      "Розпізнавати чисельні підходи до диференціальних рівнянь."
+    ],
+    "what_student_can_build": [
+      "Блок-схеми й програмні реалізації",
+      "Графік порівняння часу сортування",
+      "Звіти практикуму"
+    ],
+    "what_student_can_apply": [
+      "Самостійно перетворювати індивідуальну задачу на блок-схему й програму.",
+      "Інтерполювати табличні значення функцій та оцінювати похибку.",
+      "Вимірювати час виконання сортування та порівнювати його зі складністю алгоритму."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Самостійно перетворювати індивідуальну задачу на блок-схему й програму.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 6, 8 — Самостійно побудувати блок-схему конкретного алгоритму за варіантом і розробити програму."
+    },
+    {
+      "claim": "Вимірювати час виконання сортування та порівнювати його зі складністю алгоритму.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 6, 8 — Самостійно реалізувати сортування, виміряти час і порівняти графік із теоретичною складністю."
+    },
+    {
+      "claim": "Інтерполювати табличні значення функцій та оцінювати похибку.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 6 — Інтерполяційні многочлени Лагранжа, Ньютона й Ейткена, оцінка похибки."
+    },
+    {
+      "claim": "Програмувати наближене розв’язання нелінійних рівнянь.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 6 — Методи хорд, дотичних, половинного ділення й ітерацій."
+    },
+    {
+      "claim": "Самостійно реалізовувати алгоритм розв’язання заданої системи лінійних рівнянь.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 6, 8 — Самостійно скласти блок-схему за індивідуальним варіантом і реалізувати розв’язання СЛАР."
+    },
+    {
+      "claim": "Пояснювати роль формальних моделей обчислень.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 3, 7 — Рекурсивні функції, машини Тьюринга й нормальні алгоритми Маркова; бонусна лабораторна з машини Тьюринга."
+    },
+    {
+      "claim": "Розпізнавати чисельні підходи до диференціальних рівнянь.",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 4 — Чисельні методи крайових задач для ЗДР і рівнянь з частинними похідними."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+      "evidence_text": "с. 3 — Вища математика: диференціальні обчислення; Вища математика: лінійна алгебра; Програмування; Дискретна математика."
+    }
+  ],
+  "confidence": "high",
+  "semester": 2,
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Calculus",
+    "Linear Algebra",
+    "Programming Fundamentals",
+    "Discrete Mathematics"
+  ],
+  "legacy_evidence": [
+    "The document explicitly lists 'Higher Mathematics: Differential Calculus, Linear Algebra', 'Programming', and 'Discrete Mathematics' as prerequisites.",
+    "Course topics explicitly include Turing machines, Markov normal algorithms, algorithm complexity, interpolation, numerical integration, and numerical solving of linear, nonlinear, and differential equations.",
+    "Laboratory work requires writing software programs using commonly used programming languages and developing graphical user interfaces."
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Novotarskyi_AMO_ 2025_2026UA.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
 }

@@ -21,8 +21,314 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course explicitly covers basic concepts of probability theory, 1D and multidimensional random variables, limit theorems, and elements of information theory.",
-    "Wolfram Alpha and Microsoft Excel are explicitly listed as software used in the course under section 5.",
-    "Prerequisites explicitly list Linear Algebra and Analytic Geometry, and Mathematical Analysis (Calculus)."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "теорія_ймовірностей.json",
+      "evidence_text": "The course explicitly covers basic concepts of probability theory, 1D and multidimensional random variables, limit theorems, and elements of information theory."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "теорія_ймовірностей.json",
+      "evidence_text": "Wolfram Alpha and Microsoft Excel are explicitly listed as software used in the course under section 5."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "теорія_ймовірностей.json",
+      "evidence_text": "Prerequisites explicitly list Linear Algebra and Analytic Geometry, and Mathematical Analysis (Calculus)."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "Sylabus-TJ_2025_ochna_.pdf, с. 2, 4, 6, 8",
+      "evidence_text": "Практичні заняття й розрахунково-графічна робота. Wolfram Alpha та Excel названо в переліку програмного забезпечення."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає розв’язувати стандартні задачі з ймовірностей, обчислювати характеристики випадкових величин і застосовувати граничні теореми.",
+    "short_summary": "Студенти вивчають формулу Баєса, дискретні й неперервні розподіли, характеристики багатовимірних величин і граничні результати. Практика охоплює ручні та комп’ютерні розрахунки моментів, дисперсій і кореляцій.",
+    "discipline_positioning": [
+      "Probability Theory",
+      "Applied Mathematics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус Sylabus-TJ_2025_ochna_.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "probability_theory",
+      "domain_label": "Probability Theory",
+      "score": 1
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.75
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Ймовірнісний простір",
+      "Випробування і події",
+      "Умовна ймовірність і незалежність",
+      "Випадкові величини",
+      "Розподіли",
+      "Моменти і кореляція",
+      "Елементи теорії інформації"
+    ],
+    "methods_models": [
+      "Формула повної ймовірності",
+      "Формула Баєса",
+      "Біноміальний розподіл, розподіли Пуассона і нормальний",
+      "Характеристичні функції",
+      "Закон великих чисел",
+      "Центральна гранична теорема"
+    ],
+    "data_modalities": [
+      "Дискретні та неперервні випадкові величини",
+      "Багатовимірні випадкові величини"
+    ],
+    "problem_types": [
+      "Класифікація стандартних задач",
+      "Розрахунок ймовірностей та числових характеристик"
+    ],
+    "application_domains": [
+      "Математичне моделювання реальних процесів"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Wolfram Alpha",
+      "Microsoft Excel"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear algebra",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійна алгебра та аналітична геометрія"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2. Названо в розділі пререквізитів: «Лінійна алгебра та аналітична геометрія»."
+      ]
+    },
+    {
+      "skill_id": "analytic_geometry",
+      "skill_label": "Analytic geometry",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійна алгебра та аналітична геометрія"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2. Названо в розділі пререквізитів: «Лінійна алгебра та аналітична геометрія»."
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Математичний аналіз"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2. Названо в розділі пререквізитів: «Математичний аналіз»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "probability_theory",
+      "skill_label": "Probability Theory",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Знання основних прийомів розв’язання стандартних задач теорії ймовірностей"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2, 3, 6. Очікувані результати та практичні заняття охоплюють стандартні ймовірнісні моделі та розрахунки."
+      ]
+    },
+    {
+      "skill_id": "probability_calculation",
+      "skill_label": "Probability calculation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції над подіями",
+        "Умовна ймовірність",
+        "Формула Баєса"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2, 5, 6. Практичні та контрольні задачі вимагають комбінаторних розрахунків і застосування формули Баєса."
+      ]
+    },
+    {
+      "skill_id": "probability_distributions",
+      "skill_label": "Probability distributions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Біноміальний розподіл",
+        "Розподіл Пуассона",
+        "Нормальний розподіл"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2, 3, 6. Заявлене вміння користуватися розподілами та вправи з дискретних і неперервних випадкових величин."
+      ]
+    },
+    {
+      "skill_id": "random_variable_moments",
+      "skill_label": "Random variable moments",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розрахунків середніх, дисперсій, моментів, коефіцієнтів кореляції"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2, 3, 6. Практичні задачі з числових характеристик одновимірних і багатовимірних величин."
+      ]
+    },
+    {
+      "skill_id": "joint_probability_distributions",
+      "skill_label": "Joint probability distributions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Багатовимірні випадкові величини",
+        "Системи випадкових величин"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 3, 6. Лекції та практичні задачі із систем випадкових величин."
+      ]
+    },
+    {
+      "skill_id": "probability_limit_theorems",
+      "skill_label": "Probability limit theorems",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Закон великих чисел",
+        "Центральна гранична теорема"
+      ],
+      "evidence": [
+        "Sylabus-TJ_2025_ochna_.pdf, с. 2, 3, 6. Практичні й контрольні задачі на граничні теореми."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Практичні заняття",
+      "Розрахунково-графічна робота"
+    ],
+    "expected_artifacts": [
+      "Розв’язки задач",
+      "Розрахунково-графічна робота"
+    ],
+    "implementation_tasks": [
+      "Обчислення умовних ймовірностей",
+      "Розрахунок характеристик випадкових величин",
+      "Застосування граничних теорем"
+    ],
+    "engineering_practices": []
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати базові поняття ймовірності, основні розподіли та умови застосування граничних теорем."
+    ],
+    "practical_implementation": [
+      "Розв’язувати типові задачі та обчислювати ймовірності, моменти, дисперсії та кореляції вручну й за допомогою програм."
+    ],
+    "analysis_validation": [
+      "Розпізнавати тип задачі, вибирати відповідні формули й оцінювати застосовність розподілів і граничних результатів."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати базові поняття ймовірності, основні розподіли та умови застосування граничних теорем."
+    ],
+    "what_student_can_build": [
+      "Розв’язки задач",
+      "Розрахунково-графічна робота"
+    ],
+    "what_student_can_apply": [
+      "Розв’язувати типові задачі та обчислювати ймовірності, моменти, дисперсії та кореляції вручну й за допомогою програм.",
+      "Розпізнавати тип задачі, вибирати відповідні формули й оцінювати застосовність розподілів і граничних результатів."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "Sylabus-TJ_2025_ochna_.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
 }

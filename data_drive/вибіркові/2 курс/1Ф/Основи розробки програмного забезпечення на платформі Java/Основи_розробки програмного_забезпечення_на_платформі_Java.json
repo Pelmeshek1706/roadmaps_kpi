@@ -1,12 +1,15 @@
 {
+  "course": 2,
+  "discipline_kind": "elective",
   "status": "ok",
   "course_name": "Основи розробки програмного забезпечення на платформі Java",
   "course_profile": {
-    "one_sentence_summary": "The course provides foundational knowledge and practical skills for developing software applications using the Java platform, focusing on OOP, collections, GUI, and multithreading.",
-    "short_summary": "This course covers core Java programming concepts including object-oriented programming, the Java Collections Framework, GUI development with Swing and AWT, generics, file I/O serialization, reflection, and multithreading. Students build practical software engineering skills through progressive computer practicums.",
+    "one_sentence_summary": "Курс навчає створювати програми на Java з класами, колекціями, графічним інтерфейсом, файловим збереженням і потоками.",
+    "short_summary": "Практикуми охоплюють об’єктно-орієнтований дизайн, колекції та лямбда-вирази, події Swing/AWT, дженерики, серіалізацію й основи багатопотоковості.",
     "discipline_positioning": [
       "Software Engineering",
-      "Computer Science"
+      "Desktop Application Development",
+      "Concurrent Programming"
     ],
     "course_nature": {
       "theory_level": "medium",
@@ -19,17 +22,17 @@
     {
       "domain_id": "software_engineering",
       "domain_label": "Software Engineering",
-      "score": 0.9
+      "score": 0.93
     },
     {
       "domain_id": "desktop_application_development",
       "domain_label": "Desktop Application Development",
-      "score": 0.8
+      "score": 0.83
     },
     {
-      "domain_id": "backend_development",
-      "domain_label": "Backend Development",
-      "score": 0.6
+      "domain_id": "concurrent_programming",
+      "domain_label": "Concurrent Programming",
+      "score": 0.62
     }
   ],
   "source_coverage": {
@@ -37,47 +40,52 @@
     "single_document_used": true,
     "syllabus_used": true,
     "lab_works_used_count": 8,
-    "lectures_used_count": 8,
+    "lectures_used_count": 0,
     "extra_materials_used_count": 0,
-    "coverage_comment": "Extracted from the official course syllabus."
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
   },
   "discipline_tags": [
     "Java Programming",
     "Software Engineering",
     "Object-Oriented Programming",
-    "Desktop Development"
+    "Desktop Development",
+    "GUI Development",
+    "Concurrent Programming"
   ],
   "topic_tags": {
     "core_concepts": [
-      "Java Virtual Machine (JVM)",
-      "Object-Oriented Programming",
+      "Java Virtual Machine",
+      "Object-oriented programming",
+      "Collections",
       "Generics",
-      "Reflection",
       "Serialization",
-      "Multithreading"
+      "Reflection",
+      "Threads"
     ],
     "methods_models": [
-      "Event-Driven Programming",
-      "Functional Programming Elements"
+      "Event-driven programming",
+      "Lambda expressions and method references",
+      "Generic type parameterization",
+      "Thread synchronization"
     ],
     "data_modalities": [
-      "Object Data",
+      "Object data",
       "Collections",
-      "Data Streams"
+      "File streams"
     ],
     "problem_types": [
-      "Concurrency Management",
-      "GUI Event Handling",
-      "File I/O"
+      "Desktop GUI",
+      "Object persistence",
+      "Thread management"
     ],
     "application_domains": [
-      "Software Development",
-      "Desktop Applications"
+      "Java application development",
+      "Desktop applications"
     ],
     "engineering_aspects": [
-      "Thread Synchronization",
-      "Deadlock Prevention",
-      "Event Listeners"
+      "Event listeners",
+      "Thread priorities",
+      "Synchronization and deadlock"
     ]
   },
   "technology_tags": {
@@ -90,11 +98,10 @@
       "Java Collections Framework"
     ],
     "systems_platforms_explicit": [
-      "Java Platform"
+      "Java Platform",
+      "JVM"
     ],
-    "technologies_inferred_strong": [
-      "JDK"
-    ],
+    "technologies_inferred_strong": [],
     "technologies_mentioned_in_resources_only": []
   },
   "input_skills_normalized": [
@@ -106,24 +113,38 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Основи програмування. Частина 1,2"
+        "Основи програмування. Частини 1 і 2"
       ],
       "evidence": [
-        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 1,2»"
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2 — Основи програмування. Частини 1 і 2"
       ]
     },
     {
-      "skill_id": "algorithms_and_data_structures",
-      "skill_label": "Algorithms and Data Structures",
+      "skill_id": "data_structures",
+      "skill_label": "Data Structures",
       "min_level_required": 2,
       "importance": "required",
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Алгоритми та структури даних. Частина 1,2"
+        "Алгоритми та структури даних. Частини 1 і 2"
       ],
       "evidence": [
-        "Вивчення дисципліни спирається на знання... «Алгоритми та структури даних. Частина 1,2»."
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2 — Алгоритми та структури даних. Частини 1 і 2"
+      ]
+    },
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Algorithm Design",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Алгоритми та структури даних. Частини 1 і 2"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2 — Алгоритми та структури даних. Частини 1 і 2"
       ]
     },
     {
@@ -134,14 +155,455 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "Комп'ютерна дискретна математика"
+        "Комп’ютерна дискретна математика"
       ],
       "evidence": [
-        "Вивчення дисципліни спирається на знання... «Комп'ютерна дискретна математика»."
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2 — Комп’ютерна дискретна математика"
       ]
     }
   ],
   "output_skills_normalized": [
     {
       "skill_id": "java_programming",
-      "
+      "skill_label": "Java Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи Java; комп’ютерний практикум з побудови класу"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 1, 2, 4 — Основи Java; комп’ютерний практикум з побудови класу. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інкапсуляція, поліморфізм, спадкування; відношення між класами"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2, 4 — Інкапсуляція, поліморфізм, спадкування; відношення між класами. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "java_collections",
+      "skill_label": "Java Collections",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Collection Framework, лямбда-вирази й посилання на методи при обробці колекцій"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 3, 4 — Collection Framework, лямбда-вирази й посилання на методи при обробці колекцій. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "java_gui_development",
+      "skill_label": "Java GUI Development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Swing API, AWT, створення графічних об’єктів і слухачів подій"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2, 3, 4 — Swing API, AWT, створення графічних об’єктів і слухачів подій. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "generic_programming",
+      "skill_label": "Generic Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розроблення дженерик-класів і дженерик-методів"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 3, 4 — Розроблення дженерик-класів і дженерик-методів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "java_serialization",
+      "skill_label": "Java Serialization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Потоки введення й виведення; збереження об’єктів та іншої інформації у файлах"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 3, 4 — Потоки введення й виведення; збереження об’єктів та іншої інформації у файлах. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "java_reflection",
+      "skill_label": "Java Reflection",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Механізм рефлексії в Java"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2, 3 — Механізм рефлексії в Java. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "java_concurrency",
+      "skill_label": "Java Concurrency",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка потоків та дослідження пріоритету їх запуску; синхронізація"
+      ],
+      "evidence": [
+        "Основи розробки програмного забезпечення на платформі Java.pdf, с. 2, 3, 4 — Розробка потоків та дослідження пріоритету їх запуску; синхронізація. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "java_programming",
+      "from_label": "Programming Basics",
+      "to_label": "Java Programming",
+      "relation": "supports",
+      "reason": "Базові алгоритмічні конструкції переносяться на синтаксис Java."
+    },
+    {
+      "from_id": "data_structures",
+      "to_id": "java_collections",
+      "from_label": "Data Structures",
+      "to_label": "Java Collections",
+      "relation": "supports",
+      "reason": "Java Collections застосовує базові структури даних."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "java_gui_development",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Java GUI Development",
+      "relation": "supports",
+      "reason": "Практикум використовує класи, інтерфейси й слухачів подій."
+    },
+    {
+      "from_id": "java_programming",
+      "to_id": "generic_programming",
+      "from_label": "Java Programming",
+      "to_label": "Generic Programming",
+      "relation": "extends",
+      "reason": "Дженерики параметризують класи та методи Java."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми з Java",
+      "Завдання різної складності"
+    ],
+    "expected_artifacts": [
+      "Класи й колекції Java",
+      "Графічні об’єкти з обробниками подій",
+      "Файлові та багатопотокові програми"
+    ],
+    "implementation_tasks": [
+      "Розробити класи й відношення між ними",
+      "Обробляти колекції",
+      "Написати дженерики",
+      "Зберігати об’єкти",
+      "Досліджувати потоки"
+    ],
+    "engineering_practices": [
+      "Перевірка підзавдань практикуму",
+      "Використання стандартних бібліотек"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати призначення рефлексії."
+    ],
+    "practical_implementation": [
+      "Писати базові програми і створювати класи на Java.",
+      "Застосовувати об’єктно-орієнтовані принципи під час проєктування класів.",
+      "Обробляти колекції за допомогою інтерфейсів, лямбда-виразів і посилань на методи.",
+      "Будувати графічні інтерфейси й обробляти дії користувача.",
+      "Писати параметризовані класи та методи.",
+      "Зберігати об’єкти у файлах і працювати з потоками введення та виведення.",
+      "Створювати потоки, досліджувати їхні пріоритети та пояснювати синхронізацію."
+    ],
+    "analysis_validation": [
+      "Створювати потоки, досліджувати їхні пріоритети та пояснювати синхронізацію."
+    ],
+    "architecture_design": [
+      "Застосовувати об’єктно-орієнтовані принципи під час проєктування класів."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати призначення рефлексії."
+    ],
+    "what_student_can_build": [
+      "Класи й колекції Java",
+      "Графічні об’єкти з обробниками подій",
+      "Файлові та багатопотокові програми"
+    ],
+    "what_student_can_apply": [
+      "Писати базові програми і створювати класи на Java.",
+      "Застосовувати об’єктно-орієнтовані принципи під час проєктування класів.",
+      "Створювати потоки, досліджувати їхні пріоритети та пояснювати синхронізацію."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Писати базові програми і створювати класи на Java.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 1, 2, 4 — Основи Java; комп’ютерний практикум з побудови класу."
+    },
+    {
+      "claim": "Застосовувати об’єктно-орієнтовані принципи під час проєктування класів.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 2, 4 — Інкапсуляція, поліморфізм, спадкування; відношення між класами."
+    },
+    {
+      "claim": "Обробляти колекції за допомогою інтерфейсів, лямбда-виразів і посилань на методи.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 3, 4 — Collection Framework, лямбда-вирази й посилання на методи при обробці колекцій."
+    },
+    {
+      "claim": "Будувати графічні інтерфейси й обробляти дії користувача.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 2, 3, 4 — Swing API, AWT, створення графічних об’єктів і слухачів подій."
+    },
+    {
+      "claim": "Писати параметризовані класи та методи.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 3, 4 — Розроблення дженерик-класів і дженерик-методів."
+    },
+    {
+      "claim": "Зберігати об’єкти у файлах і працювати з потоками введення та виведення.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 3, 4 — Потоки введення й виведення; збереження об’єктів та іншої інформації у файлах."
+    },
+    {
+      "claim": "Пояснювати призначення рефлексії.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 2, 3 — Механізм рефлексії в Java."
+    },
+    {
+      "claim": "Створювати потоки, досліджувати їхні пріоритети та пояснювати синхронізацію.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 2, 3, 4 — Розробка потоків та дослідження пріоритету їх запуску; синхронізація."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Java.pdf",
+      "evidence_text": "с. 2 — Основи програмування. Частини 1 і 2; Алгоритми та структури даних. Частини 1 і 2; Алгоритми та структури даних. Частини 1 і 2; Комп’ютерна дискретна математика."
+    }
+  ],
+  "confidence": "high",
+  "legacy_recovery": {
+    "note": "Первісний JSON обрізаний на початку першої вихідної навички. Збережено всі завершені поля та останній уривок. Вихідні навички відновлено за силабусом.",
+    "recovered": {
+      "status": "ok",
+      "course_name": "Основи розробки програмного забезпечення на платформі Java",
+      "course_profile": {
+        "one_sentence_summary": "The course provides foundational knowledge and practical skills for developing software applications using the Java platform, focusing on OOP, collections, GUI, and multithreading.",
+        "short_summary": "This course covers core Java programming concepts including object-oriented programming, the Java Collections Framework, GUI development with Swing and AWT, generics, file I/O serialization, reflection, and multithreading. Students build practical software engineering skills through progressive computer practicums.",
+        "discipline_positioning": [
+          "Software Engineering",
+          "Computer Science"
+        ],
+        "course_nature": {
+          "theory_level": "medium",
+          "implementation_level": "high",
+          "research_orientation": "low",
+          "software_engineering_orientation": "high"
+        }
+      },
+      "domain_scores": [
+        {
+          "domain_id": "software_engineering",
+          "domain_label": "Software Engineering",
+          "score": 0.9
+        },
+        {
+          "domain_id": "desktop_application_development",
+          "domain_label": "Desktop Application Development",
+          "score": 0.8
+        },
+        {
+          "domain_id": "backend_development",
+          "domain_label": "Backend Development",
+          "score": 0.6
+        }
+      ],
+      "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 8,
+        "lectures_used_count": 8,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "Extracted from the official course syllabus."
+      },
+      "discipline_tags": [
+        "Java Programming",
+        "Software Engineering",
+        "Object-Oriented Programming",
+        "Desktop Development"
+      ],
+      "topic_tags": {
+        "core_concepts": [
+          "Java Virtual Machine (JVM)",
+          "Object-Oriented Programming",
+          "Generics",
+          "Reflection",
+          "Serialization",
+          "Multithreading"
+        ],
+        "methods_models": [
+          "Event-Driven Programming",
+          "Functional Programming Elements"
+        ],
+        "data_modalities": [
+          "Object Data",
+          "Collections",
+          "Data Streams"
+        ],
+        "problem_types": [
+          "Concurrency Management",
+          "GUI Event Handling",
+          "File I/O"
+        ],
+        "application_domains": [
+          "Software Development",
+          "Desktop Applications"
+        ],
+        "engineering_aspects": [
+          "Thread Synchronization",
+          "Deadlock Prevention",
+          "Event Listeners"
+        ]
+      },
+      "technology_tags": {
+        "programming_languages": [
+          "Java"
+        ],
+        "libraries_frameworks_tools_explicit": [
+          "Swing API",
+          "AWT",
+          "Java Collections Framework"
+        ],
+        "systems_platforms_explicit": [
+          "Java Platform"
+        ],
+        "technologies_inferred_strong": [
+          "JDK"
+        ],
+        "technologies_mentioned_in_resources_only": []
+      },
+      "input_skills_normalized": [
+        {
+          "skill_id": "programming_basics",
+          "skill_label": "Programming Basics",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Основи програмування. Частина 1,2"
+          ],
+          "evidence": [
+            "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 1,2»"
+          ]
+        },
+        {
+          "skill_id": "algorithms_and_data_structures",
+          "skill_label": "Algorithms and Data Structures",
+          "min_level_required": 2,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Алгоритми та структури даних. Частина 1,2"
+          ],
+          "evidence": [
+            "Вивчення дисципліни спирається на знання... «Алгоритми та структури даних. Частина 1,2»."
+          ]
+        },
+        {
+          "skill_id": "discrete_mathematics",
+          "skill_label": "Discrete Mathematics",
+          "min_level_required": 1,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Комп'ютерна дискретна математика"
+          ],
+          "evidence": [
+            "Вивчення дисципліни спирається на знання... «Комп'ютерна дискретна математика»."
+          ]
+        }
+      ],
+      "output_skills_normalized": []
+    },
+    "truncated_fragment": "    {\n      \"skill_id\": \"java_programming\",\n      \"\n"
+  },
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "confidence",
+      "legacy_recovery"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки програмного забезпечення на платформі Java.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  }
+}

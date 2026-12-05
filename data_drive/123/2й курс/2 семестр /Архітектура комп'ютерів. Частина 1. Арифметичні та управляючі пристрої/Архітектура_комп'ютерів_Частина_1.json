@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Архітектура комп'ютерів. Частина 1",
+  "course_profile": {
+    "one_sentence_summary": "Курс пояснює, як процесор виконує команди, і навчає проєктувати арифметико-логічні пристрої та мікропрограмне керування.",
+    "short_summary": "Студенти працюють із форматами даних, мікроопераціями, системами команд та мікропрограмами. У практикумі синтезують арифметичні й керувальні блоки та виконують завдання на мікроасемблері.",
+    "discipline_positioning": [
+      "Computer Architecture",
+      "Digital Electronics",
+      "Computer Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.99
+    },
+    {
+      "domain_id": "digital_electronics",
+      "domain_label": "Digital Electronics",
+      "score": 0.8
+    },
+    {
+      "domain_id": "computer_engineering",
+      "domain_label": "Computer Engineering",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
   "discipline_tags": [
     "Computer Architecture",
     "Von Neumann Architecture",
@@ -8,8 +51,317 @@
     "Control Units",
     "Microprogramming",
     "Instruction Set Architecture",
-    "Data Representation"
+    "Data Representation",
+    "Processor Architecture",
+    "Instruction Sets"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Processor datapath",
+      "Instruction set",
+      "Control unit",
+      "Microoperations",
+      "Data formats"
+    ],
+    "methods_models": [
+      "Microprogrammed control",
+      "Fixed- and floating-point arithmetic",
+      "Addressing modes",
+      "Hardwired control",
+      "RISC and CISC"
+    ],
+    "data_modalities": [
+      "Binary numbers",
+      "Machine instructions",
+      "Microinstructions"
+    ],
+    "problem_types": [
+      "Arithmetic unit synthesis",
+      "Control-unit design",
+      "Instruction execution"
+    ],
+    "application_domains": [
+      "Processor architecture",
+      "Computer design"
+    ],
+    "engineering_aspects": [
+      "Microassembler programming",
+      "Computer simulation",
+      "Lab breadboards"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Microassembly"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "COMP_I_R"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 3 — Дискретна математика"
+      ]
+    },
+    {
+      "skill_id": "analog_circuit_analysis",
+      "skill_label": "Analog Circuit Analysis",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Практична електроніка"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 3 — Практична електроніка"
+      ]
+    },
+    {
+      "skill_id": "boolean_logic",
+      "skill_label": "Boolean Logic",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Комп’ютерна логіка"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 3 — Комп’ютерна логіка"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектури фон Неймана й Гарвардська архітектура"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 3, 4 — Архітектури фон Неймана й Гарвардська архітектура. Підстава рівня 1 — тема лекцій або теоретичний результат."
+      ]
+    },
+    {
+      "skill_id": "computer_arithmetic",
+      "skill_label": "Computer Arithmetic",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції з фіксованою і плаваючою комою; обробка даних у практикумі"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 4, 5 — Операції з фіксованою і плаваючою комою; обробка даних у практикумі. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "alu_design",
+      "skill_label": "Arithmetic Logic Unit Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синтез арифметико-логічних пристроїв з розподіленою логікою"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 4, 5 — Синтез арифметико-логічних пристроїв з розподіленою логікою. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "microprogrammed_control_design",
+      "skill_label": "Microprogrammed Control Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синтез блоків мікропрограмного управління"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 4, 5 — Синтез блоків мікропрограмного управління. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "microassembly_programming",
+      "skill_label": "Microassembly Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмний комплекс COMP_I_R; програмування на мікроасемблері"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 5 — Програмний комплекс COMP_I_R; програмування на мікроасемблері. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "instruction_set_design",
+      "skill_label": "Instruction Set Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Формування системи команд процесора, розробка програм і мікропрограм"
+      ],
+      "evidence": [
+        "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf, с. 5 — Формування системи команд процесора, розробка програм і мікропрограм. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "boolean_logic",
+      "to_id": "alu_design",
+      "from_label": "Boolean Logic",
+      "to_label": "Arithmetic Logic Unit Design",
+      "relation": "supports",
+      "reason": "Логічний синтез потрібний для побудови вузлів АЛП."
+    },
+    {
+      "from_id": "computer_arithmetic",
+      "to_id": "alu_design",
+      "from_label": "Computer Arithmetic",
+      "to_label": "Arithmetic Logic Unit Design",
+      "relation": "supports",
+      "reason": "Арифметичні операції визначають функціональність АЛП."
+    },
+    {
+      "from_id": "microprogrammed_control_design",
+      "to_id": "microassembly_programming",
+      "from_label": "Microprogrammed Control Design",
+      "to_label": "Microassembly Programming",
+      "relation": "enables",
+      "reason": "Мікропрограми задають послідовність керувальних операцій."
+    },
+    {
+      "from_id": "microassembly_programming",
+      "to_id": "instruction_set_design",
+      "from_label": "Microassembly Programming",
+      "to_label": "Instruction Set Design",
+      "relation": "supports",
+      "reason": "Лабораторна поєднує формування системи команд із написанням відповідних мікропрограм."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Робота на лабораторних макетах або в системі моделювання",
+      "Робота з COMP_I_R"
+    ],
+    "expected_artifacts": [
+      "Синтезований арифметичний блок",
+      "Мікропрограми та навчальна система команд"
+    ],
+    "implementation_tasks": [
+      "Синтезувати АЛП і блок керування",
+      "Реалізувати перетворення даних на мікропрограмному рівні"
+    ],
+    "engineering_practices": [
+      "Моделювання блоків",
+      "Перевірка виконання команд"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати організацію типових архітектур комп’ютера."
+    ],
+    "practical_implementation": [
+      "Виконувати й аналізувати арифметичні операції на програмному та мікропрограмному рівнях.",
+      "Писати й перевіряти мікропрограми для оброблення даних."
+    ],
+    "analysis_validation": [
+      "Виконувати й аналізувати арифметичні операції на програмному та мікропрограмному рівнях."
+    ],
+    "architecture_design": [
+      "Синтезувати арифметико-логічний пристрій із розподіленою логікою.",
+      "Синтезувати блоки керування з мікропрограмною логікою.",
+      "Формувати навчальну систему команд процесора й мікропрограми до неї."
+    ],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати організацію типових архітектур комп’ютера."
+    ],
+    "what_student_can_build": [
+      "Синтезований арифметичний блок",
+      "Мікропрограми та навчальна система команд"
+    ],
+    "what_student_can_apply": [
+      "Виконувати й аналізувати арифметичні операції на програмному та мікропрограмному рівнях.",
+      "Писати й перевіряти мікропрограми для оброблення даних.",
+      "Синтезувати арифметико-логічний пристрій із розподіленою логікою.",
+      "Синтезувати блоки керування з мікропрограмною логікою."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Пояснювати організацію типових архітектур комп’ютера.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 3, 4 — Архітектури фон Неймана й Гарвардська архітектура."
+    },
+    {
+      "claim": "Виконувати й аналізувати арифметичні операції на програмному та мікропрограмному рівнях.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 4, 5 — Операції з фіксованою і плаваючою комою; обробка даних у практикумі."
+    },
+    {
+      "claim": "Синтезувати арифметико-логічний пристрій із розподіленою логікою.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 4, 5 — Синтез арифметико-логічних пристроїв з розподіленою логікою."
+    },
+    {
+      "claim": "Синтезувати блоки керування з мікропрограмною логікою.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 4, 5 — Синтез блоків мікропрограмного управління."
+    },
+    {
+      "claim": "Писати й перевіряти мікропрограми для оброблення даних.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 5 — Програмний комплекс COMP_I_R; програмування на мікроасемблері."
+    },
+    {
+      "claim": "Формувати навчальну систему команд процесора й мікропрограми до неї.",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 5 — Формування системи команд процесора, розробка програм і мікропрограм."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+      "evidence_text": "с. 3 — Дискретна математика; Практична електроніка; Комп’ютерна логіка."
+    }
+  ],
+  "confidence": "high",
+  "semester": 2,
   "technology_tags_explicit": [
     "AFDK",
     "Microassembler"
@@ -23,11 +375,43 @@
     "Practical Electronics",
     "Computer Logic"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course explicitly covers typical computer architecture, Von Neumann and Harvard architectures, arithmetic-logic units (ALUs), and control units.",
     "Topics explicitly include instruction set architecture (RISC and CISC), microprogramming, and the use of a microassembler.",
     "FPGA (ПЛІС) and Linux are mentioned in the program learning outcomes (ПРН).",
     "Prerequisites are explicitly listed in Section 2 as Discrete Mathematics, Practical Electronics, and Computer Logic."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "arkhitektura_komp_1_aryfm_ta_upravlyayuchi_prystroi.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  }
 }

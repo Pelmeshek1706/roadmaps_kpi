@@ -1,23 +1,373 @@
 {
-"status": "ok",
-"course_name": "Вища математика. Частина 3",
-"discipline_tags": [
-"Advanced Calculus",
-"Infinite Series",
-"Fourier Analysis",
-"Complex Analysis",
-"Operational Calculus",
-"Laplace Transform"
-],
-"technology_tags_explicit": [],
-"technology_tags_inferred": [],
-"prerequisite_tags": [
-"Analytic Geometry",
-"Calculus"
-],
-"confidence": "high",
-"evidence": [
-"The document explicitly outlines three main sections: 'Розділ 1. Ряди' (Series, including Fourier), 'Розділ 2. Теорія функцій комплексної змінної' (Theory of functions of a complex variable), and 'Розділ 3. Операційне числення' (Operational calculus / Laplace transform).",
-"Prerequisites explicitly include 'Аналітична геометрія' (Analytic Geometry) and 'Вища математика. Частина 1, 2' (Higher Mathematics Parts 1 & 2, which conventionally cover Calculus)."
-]
+  "course": 2,
+  "discipline_kind": "mandatory",
+  "status": "ok",
+  "course_name": "Вища математика. Частина 3",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає досліджувати ряди та функції комплексної змінної, застосовувати ряди Фур’є й перетворення Лапласа для розв’язування задач.",
+    "short_summary": "Студенти вивчають збіжність, гармонічний аналіз, комплексні функції та операційне числення. Типові задачі закріплюються на практичних заняттях та в індивідуальній розрахунковій роботі.",
+    "discipline_positioning": [
+      "Mathematical Analysis",
+      "Applied Mathematics",
+      "Signal Processing"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematical_analysis",
+      "domain_label": "Mathematical Analysis",
+      "score": 0.98
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.84
+    },
+    {
+      "domain_id": "signal_processing",
+      "domain_label": "Signal Processing",
+      "score": 0.42
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
+  "discipline_tags": [
+    "Advanced Calculus",
+    "Infinite Series",
+    "Fourier Analysis",
+    "Complex Analysis",
+    "Operational Calculus",
+    "Laplace Transform",
+    "Harmonic Analysis"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Numerical and functional series",
+      "Power series",
+      "Complex functions",
+      "Singularities",
+      "Residues"
+    ],
+    "methods_models": [
+      "Convergence criteria",
+      "Taylor and Laurent series",
+      "Fourier series and integral",
+      "Laplace transform",
+      "Operational method"
+    ],
+    "data_modalities": [
+      "Periodic functions",
+      "Complex-valued functions"
+    ],
+    "problem_types": [
+      "Convergence testing",
+      "Function approximation",
+      "Complex integration",
+      "Differential and integral equations"
+    ],
+    "application_domains": [
+      "Mathematical analysis",
+      "Harmonic analysis"
+    ],
+    "engineering_aspects": [
+      "Analytical calculations"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "analytic_geometry",
+      "skill_label": "Analytic Geometry",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналітична геометрія"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3 — Аналітична геометрія"
+      ]
+    },
+    {
+      "skill_id": "integral_calculus",
+      "skill_label": "Integral Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Вища математика. Частина 1; Вища математика. Частина 2"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3 — Вища математика. Частина 1; Вища математика. Частина 2"
+      ]
+    },
+    {
+      "skill_id": "differential_calculus",
+      "skill_label": "Differential Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Вища математика. Частина 1; Вища математика. Частина 2"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3 — Вища математика. Частина 1; Вища математика. Частина 2"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "series_convergence_analysis",
+      "skill_label": "Series Convergence Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ознаки збіжності числових рядів, області збіжності функціональних і степеневих рядів"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3, 4 — Ознаки збіжності числових рядів, області збіжності функціональних і степеневих рядів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "taylor_laurent_expansion",
+      "skill_label": "Taylor and Laurent Expansions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розвинення функцій у ряди Тейлора та Лорана"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3, 4 — Розвинення функцій у ряди Тейлора та Лорана. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "fourier_analysis",
+      "skill_label": "Fourier Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ряди Фур’є та інтеграл Фур’є"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3, 4 — Ряди Фур’є та інтеграл Фур’є. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "complex_analysis",
+      "skill_label": "Complex Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Диференціювання й інтегрування комплексних функцій, класифікація особливих точок, обчислення лишків"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3, 4 — Диференціювання й інтегрування комплексних функцій, класифікація особливих точок, обчислення лишків. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "laplace_transform",
+      "skill_label": "Laplace Transform",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пряме й обернене перетворення Лапласа; операторний метод"
+      ],
+      "evidence": [
+        "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf, с. 3, 4 — Пряме й обернене перетворення Лапласа; операторний метод. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "series_convergence_analysis",
+      "to_id": "taylor_laurent_expansion",
+      "from_label": "Series Convergence Analysis",
+      "to_label": "Taylor and Laurent Expansions",
+      "relation": "supports",
+      "reason": "Дослідження збіжності потрібне для обґрунтування розкладів функцій."
+    },
+    {
+      "from_id": "complex_analysis",
+      "to_id": "taylor_laurent_expansion",
+      "from_label": "Complex Analysis",
+      "to_label": "Taylor and Laurent Expansions",
+      "relation": "supports",
+      "reason": "Розклад Лорана використовується під час дослідження особливостей комплексних функцій."
+    },
+    {
+      "from_id": "integral_calculus",
+      "to_id": "fourier_analysis",
+      "from_label": "Integral Calculus",
+      "to_label": "Fourier Analysis",
+      "relation": "supports",
+      "reason": "Коефіцієнти Фур’є та інтеграл Фур’є обчислюються методами інтегрування."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Практичні заняття",
+      "Індивідуальна розрахункова робота"
+    ],
+    "expected_artifacts": [
+      "Розв’язання типових задач та розрахункова робота"
+    ],
+    "implementation_tasks": [
+      "Дослідити ряди",
+      "Побудувати розклади Фур’є, Тейлора та Лорана",
+      "Застосувати операторний метод"
+    ],
+    "engineering_practices": [
+      "Захист розрахункової роботи частинами"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Досліджувати числові й функціональні ряди на збіжність.",
+      "Розкладати функції у тригонометричні ряди Фур’є та пояснювати їх застосування.",
+      "Класифікувати особливі точки, обчислювати лишки та інтеграли комплексних функцій."
+    ],
+    "practical_implementation": [
+      "Розкладати функції в ряди Тейлора й Лорана та виконувати наближені обчислення.",
+      "Розкладати функції у тригонометричні ряди Фур’є та пояснювати їх застосування.",
+      "Застосовувати перетворення Лапласа до диференціальних та інтегральних рівнянь."
+    ],
+    "analysis_validation": [
+      "Досліджувати числові й функціональні ряди на збіжність.",
+      "Класифікувати особливі точки, обчислювати лишки та інтеграли комплексних функцій."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Досліджувати числові й функціональні ряди на збіжність.",
+      "Розкладати функції у тригонометричні ряди Фур’є та пояснювати їх застосування.",
+      "Класифікувати особливі точки, обчислювати лишки та інтеграли комплексних функцій."
+    ],
+    "what_student_can_build": [
+      "Розв’язання типових задач та розрахункова робота"
+    ],
+    "what_student_can_apply": [
+      "Розкладати функції в ряди Тейлора й Лорана та виконувати наближені обчислення.",
+      "Розкладати функції у тригонометричні ряди Фур’є та пояснювати їх застосування.",
+      "Досліджувати числові й функціональні ряди на збіжність.",
+      "Класифікувати особливі точки, обчислювати лишки та інтеграли комплексних функцій."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Досліджувати числові й функціональні ряди на збіжність.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3, 4 — Ознаки збіжності числових рядів, області збіжності функціональних і степеневих рядів."
+    },
+    {
+      "claim": "Розкладати функції в ряди Тейлора й Лорана та виконувати наближені обчислення.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3, 4 — Розвинення функцій у ряди Тейлора та Лорана."
+    },
+    {
+      "claim": "Розкладати функції у тригонометричні ряди Фур’є та пояснювати їх застосування.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3, 4 — Ряди Фур’є та інтеграл Фур’є."
+    },
+    {
+      "claim": "Класифікувати особливі точки, обчислювати лишки та інтеграли комплексних функцій.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3, 4 — Диференціювання й інтегрування комплексних функцій, класифікація особливих точок, обчислення лишків."
+    },
+    {
+      "claim": "Застосовувати перетворення Лапласа до диференціальних та інтегральних рівнянь.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3, 4 — Пряме й обернене перетворення Лапласа; операторний метод."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+      "evidence_text": "с. 3 — Аналітична геометрія; Вища математика. Частина 1; Вища математика. Частина 2; Вища математика. Частина 1; Вища математика. Частина 2."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Analytic Geometry",
+    "Calculus"
+  ],
+  "legacy_evidence": [
+    "The document explicitly outlines three main sections: 'Розділ 1. Ряди' (Series, including Fourier), 'Розділ 2. Теорія функцій комплексної змінної' (Theory of functions of a complex variable), and 'Розділ 3. Операційне числення' (Operational calculus / Laplace transform).",
+    "Prerequisites explicitly include 'Аналітична геометрія' (Analytic Geometry) and 'Вища математика. Частина 1, 2' (Higher Mathematics Parts 1 & 2, which conventionally cover Calculus)."
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "ФІОТ_Силабус_ВМ_3_(ІО-41-46)_2025_-_2026.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          11
+        ]
+      }
+    ]
+  }
 }

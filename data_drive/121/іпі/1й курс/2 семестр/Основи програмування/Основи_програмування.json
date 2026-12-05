@@ -24,10 +24,330 @@
   ],
   "confidence": "high",
   "evidence": [
-    "The course focuses on OOP paradigm using C#: classes, objects, inheritance, polymorphism, interfaces, delegates, events, lambda expressions, and LINQ.",
-    "Data structures covered include stacks, queues, linked lists, binary search trees, and .NET Collections/Collections.Generic.",
-    "Prerequisites explicitly listed: 'Основи програмування - 1. Базові конструкції' and 'Алгоритми і структури даних - 1. Основи алгоритмізації'.",
-    "Tools explicitly mentioned: EPAM Learn platform, Autocode for automated code checking, global repository at autocode.git.epam.com, MS Visual Studio, MSDN.",
-    "Literature includes Herbert Schildt's C# 4.0 Complete Reference and EPAM .NET Fundamentals course."
-  ]
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_програмування.json",
+      "evidence_text": "The course focuses on OOP paradigm using C#: classes, objects, inheritance, polymorphism, interfaces, delegates, events, lambda expressions, and LINQ."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_програмування.json",
+      "evidence_text": "Data structures covered include stacks, queues, linked lists, binary search trees, and .NET Collections/Collections.Generic."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_програмування.json",
+      "evidence_text": "Prerequisites explicitly listed: 'Основи програмування - 1. Базові конструкції' and 'Алгоритми і структури даних - 1. Основи алгоритмізації'."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_програмування.json",
+      "evidence_text": "Tools explicitly mentioned: EPAM Learn platform, Autocode for automated code checking, global repository at autocode.git.epam.com, MS Visual Studio, MSDN."
+    },
+    {
+      "claim": "Початковий запис",
+      "source_type": "legacy_record",
+      "source_title": "Основи_програмування.json",
+      "evidence_text": "Literature includes Herbert Schildt's C# 4.0 Complete Reference and EPAM .NET Fundamentals course."
+    },
+    {
+      "claim": "Практична підготовка",
+      "source_type": "syllabus",
+      "source_title": "OP_2_24_25_1_2_denna.pdf, с. 7, 9, 10",
+      "evidence_text": "Вісім лабораторних робіт із поданням вихідного коду C# та захистом робіт."
+    },
+    {
+      "claim": "Інструменти",
+      "source_type": "syllabus",
+      "source_title": "OP_2_24_25_1_2_denna.pdf, с. 5, 7",
+      "evidence_text": "Visual Studio згадано в літературі, а код робіт здають у репозиторій Autocode."
+    }
+  ],
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає розробляти прикладні програми на C# із використанням класів, інтерфейсів, успадкування, поліморфізму та стандартних засобів .NET.",
+    "short_summary": "Студенти переходять від функцій і процедур до класів, абстракцій і обробки винятків. У практикумах реалізують структури даних, делегати та події, а в лекціях також розглядають лямбда-вирази й LINQ.",
+    "discipline_positioning": [
+      "Programming Paradigms and Methodologies",
+      "Software Design and Patterns"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Використано силабус OP_2_24_25_1_2_denna.pdf. Зміст і практичні завдання опрацьовано за розділами силабусу."
+  },
+  "domain_scores": [
+    {
+      "domain_id": "programming_paradigms",
+      "domain_label": "Programming Paradigms and Methodologies",
+      "score": 1
+    },
+    {
+      "domain_id": "software_design",
+      "domain_label": "Software Design and Patterns",
+      "score": 0.7
+    }
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Процедурне та об’єктно-орієнтоване програмування",
+      "Класи та об’єкти",
+      "Інкапсуляція",
+      "Успадкування і поліморфізм",
+      "Інтерфейси",
+      "Винятки"
+    ],
+    "methods_models": [
+      "C#",
+      "Делегати і події",
+      "Лямбда-вирази",
+      "LINQ"
+    ],
+    "data_modalities": [
+      "Колекції та структури даних"
+    ],
+    "problem_types": [
+      "Розробка прикладних програм",
+      "Обробка виняткових ситуацій"
+    ],
+    "application_domains": [
+      "Розробка ПЗ на .NET"
+    ],
+    "engineering_aspects": [
+      "Контроль версій",
+      "Захист коду"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "LINQ",
+      "Git"
+    ],
+    "systems_platforms_explicit": [
+      ".NET",
+      "Autocode"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Visual Studio"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування - 1. Базові конструкції"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Основи програмування - 1. Базові конструкції»."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми і структури даних - 1. Основи алгоритмізації"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 3. Названо в розділі пререквізитів: «Алгоритми і структури даних - 1. Основи алгоритмізації»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "csharp_programming",
+      "skill_label": "C# programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мова програмування С#",
+        "Лабораторні заняття"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 1, 7, 8. Лабораторні та практичні вправи виконуються на C#."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-oriented programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Опис та використання класів",
+        "Успадкування",
+        "Поліморфізм",
+        "Інтерфейси"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 3, 7, 8. Чотири лабораторні з класів, успадкування, поліморфізму та інтерфейсів."
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Exception handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробка виключень"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 3, 7. Окрема лабораторна робота з обробки винятків."
+      ]
+    },
+    {
+      "skill_id": "data_structure_implementation",
+      "skill_label": "Data structure implementation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Побудова та використання структур даних"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 7. Комп’ютерний практикум з побудови та використання структур даних."
+      ]
+    },
+    {
+      "skill_id": "event_driven_programming",
+      "skill_label": "Event-driven programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Делегати та події"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 4, 7. Лабораторна робота з делегатів і подій."
+      ]
+    },
+    {
+      "skill_id": "linq_queries",
+      "skill_label": "LINQ queries",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Запити LINQ",
+        "Фільтрація"
+      ],
+      "evidence": [
+        "OP_2_24_25_1_2_denna.pdf, с. 4, 6, 8. Лекційні теми та практичне заняття охоплюють написання запитів LINQ."
+      ]
+    }
+  ],
+  "curricular_relations": [],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми",
+      "Практичні заняття"
+    ],
+    "expected_artifacts": [
+      "Вихідний код C# у репозиторії",
+      "Лабораторні звіти"
+    ],
+    "implementation_tasks": [
+      "Створення функцій і класів",
+      "Реалізація інтерфейсів і обробки винятків",
+      "Побудова структур даних",
+      "Реалізація делегатів та подій"
+    ],
+    "engineering_practices": [
+      "Зберігання коду в репозиторії",
+      "Захист лабораторних робіт"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати об’єктно-орієнтовані абстракції, модульність і засоби обробки винятків у C#."
+    ],
+    "practical_implementation": [
+      "Реалізовувати класи, успадкування, поліморфізм, інтерфейси та обробники подій і винятків у прикладних програмах."
+    ],
+    "analysis_validation": [
+      "Порівнювати види успадкування та поліморфізму в типових задачах."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати об’єктно-орієнтовані абстракції, модульність і засоби обробки винятків у C#."
+    ],
+    "what_student_can_build": [
+      "Вихідний код C# у репозиторії",
+      "Лабораторні звіти"
+    ],
+    "what_student_can_apply": [
+      "Реалізовувати класи, успадкування, поліморфізм, інтерфейси та обробники подій і винятків у прикладних програмах.",
+      "Порівнювати види успадкування та поліморфізму в типових задачах."
+    ]
+  },
+  "modified": {
+    "attributes": [
+      "course_profile",
+      "source_coverage",
+      "domain_scores",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "file": "OP_2_24_25_1_2_denna.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  }
 }

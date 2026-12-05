@@ -594,54 +594,6 @@
   },
   "curricular_relations": [
     {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_programming_1_fundamentals",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Programming 1. Fundamentals of Programming",
-      "relation": "requires",
-      "reason": "Section 2, p. 3, explicitly names Programming 1 as the prerequisite; it does not name a prerequisite programming language."
-    },
-    {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_theory_of_algorithms",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Theory of Algorithms",
-      "relation": "supports",
-      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
-    },
-    {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_databases",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Databases",
-      "relation": "supports",
-      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
-    },
-    {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_software_engineering_and_teamwork",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Software Engineering and Teamwork",
-      "relation": "supports",
-      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
-    },
-    {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_systems_theory_and_analysis",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Systems Theory and Systems Analysis",
-      "relation": "supports",
-      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
-    },
-    {
-      "from_id": "course_programming_2_ft233",
-      "to_id": "course_distributed_information_processing",
-      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
-      "to_label": "Distributed Information Processing Systems",
-      "relation": "supports",
-      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
-    },
-    {
       "from_id": "csharp_basics",
       "to_id": "class_implementation",
       "from_label": "Write basic C# programs in .NET",
@@ -826,5 +778,18 @@
       "evidence_text": "Платформа .NET та мова програмування C# 8.0; C# 8.0 and .NET Core 3.0 – Modern Cross-Platform Development."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "curricular_relations"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_1курс_Програмування_2_Силабус_26_27_дистанційна.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  }
 }

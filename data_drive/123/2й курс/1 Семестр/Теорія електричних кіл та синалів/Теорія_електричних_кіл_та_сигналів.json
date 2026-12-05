@@ -1,6 +1,49 @@
 {
+  "course": 2,
+  "discipline_kind": "mandatory",
   "status": "ok",
   "course_name": "Теорія електричних кіл та сигналів ",
+  "course_profile": {
+    "one_sentence_summary": "Курс навчає розраховувати електричні кола, досліджувати сигнали й перевіряти розрахунки лабораторними вимірюваннями.",
+    "short_summary": "Студенти аналізують кола постійного й змінного струму, пасивні чотириполюсники, несинусоїдні сигнали та перехідні процеси в RC, RL і RLC-колах.",
+    "discipline_positioning": [
+      "Electrical Engineering",
+      "Circuit Analysis",
+      "Signal Processing"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "electrical_engineering",
+      "domain_label": "Electrical Engineering",
+      "score": 0.98
+    },
+    {
+      "domain_id": "circuit_analysis",
+      "domain_label": "Circuit Analysis",
+      "score": 0.95
+    },
+    {
+      "domain_id": "signal_processing",
+      "domain_label": "Signal Processing",
+      "score": 0.65
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
+  },
   "discipline_tags": [
     "Circuit Theory",
     "Signal Processing",
@@ -8,8 +51,361 @@
     "Transient Analysis",
     "AC/DC Circuits",
     "Semiconductor Devices",
-    "Digital Circuits"
+    "Digital Circuits",
+    "Circuit Modeling"
   ],
+  "topic_tags": {
+    "core_concepts": [
+      "Ohm’s law",
+      "Kirchhoff’s laws",
+      "DC and AC circuits",
+      "Passive two-port networks",
+      "RLC transients",
+      "Semiconductor elements"
+    ],
+    "methods_models": [
+      "Equivalent circuit transformations",
+      "Phasor analysis",
+      "Fourier analysis",
+      "Computer algebra",
+      "Circuit simulation"
+    ],
+    "data_modalities": [
+      "Currents and voltages",
+      "Periodic signals",
+      "RLC transients"
+    ],
+    "problem_types": [
+      "Steady-state circuit calculation",
+      "Signal conversion",
+      "Experimental circuit verification"
+    ],
+    "application_domains": [
+      "Electrical engineering",
+      "Electronics"
+    ],
+    "engineering_aspects": [
+      "Circuit modeling",
+      "Experimental measurements",
+      "Laboratory protocols"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Матрична алгебра"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Матрична алгебра"
+      ]
+    },
+    {
+      "skill_id": "differential_equations",
+      "skill_label": "Differential Equations",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Диференційні рівняння"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Диференційні рівняння"
+      ]
+    },
+    {
+      "skill_id": "complex_analysis",
+      "skill_label": "Complex Analysis",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія функцій комплексної змінної"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Теорія функцій комплексної змінної"
+      ]
+    },
+    {
+      "skill_id": "fourier_analysis",
+      "skill_label": "Fourier Analysis",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення Фур’є"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Перетворення Фур’є"
+      ]
+    },
+    {
+      "skill_id": "laplace_transform",
+      "skill_label": "Laplace Transform",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення Лапласа"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Перетворення Лапласа"
+      ]
+    },
+    {
+      "skill_id": "numerical_methods",
+      "skill_label": "Numerical Methods",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Чисельні методи розв’язання алгебраїчних і диференційних рівнянь"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Чисельні методи розв’язання алгебраїчних і диференційних рівнянь"
+      ]
+    },
+    {
+      "skill_id": "electricity_and_magnetism",
+      "skill_label": "Electricity and Magnetism",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фізика — електрика та магнетизм"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 2 — Фізика — електрика та магнетизм"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "dc_circuit_analysis",
+      "skill_label": "DC Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Експериментальна перевірка законів Ома та Кірхгофа; еквівалентні перетворення"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 4, 5 — Експериментальна перевірка законів Ома та Кірхгофа; еквівалентні перетворення. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "ac_circuit_analysis",
+      "skill_label": "AC Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розрахунок і дослідження однофазних кіл змінного струму"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 4, 5 — Розрахунок і дослідження однофазних кіл змінного струму. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "two_port_network_analysis",
+      "skill_label": "Two-Port Network Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання, розрахунок і дослідження пасивного чотириполюсника"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 5 — Моделювання, розрахунок і дослідження пасивного чотириполюсника. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "transient_circuit_analysis",
+      "skill_label": "Transient Circuit Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження перехідних процесів у RC, RL і RLC-колах"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 5 — Дослідження перехідних процесів у RC, RL і RLC-колах. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "periodic_signal_analysis",
+      "skill_label": "Periodic Signal Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження несинусоїдних періодичних сигналів у лінійних електричних колах"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 4, 5 — Дослідження несинусоїдних періодичних сигналів у лінійних електричних колах. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "computer_algebra_circuit_modeling",
+      "skill_label": "Computer Algebra Circuit Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання системи комп’ютерної алгебри для дослідження математичної моделі кола"
+      ],
+      "evidence": [
+        "Теорія електричних кіл та сигналів Силабус_2025.pdf, с. 5 — Використання системи комп’ютерної алгебри для дослідження математичної моделі кола. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "linear_algebra",
+      "to_id": "dc_circuit_analysis",
+      "from_label": "Linear Algebra",
+      "to_label": "DC Circuit Analysis",
+      "relation": "supports",
+      "reason": "Матрична алгебра допомагає розв’язувати системи рівнянь Кірхгофа."
+    },
+    {
+      "from_id": "differential_equations",
+      "to_id": "transient_circuit_analysis",
+      "from_label": "Differential Equations",
+      "to_label": "Transient Circuit Analysis",
+      "relation": "supports",
+      "reason": "Перехідні процеси описуються диференціальними рівняннями."
+    },
+    {
+      "from_id": "ac_circuit_analysis",
+      "to_id": "two_port_network_analysis",
+      "from_label": "AC Circuit Analysis",
+      "to_label": "Two-Port Network Analysis",
+      "relation": "applies_to",
+      "reason": "Практикум поширює розрахунок змінного струму на пасивні чотириполюсники."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Лабораторні експерименти",
+      "Практичні розрахункові заняття"
+    ],
+    "expected_artifacts": [
+      "Розрахункові моделі електричних кіл",
+      "Протоколи лабораторних робіт"
+    ],
+    "implementation_tasks": [
+      "Розрахувати коло змінного струму",
+      "Перевірити закони Ома й Кірхгофа",
+      "Дослідити чотириполюсники й перехідні режими"
+    ],
+    "engineering_practices": [
+      "Експериментальна перевірка розрахунків",
+      "Опрацювання даних лабораторних робіт"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розраховувати лінійні кола постійного струму й експериментально перевіряти закони Ома та Кірхгофа."
+    ],
+    "practical_implementation": [
+      "Розраховувати й досліджувати однофазні кола змінного струму.",
+      "Застосовувати комп’ютерну алгебру для моделювання та розрахунку електричних кіл."
+    ],
+    "analysis_validation": [
+      "Розраховувати лінійні кола постійного струму й експериментально перевіряти закони Ома та Кірхгофа.",
+      "Розраховувати й досліджувати однофазні кола змінного струму.",
+      "Моделювати й досліджувати пасивні чотириполюсники.",
+      "Досліджувати перехідні процеси в RC, RL і RLC-колах.",
+      "Досліджувати проходження несинусоїдних сигналів у лінійних колах."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Розраховувати лінійні кола постійного струму й експериментально перевіряти закони Ома та Кірхгофа."
+    ],
+    "what_student_can_build": [
+      "Розрахункові моделі електричних кіл",
+      "Протоколи лабораторних робіт"
+    ],
+    "what_student_can_apply": [
+      "Розраховувати й досліджувати однофазні кола змінного струму.",
+      "Застосовувати комп’ютерну алгебру для моделювання та розрахунку електричних кіл.",
+      "Розраховувати лінійні кола постійного струму й експериментально перевіряти закони Ома та Кірхгофа."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Розраховувати лінійні кола постійного струму й експериментально перевіряти закони Ома та Кірхгофа.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 4, 5 — Експериментальна перевірка законів Ома та Кірхгофа; еквівалентні перетворення."
+    },
+    {
+      "claim": "Розраховувати й досліджувати однофазні кола змінного струму.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 4, 5 — Розрахунок і дослідження однофазних кіл змінного струму."
+    },
+    {
+      "claim": "Моделювати й досліджувати пасивні чотириполюсники.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 5 — Моделювання, розрахунок і дослідження пасивного чотириполюсника."
+    },
+    {
+      "claim": "Досліджувати перехідні процеси в RC, RL і RLC-колах.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 5 — Дослідження перехідних процесів у RC, RL і RLC-колах."
+    },
+    {
+      "claim": "Досліджувати проходження несинусоїдних сигналів у лінійних колах.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 4, 5 — Дослідження несинусоїдних періодичних сигналів у лінійних електричних колах."
+    },
+    {
+      "claim": "Застосовувати комп’ютерну алгебру для моделювання та розрахунку електричних кіл.",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 5 — Використання системи комп’ютерної алгебри для дослідження математичної моделі кола."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+      "evidence_text": "с. 2 — Матрична алгебра; Диференційні рівняння; Теорія функцій комплексної змінної; Перетворення Фур’є; Перетворення Лапласа; Чисельні методи розв’язання алгебраїчних і диференційних рівнянь; Фізика — електрика та магнетизм."
+    }
+  ],
+  "confidence": "high",
+  "semester": 1,
   "technology_tags_explicit": [
     "Computer Algebra Systems (CAS)"
   ],
@@ -24,10 +420,43 @@
     "Complex Analysis",
     "Physics (Electricity and Magnetism)"
   ],
-  "confidence": "high",
-  "evidence": [
+  "legacy_evidence": [
     "The course covers the theory of electric and magnetic circuits, linear circuits (DC, AC, non-sinusoidal), transient processes, semiconductor elements, and digital circuits.",
     "The document explicitly mentions the use of 'computer algebra systems' and modern software packages for modeling and calculating electrical circuits.",
     "Prerequisites are explicitly listed as Higher Mathematics (including matrix algebra, differential equations, complex variables, and Fourier/Laplace transforms) and Physics (electricity and magnetism)."
-  ]
+  ],
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "semester",
+      "legacy_evidence"
+    ],
+    "sources": [
+      {
+        "file": "Теорія електричних кіл та сигналів Силабус_2025.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  }
 }

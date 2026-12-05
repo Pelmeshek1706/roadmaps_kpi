@@ -1,13 +1,15 @@
 {
+  "course": 2,
+  "discipline_kind": "elective",
   "status": "ok",
   "course_name": "Основи клієнтської розробки",
   "course_profile": {
-    "one_sentence_summary": "The course provides foundational knowledge and practical skills in client-side web development using HTML, CSS, JavaScript, and Git version control.",
-    "short_summary": "This frontend development course covers the creation of interactive web pages and collaborative project management. Students learn to structure documents with HTML, style them with CSS, add interactivity using JavaScript (including DOM manipulation and event handling), and manage team workflows using Git and GitHub.",
+    "one_sentence_summary": "Курс навчає створювати інтерактивні вебсторінки на HTML, CSS і JavaScript та спільно працювати над проєктом у Git.",
+    "short_summary": "Студенти створюють багатосторінковий проєкт, оформлюють його стилями, додають браузерні сценарії та обробники подій і відпрацьовують командний процес Git.",
     "discipline_positioning": [
+      "Frontend Development",
       "Software Engineering",
-      "Web Development",
-      "Frontend Development"
+      "Web Design"
     ],
     "course_nature": {
       "theory_level": "medium",
@@ -20,17 +22,17 @@
     {
       "domain_id": "frontend_development",
       "domain_label": "Frontend Development",
-      "score": 0.95
+      "score": 0.98
     },
     {
       "domain_id": "software_engineering",
       "domain_label": "Software Engineering",
-      "score": 0.7
+      "score": 0.69
     },
     {
       "domain_id": "web_design",
       "domain_label": "Web Design",
-      "score": 0.6
+      "score": 0.62
     }
   ],
   "source_coverage": {
@@ -40,44 +42,49 @@
     "lab_works_used_count": 8,
     "lectures_used_count": 18,
     "extra_materials_used_count": 0,
-    "coverage_comment": "Extracted from the official syllabus detailing 18 lectures, 8 lab works, and independent study topics."
+    "coverage_comment": "Опрацьовано цілі, пререквізити, результати навчання, тематичний план і завдання з офіційного силабуса."
   },
   "discipline_tags": [
     "Frontend Development",
     "Web Technologies",
-    "Software Development Lifecycle"
+    "Software Development Lifecycle",
+    "Version Control",
+    "Browser Programming",
+    "HTML and CSS"
   ],
   "topic_tags": {
     "core_concepts": [
-      "Client-side Architecture",
       "Document Object Model (DOM)",
       "Browser Object Model (BOM)",
-      "Event Bubbling and Delegation",
-      "Version Control"
+      "Browser events",
+      "Version control",
+      "CSS cascade"
     ],
     "methods_models": [
-      "Semantic HTML Markup",
-      "CSS Positioning and Layout",
-      "Distributed Version Control Workflows"
+      "HTML markup",
+      "CSS selectors and positioning",
+      "DOM traversal and mutation",
+      "Event bubbling and delegation",
+      "Distributed version control"
     ],
     "data_modalities": [
-      "HTML Documents",
-      "CSS Stylesheets",
-      "JavaScript Objects"
+      "HTML documents",
+      "CSS stylesheets",
+      "JavaScript objects",
+      "Form inputs"
     ],
     "problem_types": [
-      "User Interface Implementation",
-      "Client-side Interactivity",
-      "Code Merging and Conflict Resolution"
+      "Interactive web pages",
+      "Merge conflicts",
+      "Event handling"
     ],
     "application_domains": [
-      "Web Applications",
-      "Websites"
+      "Client-side web development"
     ],
     "engineering_aspects": [
-      "Collaborative Development",
-      "Code Versioning",
-      "UI/UX Implementation"
+      "Collaborative development",
+      "Git branching and merging",
+      "External styles and scripts"
     ]
   },
   "technology_tags": {
@@ -90,14 +97,11 @@
       "Git"
     ],
     "systems_platforms_explicit": [
-      "GitHub"
+      "GitHub",
+      "Web browsers"
     ],
-    "technologies_inferred_strong": [
-      "Web Browsers"
-    ],
-    "technologies_mentioned_in_resources_only": [
-      "Visual Studio Code"
-    ]
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
   },
   "input_skills_normalized": [
     {
@@ -111,7 +115,7 @@
         "Базові знання з основ програмування"
       ],
       "evidence": [
-        "Пререквізити: Базові знання з основ програмування"
+        "Основи клієнтської розробки.pdf, с. 2 — Базові знання з основ програмування"
       ]
     }
   ],
@@ -124,14 +128,10 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "систем контролю версій",
-        "Git",
-        "GitHub",
-        "командна робота"
+        "Створити репозиторій і гілки, змоделювати роботу двох користувачів, усунути конфлікти злиття"
       ],
       "evidence": [
-        "працювати з проєктом в СКВ, додавати проєкти, створювати гілки для розподілу функцій в проєкті",
-        "Усунути конфлікти за допомогою засобів СКВ."
+        "Основи клієнтської розробки.pdf, с. 6, 7 — Створити репозиторій і гілки, змоделювати роботу двох користувачів, усунути конфлікти злиття. Підстава рівня 3 — самостійне виконання індивідуального завдання."
       ]
     },
     {
@@ -142,11 +142,10 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "мови розмітки HTML",
-        "HTML. Структура документа"
+        "Створити чотири HTML-сторінки за обраною тематикою, додати заголовки, посилання, списки й таблиці"
       ],
       "evidence": [
-        "володіти мовою HTML, застосовувати її конструкції для побудови веб-сторінок"
+        "Основи клієнтської розробки.pdf, с. 6, 7 — Створити чотири HTML-сторінки за обраною тематикою, додати заголовки, посилання, списки й таблиці. Підстава рівня 3 — самостійне виконання індивідуального завдання."
       ]
     },
     {
@@ -157,11 +156,10 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "каскадних таблиць стилів CSS",
-        "верстки"
+        "Оформити сторінки власного проєкту зовнішнім CSS, застосувати селектори та позиціонування"
       ],
       "evidence": [
-        "володіти мовою ССЅ, застосовувати правила та конструкції для стилізації веб-сторінок"
+        "Основи клієнтської розробки.pdf, с. 7, 8 — Оформити сторінки власного проєкту зовнішнім CSS, застосувати селектори та позиціонування. Підстава рівня 3 — самостійне виконання індивідуального завдання."
       ]
     },
     {
@@ -172,13 +170,419 @@
       "source": "explicit",
       "confidence": "high",
       "raw_mentions": [
-        "мова JavaScript",
-        "написанням стриптів"
+        "Написати власні скрипти й функції до сторінок обраної тематики"
       ],
       "evidence": [
-        "володіти мовою JavaScript, писати скрипти"
+        "Основи клієнтської розробки.pdf, с. 8 — Написати власні скрипти й функції до сторінок обраної тематики. Підстава рівня 3 — самостійне виконання індивідуального завдання."
       ]
     },
     {
       "skill_id": "dom_manipulation",
-      "skill
+      "skill_label": "DOM Manipulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вибір і зміна DOM-вузлів, створення та видалення елементів"
+      ],
+      "evidence": [
+        "Основи клієнтської розробки.pdf, с. 6, 8 — Вибір і зміна DOM-вузлів, створення та видалення елементів. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "browser_event_handling",
+      "skill_label": "Browser Event Handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробники подій, addEventListener, спливання й делегування"
+      ],
+      "evidence": [
+        "Основи клієнтської розробки.pdf, с. 8, 9 — Обробники подій, addEventListener, спливання й делегування. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    },
+    {
+      "skill_id": "browser_object_model",
+      "skill_label": "Browser Object Model",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи JavaScript для DOM і BOM; перенаправлення браузера через location"
+      ],
+      "evidence": [
+        "Основи клієнтської розробки.pdf, с. 2, 8 — Методи JavaScript для DOM і BOM; перенаправлення браузера через location. Підстава рівня 2 — застосування в навчальному практикумі або типових задачах."
+      ]
+    }
+  ],
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "javascript_programming",
+      "from_label": "Programming Basics",
+      "to_label": "JavaScript Programming",
+      "relation": "supports",
+      "reason": "Сценарії використовують змінні, умови та цикли."
+    },
+    {
+      "from_id": "html_markup",
+      "to_id": "css_styling",
+      "from_label": "HTML Markup",
+      "to_label": "CSS Styling",
+      "relation": "enables",
+      "reason": "Таблиця стилів оформлює елементи розмітки."
+    },
+    {
+      "from_id": "html_markup",
+      "to_id": "dom_manipulation",
+      "from_label": "HTML Markup",
+      "to_label": "DOM Manipulation",
+      "relation": "supports",
+      "reason": "Елементи HTML стають вузлами DOM."
+    },
+    {
+      "from_id": "javascript_programming",
+      "to_id": "browser_event_handling",
+      "from_label": "JavaScript Programming",
+      "to_label": "Browser Event Handling",
+      "relation": "enables",
+      "reason": "Обробник події реалізується функцією JavaScript."
+    },
+    {
+      "from_id": "dom_manipulation",
+      "to_id": "browser_event_handling",
+      "from_label": "DOM Manipulation",
+      "to_label": "Browser Event Handling",
+      "relation": "supports",
+      "reason": "Обробники подій призначаються елементам документа."
+    }
+  ],
+  "practical_components": {
+    "lab_formats": [
+      "Комп’ютерні практикуми зі спільним вебпроєктом"
+    ],
+    "expected_artifacts": [
+      "Багатосторінковий клієнтський застосунок",
+      "Репозиторій GitHub",
+      "Зовнішні стилі й сценарії"
+    ],
+    "implementation_tasks": [
+      "Створити HTML-сторінки за обраною тематикою",
+      "Оформити їх за допомогою CSS",
+      "Змінювати DOM і обробляти браузерні події"
+    ],
+    "engineering_practices": [
+      "Коміти й робота з віддаленим репозиторієм",
+      "Гілки та усунення конфліктів"
+    ]
+  },
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Пояснювати роль BOM і використовувати об’єкти браузера."
+    ],
+    "practical_implementation": [
+      "Самостійно вести проєкт у Git і розв’язувати конфлікти злиття.",
+      "Створювати групу пов’язаних HTML-сторінок за обраною тематикою.",
+      "Оформлювати і компонувати сторінки власного вебпроєкту за допомогою CSS.",
+      "Писати браузерні сценарії з умовами, циклами та функціями.",
+      "Керувати структурою і вмістом HTML-документа через DOM.",
+      "Обробляти браузерні події, зокрема введення користувача та події форм."
+    ],
+    "analysis_validation": [],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Пояснювати роль BOM і використовувати об’єкти браузера."
+    ],
+    "what_student_can_build": [
+      "Багатосторінковий клієнтський застосунок",
+      "Репозиторій GitHub",
+      "Зовнішні стилі й сценарії"
+    ],
+    "what_student_can_apply": [
+      "Самостійно вести проєкт у Git і розв’язувати конфлікти злиття.",
+      "Створювати групу пов’язаних HTML-сторінок за обраною тематикою."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Самостійно вести проєкт у Git і розв’язувати конфлікти злиття.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 6, 7 — Створити репозиторій і гілки, змоделювати роботу двох користувачів, усунути конфлікти злиття."
+    },
+    {
+      "claim": "Створювати групу пов’язаних HTML-сторінок за обраною тематикою.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 6, 7 — Створити чотири HTML-сторінки за обраною тематикою, додати заголовки, посилання, списки й таблиці."
+    },
+    {
+      "claim": "Оформлювати і компонувати сторінки власного вебпроєкту за допомогою CSS.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 7, 8 — Оформити сторінки власного проєкту зовнішнім CSS, застосувати селектори та позиціонування."
+    },
+    {
+      "claim": "Писати браузерні сценарії з умовами, циклами та функціями.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 8 — Написати власні скрипти й функції до сторінок обраної тематики."
+    },
+    {
+      "claim": "Керувати структурою і вмістом HTML-документа через DOM.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 6, 8 — Вибір і зміна DOM-вузлів, створення та видалення елементів."
+    },
+    {
+      "claim": "Обробляти браузерні події, зокрема введення користувача та події форм.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 8, 9 — Обробники подій, addEventListener, спливання й делегування."
+    },
+    {
+      "claim": "Пояснювати роль BOM і використовувати об’єкти браузера.",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 2, 8 — Методи JavaScript для DOM і BOM; перенаправлення браузера через location."
+    },
+    {
+      "claim": "Підготовка до курсу",
+      "source_type": "syllabus",
+      "source_title": "Основи клієнтської розробки.pdf",
+      "evidence_text": "с. 2 — Базові знання з основ програмування."
+    }
+  ],
+  "confidence": "high",
+  "legacy_recovery": {
+    "note": "Первісний JSON обрізаний усередині поля наступної вихідної навички. Збережено повний підоб’єкт, який можна прочитати, і останній уривок. Канонічні поля звірено із силабусом.",
+    "recovered": {
+      "status": "ok",
+      "course_name": "Основи клієнтської розробки",
+      "course_profile": {
+        "one_sentence_summary": "The course provides foundational knowledge and practical skills in client-side web development using HTML, CSS, JavaScript, and Git version control.",
+        "short_summary": "This frontend development course covers the creation of interactive web pages and collaborative project management. Students learn to structure documents with HTML, style them with CSS, add interactivity using JavaScript (including DOM manipulation and event handling), and manage team workflows using Git and GitHub.",
+        "discipline_positioning": [
+          "Software Engineering",
+          "Web Development",
+          "Frontend Development"
+        ],
+        "course_nature": {
+          "theory_level": "medium",
+          "implementation_level": "high",
+          "research_orientation": "low",
+          "software_engineering_orientation": "high"
+        }
+      },
+      "domain_scores": [
+        {
+          "domain_id": "frontend_development",
+          "domain_label": "Frontend Development",
+          "score": 0.95
+        },
+        {
+          "domain_id": "software_engineering",
+          "domain_label": "Software Engineering",
+          "score": 0.7
+        },
+        {
+          "domain_id": "web_design",
+          "domain_label": "Web Design",
+          "score": 0.6
+        }
+      ],
+      "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 8,
+        "lectures_used_count": 18,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "Extracted from the official syllabus detailing 18 lectures, 8 lab works, and independent study topics."
+      },
+      "discipline_tags": [
+        "Frontend Development",
+        "Web Technologies",
+        "Software Development Lifecycle"
+      ],
+      "topic_tags": {
+        "core_concepts": [
+          "Client-side Architecture",
+          "Document Object Model (DOM)",
+          "Browser Object Model (BOM)",
+          "Event Bubbling and Delegation",
+          "Version Control"
+        ],
+        "methods_models": [
+          "Semantic HTML Markup",
+          "CSS Positioning and Layout",
+          "Distributed Version Control Workflows"
+        ],
+        "data_modalities": [
+          "HTML Documents",
+          "CSS Stylesheets",
+          "JavaScript Objects"
+        ],
+        "problem_types": [
+          "User Interface Implementation",
+          "Client-side Interactivity",
+          "Code Merging and Conflict Resolution"
+        ],
+        "application_domains": [
+          "Web Applications",
+          "Websites"
+        ],
+        "engineering_aspects": [
+          "Collaborative Development",
+          "Code Versioning",
+          "UI/UX Implementation"
+        ]
+      },
+      "technology_tags": {
+        "programming_languages": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "libraries_frameworks_tools_explicit": [
+          "Git"
+        ],
+        "systems_platforms_explicit": [
+          "GitHub"
+        ],
+        "technologies_inferred_strong": [
+          "Web Browsers"
+        ],
+        "technologies_mentioned_in_resources_only": [
+          "Visual Studio Code"
+        ]
+      },
+      "input_skills_normalized": [
+        {
+          "skill_id": "programming_basics",
+          "skill_label": "Programming Basics",
+          "min_level_required": 1,
+          "importance": "required",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "Базові знання з основ програмування"
+          ],
+          "evidence": [
+            "Пререквізити: Базові знання з основ програмування"
+          ]
+        }
+      ],
+      "output_skills_normalized": [
+        {
+          "skill_id": "git_version_control",
+          "skill_label": "Git Version Control",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "систем контролю версій",
+            "Git",
+            "GitHub",
+            "командна робота"
+          ],
+          "evidence": [
+            "працювати з проєктом в СКВ, додавати проєкти, створювати гілки для розподілу функцій в проєкті",
+            "Усунути конфлікти за допомогою засобів СКВ."
+          ]
+        },
+        {
+          "skill_id": "html_markup",
+          "skill_label": "HTML Markup",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "мови розмітки HTML",
+            "HTML. Структура документа"
+          ],
+          "evidence": [
+            "володіти мовою HTML, застосовувати її конструкції для побудови веб-сторінок"
+          ]
+        },
+        {
+          "skill_id": "css_styling",
+          "skill_label": "CSS Styling",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "каскадних таблиць стилів CSS",
+            "верстки"
+          ],
+          "evidence": [
+            "володіти мовою ССЅ, застосовувати правила та конструкції для стилізації веб-сторінок"
+          ]
+        },
+        {
+          "skill_id": "javascript_programming",
+          "skill_label": "JavaScript Programming",
+          "result_level": 3,
+          "importance": "core",
+          "source": "explicit",
+          "confidence": "high",
+          "raw_mentions": [
+            "мова JavaScript",
+            "написанням стриптів"
+          ],
+          "evidence": [
+            "володіти мовою JavaScript, писати скрипти"
+          ]
+        }
+      ]
+    },
+    "truncated_fragment": "    {\n      \"skill_id\": \"dom_manipulation\",\n      \"skill\n"
+  },
+  "modified": {
+    "attributes": [
+      "course",
+      "discipline_kind",
+      "course_profile",
+      "domain_scores",
+      "source_coverage",
+      "discipline_tags",
+      "topic_tags",
+      "technology_tags",
+      "input_skills_normalized",
+      "output_skills_normalized",
+      "curricular_relations",
+      "practical_components",
+      "learning_outcomes",
+      "student_takeaway",
+      "evidence",
+      "confidence",
+      "legacy_recovery"
+    ],
+    "sources": [
+      {
+        "file": "Основи клієнтської розробки.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
+}

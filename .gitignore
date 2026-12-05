@@ -1,2 +1,6 @@
 .graphify-out/*
 /graphify-out/
+
+/data_drive/**
+!/data_drive/**/
+!/data_drive/**/*.json
