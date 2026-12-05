@@ -1,7 +1,7 @@
 """Concept dictionaries for explainable multilingual course retrieval."""
 
 from collections import defaultdict
-from math import expm1
+from math import expm1, fsum
 import re
 
 from roadmaps_mvp.drive_catalog import DriveCourse, key
@@ -203,7 +203,7 @@ class TopicMatcher:
             })
         evidence.sort(key=lambda hit: (-hit["strength"], hit["concept"]))
         # Diminishing returns keep a long list of correlated concepts from dominating.
-        score = -expm1(-2.2 * sum(weight * hit["strength"] for weight, hit in zip((1.0, 0.18, 0.08), evidence)))
+        score = -expm1(-2.2 * fsum(weight * hit["strength"] for weight, hit in zip((1.0, 0.18, 0.08), evidence)))
         strongest = evidence[0] if evidence else None
         # An application example alone (e.g. networks in a statistics exercise)
         # does not make the subject a useful foundation for that direction.

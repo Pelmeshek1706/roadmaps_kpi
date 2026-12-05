@@ -5,61 +5,25 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
-import re
 from urllib.parse import urlsplit
 
-from pydantic import Field, TypeAdapter, ValidationError
+from pydantic import ValidationError
 
 from roadmaps_mvp.drive_catalog import read_drive_catalog
-from roadmaps_mvp.drive_roadmap import ElectiveOffering, plan_drive_roadmap, prepare_catalog
-from roadmaps_mvp.models import StrictModel
+from roadmaps_mvp.drive_roadmap import prepare_catalog
+from roadmaps_mvp.web_plan import ASSETS, RoadmapRequest, load_offerings, make_roadmap_response
 
-ASSETS = Path(__file__).with_name("roadmap_web")
 ROUTES = {
     "/": ("index.html", "text/html"),
     "/app.js": ("app.js", "text/javascript"),
+    "/roadmap-client.js": ("roadmap-client.js", "text/javascript"),
     "/style.css": ("style.css", "text/css"),
 }
-CYRILLIC = re.compile(r"[А-Яа-яІіЇїҐґЄє]")
 
-
-class RoadmapRequest(StrictModel):
-    specialty: str
-    department: str | None = None
-    year: int = Field(ge=1, le=4)
-    semester: int = Field(ge=1, le=2)
-    topic: str
-    manual_skills: list[str] = Field(default_factory=list, max_length=50)
-    completed_by_term: dict[int, list[str]] = Field(default_factory=dict)
-    curriculum_variant: str | None = None
-    completed_electives: list[str] = Field(default_factory=list)
-
-
-def course_cards(records) -> dict[str, dict]:
-    translations = json.loads((ASSETS / "uk_descriptions.json").read_text(encoding="utf-8"))
-    cards = {}
-    for row in records:
-        profile = row.payload.get("course_profile")
-        summary = profile.get("one_sentence_summary") if isinstance(profile, dict) else None
-        original = summary.strip() if isinstance(summary, str) and CYRILLIC.search(summary) else None
-        description = original or translations.get(row.id)
-        if description:
-            description = re.sub(r"\s*\[cite[^\]]*\]", "", description).strip()
-        cards[row.id] = {
-            "title": row.title,
-            "description": description,
-            "group": row.group,
-            "revision": row.payload.get("modified"),
-        }
-    return cards
 
 
 def make_handler(catalog, offerings):
-    cards = course_cards(catalog.records)
-    elective_options = sorted(
-        ({"id": row.id, "title": row.title, "group": row.group, "year": row.year} for row in catalog.records if row.specialty is None),
-        key=lambda item: (item["title"].casefold(), item["group"] or ""),
-    )
+    roadmap_response = make_roadmap_response(catalog, offerings)
 
     class Handler(BaseHTTPRequestHandler):
         def send(self, status: HTTPStatus, body: bytes, content_type: str) -> None:
@@ -91,24 +55,13 @@ def make_handler(catalog, offerings):
                 if not 0 < length <= 32_768:
                     raise ValueError("Provide a roadmap request under 32 KB.")
                 request = RoadmapRequest.model_validate_json(self.rfile.read(length))
-                plan = plan_drive_roadmap(catalog, **request.model_dump(), offerings=offerings)
+                plan = roadmap_response(request)
             except ValidationError:
                 self.json_response(HTTPStatus.BAD_REQUEST, {"error": "Check the programme and semester settings."})
                 return
             except ValueError as error:
                 self.json_response(HTTPStatus.BAD_REQUEST, {"error": str(error)})
                 return
-            visible = {item["course_id"] for term in plan["terms"] for field in (
-                "mandatory", "recommendations", "other_ready", "after_preparation", "elective_candidates",
-            ) for item in term[field]}
-            visible.update(item["course_id"] for item in plan["unscheduled_electives"])
-            plan["courses"] = {identifier: cards[identifier] for identifier in visible}
-            plan["elective_options"] = elective_options
-            plan["baseline_skills"] = [
-                {"label": catalog.resolver.canonical_label(identifier), "level": level,
-                 "sources": plan["profile"]["baseline_sources"].get(identifier, [])}
-                for identifier, level in plan["profile"]["baseline"].items()
-            ]
             self.json_response(HTTPStatus.OK, plan)
 
     return Handler
@@ -121,7 +74,7 @@ def main() -> None:
     arguments.add_argument("--schedule", type=Path, help="JSON array of confirmed elective offerings")
     options = arguments.parse_args()
     catalog = prepare_catalog(read_drive_catalog(options.data_dir))
-    offerings = TypeAdapter(list[ElectiveOffering]).validate_json(options.schedule.read_bytes()) if options.schedule else []
+    offerings = load_offerings(options.schedule)
     with ThreadingHTTPServer(("127.0.0.1", options.port), make_handler(catalog, offerings)) as server:
         print(f"Roadmap planner: http://127.0.0.1:{server.server_port}/", flush=True)
         try:

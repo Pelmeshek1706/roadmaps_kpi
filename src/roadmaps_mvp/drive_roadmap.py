@@ -2,6 +2,7 @@
 
 from collections import Counter, defaultdict
 from dataclasses import dataclass
+from math import fsum
 from operator import itemgetter
 from typing import Literal
 import unicodedata
@@ -281,7 +282,7 @@ def score_candidate(
     contributions = {name: WEIGHTS[name] * value for name, value in components.items()}
     return {
         "course_id": row.id, "title": row.title, "kind": "mandatory" if row.specialty else "elective",
-        "year": row.year, "group": row.group, "score": round(clamp(sum(contributions.values())), 4),
+        "year": row.year, "group": row.group, "score": round(clamp(fsum(contributions.values())), 4),
         "components": {name: round(value, 4) for name, value in components.items()},
         "weighted_contributions": {name: round(value, 4) for name, value in contributions.items()},
         "matched_concepts": thematic["matched_concepts"], "topic_role": thematic["role"],

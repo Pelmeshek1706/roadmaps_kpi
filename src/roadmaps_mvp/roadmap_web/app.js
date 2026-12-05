@@ -1,3 +1,5 @@
+import { requestRoadmap } from "./roadmap-client.js";
+
 const byId = (id) => document.getElementById(id);
 const form = byId("settings");
 const views = [...document.querySelectorAll('[role="tab"]')];
@@ -651,23 +653,16 @@ async function update(event) {
   const fields = new FormData(form);
   const specialty = fields.get("specialty");
   try {
-    const browserResponse = await fetch("/api/roadmap", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      signal: controller.signal,
-      body: JSON.stringify({
-        specialty,
-        department: specialty === "121" ? fields.get("department") : null,
-        year: Number(fields.get("year")),
-        semester: Number(fields.get("semester")),
-        topic: fields.get("topic"),
-        manual_skills: fields.get("manual_skills").split(",").map((skill) => skill.trim()).filter(Boolean),
-        completed_by_term: pastHistory(),
-        curriculum_variant: specialty === "126" ? fields.get("variant") : null,
-      }),
-    });
-    const data = await browserResponse.json();
-    if (!browserResponse.ok) throw new Error(data.error);
+    const data = await requestRoadmap({
+      specialty,
+      department: specialty === "121" ? fields.get("department") : null,
+      year: Number(fields.get("year")),
+      semester: Number(fields.get("semester")),
+      topic: fields.get("topic"),
+      manual_skills: fields.get("manual_skills").split(",").map(skill => skill.trim()).filter(Boolean),
+      completed_by_term: pastHistory(),
+      curriculum_variant: specialty === "126" ? fields.get("variant") : null,
+    }, controller.signal);
     try { localStorage.setItem("studyPath.profile.v2", JSON.stringify({fields: Object.fromEntries(fields), histories})); } catch {}
     plan = data;
     settingsDialog.close();
