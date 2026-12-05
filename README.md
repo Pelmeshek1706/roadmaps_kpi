@@ -1,31 +1,25 @@
-# Roadmaps MVP
+# StudyPath
 
-This repository now treats the existing top-level `*.json` files as raw course extraction artifacts and adds a Python MVP around them.
+StudyPath builds a semester-by-semester study roadmap from the course JSON in `data_drive/`. Select a programme, a starting semester and a direction. The planner uses completed courses and electives to estimate starting skills, compares entry requirements before each term, and explains how it ranked the suggested courses.
 
-## Layers
+## Run locally
 
-- Raw layer: existing course JSON files in the repository root
-- Taxonomy layer: [`taxonomies/skills.json`](/Users/pelmeshek1706/Desktop/projects/roadmaps/taxonomies/skills.json)
-- Program layer: [`programs/data_science_mvp.json`](/Users/pelmeshek1706/Desktop/projects/roadmaps/programs/data_science_mvp.json)
-- Canonical layer: generated into `canonical_courses/`
-- Quality layer: generated into `quality/course_quality.jsonl`
-- Schema snapshots: generated into `schemas/`
-
-## CLI
-
-Run commands with:
+From the repository root with Python 3.11 or newer:
 
 ```bash
-PYTHONPATH=src python3 -m roadmaps_mvp.cli --help
+python3 -m pip install -e .
+studypath
 ```
 
-Main commands:
+Open [StudyPath](http://127.0.0.1:8765/). You can also run `PYTHONPATH=src python3 -m roadmaps_mvp.web_server` from the repository root.
 
-- `validate-courses`
-- `normalize-skills`
-- `build-canonical-courses`
-- `rank-slot-options`
-- `build-roadmap`
-- `generate-schemas`
+Use `--schedule path/to/offerings.json` for confirmed elective offerings. Each entry has a `course_id` relative to `data_drive/`, a `specialty`, an optional `department`, and an absolute `semester` from 1 to 8. Use `--data-dir` to point to a different copy of the catalog.
 
-The raw course JSON files are not rewritten by the pipeline.
+The [student roadmap notebook](output/jupyter-notebook/student-roadmap.ipynb) uses the same planner. Open it in Jupyter from this checkout.
+
+## Test
+
+```bash
+python3 -m pip install -e '.[dev]'
+python3 -m pytest -q
+```

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a semester-by-semester study roadmap from your programme and interests.">
+  <title>StudyPath · Roadmap planner</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="StudyPath home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>StudyPath</a>
+      <span class="topbar-label">Curriculum planner</span>
+      <span class="topbar-catalog" id="catalog"></span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="intro"><h1>Study planner</h1></div>
+
+    <dialog id="settings-dialog" aria-labelledby="settings-heading">
+      <div class="dialog-frame">
+        <button id="settings-close" class="dialog-close" type="button" aria-label="Close settings">×</button>
+        <form class="settings" id="settings">
+          <h2 id="settings-heading">Starting point</h2>
+          <label for="specialty">Programme</label>
+          <select id="specialty" name="specialty"><option value="121">121 · Software Engineering</option><option value="123">123 · Computer Engineering</option><option value="126">126 · Information Systems</option></select>
+          <div id="department-field">
+            <label for="department">Department</label>
+            <select id="department" name="department"><option value="іпі">IPI</option><option value="от">OT</option></select>
+          </div>
+          <div id="variant-field" hidden>
+            <label for="variant">Curriculum</label>
+            <select id="variant" name="variant"><option value="F6.01">F6.01 · Integrated information systems</option><option value="F6.02">F6.02 · Robotics information systems</option><option value="F6.03">F6.03 · Information management</option></select>
+          </div>
+          <div class="field-pair">
+            <div><label for="year">Year</label><select id="year" name="year"><option value="1">Year 1</option><option value="2" selected>Year 2</option><option value="3">Year 3</option><option value="4">Year 4</option></select></div>
+            <div><label for="semester">Term</label><select id="semester" name="semester"><option value="1">First</option><option value="2">Second</option></select></div>
+          </div>
+          <div class="divider"></div>
+          <fieldset>
+            <legend>Direction</legend>
+            <label class="direction"><input type="radio" name="topic" value="data-science" checked><span class="radio-mark"></span>Data Science</label>
+            <label class="direction"><input type="radio" name="topic" value="web-development"><span class="radio-mark"></span>Web Development</label>
+            <label class="direction"><input type="radio" name="topic" value="embedded"><span class="radio-mark"></span>Embedded</label>
+          </fieldset>
+          <details class="manual">
+            <summary>Add skills you already know</summary>
+            <label for="manual-skills">Skills, separated by commas</label>
+            <input id="manual-skills" name="manual_skills" placeholder="e.g. python_basics">
+          </details>
+          <section id="elective-history" aria-labelledby="history-heading" hidden>
+            <h2 id="history-heading">Completed electives</h2>
+            <p class="list-copy">Select the courses you took in each past term.</p>
+            <div id="history-terms"></div>
+          </section>
+          <p id="settings-error" role="alert"></p>
+          <button type="submit" class="primary" id="submit">Update roadmap</button>
+        </form>
+      </div>
+    </dialog>
+
+    <section class="workspace" aria-label="Roadmap results" aria-busy="true">
+      <section class="overview" id="overview" aria-labelledby="overview-heading">
+        <div class="overview-content"><p id="overview-meta"></p><h2 id="overview-heading">Building your roadmap…</h2><p id="overview-description"></p></div>
+        <button type="button" id="settings-open" class="settings-trigger">Edit starting point</button>
+      </section>
+      <p id="notice" role="status" hidden></p>
+
+      <div class="tabs" role="tablist" aria-label="Roadmap views">
+        <button role="tab" id="tab-roadmap" aria-controls="view-roadmap" aria-selected="true">Roadmap</button>
+        <button role="tab" id="tab-preparation" aria-controls="view-preparation" aria-selected="false" tabindex="-1">Preparation <span></span></button>
+        <button role="tab" id="tab-electives" aria-controls="view-electives" aria-selected="false" tabindex="-1">Electives <span></span></button>
+        <button role="tab" id="tab-skills" aria-controls="view-skills" aria-selected="false" tabindex="-1">Starting skills</button>
+      </div>
+      <section id="view-roadmap" role="tabpanel" aria-labelledby="tab-roadmap"></section>
+      <section id="view-preparation" role="tabpanel" aria-labelledby="tab-preparation" hidden></section>
+      <section id="view-electives" role="tabpanel" aria-labelledby="tab-electives" hidden></section>
+      <section id="view-skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
+        <section class="baseline" aria-labelledby="baseline-heading">
+          <h2 id="baseline-heading">Top skills from completed courses</h2>
+          <div id="baseline-content"></div>
+        </section>
+        <div id="all-skills"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="course-dialog" aria-labelledby="course-title">
+    <div class="dialog-frame">
+      <button id="dialog-close" class="dialog-close" aria-label="Close course details">×</button>
+      <div id="course-details"></div>
+    </div>
+  </dialog>
+</body>
+</html>

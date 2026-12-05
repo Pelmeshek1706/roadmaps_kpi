@@ -1,5 +1,13 @@
-.graphify-out/*
 /graphify-out/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+/build/
+/dist/
+.venv/
+.ipynb_checkpoints/
 
 /data_drive/**
 !/data_drive/**/

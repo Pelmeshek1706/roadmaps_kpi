@@ -13,9 +13,9 @@ from roadmaps_mvp.drive_catalog import DEPARTMENTS, DriveCourse, key
 from roadmaps_mvp.drive_topics import MIN_TOPIC_FIT, TOPICS, TopicMatcher, tokens
 from roadmaps_mvp.models import CanonicalCourse, OutputSkillRef, StrictModel
 from roadmaps_mvp.normalize import SkillResolver, build_skill_taxonomy
-from roadmaps_mvp.planner import build_canonical_course, build_quality_snapshot
+from roadmaps_mvp.course_profiles import build_canonical_course, build_quality_snapshot
 from roadmaps_mvp.scoring import clamp, evidence_score, output_weight, prerequisite_fit
-from roadmaps_mvp.student_recommendations import normalize_manual_student_skills
+from roadmaps_mvp.student_skills import normalize_manual_student_skills
 
 MAX_RECOMMENDATIONS = 4
 CURRICULUM_VARIANTS = {
