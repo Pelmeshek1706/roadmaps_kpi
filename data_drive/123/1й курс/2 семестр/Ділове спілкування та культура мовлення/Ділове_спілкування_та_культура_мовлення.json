@@ -1,0 +1,287 @@
+{
+  "status": "ok",
+  "course_name": "Ділове спілкування та культура мовлення",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course designed to develop students' professional communication skills, business writing proficiency, and understanding of academic integrity in the Ukrainian language.",
+    "short_summary": "This course covers the theoretical and practical aspects of business communication, including verbal and non-verbal methods, conflict management, and negotiation tactics. It emphasizes the culture of written and oral business speech, teaching students how to properly format official documents, compose academic texts, and adhere to the principles of academic integrity.",
+    "discipline_positioning": [
+      "Professional Communication",
+      "Linguistics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 0.95
+    },
+    {
+      "domain_id": "linguistics",
+      "domain_label": "Linguistics & Language Arts",
+      "score": 0.75
+    },
+    {
+      "domain_id": "academic_writing",
+      "domain_label": "Academic Writing & Integrity",
+      "score": 0.8
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 8,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the official syllabus including course objectives, lecture topics, practical classes, and evaluation methods."
+  },
+  "discipline_tags": [
+    "Business Communication",
+    "Linguistics",
+    "Academic Writing",
+    "Ethics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Business Speech",
+      "Communication Barriers",
+      "Academic Integrity",
+      "Business Etiquette",
+      "Language Norms",
+      "Non-verbal Communication"
+    ],
+    "methods_models": [
+      "Negotiation Tactics",
+      "Conflict Management",
+      "Polemic Techniques",
+      "Document Formatting"
+    ],
+    "data_modalities": [
+      "Text",
+      "Speech"
+    ],
+    "problem_types": [
+      "Document Drafting",
+      "Dispute Resolution",
+      "Plagiarism Prevention"
+    ],
+    "application_domains": [
+      "Corporate Environment",
+      "Academic Research",
+      "Public Administration"
+    ],
+    "engineering_aspects": [
+      "Information Search Methods"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "ukrainian_language_proficiency",
+      "skill_label": "Ukrainian Language Proficiency",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базових знаннях із сучасної української літературної мови",
+        "навчання в середній загальноосвітній школі"
+      ],
+      "evidence": [
+        "Ділове спілкування та культура мовлення ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях із сучасної української літературної мови."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "business_document_drafting",
+      "skill_label": "Business Document Drafting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "створювати практичні тексти",
+        "складати різні типи документів",
+        "Культура писемного ділового мовлення"
+      ],
+      "evidence": [
+        "складати різні типи документів та добирати мовні засоби, що репрезентують їхню специфіку;",
+        "Скласти резюме та пояснити особливості його структури."
+      ]
+    },
+    {
+      "skill_id": "professional_negotiation",
+      "skill_label": "Professional Negotiation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ділові переговори",
+        "Правила ведення суперечки"
+      ],
+      "evidence": [
+        "Ділові переговори: класифікація, структура; прийоми на різних етапах перемовин",
+        "Правила ведення суперечки. Полемічні прийоми."
+      ]
+    },
+    {
+      "skill_id": "academic_writing",
+      "skill_label": "Academic Writing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мистецтво написання академічних текстів",
+        "Основи академічного письма"
+      ],
+      "evidence": [
+        "Структура академічного тексту. Наукова стаття як самостійний науковий твір. Методика написання наукової статті. Наукова рецензія: особливості написання."
+      ]
+    },
+    {
+      "skill_id": "academic_integrity_compliance",
+      "skill_label": "Academic Integrity Compliance",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Академічна доброчесність",
+        "запобігати різним формам порушень академічної доброчесності"
+      ],
+      "evidence": [
+        "Законодавче поле академічної доброчесності. Основні вияви академічної нечесності. Плагіат. Кодекс честі університету."
+      ]
+    },
+    {
+      "skill_id": "conflict_management",
+      "skill_label": "Conflict Management",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Типи конфліктів",
+        "застосовувати методи управління конфліктами"
+      ],
+      "evidence": [
+        "застосовувати методи управління конфліктами; визначати комунікативні особливості ділового спілкування"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the structural components and functions of business communication.",
+      "Identify the principles of academic integrity and the types of academic dishonesty.",
+      "Comprehend the norms and functional styles of the Ukrainian literary language, specifically the official-business style."
+    ],
+    "practical_implementation": [
+      "Draft and format various official business documents, such as resumes and applications.",
+      "Apply verbal and non-verbal communication techniques in professional settings.",
+      "Write academic texts, including scientific articles and reviews, adhering to structural requirements."
+    ],
+    "analysis_validation": [
+      "Analyze and resolve professional conflicts and communication barriers.",
+      "Evaluate sources of scientific information and ensure proper bibliographic formatting."
+    ],
+    "architecture_design": [
+      "Formulate strategies and tactics for business negotiations and polemics."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical classes",
+      "Oral discussions and debates",
+      "Role-playing and situation modeling"
+    ],
+    "expected_artifacts": [
+      "Drafted official documents (resumes, statements)",
+      "Academic texts and reviews",
+      "Modular control works (MKR)"
+    ],
+    "implementation_tasks": [
+      "Modeling employment interviews and creating dialogues between applicant and employer.",
+      "Drafting applications to university administration.",
+      "Debating and presenting arguments using polemic techniques."
+    ],
+    "engineering_practices": [
+      "Proper citation and reference formatting",
+      "Document unification techniques"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "ukrainian_language_proficiency",
+      "to_id": "business_document_drafting",
+      "from_label": "Ukrainian Language Proficiency",
+      "to_label": "Business Document Drafting",
+      "relation": "enables",
+      "reason": "A foundational grasp of the Ukrainian literary language is required to draft formal business documents correctly."
+    },
+    {
+      "from_id": "ukrainian_language_proficiency",
+      "to_id": "academic_writing",
+      "from_label": "Ukrainian Language Proficiency",
+      "to_label": "Academic Writing",
+      "relation": "enables",
+      "reason": "Strong language skills are necessary to structure and compose advanced scientific and academic texts."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The rules of professional etiquette and business communication.",
+      "The importance of academic integrity and how to avoid plagiarism."
+    ],
+    "what_student_can_build": [
+      "Properly formatted business documents like resumes, applications, and official requests.",
+      "Structured academic texts and scientific reviews."
+    ],
+    "what_student_can_apply": [
+      "Effective negotiation, polemic, and dispute resolution techniques in a corporate environment.",
+      "Standard language norms and communication strategies in the workplace."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course builds on the foundational Ukrainian language skills acquired in high school.",
+      "source_type": "syllabus",
+      "source_title": "Ділове_спілкування_та_культура_мовлення.doc.pdf",
+      "evidence_text": "Ділове спілкування та культура мовлення ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях із сучасної української літературної мови."
+    },
+    {
+      "claim": "Students learn to draft official business documents such as resumes and applications.",
+      "source_type": "syllabus",
+      "source_title": "Ділове_спілкування_та_культура_мовлення.doc.pdf",
+      "evidence_text": "Скласти резюме та пояснити особливості його структури... Написати заяву на ім'я декана факультету про надання дозволу достроково скласти сесію"
+    },
+    {
+      "claim": "The curriculum covers academic integrity, plagiarism prevention, and university honor codes.",
+      "source_type": "syllabus",
+      "source_title": "Ділове_спілкування_та_культура_мовлення.doc.pdf",
+      "evidence_text": "Законодавче поле академічної доброчесності. Основні вияви академічної нечесності. Плагіат. Кодекс честі університету. Методи запобігання академічній нечесності."
+    },
+    {
+      "claim": "Students will learn negotiation skills, debate rules, and conflict management.",
+      "source_type": "syllabus",
+      "source_title": "Ділове_спілкування_та_культура_мовлення.doc.pdf",
+      "evidence_text": "застосовувати методи управління конфліктами... Ділові переговори: класифікація, структура; прийоми на різних етапах перемовин... Правила ведення суперечки. Полемічні прийоми."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,509 @@
+{
+  "status": "ok",
+  "course_name": "Програмні засоби проектування та реалізації нейромережевих систем",
+  "course_profile": {
+    "one_sentence_summary": "Practical and theoretical study of artificial neural network architectures, deep learning models, and their implementation using Python, TensorFlow, and Keras for computer vision, audio, and NLP tasks.",
+    "short_summary": "This course covers foundational principles and software engineering practices for artificial neural networks and deep learning systems. Students explore perceptrons, multilayer feedforward networks, convolutional architectures (AlexNet, InceptionV3, Xception), recurrent architectures (LSTM, bi-LSTM), and transformers. Practical coursework focuses on dataset preparation, model compilation, training optimization, regularization, model persistence, and deployment across image classification, video object detection, and natural language processing tasks using TensorFlow and Keras.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems and Technologies",
+      "Applied Deep Learning"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "deep_learning",
+      "domain_label": "Deep Learning",
+      "score": 0.95
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.85
+    },
+    {
+      "domain_id": "computer_vision",
+      "domain_label": "Computer Vision",
+      "score": 0.75
+    },
+    {
+      "domain_id": "natural_language_processing",
+      "domain_label": "Natural Language Processing",
+      "score": 0.65
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed official course syllabus containing course overview, prerequisites, 18 detailed lecture topics, 8 laboratory assignments with specific datasets and tasks, self-study topics, and examination question list."
+  },
+  "discipline_tags": [
+    "Neural Networks",
+    "Deep Learning",
+    "Applied Machine Learning",
+    "Computer Vision",
+    "Natural Language Processing",
+    "Software Engineering"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Artificial Neuron",
+      "Activation Functions",
+      "Backpropagation",
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Vanishing and Exploding Gradients",
+      "Attention Mechanism"
+    ],
+    "methods_models": [
+      "Perceptron",
+      "Multilayer Perceptron",
+      "Radial Basis Function Network",
+      "Kohonen Self-Organizing Maps",
+      "Convolutional Neural Networks",
+      "AlexNet",
+      "InceptionV3",
+      "Xception",
+      "ResNet",
+      "Long Short-Term Memory",
+      "Bidirectional LSTM",
+      "CNN-bi-LSTM Hybrid Models",
+      "Transformers",
+      "Large Language Models"
+    ],
+    "data_modalities": [
+      "Tabular Data",
+      "Image Data",
+      "Video Data",
+      "Text Data",
+      "Audio and Speech Data"
+    ],
+    "problem_types": [
+      "Binary and Multiclass Classification",
+      "Image Recognition",
+      "Object Detection in Video",
+      "Sentiment Analysis",
+      "Speech-to-Text Recognition",
+      "Function Approximation"
+    ],
+    "application_domains": [
+      "Automated Visual Inspection",
+      "Multimedia Processing",
+      "Natural Language Understanding"
+    ],
+    "engineering_aspects": [
+      "Data Augmentation",
+      "Model Checkpointing and Persistence",
+      "Hyperparameter Optimization",
+      "Batch Normalization",
+      "Dropout Regularization",
+      "Hardware Acceleration with GPU"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "TensorFlow",
+      "Keras"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "NumPy"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "PyTorch",
+      "Theano",
+      "CNTK",
+      "MXNet"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "python_basics",
+      "skill_label": "Python Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "уміння програмувати мовою Python"
+      ],
+      "evidence": [
+        "Section 1 & 2 explicit prerequisites: 'необхідними є базові знання з математики, уміння програмувати мовою Python.'"
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з математики",
+        "Тензори, операції і змінні"
+      ],
+      "evidence": [
+        "Section 1 prerequisite specifies basic mathematics; vector/matrix/tensor manipulations are core to lecture 3 and neural network layer operations."
+      ]
+    },
+    {
+      "skill_id": "calculus_optimization",
+      "skill_label": "Calculus and Optimization Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з математики",
+        "Метод зворотного поширення помилки",
+        "градієнт"
+      ],
+      "evidence": [
+        "Mathematical prerequisite applied across gradient calculation, partial derivatives in backpropagation, and loss optimization."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "ann_training",
+      "skill_label": "Artificial Neural Network Modeling and Training",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "проєктувати архітектури ШНМ",
+        "розробляти програмне забезпечення для реалізації та навчання ШНМ"
+      ],
+      "evidence": [
+        "Program learning outcomes require designing ANN architectures, implementing training workflows, and utilizing backpropagation and optimizers."
+      ]
+    },
+    {
+      "skill_id": "tensorflow_keras_development",
+      "skill_label": "Deep Learning Pipeline Development with TensorFlow and Keras",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмні засоби реалізації та дослідження нейромережевих систем на Python та бібліотек TensorFlow і Keras",
+        "Keras у коді, функціональний API Keras"
+      ],
+      "evidence": [
+        "Lectures 3, 6, 10, 14 and all labs require implementing computational graphs, model building, compiling, and training in TensorFlow/Keras."
+      ]
+    },
+    {
+      "skill_id": "cnn_classification",
+      "skill_label": "Convolutional Neural Network Design and Image Classification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація та дослідження згорткової нейронної мережі AlexNet для класифікації зображень",
+        "Реалізація та дослідження згорткової нейронної мережі InceptionV3 для класифікації зображень"
+      ],
+      "evidence": [
+        "Lab 4 (AlexNet on CIFAR-10) and Lab 5 (InceptionV3 on custom dataset) require constructing and evaluating CNN models."
+      ]
+    },
+    {
+      "skill_id": "video_object_detection",
+      "skill_label": "Video-Based Deep Learning and Object Localization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація та дослідження згорткової нейронної мережі Xception для обробки відео"
+      ],
+      "evidence": [
+        "Lab 6 requires training Xception on custom video frame datasets to detect brand logos and output timestamp locations."
+      ]
+    },
+    {
+      "skill_id": "rnn_nlp_modeling",
+      "skill_label": "Recurrent Neural Network and Text Classification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація та дослідження рекурентної нейронної мережі LSTM для роботи з текстовими даними"
+      ],
+      "evidence": [
+        "Lab 7 requires building an LSTM neural network for sentiment classification using the Yelp reviews polarity dataset."
+      ]
+    },
+    {
+      "skill_id": "speech_recognition_modeling",
+      "skill_label": "Hybrid Deep Learning for Speech Recognition",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація та дослідження гібридної нейронної мережі СNN-bi-LSTM для розпізнавання мовлення в текст"
+      ],
+      "evidence": [
+        "Lab 8 requires developing a CNN-bi-LSTM architecture for speech-to-text recognition."
+      ]
+    },
+    {
+      "skill_id": "data_augmentation",
+      "skill_label": "Dataset Creation and Data Augmentation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробляти навчальні набори даних для ШНМ",
+        "проводити їх аргументацію та попередню обробку",
+        "Методи створення та аугументації текстових наборів даних"
+      ],
+      "evidence": [
+        "Lectures 10, 11, 15 and Labs 5-6 explicitly demand custom dataset collection, preprocessing, and augmentation for image and text data."
+      ]
+    },
+    {
+      "skill_id": "deep_learning_regularization_optimization",
+      "skill_label": "Deep Learning Optimization and Regularization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Оптимізатори, що використовуються для навчання ШНМ",
+        "Сучасні методи регуляризації..",
+        "Регуляризація відсіву",
+        "Теорія нормалізації партії"
+      ],
+      "evidence": [
+        "Lectures 7, 8 and exam questions 13-19, 37-42 cover Adam, RMSprop, learning rate schedules, dropout, and batch normalization."
+      ]
+    },
+    {
+      "skill_id": "model_persistence_deployment",
+      "skill_label": "Model Serialization and Application Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "створювати програмні додатки з використанням навчених ШНМ",
+        "Навчену нейронну мережу зберегти на комп’ютер написати програму, що відкриває та аналізує зображення"
+      ],
+      "evidence": [
+        "Lab 5 and Lab 6 explicitly mandate saving the trained model to disk and creating application software that loads the model to perform inference."
+      ]
+    },
+    {
+      "skill_id": "transformer_architecture_comprehension",
+      "skill_label": "Transformer and LLM Architecture Understanding",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нейронні мережі трансформери",
+        "Великі лінгвістичні моделі",
+        "Механізм уваги"
+      ],
+      "evidence": [
+        "Lectures 17 and 18 address transformer structure, self-attention mechanism, and large language model architectures."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the mathematical principles of biological vs. artificial neurons and common activation functions.",
+      "Understand error backpropagation algorithms, Levenberg-Marquardt optimization, and gradient degeneration problems (vanishing/exploding).",
+      "Differentiate neural network families including Feedforward, Kohonen SOM, CNN, RNN/LSTM, and Transformer networks.",
+      "Understand the mechanics of modern regularization (Dropout, Batch Normalization) and adaptive optimization algorithms (Adam, RMSprop)."
+    ],
+    "practical_implementation": [
+      "Implement perceptron networks for logic gates and function approximation tasks.",
+      "Construct, compile, train, and evaluate deep convolutional networks (AlexNet, InceptionV3, Xception) in Keras and TensorFlow.",
+      "Implement LSTM and hybrid CNN-bi-LSTM models for text sentiment analysis and speech-to-text processing.",
+      "Write scripts to preprocess, augment, and manage image, video, and textual datasets."
+    ],
+    "analysis_validation": [
+      "Evaluate neural network performance using accuracy, loss curves, and validation datasets.",
+      "Diagnose overfitting and apply appropriate regularization techniques and hyperparameter tuning.",
+      "Analyze inference results on media streams (timestamps in video, polarity in textual feedback)."
+    ],
+    "architecture_design": [
+      "Select appropriate neural network topologies based on modality: dense for numerical data, CNN for spatial data, RNN/Transformer for sequential data.",
+      "Design hybrid deep learning pipelines combining convolutional feature extractors with recurrent sequence models."
+    ],
+    "research_and_prototyping": [
+      "Benchmark standard vision datasets (CIFAR-10) against custom fine-tuned classifiers.",
+      "Analyze contemporary research advances in convolutional topologies and attention mechanisms."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual software implementation assignments evaluated via executable code and written electronic reports (protocols)."
+    ],
+    "expected_artifacts": [
+      "Python scripts implementing neural network architectures using TensorFlow and Keras.",
+      "Custom assembled image/video datasets and augmented batches.",
+      "Saved model checkpoint files (serialized models) deployed inside evaluation scripts.",
+      "Electronic lab reports detailing computational experiment results and accuracy metrics."
+    ],
+    "implementation_tasks": [
+      "Perceptron implementation for logical functions.",
+      "Neural network regression for 2-variable function modeling.",
+      "Feedforward network for handwritten digit recognition.",
+      "AlexNet classification on CIFAR-10.",
+      "InceptionV3 custom animal breed classifier with disk persistence.",
+      "Xception video logo recognizer outputting appearance timestamps.",
+      "LSTM sentiment analysis model on Yelp reviews polarity dataset.",
+      "CNN-bi-LSTM speech-to-text hybrid model implementation."
+    ],
+    "engineering_practices": [
+      "Model serialization and loading for standalone inference.",
+      "Data preprocessing pipelines and automated data augmentation.",
+      "Hardware acceleration profiling with GPU."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "python_basics",
+      "to_id": "tensorflow_keras_development",
+      "from_label": "Python Programming",
+      "to_label": "Deep Learning Pipeline Development with TensorFlow and Keras",
+      "relation": "requires",
+      "reason": "TensorFlow and Keras implementations directly require object-oriented Python scripting competencies."
+    },
+    {
+      "from_id": "ann_training",
+      "to_id": "cnn_classification",
+      "from_label": "Artificial Neural Network Modeling and Training",
+      "to_label": "Convolutional Neural Network Design and Image Classification",
+      "relation": "enables",
+      "reason": "Understanding fundamental training loops and backpropagation is necessary to configure and train deep convolutional networks."
+    },
+    {
+      "from_id": "data_augmentation",
+      "to_id": "cnn_classification",
+      "from_label": "Dataset Creation and Data Augmentation",
+      "to_label": "Convolutional Neural Network Design and Image Classification",
+      "relation": "supports",
+      "reason": "Image dataset preparation and expansion techniques are used to train computer vision models like InceptionV3."
+    },
+    {
+      "from_id": "cnn_classification",
+      "to_id": "video_object_detection",
+      "from_label": "Convolutional Neural Network Design and Image Classification",
+      "to_label": "Video-Based Deep Learning and Object Localization",
+      "relation": "extends",
+      "reason": "Video analysis relies on frame-level convolutional classification topologies such as Xception."
+    },
+    {
+      "from_id": "ann_training",
+      "to_id": "rnn_nlp_modeling",
+      "from_label": "Artificial Neural Network Modeling and Training",
+      "to_label": "Recurrent Neural Network and Text Classification",
+      "relation": "enables",
+      "reason": "Sequential recurrent networks extend feedforward training fundamentals to temporal dynamics."
+    },
+    {
+      "from_id": "cnn_classification",
+      "to_id": "speech_recognition_modeling",
+      "from_label": "Convolutional Neural Network Design and Image Classification",
+      "to_label": "Hybrid Deep Learning for Speech Recognition",
+      "relation": "supports",
+      "reason": "CNN layers are leveraged for spectral feature extraction in hybrid CNN-bi-LSTM models."
+    },
+    {
+      "from_id": "rnn_nlp_modeling",
+      "to_id": "speech_recognition_modeling",
+      "from_label": "Recurrent Neural Network and Text Classification",
+      "to_label": "Hybrid Deep Learning for Speech Recognition",
+      "relation": "culminates_in",
+      "reason": "Bidirectional LSTM sequences culminate in the hybrid speech-to-text pipeline."
+    },
+    {
+      "from_id": "deep_learning_regularization_optimization",
+      "to_id": "model_persistence_deployment",
+      "from_label": "Deep Learning Optimization and Regularization",
+      "to_label": "Model Serialization and Application Integration",
+      "relation": "supports",
+      "reason": "Optimized and converged models are serialized to disk to enable standalone inference applications."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Architectural mechanics and mathematical foundations of feedforward, convolutional, recurrent, and transformer neural networks.",
+      "Optimization strategies, loss minimization algorithms, and regularization methods used to prevent overfitting.",
+      "The end-to-end lifecycle of deep learning solutions from dataset engineering to application integration."
+    ],
+    "what_student_can_build": [
+      "Custom image classifiers utilizing state-of-the-art CNN backbones (AlexNet, InceptionV3).",
+      "Video analysis tools for temporal object/logo recognition.",
+      "Sentiment classification systems for text reviews using LSTM.",
+      "Speech-to-text transcription prototypes based on CNN-bi-LSTM architectures.",
+      "Standalone Python applications executing inference on saved model artifacts."
+    ],
+    "what_student_can_apply": [
+      "TensorFlow and Keras APIs to construct, compile, train, and validate neural models.",
+      "Techniques for augmenting image and textual training sets.",
+      "Model export and file serialization workflows in production-oriented software projects."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focus on neural network engineering using Python, TensorFlow, and Keras",
+      "source_type": "syllabus",
+      "source_title": "Опис дисципліни / Предмет навчальної дисципліни",
+      "evidence_text": "Проведуть розробку та дослідження нейромережевих систем різного призначення за допомогою мови програмування Python та бібліотек TensorFlow і Keras."
+    },
+    {
+      "claim": "Prerequisite requirements are basic mathematics and Python programming",
+      "source_type": "syllabus",
+      "source_title": "2. Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Для вивчення дисципліни «Програмні засоби проектування та реалізації нейромережевих систем» необхідними є базові знання з математики, уміння програмувати мовою Python."
+    },
+    {
+      "claim": "Coverage of modern CNN architectures and video processing",
+      "source_type": "syllabus",
+      "source_title": "Лабораторна робота №6 & Лекція 9",
+      "evidence_text": "Лабораторна робота №6. Реалізація та дослідження згорткової нейронної мережі Xception для обробки відео. Написати програму що реалізує згорткову нейронну мережу Xception для розпізнавання об’єктів на відео... навчити нейронну мережу розпізнавати логотип... відкриває та аналізує відео, результат – час на якому з’являвся логотип."
+    },
+    {
+      "claim": "Coverage of sequential models and speech recognition",
+      "source_type": "syllabus",
+      "source_title": "Лабораторна робота №7 та №8",
+      "evidence_text": "Лабораторна робота №7... LSTM для розпізнавання емоційного забарвлення тексту... Лабораторна робота №8... СNN-bi-LSTM для розпізнавання мовлення в текст."
+    },
+    {
+      "claim": "Inclusion of Transformers and Large Language Models in curriculum",
+      "source_type": "syllabus",
+      "source_title": "Лекція 17 та 18",
+      "evidence_text": "Лекція 17. Мережі трансформери. Структура нейронних мереж трансформерів... Лекція 18. Великі лінгвістичні моделі. Архітектура великих лінгвістичних моделей і її особливості."
+    }
+  ],
+  "confidence": "high"
+}

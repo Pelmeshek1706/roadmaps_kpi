@@ -1,0 +1,299 @@
+{
+  "status": "ok",
+  "course_name": "Мікропроцесорні технології інтернету речей",
+  "course_profile": {
+    "one_sentence_summary": "Курс присвячений вивченню принципів побудови та програмування мікроконтролерів (на прикладі STM32F103) з використанням сучасних бібліотек (CMSIS, HAL) та середовищ моделювання.",
+    "short_summary": "Дисципліна охоплює методи та підходи до програмування мікропроцесорних систем. Студенти вивчають архітектуру ARM, роботу з регістрами, перериваннями, таймерами, АЦП та UART, а також набувають практичних навичок у розробці та симуляції ПЗ за допомогою C, CubeMX, CubeIDE та Proteus.",
+    "discipline_positioning": [
+      "Інформаційні системи та технології",
+      "Інтернет речей",
+      "Вбудовані системи"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.95
+    },
+    {
+      "domain_id": "microcontroller_programming",
+      "domain_label": "Microcontroller Programming",
+      "score": 0.90
+    },
+    {
+      "domain_id": "internet_of_things",
+      "domain_label": "Internet of Things",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Аналіз здійснено на основі робочої програми (силабусу), що містить детальний опис тем, інструментів (Proteus, CubeMX, CubeIDE) та вимог до компетенцій."
+  },
+  "discipline_tags": [
+    "Мікропроцесорні технології",
+    "Програмування мікроконтролерів",
+    "Інтернет речей"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Архітектура ARM",
+      "Система переривань",
+      "Система тактування",
+      "Широтно-імпульсна модуляція"
+    ],
+    "methods_models": [
+      "Програмування регістрів",
+      "Симуляція роботи мікроконтролерів",
+      "Генерація коду"
+    ],
+    "data_modalities": [
+      "Аналогові сигнали (АЦП)",
+      "Цифрові інтерфейси (UART/USART)"
+    ],
+    "problem_types": [
+      "Налаштування периферії",
+      "Обробка переривань",
+      "Передача та прийом даних"
+    ],
+    "application_domains": [
+      "Інтернет речей (IoT)",
+      "Мікропроцесорні системи",
+      "Радіоелектронні схеми"
+    ],
+    "engineering_aspects": [
+      "Проектування систем",
+      "Розробка програмного забезпечення",
+      "Налагодження програмно-апаратного забезпечення"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "CubeMX",
+      "CubeIDE",
+      "Proteus",
+      "CMSIS",
+      "mbed OS",
+      "HAL"
+    ],
+    "systems_platforms_explicit": [
+      "STM32F103",
+      "ARM Cortex-M3"
+    ],
+    "technologies_inferred_strong": [
+      "Cortex-M4"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Zoom",
+      "Google Drive",
+      "USB",
+      "CAN"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming",
+      "skill_label": "C Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Програмування»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "stm32_programming",
+      "skill_label": "STM32 Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування мікроконтроллера STM32F103"
+      ],
+      "evidence": [
+        "Програмування мікроконтроллера STM32F103 за допомогою СMSIS/Mbed OS",
+        "Програмування мікроконтроллера STM32F103 за допомогою HAL."
+      ]
+    },
+    {
+      "skill_id": "embedded_simulation",
+      "skill_label": "Embedded Systems Simulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Симуляція роботи мікроконтроллерів",
+        "Proteus"
+      ],
+      "evidence": [
+        "Розробка радіоелектронних схем в програмі Proteus",
+        "Створення схеми та запуск попередньо розроблених програм для симуляції"
+      ]
+    },
+    {
+      "skill_id": "peripheral_configuration",
+      "skill_label": "Microcontroller Peripheral Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налаштування перефирії",
+        "Таймери",
+        "Аналогово-цифровий перетворювач"
+      ],
+      "evidence": [
+        "Налаштування портів GPIO в програмі CubeMX",
+        "Налаштування таймерів/лічильників у різних режимах за допомогою СubeMX"
+      ]
+    },
+    {
+      "skill_id": "interrupt_handling",
+      "skill_label": "Interrupt Handling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Система переривань"
+      ],
+      "evidence": [
+        "Система обробки переривань мікроконтролерів STM32",
+        "Пріоритети переривань та вкладеність."
+      ]
+    },
+    {
+      "skill_id": "serial_communication",
+      "skill_label": "Serial Communication (UART)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Організація передачі даних через UART/USART"
+      ],
+      "evidence": [
+        "Формат передачі кадру даних UART",
+        "Передача та прийом даних, переривання UART"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміти принципи побудови та функціонування мікропроцесорів та мікроконтролерів (напр. STM32).",
+      "Знати принципи систем переривань, тактування та роботи периферії (АЦП, таймери, UART)."
+    ],
+    "practical_implementation": [
+      "Програмувати регістри мікроконтролера за допомогою CMSIS, mbed OS та HAL.",
+      "Розробляти та налаштовувати програмне забезпечення у середовищах CubeMX та CubeIDE."
+    ],
+    "analysis_validation": [
+      "Аналізувати та симулювати роботу мікропроцесорних систем у Proteus."
+    ],
+    "architecture_design": [
+      "Проектувати мікропроцесорні системи та радіоелектронні схеми на базовому рівні."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Лабораторні роботи",
+      "Комп'ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Звіти з виконання на Google диску",
+      "Проекти в Proteus/CubeIDE"
+    ],
+    "implementation_tasks": [
+      "Налаштування портів GPIO",
+      "Симуляція роботи таймерів, АЦП та UART"
+    ],
+    "engineering_practices": [
+      "Генерація коду",
+      "Перевірка роботи програми (симуляція)",
+      "Використання стандартизованих бібліотек (HAL, CMSIS)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "c_programming",
+      "to_id": "stm32_programming",
+      "from_label": "C Programming",
+      "to_label": "STM32 Programming",
+      "relation": "enables",
+      "reason": "Базові знання програмування необхідні для написання коду мікроконтролерів мовою С."
+    },
+    {
+      "from_id": "stm32_programming",
+      "to_id": "peripheral_configuration",
+      "from_label": "STM32 Programming",
+      "to_label": "Microcontroller Peripheral Configuration",
+      "relation": "supports",
+      "reason": "Навички загального програмування STM32 застосовуються для конфігурації конкретної периферії (GPIO, АЦП, таймери)."
+    },
+    {
+      "from_id": "peripheral_configuration",
+      "to_id": "embedded_simulation",
+      "from_label": "Microcontroller Peripheral Configuration",
+      "to_label": "Embedded Systems Simulation",
+      "relation": "requires",
+      "reason": "Для успішної симуляції в Proteus необхідно попередньо налаштувати периферію та згенерувати код."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Архітектуру мікроконтролерів з ARM-ядром та їх внутрішні підсистеми.",
+      "Принципи роботи переривань, тактування та інтерфейсів зв'язку."
+    ],
+    "what_student_can_build": [
+      "Програмне забезпечення для STM32 з використанням C, CubeMX та CubeIDE."
+    ],
+    "what_student_can_apply": [
+      "Засоби моделювання (Proteus) для тестування вбудованих систем без фізичного обладнання."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс вимагає попередніх знань з програмування.",
+      "source_type": "syllabus",
+      "source_title": "Мікропроцесорні технології інтернету речей",
+      "evidence_text": "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Програмування»."
+    },
+    {
+      "claim": "Студенти використовують спеціалізоване ПЗ для розробки та симуляції.",
+      "source_type": "syllabus",
+      "source_title": "Мікропроцесорні технології інтернету речей",
+      "evidence_text": "Лабораторні заняття (Комп'ютерні практикуми) виконуються з використанням мови програмування С та, частково, програмного забезпечення CubeMX, CubelDE, Proteus..."
+    },
+    {
+      "claim": "Курс охоплює роботу з різноманітними периферійними пристроями мікроконтролера.",
+      "source_type": "syllabus",
+      "source_title": "Мікропроцесорні технології інтернету речей",
+      "evidence_text": "Вивчення роботи та програмування дискретних входів/виходів за допомогою бібліотеки HAL, Аналогово-цифровий перетворювач, Організація передачі даних через UART/USART."
+    }
+  ],
+  "confidence": "high"
+}

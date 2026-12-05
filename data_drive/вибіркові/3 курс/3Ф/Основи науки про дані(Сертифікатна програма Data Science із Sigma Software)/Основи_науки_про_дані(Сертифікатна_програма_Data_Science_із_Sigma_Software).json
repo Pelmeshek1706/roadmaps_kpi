@@ -1,0 +1,333 @@
+{
+  "status": "ok",
+  "course_name": "Основи науки про дані",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on data science focusing on the Knowledge Discovery in Databases (KDD) process, data preparation, visualization, and building basic machine learning models using Python.",
+    "short_summary": "The course covers modern methods and technologies for data mining. Students learn the full data processing pipeline, including data cleaning, transformation, and aggregation using the Pandas library, visualization with MatPlotLib, and an introduction to machine learning and deep learning using PyTorch for tasks like regression, classification, and clustering.",
+    "discipline_positioning": [
+      "Data Science",
+      "Data Mining",
+      "Machine Learning",
+      "Data Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.95
+    },
+    {
+      "domain_id": "data_engineering",
+      "domain_label": "Data Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.80
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 10,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides a detailed breakdown of lecture topics (1-10) and practical laboratory sessions (1-5)."
+  },
+  "discipline_tags": [
+    "Data Science",
+    "Data Analysis",
+    "Data Mining",
+    "Machine Learning",
+    "Python Programming"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "KDD Process",
+      "Data Types and Attributes",
+      "Metadata",
+      "Data Cleaning",
+      "MultiIndex",
+      "Artificial Neural Networks"
+    ],
+    "methods_models": [
+      "Linear Regression",
+      "Logistic Regression",
+      "Clustering",
+      "Classification",
+      "Gradient Descent",
+      "Cross-entropy",
+      "Softmax"
+    ],
+    "data_modalities": [
+      "Tabular Data",
+      "Images (MNIST)"
+    ],
+    "problem_types": [
+      "Data Preparation",
+      "Data Visualization",
+      "Missing Data Handling",
+      "Predictive Modeling"
+    ],
+    "application_domains": [
+      "Market Basket Analysis",
+      "Computer Vision"
+    ],
+    "engineering_aspects": [
+      "Jupyter Notebooks Configuration",
+      "Environment Setup (Anaconda)",
+      "Batch Processing (DataLoaders)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Pandas",
+      "NumPy",
+      "MatPlotLib",
+      "PyTorch",
+      "Jupyter Notebook"
+    ],
+    "systems_platforms_explicit": [
+      "Anaconda",
+      "Google Classroom",
+      "Windows"
+    ],
+    "technologies_inferred_strong": [
+      "scikit-learn"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "TensorFlow",
+      "Keras",
+      "OpenCV"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_programming",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах ... «Програмування»"
+      ]
+    },
+    {
+      "skill_id": "higher_mathematics",
+      "skill_label": "Higher Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика: Диференціальні обчислення, лінійна алгебра"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах «Вища математика: Диференціальні обчислення, лінійна алгебра»"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах ... «Дискретна математика»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "data_manipulation_pandas",
+      "skill_label": "Data Manipulation with Pandas",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові поняття про бібліотеку Pandas",
+        "структури даних DataFrame",
+        "Індексація та реіндексація наборів даних"
+      ],
+      "evidence": [
+        "Технологія швидкого та ефективного вибору необхідних даних з набору даних з використанням структур даних та інструментів бібліотеки Pandas."
+      ]
+    },
+    {
+      "skill_id": "data_cleaning",
+      "skill_label": "Data Cleaning",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "очистка",
+        "Робота з пропущеними даними",
+        "Видалення рядків та стовпців з пропусками"
+      ],
+      "evidence": [
+        "Технологія роботи з наборами даних, які містять відсутні або помилкові дані."
+      ]
+    },
+    {
+      "skill_id": "data_visualization_matplotlib",
+      "skill_label": "Data Visualization with MatPlotLib",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бібліотека MatPlotLib",
+        "Відображення великих наборів даних"
+      ],
+      "evidence": [
+        "Особлива увага приділяється використанню сучасних інструментів ... зокрема бібліотеці Pandas, бібліотеці MatPlotLib"
+      ]
+    },
+    {
+      "skill_id": "machine_learning_fundamentals",
+      "skill_label": "Machine Learning Fundamentals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розв'язування задачі лінійної регресії",
+        "Розв'язування задачі кластеризації"
+      ],
+      "evidence": [
+        "Робота з простою моделлю лінійної регресії. Робота з простим алгоритмом кластеризації"
+      ]
+    },
+    {
+      "skill_id": "deep_learning_basics_pytorch",
+      "skill_label": "Deep Learning Basics with PyTorch",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Задача логістичної регресії з використанням бібліотеки PyTorch",
+        "Створення глибокої нейронної мережі з використанням PyTorch"
+      ],
+      "evidence": [
+        "У рамках курсу також передбачено знайомство з основними принципами аналізу даних на базі бібліотек TensorFlow i PyTorch."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the Knowledge Discovery in Databases (KDD) process and its application to raw data.",
+      "Comprehend the mathematical foundations of machine learning algorithms, including linear regression, logistic regression, and clustering.",
+      "Understand neural network architectures, hyperparameter tuning, and gradient descent optimization using PyTorch."
+    ],
+    "practical_implementation": [
+      "Use the Pandas library to load, clean, transform, index, and aggregate large datasets.",
+      "Handle missing or erroneous data values through imputation or filtering.",
+      "Train and deploy basic machine learning and deep learning models using PyTorch."
+    ],
+    "analysis_validation": [
+      "Evaluate the performance of trained models using appropriate accuracy metrics.",
+      "Visualize datasets, statistical relationships, and data distributions using MatPlotLib to uncover insights."
+    ],
+    "architecture_design": [
+      "Design end-to-end data processing pipelines, from initial data ingestion to formatted output suitable for predictive modeling."
+    ],
+    "research_and_prototyping": [
+      "Prototype image classification models using standard datasets like MNIST and Fashion-MNIST."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Jupyter Notebook exercises",
+      "Data Analysis Practicums"
+    ],
+    "expected_artifacts": [
+      "Executed Jupyter Notebooks containing code, visualizations, and markdown explanations",
+      "Trained model artifacts"
+    ],
+    "implementation_tasks": [
+      "Extracting and indexing subsets of tabular data.",
+      "Cleaning datasets by filling or dropping NaN values.",
+      "Creating multi-dimensional data visualizations (scatter plots, histograms, heatmaps).",
+      "Implementing linear regression and evaluating market basket clustering algorithms."
+    ],
+    "engineering_practices": [
+      "Environment setup and dependency management using Anaconda",
+      "Data batching and preprocessing using PyTorch DataLoaders"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "basic_programming",
+      "to_id": "data_manipulation_pandas",
+      "from_label": "Basic Programming",
+      "to_label": "Data Manipulation with Pandas",
+      "relation": "enables",
+      "reason": "Basic programming concepts are required to write Python scripts for data manipulation."
+    },
+    {
+      "from_id": "higher_mathematics",
+      "to_id": "machine_learning_fundamentals",
+      "from_label": "Higher Mathematics",
+      "to_label": "Machine Learning Fundamentals",
+      "relation": "supports",
+      "reason": "Linear algebra and differential calculus form the mathematical basis for algorithms like gradient descent and regression."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The complete lifecycle of data science projects, from raw data preparation to mathematical modeling and model evaluation."
+    ],
+    "what_student_can_build": [
+      "Robust data preparation pipelines using Pandas.",
+      "Custom data visualizations to support exploratory data analysis.",
+      "Basic neural networks capable of image classification."
+    ],
+    "what_student_can_apply": [
+      "Python data science stacks including Pandas, MatPlotLib, NumPy, and PyTorch to solve real-world analytical tasks."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course utilizes Python libraries Pandas and MatPlotLib for data preparation and visualization.",
+      "source_type": "syllabus",
+      "source_title": "Основи науки про дані",
+      "evidence_text": "Особлива увага приділяється використанню сучасних інструментів попередньої підготовки даних, зокрема бібліотеці Pandas, бібліотеці MatPlotLib..."
+    },
+    {
+      "claim": "Students learn to build neural networks and perform logistic regression using PyTorch.",
+      "source_type": "syllabus",
+      "source_title": "Основи науки про дані",
+      "evidence_text": "Задача логістичної регресії з використанням бібліотеки PyTorch... Створення глибокої нейронної мережі з використанням PyTorch."
+    },
+    {
+      "claim": "Assessment requires students to submit functional Jupyter Notebooks.",
+      "source_type": "syllabus",
+      "source_title": "Основи науки про дані",
+      "evidence_text": "Для успішного захисту лабораторних робіт разом зі звітами викладачеві необхідно надати зошити з виконаними завданнями для кожної лабораторної роботи. Звіти та зошити jupyter notebook необхідно завантажувати у відповідне завдання..."
+    }
+  ],
+  "confidence": "high"
+}

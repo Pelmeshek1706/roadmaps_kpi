@@ -1,0 +1,596 @@
+{
+  "status": "ok",
+  "course_name": "Основи програмування. Частина 1. Базові конструкції",
+  "course_profile": {
+    "one_sentence_summary": "A foundational first-semester course in C programming covering data types, control structures, arrays, pointers, functions, structures, preprocessor directives, and file I/O, with emphasis on algorithm design via flowcharts and their translation into working C code.",
+    "short_summary": "This mandatory 5-credit course for first-year Software Engineering students introduces programming fundamentals using the C language. It progresses from basic language elements (constants, variables, expressions, I/O) through memory classes, logical expressions, and control structures, to arrays, pointers, dynamic memory, functions (including recursion and function pointers), structures/unions, preprocessor directives, and file operations at multiple levels. Students develop skills in problem formalization, flowchart construction, algorithm-to-code translation, and computational experimentation through 9 computer practicum assignments with formal reports and defenses.",
+    "discipline_positioning": [
+      "Core course in the mathematical and natural-science preparation cycle",
+      "Foundation for Algorithm Design, Databases, Web Application Programming, and Software Engineering Components",
+      "Concurrent with Mathematical Analysis, Linear Algebra, and Discrete Mathematics"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "programming_fundamentals",
+      "domain_label": "Programming Fundamentals",
+      "score": 0.95
+    },
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms & Data Structures",
+      "score": 0.6
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (9 pages) with course objectives, competency mappings, prerequisites/postrequisites, full lecture plan (15 lectures), computer practicum list (9 works with grading breakdown), assessment structure, and grading scale. No separate lab instructions or lecture slides were provided, but the syllabus is detailed enough for high-confidence extraction."
+  },
+  "discipline_tags": [
+    "C Programming",
+    "Algorithm Design",
+    "Data Structures (Introductory)",
+    "Procedural Programming",
+    "Computer Science Fundamentals",
+    "Software Engineering Foundations"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "C language syntax and semantics",
+      "Data types and type conversion",
+      "Memory classes (auto, register, static, extern)",
+      "Pointers and pointer arithmetic",
+      "Dynamic memory allocation",
+      "Function definition, prototypes, and recursion",
+      "Structures, unions, and bit fields",
+      "File I/O (stream and low-level)",
+      "Preprocessor directives"
+    ],
+    "methods_models": [
+      "Flowchart-based algorithm design",
+      "Algorithm-to-code translation",
+      "Mathematical model formalization",
+      "Pseudocode development"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Linear algorithm implementation",
+      "Iterative algorithm implementation",
+      "Array sorting and processing",
+      "String processing",
+      "File read/write operations",
+      "Dynamic memory management"
+    ],
+    "application_domains": [
+      "General-purpose systems programming",
+      "Computational experiments"
+    ],
+    "engineering_aspects": [
+      "Code compilation and debugging (Borland C++)",
+      "Report writing for practicum defense",
+      "Problem formalization and mathematical modeling"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Borland C++"
+    ],
+    "systems_platforms_explicit": [
+      "Google Classroom",
+      "Електронний кампус (eCampus KPI)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_mathematics",
+      "skill_label": "Secondary-school level mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з математики на рівні середньої школи"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly lists secondary-school math as a prerequisite."
+      ]
+    },
+    {
+      "skill_id": "introductory_programming_concepts",
+      "skill_label": "Basic programming and algorithmic language concepts (secondary-school level)",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ програмування, алгоритмічних мов в обсязі, передбаченому програмою випускних класів середньої школи"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly requires secondary-school programming basics."
+      ]
+    },
+    {
+      "skill_id": "mathematical_analysis_basics",
+      "skill_label": "Mathematical Analysis (concurrent prerequisite)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Математичний аналіз» (ЗО 2)"
+      ],
+      "evidence": [
+        "Listed as a co-requisite discipline. Level 1 because the course runs concurrently."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra_basics",
+      "skill_label": "Linear Algebra and Analytic Geometry (concurrent prerequisite)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Лінійна алгебра та аналітична геометрія» (ЗО 3)"
+      ],
+      "evidence": [
+        "Listed as a co-requisite discipline."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics_basics",
+      "skill_label": "Computer Discrete Mathematics (concurrent prerequisite)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Комп'ютерна дискретна математика» (ЗО 1)"
+      ],
+      "evidence": [
+        "Listed as a co-requisite discipline."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "c_basic_syntax",
+      "skill_label": "C language basic syntax: data types, variables, constants, expressions, operators",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Символи, ідентифікатори. Константи",
+        "Цілі, дійсні, символьні змінні та їх визначення",
+        "Операції. Арифметичні операції",
+        "Неявне та явне перетворення типів"
+      ],
+      "evidence": [
+        "Lectures 1-3 and KP 1 cover basic C syntax extensively. This is the foundation of the entire course."
+      ]
+    },
+    {
+      "skill_id": "flowchart_algorithm_design",
+      "skill_label": "Designing algorithms using flowcharts and translating them to C code",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "для поставленої задачі сформувати блок-схему алгоритму вирішення задачі",
+        "для сформованого алгоритму вирішення задачі написати програму (код програми на мові програмування С)",
+        "розробки псевдокоду та блок схеми алгоритму"
+      ],
+      "evidence": [
+        "Stated as the primary course objective (section 1.1). Practicum grading criteria explicitly include flowchart and pseudocode development."
+      ]
+    },
+    {
+      "skill_id": "c_control_structures",
+      "skill_label": "Using control structures in C (if, switch, loops)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Умовний оператор. Перемикач. Оператори циклу",
+        "Логічні вирази",
+        "Використання перемикачів",
+        "Програмування ітераційних алгоритмів"
+      ],
+      "evidence": [
+        "Lectures 5-6, KP 3 (switch), KP 4 (iterative algorithms). Multiple practicum tasks require control flow."
+      ]
+    },
+    {
+      "skill_id": "c_arrays_processing",
+      "skill_label": "Working with one-dimensional and multi-dimensional arrays in C",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Одновимірні та багатовимірні масиви",
+        "Рядкові масиви та функції обробки рядків",
+        "Програми впорядкування масивів чисел",
+        "Програми з багатовимірними масивами"
+      ],
+      "evidence": [
+        "Lecture 7, KP 4 (array sorting), KP 5 (multidimensional arrays), KP work with string arrays."
+      ]
+    },
+    {
+      "skill_id": "c_pointers",
+      "skill_label": "Understanding and using pointers and pointer arithmetic in C",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Покажчики та операції над ними",
+        "Одержання адреси та доступ за покажчиком",
+        "Покажчики та багатовимірні масиви",
+        "Масиви покажчиків"
+      ],
+      "evidence": [
+        "Lectures 8-9. KP 5 covers pointers and arrays, KP 6 dynamic arrays, KP 7 function pointers."
+      ]
+    },
+    {
+      "skill_id": "c_dynamic_memory",
+      "skill_label": "Using dynamic memory allocation in C",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання динамічної пам'яті",
+        "Використання динамічних масивів"
+      ],
+      "evidence": [
+        "Lecture 9 covers dynamic memory. KP 6 is dedicated to dynamic arrays."
+      ]
+    },
+    {
+      "skill_id": "c_functions",
+      "skill_label": "Defining and using functions in C (parameters, return values, recursion, function pointers)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структура функцій. Оператор повернення. Виклик",
+        "Передача параметрів (параметри значення та параметри адреси)",
+        "Рекурсивні функції",
+        "Використання функцій як параметрів",
+        "Покажчики на функції та їх використання"
+      ],
+      "evidence": [
+        "Lecture 10 covers functions comprehensively. KP 7 is dedicated to function pointers."
+      ]
+    },
+    {
+      "skill_id": "c_structures_unions",
+      "skill_label": "Defining and using structures, unions, and type definitions in C",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Опис та використання структур",
+        "Структурні змінні та покажчики. Поля. Об'єднання",
+        "Визначення типу"
+      ],
+      "evidence": [
+        "Lecture 11 and KP 8 (structures) are dedicated to this topic."
+      ]
+    },
+    {
+      "skill_id": "c_preprocessor",
+      "skill_label": "Using C preprocessor directives (#define, conditional compilation, pragmas)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Директиви препроцесора",
+        "Директива визначення та її різновиди",
+        "Директиви умовної трансляції. Прагми"
+      ],
+      "evidence": [
+        "Lecture 12 covers preprocessor directives. No dedicated practicum, so practical depth is lower."
+      ]
+    },
+    {
+      "skill_id": "c_file_io",
+      "skill_label": "File I/O in C (stream-level and low-level, text and binary modes)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Особливості файлів у мові С",
+        "Потоковий обмін",
+        "Обмін нижнього рівня",
+        "Текстовий, двійковий обмін"
+      ],
+      "evidence": [
+        "Lectures 13-15 and KP 9 (worth 20 points, double weight of other practicums) cover file operations."
+      ]
+    },
+    {
+      "skill_id": "c_memory_classes",
+      "skill_label": "Understanding memory classes in C (auto, register, static, extern)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Автоматичні, регістрові, статичні та зовнішні змінні",
+        "Розташування у пам'яті та властивості"
+      ],
+      "evidence": [
+        "Lecture 4 covers memory classes. Theoretical understanding without dedicated practicum."
+      ]
+    },
+    {
+      "skill_id": "problem_formalization",
+      "skill_label": "Formalizing a mathematical problem, selecting and analyzing a model",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "формалізувати математичну задачу і вибрати модель для її опису",
+        "провести аналіз моделі",
+        "оцінити складність моделі"
+      ],
+      "evidence": [
+        "Listed as explicit learning outcomes (section 1.2, уміння). Practicum criteria include problem formulation and mathematical modeling."
+      ]
+    },
+    {
+      "skill_id": "c_string_processing",
+      "skill_label": "String processing using C standard library functions",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рядкові масиви та функції обробки рядків",
+        "Робота з масивами рядків"
+      ],
+      "evidence": [
+        "Lecture 7 and a dedicated practicum session cover string processing."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand C language data types, memory classes, and type conversion rules",
+      "Know methods for describing algorithms and logical relations between flowchart blocks",
+      "Understand pointer semantics, pointer arithmetic, and the relationship between pointers and arrays",
+      "Know the structure of the C preprocessor and conditional compilation",
+      "Understand file I/O architecture in C at stream and low levels"
+    ],
+    "practical_implementation": [
+      "Construct flowcharts for problem-solving algorithms and translate them into C code",
+      "Implement linear and iterative algorithms in C",
+      "Write programs that sort, search, and process arrays (1D and multi-dimensional)",
+      "Use dynamic memory allocation for array management",
+      "Define and use functions with various parameter-passing mechanisms including recursion",
+      "Implement file read/write operations using stream-level and low-level C functions",
+      "Define and use structures and unions for composite data"
+    ],
+    "analysis_validation": [
+      "Formalize a mathematical problem and select an appropriate model",
+      "Analyze model complexity and perform required transformations",
+      "Conduct computational experiments and compare results"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 computer practicum assignments with execution, defense, and formal report (12 sessions total)",
+      "Module control paper (MKR, 2 academic hours)",
+      "Optional: presentations and videos for bonus points",
+      "Exam (50 points)"
+    ],
+    "expected_artifacts": [
+      "Working C programs for each practicum task",
+      "Flowcharts / block diagrams for algorithms",
+      "Pseudocode descriptions",
+      "Formal practicum reports with command descriptions and result explanations"
+    ],
+    "implementation_tasks": [
+      "KP 1: Borland C++ environment basics and simple programs (3 sessions)",
+      "KP 2: Linear algorithm programming",
+      "KP 3: Switch statement usage",
+      "KP 4: Iterative algorithms and array sorting",
+      "KP 5: Multidimensional arrays",
+      "KP 6: Dynamic arrays",
+      "KP 7: Function pointers",
+      "KP 8: Structures",
+      "KP 9: File I/O at multiple levels (double-weighted)"
+    ],
+    "engineering_practices": [
+      "Problem formalization and mathematical model construction before coding",
+      "Flowchart and pseudocode development prior to implementation",
+      "Formal report writing with code explanations",
+      "Practicum defense (oral examination of submitted work)",
+      "Anti-plagiarism policy: cloned or templated reports rejected"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "c_basic_syntax",
+      "to_id": "c_control_structures",
+      "from_label": "C basic syntax",
+      "to_label": "C control structures",
+      "relation": "enables",
+      "reason": "Understanding variables, expressions, and operators is required before using control flow."
+    },
+    {
+      "from_id": "c_control_structures",
+      "to_id": "c_arrays_processing",
+      "from_label": "C control structures",
+      "to_label": "Arrays processing",
+      "relation": "enables",
+      "reason": "Loops and conditionals are essential for array traversal, sorting, and processing."
+    },
+    {
+      "from_id": "c_arrays_processing",
+      "to_id": "c_pointers",
+      "from_label": "Arrays processing",
+      "to_label": "Pointers",
+      "relation": "supports",
+      "reason": "Understanding arrays provides context for pointer-array duality in C."
+    },
+    {
+      "from_id": "c_pointers",
+      "to_id": "c_dynamic_memory",
+      "from_label": "Pointers",
+      "to_label": "Dynamic memory allocation",
+      "relation": "enables",
+      "reason": "Dynamic memory allocation requires understanding pointers to manage heap memory."
+    },
+    {
+      "from_id": "c_pointers",
+      "to_id": "c_functions",
+      "from_label": "Pointers",
+      "to_label": "Functions (including function pointers)",
+      "relation": "supports",
+      "reason": "Pass-by-address parameters and function pointers require pointer knowledge."
+    },
+    {
+      "from_id": "c_functions",
+      "to_id": "c_structures_unions",
+      "from_label": "Functions",
+      "to_label": "Structures and unions",
+      "relation": "supports",
+      "reason": "Functions are used to operate on structures; structures often passed to/from functions."
+    },
+    {
+      "from_id": "c_structures_unions",
+      "to_id": "c_file_io",
+      "from_label": "Structures and unions",
+      "to_label": "File I/O",
+      "relation": "supports",
+      "reason": "File I/O in C uses the FILE structure; reading/writing structured data requires both skills."
+    },
+    {
+      "from_id": "flowchart_algorithm_design",
+      "to_id": "c_control_structures",
+      "from_label": "Flowchart algorithm design",
+      "to_label": "C control structures",
+      "relation": "enables",
+      "reason": "Flowchart blocks map directly to C control structures (decisions, loops)."
+    },
+    {
+      "from_id": "problem_formalization",
+      "to_id": "flowchart_algorithm_design",
+      "from_label": "Problem formalization",
+      "to_label": "Flowchart algorithm design",
+      "relation": "enables",
+      "reason": "Formalizing the problem and building a mathematical model precedes algorithm design."
+    },
+    {
+      "from_id": "c_basic_syntax",
+      "to_id": "c_file_io",
+      "from_label": "C basic syntax",
+      "to_label": "File I/O",
+      "relation": "supports",
+      "reason": "Formatted I/O functions (printf/scanf) introduced early are extended to file streams."
+    },
+    {
+      "from_id": "c_file_io",
+      "to_id": "c_file_io",
+      "from_label": "File I/O (all skills combined)",
+      "to_label": "File I/O (capstone practicum)",
+      "relation": "culminates_in",
+      "reason": "KP 9 (file I/O) is double-weighted and serves as the capstone practicum integrating prior skills."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "C language type system, memory model, and compilation process",
+      "How flowchart algorithm representations map to C code constructs",
+      "Pointer semantics and the pointer-array relationship in C",
+      "Stream-level and low-level file I/O architecture in C"
+    ],
+    "what_student_can_build": [
+      "C programs implementing linear and iterative algorithms from flowcharts",
+      "Programs that sort and process arrays using static and dynamic memory",
+      "Modular C programs using functions with various parameter-passing styles",
+      "Programs that read from and write to files at multiple abstraction levels"
+    ],
+    "what_student_can_apply": [
+      "Problem formalization: translate a task into a mathematical model, then into a flowchart, then into C code",
+      "Array and string processing techniques for data manipulation",
+      "Dynamic memory management for flexible data structures",
+      "Structured data representation using C structs and unions"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 5 credits, first year autumn semester, for Software Engineering specialization.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність — F2 Інженерія програмного забезпечення; Статус дисципліни — Нормативна; Обсяг дисципліни — 5 кредитів; І курс, осінній семестр"
+    },
+    {
+      "claim": "The primary course goal is flowchart-to-C-code translation.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 1.1 Мета",
+      "evidence_text": "Метою викладання дисципліни є формування у студентів здатностей: для поставленої задачі сформувати блок-схему алгоритму вирішення задачі; для сформованого алгоритму написати програму (код програми на мові програмування С)"
+    },
+    {
+      "claim": "Prerequisites include secondary-school math and programming, plus concurrent math disciplines.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "базові знання з математики на рівні середньої школи; основ програмування, алгоритмічних мов в обсязі, передбаченому програмою випускних класів середньої школи; таких дисциплін як «Математичний аналіз», «Лінійна алгебра та аналітична геометрія», «Комп'ютерна дискретна математика»"
+    },
+    {
+      "claim": "The course feeds into Algorithm Design, Databases, Web Programming, and Software Engineering Components.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Постреквізити",
+      "evidence_text": "готує студентів до вивчення: «Проектування алгоритмів», «Бази даних», «Програмування WЕВ-застосувань», «Компоненти програмної інженерії»"
+    },
+    {
+      "claim": "There are 9 computer practicum works; KP 9 (file I/O) is double-weighted at 20 points.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Таблиця 8",
+      "evidence_text": "KP 9 Робота з файлами: Виконання 12, Захист 6, Звіт 2, Сума 20. Разом за комп'ютерні практикуми: 100 балів."
+    },
+    {
+      "claim": "Practicum grading criteria include problem formulation, mathematical model, pseudocode, flowchart, and error-free code.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Критерії оцінювання КП",
+      "evidence_text": "Критерії оцінювання комп'ютерного практикуму включають якість постановки задачі, побудови математичної моделі, розробки псевдокоду та блок схеми алгоритму, безпомилковість виконання коду програми, якість захисту та підготовки звіту."
+    }
+  ],
+  "confidence": "high"
+}

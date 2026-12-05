@@ -1,0 +1,830 @@
+{
+  "status": "ok",
+  "course_name": "Programming 2. Data Structures and Algorithms (FT-233)",
+  "course_profile": {
+    "one_sentence_summary": "A C# and .NET application-development course progressing from programming fundamentals and object-oriented design to Windows Forms, database access, and ASP.NET Core MVC web applications.",
+    "short_summary": "The detailed syllabus emphasizes C# programming, object-oriented structures, exception handling, LINQ, desktop interfaces, and database-backed web development. Fourteen practical works include Visual Studio projects, arrays and methods, inheritance and object relationships, Windows Forms on .NET 6.0, database integration, ASP.NET Core MVC, and Entity Framework Core. Lectures and self-study additionally cover testing, design patterns, MAUI, and basic threading. The official title mentions data structures and algorithms, but the documented implementation focus is application development rather than systematic algorithm analysis.",
+    "discipline_positioning": [
+      "A continuation of Programming 1. Fundamentals of Programming.",
+      "A practical introduction to the C# and .NET application-development ecosystem.",
+      "Preparation explicitly named for Theory of Algorithms, Databases, Software Engineering and Teamwork, Systems Theory and Systems Analysis, and Distributed Information Processing Systems."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_development",
+      "domain_label": "Software Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "desktop_application_development",
+      "domain_label": "Desktop Application Development",
+      "score": 0.6
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.65
+    },
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases",
+      "score": 0.5
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.5
+    },
+    {
+      "domain_id": "mobile_application_development",
+      "domain_label": "Mobile Application Development",
+      "score": 0.15
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 14,
+    "lectures_used_count": 15,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The complete 16-page syllabus was read. Counts represent 14 identifiable practical-work outlines and 15 instructional lecture outlines within this single document; lecture slot 8 is an assessment and is excluded. The integrated self-study schedule, resource lists, and assessment requirements were also reviewed, but no external resources, complete lecture materials, assignment handouts, or student implementations were accessed. The only explicit prerequisite is the preceding introductory-programming course; atomic input skills and their minimum levels are inferred conservatively. C#-specific application skills are outputs, not assumed prerequisites. Named self-study technologies are retained as explicit mentions without implying practical mastery. Java and Python appear only as comparative platform examples and are not treated as languages students must use. The self-study schedule has practical-work numbering inconsistencies, and policy text includes an unrelated course name; practical counts and task identities follow the dedicated practical-work table. Application skills supported by practical outlines are limited to guided application; MAUI and threading are treated as awareness-level outcomes. Overall confidence is medium because assignment detail and demonstrated attainment are unavailable."
+  },
+  "discipline_tags": [
+    "C# Programming",
+    ".NET Application Development",
+    "Object-Oriented Programming",
+    "Desktop Application Development",
+    "Web Application Development",
+    "Database Programming",
+    "Software Testing",
+    "Software Design"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      ".NET runtime and CLR",
+      "Compilation, execution, and managed memory",
+      "Value types, reference types, and nullable types",
+      "Expressions, conditionals, and loops",
+      "One-dimensional and multidimensional arrays",
+      "Methods, classes, and objects",
+      "Constructors, destructors, and object lifecycle",
+      "Encapsulation and static members",
+      "Inheritance, overriding, and polymorphism",
+      "Association, composition, and aggregation",
+      "Abstract classes, interfaces, and contracts",
+      "Exceptions and argument validation",
+      "User-interface controls and event handlers",
+      "Model-View-Controller architecture",
+      "Object-relational mapping",
+      "Processes, threads, and thread priorities"
+    ],
+    "methods_models": [
+      "LINQ queries",
+      "LINQ to XML, SQL, and Entities",
+      "CRUD operations",
+      "Database migrations",
+      "Code First and Database First approaches",
+      "Database normalization",
+      "UML class-relationship modeling",
+      "SOLID principles and dependency injection",
+      "Creational, structural, and behavioral design patterns",
+      "Singleton, Factory, and Observer patterns",
+      "Unit testing and mock objects",
+      "Static code analysis",
+      "Profiling and refactoring"
+    ],
+    "data_modalities": [
+      "Scalar values",
+      "One-dimensional and multidimensional arrays",
+      "Object instances and relationships",
+      "Relational database records",
+      "XML data"
+    ],
+    "problem_types": [
+      "Implementing basic C# programs",
+      "Modeling relationships among program objects",
+      "Handling invalid arguments and runtime exceptions",
+      "Querying application data",
+      "Building desktop graphical interfaces",
+      "Integrating databases into applications",
+      "Implementing web application front ends and back ends",
+      "Mapping objects to relational data",
+      "Checking program correctness and code quality"
+    ],
+    "application_domains": [
+      "Desktop applications",
+      "Web applications",
+      "Database-backed information systems",
+      "Mobile applications: introductory coverage",
+      "Internet of Things: limited self-study coverage",
+      "Game development: limited self-study overview"
+    ],
+    "engineering_aspects": [
+      "Visual Studio project and solution organization",
+      "Implementation from project templates",
+      "Exception logging",
+      "Testing and debugging",
+      "Code-style and architectural-pattern conformance",
+      "Application publication",
+      "Database connection verification",
+      "Query and memory-performance awareness",
+      "Cross-platform interface adaptation",
+      "Team practical work and implementation defense",
+      "Technical reports"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Microsoft Visual Studio",
+      "Windows Forms",
+      "LINQ",
+      "ASP.NET",
+      "ASP.NET Core MVC",
+      "Entity Framework Core",
+      ".NET MAUI",
+      "WPF",
+      "XAML",
+      "ASP.NET WebForms",
+      "Bootstrap",
+      "React",
+      "Angular",
+      "Xamarin",
+      "NUnit",
+      "xUnit",
+      "Visual Studio Profiler",
+      "Unity",
+      "XML",
+      "UML",
+      "MQTT",
+      "CoAP"
+    ],
+    "systems_platforms_explicit": [
+      "Microsoft .NET",
+      ".NET 6.0",
+      ".NET Framework",
+      ".NET Core"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "C# 8.0",
+      ".NET Core 3.0"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "variables_and_data_types",
+      "skill_label": "Recognize variables and basic data types",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування-1. Основи програмування",
+        "Типи даних, оператори та вирази у C#"
+      ],
+      "evidence": [
+        "Section 2, p. 3, explicitly requires the preceding introductory-programming course. General familiarity with variables and types is inferred; C# type-system details are introduced in lecture 2 and are not treated as prerequisites."
+      ]
+    },
+    {
+      "skill_id": "control_flow",
+      "skill_label": "Recognize conditional and iterative control flow",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування-1. Основи програмування",
+        "Математичні операції; оператори умови та циклу"
+      ],
+      "evidence": [
+        "Section 2, p. 3, names introductory programming as the prerequisite. General control-flow awareness is inferred, while practical work 3, p. 6, explicitly teaches its application in C#."
+      ]
+    },
+    {
+      "skill_id": "function_definition_and_calling",
+      "skill_label": "Recognize basic function definitions and calls",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування-1. Основи програмування",
+        "Методи"
+      ],
+      "evidence": [
+        "The prerequisite course in section 2, p. 3, supports a conservative inference of basic function familiarity. Practical work 5, p. 6, explicitly develops method use, so C# methods and object-oriented method design are not assumed on entry."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "csharp_basics",
+      "skill_label": "Write basic C# programs in .NET",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Типи даних, оператори та вирази у C#",
+        "Математичні операції; оператори умови та циклу",
+        "Одновимірні та багатовимірні масиви",
+        "Методи"
+      ],
+      "evidence": [
+        "Lectures 1–2, pp. 4–5, introduce .NET execution and C# types and expressions. Practical works 1–5, p. 6, cover Visual Studio, projects, conditions, loops, arrays, and methods. This is introductory language application, not advanced runtime optimization."
+      ]
+    },
+    {
+      "skill_id": "class_implementation",
+      "skill_label": "Implement classes, object construction, and encapsulated members",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класи та об’єкти; інкапсуляція; базові принципи ООП.",
+        "Конструктори, деструктори та ключове слово this.",
+        "Класи"
+      ],
+      "evidence": [
+        "Lectures 3–4, p. 5, cover classes, encapsulation, constructors, destructors, this, and static classes. Practical work 6, p. 6, is devoted to classes."
+      ]
+    },
+    {
+      "skill_id": "class_inheritance",
+      "skill_label": "Implement inheritance between base and derived classes",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ієрархія класів; перевизначення методів",
+        "Наслідування: базовий клас і клас-нащадок"
+      ],
+      "evidence": [
+        "Lecture 5, p. 5, covers class hierarchies and method overriding. Practical work 7, p. 6, explicitly requires a base class and a derived class."
+      ]
+    },
+    {
+      "skill_id": "subtype_polymorphism",
+      "skill_label": "Use overriding and virtual members for polymorphic behavior",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Успадковування та поліморфізм",
+        "поліморфізм під час компіляції та виконання.",
+        "Вивчення віртуальних методів"
+      ],
+      "evidence": [
+        "Lecture 5, p. 5, explicitly covers overriding and polymorphism; self-study on p. 8 includes virtual methods. Practical works 7–8 support inheritance and abstraction, but no separate polymorphism assignment is detailed."
+      ]
+    },
+    {
+      "skill_id": "object_relationship_modeling",
+      "skill_label": "Model association, composition, and aggregation between objects",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Асоціація, композиція, агрегація; моделювання зв’язків між об’єктами.",
+        "Асоціація, композиція, агрегація; абстрактні класи та методи",
+        "UML-діаграми"
+      ],
+      "evidence": [
+        "Lecture 4, p. 5, and practical work 8, p. 6, explicitly cover object relationships. The self-study schedule, p. 8, adds UML diagrams and examples of class-relationship modeling."
+      ]
+    },
+    {
+      "skill_id": "interface_implementation",
+      "skill_label": "Define and implement interfaces as programming contracts",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Абстракція та інтерфейси",
+        "Абстрактні класи; інтерфейси; контрактне програмування."
+      ],
+      "evidence": [
+        "Lecture 6, p. 5, and associated self-study on p. 8 explicitly cover interfaces and contracts. There is no separately named interface-implementation practical work, so attainment confidence is lower than for directly assigned class and inheritance tasks."
+      ]
+    },
+    {
+      "skill_id": "abstract_class_implementation",
+      "skill_label": "Implement abstract classes and abstract methods",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Абстрактні класи; інтерфейси; контрактне програмування.",
+        "абстрактні класи та методи"
+      ],
+      "evidence": [
+        "Lecture 6, p. 5, covers abstract classes. Practical work 8, p. 6, explicitly includes abstract classes and methods."
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Handle and raise exceptions and validate arguments",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "механізми try–catch–finally; оператор throw; перевірка аргументів.",
+        "Обробка винятків (try, catch, throw)",
+        "Створення користувацьких винятків; логування помилок у програмі."
+      ],
+      "evidence": [
+        "Lecture 7, p. 5, covers exception types, try–catch–finally, throw, and argument checking. Practical work 9, p. 6, requires exception handling. Self-study on p. 8 adds custom exceptions and error logging."
+      ]
+    },
+    {
+      "skill_id": "linq_querying",
+      "skill_label": "Write LINQ queries against application data",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Запити LINQ",
+        "Запити LINQ до XML та SQL; використання розширювальних методів.",
+        "LINQ to Entities."
+      ],
+      "evidence": [
+        "Practical work 10, p. 6, explicitly requires LINQ queries. Self-study on pp. 8–9 extends this to XML, SQL, extension methods, and LINQ to Entities. Specific query operators are not enumerated."
+      ]
+    },
+    {
+      "skill_id": "winforms_ui_development",
+      "skill_label": "Build a basic Windows Forms interface with event handlers",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Windows Forms; елементи керування; обробники подій; налаштування інтерфейсу.",
+        "Програма з графічним інтерфейсом (Windows Forms, .NET 6.0)"
+      ],
+      "evidence": [
+        "Lecture 9, p. 5, covers controls and event handlers. Practical work 11, p. 6, explicitly requires a graphical application using Windows Forms and .NET 6.0."
+      ]
+    },
+    {
+      "skill_id": "database_crud_operations",
+      "skill_label": "Connect an application to a database and perform CRUD operations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Підключення БД; налаштування зв’язку; CRUD-операції; тестування працездатності.",
+        "База даних у проекті; налагодження; публікація",
+        "Вивчення SQL-запитів"
+      ],
+      "evidence": [
+        "Lecture 10, p. 5, covers database connections, CRUD, and operational checks. Practical work 12, p. 6, requires a database within a project, debugging, and publication. Self-study on p. 9 adds SQL queries and normalization; no database engine is specified."
+      ]
+    },
+    {
+      "skill_id": "aspnet_core_mvc_development",
+      "skill_label": "Implement a basic ASP.NET Core MVC web application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технологія створення вебзастосунків; архітектура MVC; структура проекту.",
+        "ASP.NET Core MVC: Front-end + Back-end",
+        "Використання ViewBag, ViewData, TempData; Partial Views."
+      ],
+      "evidence": [
+        "Lectures 11–12, p. 5, cover MVC structure and front-end integration. Practical work 13, p. 6, explicitly requires front-end and back-end work in ASP.NET Core MVC. Supporting self-study on p. 9 covers view-data mechanisms and partial views."
+      ]
+    },
+    {
+      "skill_id": "web_ui_implementation",
+      "skill_label": "Build a basic web interface using HTML, CSS, and JavaScript",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "HTML, CSS, JavaScript; інтеграція з ASP.NET Core MVC; побудова інтерфейсу користувача.",
+        "ASP.NET Core MVC: Front-end + Back-end"
+      ],
+      "evidence": [
+        "Lecture 12, p. 5, names HTML, CSS, and JavaScript for web interfaces integrated with ASP.NET Core MVC. Practical work 13, p. 6, includes a front end. The React and Angular overview does not establish framework-implementation competence."
+      ]
+    },
+    {
+      "skill_id": "entity_framework_core_data_access",
+      "skill_label": "Use Entity Framework Core for object-relational data access",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ORM-підхід; робота з базами даних; міграції; оптимізація запитів.",
+        "Entity Framework Core; робота з БД",
+        "Code First vs Database First; LINQ to Entities."
+      ],
+      "evidence": [
+        "Lecture 13 and practical work 14, p. 6, explicitly cover Entity Framework Core and database operations. Self-study on p. 9 adds Code First, Database First, and LINQ to Entities. Migrations are a taught topic; advanced query-optimization mastery is not established."
+      ]
+    },
+    {
+      "skill_id": "software_testing",
+      "skill_label": "Check program behavior and write introductory unit tests",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "тестування; статичний аналіз",
+        "Використання NUnit та xUnit; створення Mock-об’єктів.",
+        "перевіряють та демонструють працездатність написаних вдома програм"
+      ],
+      "evidence": [
+        "Practical work 2, p. 6, includes testing. Self-study item 39, p. 10, explicitly names NUnit, xUnit, and mock objects. Section 7, p. 14, requires checking and demonstrating working programs. No coverage targets, testing strategy, or continuous-integration workflow is specified."
+      ]
+    },
+    {
+      "skill_id": "design_pattern_application",
+      "skill_label": "Recognize and apply introductory object-oriented design patterns",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Патерни створення, структурні та поведінкові; приклади реалізації у C#.",
+        "Вивчення патернів Singleton, Factory, Observer; приклади у C#.",
+        "невідповідності архітектурним патернам"
+      ],
+      "evidence": [
+        "Lecture 14, p. 6, covers pattern categories and C# implementations. Self-study on p. 9 names Singleton, Factory, and Observer. Assessment criteria on p. 15 consider conformity to architectural patterns. No dedicated pattern-design project is specified."
+      ]
+    },
+    {
+      "skill_id": "cross_platform_ui_development",
+      "skill_label": "Explain introductory cross-platform UI development with .NET MAUI",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Концепція MAUI; створення застосунків для мобільних і настільних пристроїв.",
+        "Ознайомлення з Xamarin як попередником MAUI; адаптація UI.",
+        "Порівняння API Windows Forms та MAUI; проблеми сумісності."
+      ],
+      "evidence": [
+        "Lecture 15, p. 6, and self-study on p. 10 cover MAUI, UI adaptation, and compatibility. There is no dedicated MAUI practical work or specified deliverable, so an implemented cross-platform application is not assumed."
+      ]
+    },
+    {
+      "skill_id": "multithreading_basics",
+      "skill_label": "Explain processes, threads, and basic Thread-class concepts",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Процеси та потоки виконання. Клас Thread/ Види потоків, пріорітети."
+      ],
+      "evidence": [
+        "Lecture 16, p. 6, and self-study item 44, p. 10, cover processes, threads, the Thread class, thread types, and priorities. Thread synchronization, async/await, and concurrent-program implementation are not specified."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the basic .NET execution context and C# value and reference types.",
+      "Distinguish inheritance, subtype polymorphism, object relationships, interfaces, and abstract classes.",
+      "Explain exceptions, argument checks, and exception-handling constructs.",
+      "Explain MVC organization, database CRUD, and object-relational mapping.",
+      "Recognize introductory design-pattern categories and examples.",
+      "Describe the purpose of MAUI and distinguish processes from threads at an introductory level."
+    ],
+    "practical_implementation": [
+      "Implement bounded C# exercises using expressions, conditions, loops, arrays, and methods.",
+      "Implement classes, object relationships, inheritance, and abstract methods, with introductory interface and polymorphism usage.",
+      "Handle exceptions and write LINQ queries.",
+      "Build a basic Windows Forms interface with controls and event handlers.",
+      "Connect applications to databases and implement CRUD operations.",
+      "Build a small ASP.NET Core MVC application with an HTML, CSS, and JavaScript interface.",
+      "Use Entity Framework Core for database access.",
+      "Practice introductory unit testing with NUnit or xUnit and mock objects."
+    ],
+    "analysis_validation": [
+      "Check and demonstrate the functional correctness of practical-work programs.",
+      "Test whether a database connection and CRUD operations work as intended.",
+      "Use introductory unit tests to examine program behavior.",
+      "Relate simple implementations to the design patterns introduced in the syllabus."
+    ],
+    "architecture_design": [
+      "Model class relationships using association, composition, aggregation, and inheritance.",
+      "Use abstract classes and interfaces to express simple abstractions and contracts.",
+      "Organize a small web application according to MVC.",
+      "Relate application objects to relational data through Entity Framework Core."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Fourteen practical works progressing from C# fundamentals to desktop and database-backed web applications.",
+      "Programs prepared outside class, followed by checking, demonstration, and defense.",
+      "Team practical assignments, as explicitly stated in the assessment section.",
+      "Associated self-study preparation, report writing, and answers to control questions.",
+      "An individual programming task in the final examination."
+    ],
+    "expected_artifacts": [
+      "Visual Studio projects and solutions containing C# programs.",
+      "Programs demonstrating arrays, methods, classes, inheritance, abstract classes, and exception handling.",
+      "LINQ queries.",
+      "A Windows Forms application targeting the explicitly named .NET 6.0 context.",
+      "A project with an integrated database.",
+      "An ASP.NET Core MVC application with front-end and back-end components.",
+      "Entity Framework Core database-access code.",
+      "Technical reports or protocols for practical works.",
+      "Introductory unit-test and mock-object exercises from self-study."
+    ],
+    "implementation_tasks": [
+      "Extend project templates with code and perform testing and static analysis.",
+      "Implement arithmetic operations, conditionals, loops, arrays, and methods.",
+      "Create classes and base-derived class relationships.",
+      "Implement association, composition, aggregation, and abstract methods.",
+      "Handle exceptions using try, catch, and throw.",
+      "Write LINQ queries.",
+      "Create a Windows Forms interface and event handlers.",
+      "Add a database to an application, debug the project, and practice publication.",
+      "Implement front-end and back-end components using ASP.NET Core MVC.",
+      "Access a database through Entity Framework Core."
+    ],
+    "engineering_practices": [
+      "Organize code in Visual Studio projects and solutions.",
+      "Check functionality through testing, debugging, and demonstration.",
+      "Use static code analysis in an introductory practical exercise.",
+      "Validate arguments and handle and log exceptions.",
+      "Consider code style, architectural patterns, and algorithm efficiency during assessment.",
+      "Practice unit testing and mock objects in self-study.",
+      "Explore refactoring and profiling in self-study.",
+      "Prepare technical documentation and defend implementation choices.",
+      "Collaborate on team practical assignments."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_programming_1_fundamentals",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Programming 1. Fundamentals of Programming",
+      "relation": "requires",
+      "reason": "Section 2, p. 3, explicitly names Programming 1 as the prerequisite; it does not name a prerequisite programming language."
+    },
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_theory_of_algorithms",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Theory of Algorithms",
+      "relation": "supports",
+      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
+    },
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_databases",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Databases",
+      "relation": "supports",
+      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
+    },
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_software_engineering_and_teamwork",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Software Engineering and Teamwork",
+      "relation": "supports",
+      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
+    },
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_systems_theory_and_analysis",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Systems Theory and Systems Analysis",
+      "relation": "supports",
+      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
+    },
+    {
+      "from_id": "course_programming_2_ft233",
+      "to_id": "course_distributed_information_processing",
+      "from_label": "Programming 2. Data Structures and Algorithms (FT-233)",
+      "to_label": "Distributed Information Processing Systems",
+      "relation": "supports",
+      "reason": "Section 2, p. 3, explicitly states that the acquired competencies, knowledge, and skills are necessary for this subsequent course; no more specific prerequisite mapping is supplied."
+    },
+    {
+      "from_id": "csharp_basics",
+      "to_id": "class_implementation",
+      "from_label": "Write basic C# programs in .NET",
+      "to_label": "Implement classes, object construction, and encapsulated members",
+      "relation": "enables",
+      "reason": "Practical works 1–5 introduce the C# language and project foundations before the class-implementation work in practical 6."
+    },
+    {
+      "from_id": "class_inheritance",
+      "to_id": "class_implementation",
+      "from_label": "Implement inheritance between base and derived classes",
+      "to_label": "Implement classes, object construction, and encapsulated members",
+      "relation": "extends",
+      "reason": "Practical work 7 extends the class work in practical 6 through base and derived classes."
+    },
+    {
+      "from_id": "class_inheritance",
+      "to_id": "subtype_polymorphism",
+      "from_label": "Implement inheritance between base and derived classes",
+      "to_label": "Use overriding and virtual members for polymorphic behavior",
+      "relation": "supports",
+      "reason": "Lecture 5 jointly covers class hierarchies, overriding, and polymorphism."
+    },
+    {
+      "from_id": "abstract_class_implementation",
+      "to_id": "subtype_polymorphism",
+      "from_label": "Implement abstract classes and abstract methods",
+      "to_label": "Use overriding and virtual members for polymorphic behavior",
+      "relation": "supports",
+      "reason": "Lectures 5–6 and the associated self-study connect overriding, virtual methods, and abstract classes. The supporting dependency is a conservative curricular inference."
+    },
+    {
+      "from_id": "object_relationship_modeling",
+      "to_id": "design_pattern_application",
+      "from_label": "Model association, composition, and aggregation between objects",
+      "to_label": "Recognize and apply introductory object-oriented design patterns",
+      "relation": "supports",
+      "reason": "Practical work 8 establishes object relationships before lecture 14 introduces structural and behavioral patterns. This is an inferred instructional dependency, not an explicitly stated prerequisite."
+    },
+    {
+      "from_id": "interface_implementation",
+      "to_id": "design_pattern_application",
+      "from_label": "Define and implement interfaces as programming contracts",
+      "to_label": "Recognize and apply introductory object-oriented design patterns",
+      "relation": "supports",
+      "reason": "Interfaces and contracts appear before SOLID, dependency injection, and pattern study. Their supporting role is inferred from the documented progression."
+    },
+    {
+      "from_id": "web_ui_implementation",
+      "to_id": "aspnet_core_mvc_development",
+      "from_label": "Build a basic web interface using HTML, CSS, and JavaScript",
+      "to_label": "Implement a basic ASP.NET Core MVC web application",
+      "relation": "supports",
+      "reason": "Lecture 12 explicitly integrates HTML, CSS, and JavaScript with ASP.NET Core MVC; practical work 13 requires front-end and back-end components."
+    },
+    {
+      "from_id": "database_crud_operations",
+      "to_id": "entity_framework_core_data_access",
+      "from_label": "Connect an application to a database and perform CRUD operations",
+      "to_label": "Use Entity Framework Core for object-relational data access",
+      "relation": "supports",
+      "reason": "Lecture 10 and practical work 12 introduce database access before the Entity Framework Core lecture and practical work 14."
+    },
+    {
+      "from_id": "linq_querying",
+      "to_id": "entity_framework_core_data_access",
+      "from_label": "Write LINQ queries against application data",
+      "to_label": "Use Entity Framework Core for object-relational data access",
+      "relation": "supports",
+      "reason": "Practical work 10 introduces LINQ, and the Entity Framework Core self-study explicitly includes LINQ to Entities."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How basic C# programs execute in the .NET ecosystem and how classes and object relationships organize code.",
+      "How exceptions, LINQ, event-driven desktop interfaces, and database operations fit into small applications.",
+      "How MVC and Entity Framework Core organize a database-backed web application.",
+      "The introductory purposes of design patterns, MAUI, and threads, without implying advanced cross-platform or concurrent-system development."
+    ],
+    "what_student_can_build": [
+      "Small C# programs using arrays, methods, classes, inheritance, and exception handling.",
+      "A guided Windows Forms application with interactive controls.",
+      "A guided ASP.NET Core MVC application with a basic web interface and database access.",
+      "Introductory unit tests and mock-object exercises."
+    ],
+    "what_student_can_apply": [
+      "Object relationships and abstraction mechanisms in bounded programming exercises.",
+      "LINQ, database CRUD operations, and Entity Framework Core data access.",
+      "Basic program testing and functional verification.",
+      "Introductory object-oriented design patterns with examples and guidance."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The official title is Programming 2. Data Structures and Algorithms (FT-233).",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — title page, p. 1",
+      "evidence_text": "Програмування 2. Структури даних та алгоритми (FT-233)"
+    },
+    {
+      "claim": "The stated implementation direction is C# application development on .NET using Visual Studio.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — section 1, p. 2",
+      "evidence_text": "Вивчення основних понять та компонентів платформи .NET. Знайомство з інструментами та середовищем розробки Visual Studio для підвищення продуктивності при розробці додатків. Освоєння мови програмування C# для створення десктопних, веб та мобільних додатків на платформі .NET."
+    },
+    {
+      "claim": "Only the prerequisite course is explicit; atomic input skills are inferred.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — section 2, p. 3",
+      "evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Програмування-1. Основи програмування»."
+    },
+    {
+      "claim": "Five subsequent courses are explicitly named.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — section 2, p. 3",
+      "evidence_text": "«Теорія алгоритмів», «Бази даних», «Інженерія програмного забезпечення та командна робота», «Теорія систем та системний аналіз», «Розподілені системи обробки інформації»."
+    },
+    {
+      "claim": "Fundamental C# programming and development-tool usage are supported by practical assignments.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — practical works 1–5, p. 6",
+      "evidence_text": "The table names Visual Studio and the C# editor; projects and solutions with template completion, testing, and static analysis; mathematical operations, conditions, and loops; one-dimensional and multidimensional arrays; and methods."
+    },
+    {
+      "claim": "Object-oriented implementation includes inheritance, class relationships, and abstraction.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lectures 3–6 and practical works 6–8, pp. 5–6",
+      "evidence_text": "Lectures cover classes, encapsulation, constructors, this, inheritance, overriding, polymorphism, interfaces, and contracts. Practical work 7 states «Наслідування: базовий клас і клас-нащадок»; practical work 8 states «Асоціація, композиція, агрегація; абстрактні класи та методи»."
+    },
+    {
+      "claim": "Exception handling and LINQ have dedicated practical work.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lecture 7 and practical works 9–10, pp. 5–6",
+      "evidence_text": "Lecture 7 covers exception types, try–catch–finally, throw, and argument validation. The practical table explicitly lists «Обробка винятків (try, catch, throw)» and «Запити LINQ»."
+    },
+    {
+      "claim": "Desktop interface development explicitly uses Windows Forms and .NET 6.0.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lecture 9 and practical work 11, pp. 5–6",
+      "evidence_text": "Windows Forms; елементи керування; обробники подій; налаштування інтерфейсу. Програма з графічним інтерфейсом (Windows Forms, .NET 6.0)."
+    },
+    {
+      "claim": "Database integration includes connections, CRUD, debugging, and publication.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lecture 10 and practical work 12, pp. 5–6",
+      "evidence_text": "Підключення БД; налаштування зв’язку; CRUD-операції; тестування працездатності. База даних у проекті; налагодження; публікація."
+    },
+    {
+      "claim": "ASP.NET Core MVC development explicitly includes HTML, CSS, and JavaScript front-end work.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lectures 11–12 and practical work 13, pp. 5–6",
+      "evidence_text": "Технологія створення вебзастосунків; архітектура MVC; структура проекту. HTML, CSS, JavaScript; інтеграція з ASP.NET Core MVC; побудова інтерфейсу користувача. ASP.NET Core MVC: Front-end + Back-end."
+    },
+    {
+      "claim": "Entity Framework Core is a practical data-access technology; migrations and query optimization are taught topics.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lecture 13, practical work 14, and self-study, pp. 6 and 9",
+      "evidence_text": "ORM-підхід; робота з базами даних; міграції; оптимізація запитів. Entity Framework Core; робота з БД. Code First vs Database First; LINQ to Entities."
+    },
+    {
+      "claim": "Design patterns, MAUI, and threading are later lecture topics with different levels of implementation evidence.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — lectures 14–16 and self-study, pp. 6, 9–10",
+      "evidence_text": "The syllabus names creational, structural, and behavioral patterns and C# examples; self-study names Singleton, Factory, and Observer. MAUI is introduced for mobile and desktop applications. Threading coverage names processes, the Thread class, thread types, and priorities. No dedicated MAUI or threading practical work is listed."
+    },
+    {
+      "claim": "Testing, reports, and program demonstration are concrete engineering requirements.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — practical work 2, self-study item 39, and section 7, pp. 6, 10, 14–15",
+      "evidence_text": "The practical table includes testing and static analysis. Self-study states «Використання NUnit та xUnit; створення Mock-об’єктів». Students check and demonstrate programs written at home, prepare a technical protocol, and complete practical assignments in teams. Assessment considers functionality, architectural patterns, code style, and algorithm efficiency."
+    },
+    {
+      "claim": "Several named technologies are self-study or comparison mentions rather than demonstrated practical competencies.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — self-study schedule, pp. 7–10",
+      "evidence_text": "The schedule compares .NET Framework, .NET Core, and .NET 6+; introduces WPF and XAML, Bootstrap, React, Angular, ASP.NET WebForms, Xamarin, NUnit, xUnit, Visual Studio Profiler, UML, XML, MQTT, CoAP, and Unity. SQL queries are explicitly studied. Java and Python are alternative-platform overview examples."
+    },
+    {
+      "claim": "Exact C# 8.0 and .NET Core 3.0 versions appear in bibliography titles, not as required versions for all coursework.",
+      "source_type": "syllabus",
+      "source_title": "Programming 2. Data Structures and Algorithms (FT-233) — section 4, pp. 3–4",
+      "evidence_text": "Платформа .NET та мова програмування C# 8.0; C# 8.0 and .NET Core 3.0 – Modern Cross-Platform Development."
+    }
+  ],
+  "confidence": "medium"
+}

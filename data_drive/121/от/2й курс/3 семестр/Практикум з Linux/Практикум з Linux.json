@@ -1,0 +1,345 @@
+{
+  "status": "ok",
+  "course_name": "Практикум з Linux",
+  "course_profile": {
+    "one_sentence_summary": "Hands-on second-year course on GNU/Linux architecture and administration: command line and bash, text filters, pipes and regular expressions, files and permissions, processes, packages and shared libraries, disks, file systems and LVM, boot, users and logging, and basic network configuration and troubleshooting.",
+    "short_summary": "Students learn the purpose, history and distributions of GNU/Linux and install it in a VirtualBox virtual machine. They work in the bash shell (environment variables, help, history, paths), process text streams with filters (cat, cut, grep, sed, sort, uniq, awk), use standard streams, pipes and redirection (tee, xargs), regular expressions and bash scripts. They manage files, hard and symbolic links, inodes, the FHS, permissions, ownership and ACLs, users and groups, quotas, cron scheduling, logging, system time and security, processes and signals (ps, top, kill, nice, screen), Debian and Red Hat package managers and shared libraries, MBR/GPT partitioning, file systems, mounting, integrity checks and LVM, the boot process, run levels and boot loader, IP networking, DNS client and TCP/IP diagnostics (ip, ping, traceroute, dig, Wireshark). X Window, printing, localization, kernel modules, archiving and vi are left for self-study.",
+    "discipline_positioning": [
+      "Normative 2nd-year autumn course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "Builds on Fundamentals of Computer Systems and Networks and Programming Fundamentals; supports Networks and Network IT, Operating Systems, Systems Programming, Software for High-Performance Computer Systems, AI Technologies and Software Security"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "operating_systems", "domain_label": "Operating Systems (GNU/Linux)", "score": 0.9 },
+    { "domain_id": "system_administration", "domain_label": "System Administration", "score": 0.85 },
+    { "domain_id": "computer_networks", "domain_label": "Computer Networks Configuration", "score": 0.35 },
+    { "domain_id": "scripting_automation", "domain_label": "Shell Scripting and Automation", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем' (F2), 2nd year autumn. Detailed: 9 sections, 15 lectures with self-study tasks, 9 labs listing the commands studied, and 7 self-study topics. Recommended lab distribution name was cut in the text extraction."
+  },
+  "discipline_tags": [
+    "Operating Systems",
+    "Linux",
+    "System Administration",
+    "Command Line",
+    "Shell Scripting",
+    "File Systems",
+    "Networking Basics",
+    "Open Source"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "GNU/Linux architecture and distributions",
+      "shell and environment variables",
+      "standard input/output streams",
+      "pipes and redirection",
+      "regular expressions",
+      "file types, inodes, hard and symbolic links",
+      "Filesystem Hierarchy Standard",
+      "permission and ownership model",
+      "access control lists",
+      "processes, signals and priorities",
+      "shared libraries",
+      "MBR and GPT partitioning",
+      "logical volume management",
+      "boot process and run levels",
+      "Internet protocols and DNS",
+      "procfs and sysfs"
+    ],
+    "methods_models": [
+      "text filtering pipelines",
+      "bash scripting",
+      "task scheduling with cron",
+      "disk quota management",
+      "package management (dpkg/apt, rpm/yum)",
+      "file system creation, mounting and integrity checks",
+      "TCP/IP diagnostics"
+    ],
+    "data_modalities": [
+      "text files and streams",
+      "system logs",
+      "network packets"
+    ],
+    "problem_types": [
+      "installing and configuring an operating system",
+      "automating administrative tasks",
+      "managing users, permissions and storage",
+      "diagnosing network problems"
+    ],
+    "application_domains": [
+      "servers and network services",
+      "embedded and IoT devices",
+      "cybersecurity"
+    ],
+    "engineering_aspects": [
+      "working in a virtual machine",
+      "system security hardening basics",
+      "creating own installation packages"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["Bash"],
+    "libraries_frameworks_tools_explicit": ["bash", "grep", "sed", "awk", "find", "tee", "xargs", "ps", "top", "kill", "nice", "screen", "dpkg", "apt", "rpm", "yum", "ldd", "ldconfig", "fdisk", "gdisk", "parted", "GParted", "mkfs", "mount", "LVM", "ip", "ifconfig", "ping", "netstat", "traceroute", "dig", "Wireshark", "VirtualBox", "vi"],
+    "systems_platforms_explicit": ["GNU/Linux", "Debian", "Ubuntu", "Red Hat", "CentOS", "Fedora", "openSUSE", "Rocky Linux", "X Window (X11)"],
+    "technologies_inferred_strong": ["cron"],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Basics of computer systems and networks",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Основи комп’ютерних систем і мереж»"],
+      "evidence": ["Prerequisites section (source syllabus for that course is not available)"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Basic programming with branching and loops",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Основи програмування»"],
+      "evidence": ["Prerequisites section; needed for bash scripting"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical documentation in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Main references and man pages are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "linux_command_line",
+      "skill_label": "Working in the Linux command line with bash, environment variables, help and history",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Робота в командному рядку. Оболонка bash. Змінні середовища", "Використання довідки по командам"],
+      "evidence": ["Lecture 2", "Lab 1"]
+    },
+    {
+      "skill_id": "cli_text_processing",
+      "skill_label": "Text stream processing with filters, pipes and redirection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Обробка текстових потоків за допомогою фільтрів", "Використання потоків, конвеєрів і перенаправлення", "cat, cut, tail, less, head, join, paste, nl, grep, sed, wc, sort, uniq, split"],
+      "evidence": ["Lectures 3-4", "Labs 2-3"]
+    },
+    {
+      "skill_id": "regular_expressions",
+      "skill_label": "Regular expressions for text search",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Пошук текстових файлів із використанням регулярних виразів", "Символи, оператори і метасимволи у регулярних виразах"],
+      "evidence": ["Topic 2.4", "Lecture 5"]
+    },
+    {
+      "skill_id": "bash_scripting",
+      "skill_label": "Writing bash scripts",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Написання скриптів в bash"],
+      "evidence": ["Topic 2.5"]
+    },
+    {
+      "skill_id": "linux_file_management",
+      "skill_label": "Managing files and directories, links, FHS and file search",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Жорсткі та символьні посилання", "Стандарт ієрархії файлової системи (FHS)", "mkdir, rmdir, rm, mv, cp, ls, find"],
+      "evidence": ["Lectures 6, 8", "Lab 4"]
+    },
+    {
+      "skill_id": "linux_users_and_permissions",
+      "skill_label": "Managing users, groups, permissions, ownership, ACLs and quotas",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Права доступу та механізм володіння", "списками контролю доступу (ACL)", "useradd, userdel, usermod, passwd", "chown, chgrp, chmod"],
+      "evidence": ["Lectures 7, 9", "Lab 6"]
+    },
+    {
+      "skill_id": "linux_process_management",
+      "skill_label": "Monitoring and controlling processes, signals and priorities",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Інтерактивний та фоновий режим роботи процесів. Сигнали команди kill", "top, ps, pstree, kill, pgrep, pkill, nice, renice"],
+      "evidence": ["Lecture 10", "Lab 5"]
+    },
+    {
+      "skill_id": "linux_package_management",
+      "skill_label": "Package management on Debian and Red Hat systems and shared libraries",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Використання менеджера пакетів Debian", "менеджерів пакетів Red Hat", "Керування спільними бібліотеками", "ldd, ldconfig"],
+      "evidence": ["Lecture 11", "Lab 7"]
+    },
+    {
+      "skill_id": "linux_storage_management",
+      "skill_label": "Disk partitioning (MBR/GPT), file systems, mounting, integrity checks and LVM",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Структура накопичувачів MBR та GPT. Менеджер логічних томів (LVM)", "Підтримка цілісності файлової системи. Управління монтуванням"],
+      "evidence": ["Lectures 12-13", "Lab 9"]
+    },
+    {
+      "skill_id": "linux_system_administration",
+      "skill_label": "System administration: boot and run levels, boot loader, scheduling, logging, system time and security",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Завантаження операційної системи GNU/Linux", "Автоматизація завдань системного адміністрування за допомогою планувальника", "Журналювання операцій в системі", "Забезпечення безпеки системи"],
+      "evidence": ["Sections 6-7", "Lecture 9"]
+    },
+    {
+      "skill_id": "linux_network_configuration",
+      "skill_label": "Basic network configuration, DNS client and routing on Linux",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Базове налаштування мережних параметрів. Налаштування DNS клієнта", "альтернативні записи в таблиці маршрутизації"],
+      "evidence": ["Lecture 14", "Lab 8"]
+    },
+    {
+      "skill_id": "network_troubleshooting",
+      "skill_label": "Diagnosing network problems with TCP/IP utilities and a packet sniffer",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Діагностичні утиліти стеку протоколів TCP/IP", "ip, ifconfig, ping, netstat, traceroute, tracepath, dig, host, telnet", "сніфера Wireshark"],
+      "evidence": ["Lecture 15", "Lab 8"]
+    },
+    {
+      "skill_id": "os_installation_virtualization",
+      "skill_label": "Installing an operating system in a virtual machine",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Особливості процесу встановлення ОС GNU/Linux", "Рекомендується використовувати систему віртуалізації VirtualBox"],
+      "evidence": ["Topic 1.2", "Lab 1", "Labs section"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe the architecture, history and distributions of GNU/Linux",
+      "Explain the Linux security model, file system hierarchy and process model",
+      "Explain the boot process and storage organization (partitions, file systems, LVM)"
+    ],
+    "practical_implementation": [
+      "Install Linux in a VirtualBox VM",
+      "Build text-processing pipelines with filters, redirection and regular expressions",
+      "Manage users, permissions, processes, packages and storage from the command line",
+      "Configure network parameters and DNS client"
+    ],
+    "analysis_validation": [
+      "Diagnose network problems with TCP/IP utilities and Wireshark",
+      "Check and repair file system integrity"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 hands-on labs in a Linux virtual machine",
+      "Self-study tasks after each lecture"
+    ],
+    "expected_artifacts": [
+      "Configured Linux virtual machine with users, storage and network settings",
+      "Own installation package (self-study)"
+    ],
+    "implementation_tasks": [
+      "OS installation and command line basics",
+      "Text filtering",
+      "Streams, pipes and redirection",
+      "File operations and search",
+      "Process management",
+      "Users and permissions",
+      "Package managers and shared libraries",
+      "Network configuration",
+      "Disk and LVM management"
+    ],
+    "engineering_practices": [
+      "Using virtualization for safe experimentation",
+      "Using built-in documentation (man, help)",
+      "Automation with scripts and schedulers"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "linux_command_line", "to_id": "cli_text_processing", "from_label": "Linux command line", "to_label": "Text processing", "relation": "enables", "reason": "Filters and pipes are shell features" },
+    { "from_id": "regular_expressions", "to_id": "cli_text_processing", "from_label": "Regular expressions", "to_label": "Text processing", "relation": "supports", "reason": "grep and sed use regular expressions" },
+    { "from_id": "structured_programming", "to_id": "bash_scripting", "from_label": "Structured programming", "to_label": "Bash scripting", "relation": "enables", "reason": "Scripts use variables, branches and loops" },
+    { "from_id": "cli_text_processing", "to_id": "bash_scripting", "from_label": "Text processing", "to_label": "Bash scripting", "relation": "supports", "reason": "Scripts combine filter pipelines" },
+    { "from_id": "linux_file_management", "to_id": "linux_users_and_permissions", "from_label": "File management", "to_label": "Users and permissions", "relation": "enables", "reason": "Permissions are attributes of files" },
+    { "from_id": "linux_file_management", "to_id": "linux_storage_management", "from_label": "File management", "to_label": "Storage management", "relation": "extends", "reason": "File systems are created and mounted into the tree" },
+    { "from_id": "linux_users_and_permissions", "to_id": "linux_system_administration", "from_label": "Users and permissions", "to_label": "System administration", "relation": "supports", "reason": "Administration relies on accounts and security model" },
+    { "from_id": "bash_scripting", "to_id": "linux_system_administration", "from_label": "Bash scripting", "to_label": "System administration", "relation": "supports", "reason": "Administrative tasks are automated with scripts and cron" },
+    { "from_id": "computer_systems_networks_basics", "to_id": "linux_network_configuration", "from_label": "Computer systems and networks basics", "to_label": "Network configuration", "relation": "enables", "reason": "Network settings require basic protocol knowledge" },
+    { "from_id": "linux_network_configuration", "to_id": "network_troubleshooting", "from_label": "Network configuration", "to_label": "Network troubleshooting", "relation": "enables", "reason": "Diagnostics follow configuration" },
+    { "from_id": "os_installation_virtualization", "to_id": "linux_command_line", "from_label": "OS installation in a VM", "to_label": "Linux command line", "relation": "enables", "reason": "Labs are done in the installed VM" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How GNU/Linux is organized: files, users, processes, packages, storage and boot",
+      "How shell pipelines and regular expressions process text"
+    ],
+    "what_student_can_build": [
+      "A working Linux VM configured for development and networking",
+      "Shell pipelines and simple bash automation scripts"
+    ],
+    "what_student_can_apply": [
+      "Daily Linux administration from the command line",
+      "Network diagnostics with standard TCP/IP tools"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal: architecture of GNU/Linux and practical use as a tool", "source_type": "syllabus", "source_title": "Практикум з Linux, силабус ОТ", "evidence_text": "знання з архітектури та принципів побудови операційної системи GNU/Linux" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Практикум з Linux, силабус ОТ", "evidence_text": "«Основи комп’ютерних систем і мереж», «Основи програмування»" },
+    { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Практикум з Linux, силабус ОТ", "evidence_text": "«Мережі і мережні інформаційні технології», «Операційні системи», «Системне програмування»" },
+    { "claim": "Labs in a VirtualBox VM", "source_type": "lab", "source_title": "Практикум з Linux, силабус ОТ — лабораторні", "evidence_text": "Рекомендується використовувати систему віртуалізації VirtualBox" },
+    { "claim": "LVM lab", "source_type": "lab", "source_title": "Практикум з Linux, силабус ОТ — лабораторна 9", "evidence_text": "Знайомство з основними командами для роботи з LVM" },
+    { "claim": "Network diagnostics tools", "source_type": "lab", "source_title": "Практикум з Linux, силабус ОТ — лабораторна 8", "evidence_text": "ip, ifconfig, ping, netstat, traceroute" }
+  ],
+  "confidence": "high"
+}

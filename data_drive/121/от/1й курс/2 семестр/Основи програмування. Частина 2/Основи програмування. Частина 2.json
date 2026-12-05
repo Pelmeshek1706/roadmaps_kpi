@@ -1,0 +1,415 @@
+{
+  "status": "ok",
+  "course_name": "Основи програмування. Частина 2. Методології програмування",
+  "course_profile": {
+    "one_sentence_summary": "Second-semester programming methodologies course on the JavaScript/Node.js platform covering paradigms, iterators and generators, modules and Git workflow, caching and queues, functional programming, async and reactive programming, streams, design patterns and generics in TypeScript.",
+    "short_summary": "Students compare imperative, object-oriented and functional paradigms and code quality criteria, implement iterators, generators and lazy sequences, organize code into CommonJS/ESM modules and npm packages with semantic versioning, work with Git branches, pull requests and code review, use typed arrays and timers, implement memoization with eviction strategies (LRU, LFU, TTL) and queues/deques/priority queues, apply higher-order functions, composition, currying, functors and Maybe/Either, master callbacks, Promises, async/await, cancellation with AbortController, EventEmitter and Observable, Node.js streams with backpressure, design patterns (Factory, Composite, Adapter, Proxy, Decorator, Object Pool, Revealing Constructor) and generic programming in TypeScript. Nine labs are integrated into one MIT-licensed multi-module project that becomes the coursework.",
+    "discipline_positioning": [
+      "Second part of 'Programming Fundamentals' in the first year of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Prerequisite for OOP, Systems Programming, Software Engineering Components parts 2-4, Software for High-Performance Computer Systems and Node.js electives; co-requisite of the programming coursework"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "programming_paradigms", "domain_label": "Programming Paradigms and Methodologies", "score": 0.9 },
+    { "domain_id": "backend_development", "domain_label": "Backend Development (Node.js)", "score": 0.6 },
+    { "domain_id": "software_design", "domain_label": "Software Design and Patterns", "score": 0.55 },
+    { "domain_id": "algorithms_and_data_structures", "domain_label": "Algorithms and Data Structures", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official 2026 ОТ syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем', 1st year spring. Detailed: 15 lectures with topics, 9 labs with goals and example tasks, 7 practicals and self-study topics. Lab guides and code examples were not analysed."
+  },
+  "discipline_tags": [
+    "Programming Paradigms",
+    "Functional Programming",
+    "Asynchronous Programming",
+    "Reactive Programming",
+    "Design Patterns",
+    "JavaScript",
+    "Node.js",
+    "Software Engineering Practices"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "imperative, object-oriented and functional paradigms",
+      "code quality criteria",
+      "iteration protocol",
+      "generators and lazy sequences",
+      "module systems",
+      "semantic versioning",
+      "typed arrays and binary data",
+      "memoization",
+      "cache eviction",
+      "pure functions and immutability",
+      "functor and monad",
+      "event loop",
+      "Promise states",
+      "backpressure",
+      "parametric polymorphism"
+    ],
+    "methods_models": [
+      "higher-order functions",
+      "function composition (compose, pipe)",
+      "currying and partial application",
+      "Maybe/Either containers",
+      "error-first callbacks",
+      "async/await",
+      "AbortController cancellation",
+      "observer pattern",
+      "LRU and LFU eviction",
+      "Factory, Composite, Adapter, Proxy, Decorator, Object Pool, Revealing Constructor patterns",
+      "feature-branch workflow"
+    ],
+    "data_modalities": [
+      "collections",
+      "binary data",
+      "data streams",
+      "large datasets that do not fit in memory"
+    ],
+    "problem_types": [
+      "lazy and infinite sequence generation",
+      "caching of computation results",
+      "asynchronous orchestration with error handling and cancellation",
+      "event-driven interaction",
+      "incremental memory-efficient data processing"
+    ],
+    "application_domains": [
+      "server-side JavaScript applications",
+      "reusable libraries"
+    ],
+    "engineering_aspects": [
+      "multi-module libraries",
+      "npm packages and lock files",
+      "Git branches, pull requests and code review",
+      "linters and formatters",
+      "open-source licensing (MIT)",
+      "logging decorators",
+      "adding credentials to HTTP requests via proxy"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["JavaScript", "TypeScript"],
+    "libraries_frameworks_tools_explicit": ["Node.js", "npm", "Git", "EventEmitter", "Node.js Streams", "AbortController"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": ["ESLint/Prettier-type linter and formatter"],
+    "technologies_mentioned_in_resources_only": ["Metarhia", "HowProgrammingWorks examples", "MDN Web Docs"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming with branching and loops",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ПО 02.1 «Основи програмування. Частина 1. Базові конструкції»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "functions_and_parameter_passing",
+      "skill_label": "Writing functions and passing parameters",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ПО 02.1 «Основи програмування. Частина 1. Базові конструкції»"],
+      "evidence": ["Prerequisites section; functions are the base for higher-order functions"]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ПО 01.1 «Алгоритми та структури даних. Частина 1. Основи алгоритмізації»"],
+      "evidence": ["Prerequisites section; complexity of queue operations is evaluated"]
+    },
+    {
+      "skill_id": "arrays_and_matrices",
+      "skill_label": "Arrays",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Collections, typed arrays and array functions in labs"]
+    },
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Set theory and discrete structures",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ЗО 01 «Комп’ютерна дискретна математика»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "recursion",
+      "skill_label": "Recursion",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Functional composition and generators benefit from recursion knowledge"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "programming_paradigms",
+      "skill_label": "Comparing and choosing imperative, object-oriented and functional paradigms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Парадигми програмування: імперативна, об’єктно-орієнтована, функціональна", "обґрунтовано обирати парадигму та методологію програмування"],
+      "evidence": ["Lecture 1", "Learning outcomes (ПРН09)"]
+    },
+    {
+      "skill_id": "javascript_basics",
+      "skill_label": "JavaScript language fundamentals on Node.js",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["синтаксисом мови JavaScript", "Роботи виконуються мовою JavaScript/TypeScript"],
+      "evidence": ["Course goal", "Labs section"]
+    },
+    {
+      "skill_id": "iterators_and_generators",
+      "skill_label": "Iterators, generators and lazy sequences",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Протокол ітератора, Symbol.iterator", "Функції-генератори, оператор yield", "Ліниві та нескінченні послідовності"],
+      "evidence": ["Lectures 2-3", "Lab 1"]
+    },
+    {
+      "skill_id": "js_modules_and_npm",
+      "skill_label": "Modular code organization with CommonJS/ESM, npm packages and semantic versioning",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Модульні системи CommonJS та ECMAScript Modules", "package.json, менеджер пакетів npm, семантичне версіонування"],
+      "evidence": ["Lecture 4", "Lab 2"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Git workflow: branches, commits, pull requests, code review, merge and rebase",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Робота з Git: гілки, коміти, історія, пул-реквести та код-рев’ю", "Робота з гілками Git, злиття та rebase"],
+      "evidence": ["Lecture 4", "Practicals in code-review format", "Self-study 4"]
+    },
+    {
+      "skill_id": "memoization_and_caching",
+      "skill_label": "Memoization and cache eviction strategies (LRU, LFU, TTL)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["мемоізація функцій", "Стратегії витіснення кешу: LRU, LFU, за часом (TTL)"],
+      "evidence": ["Lecture 6", "Lab 3"]
+    },
+    {
+      "skill_id": "stacks_and_queues",
+      "skill_label": "Stacks, queues, deques and priority queues with complexity evaluation",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["стек, черга, дек, пріоритетна черга", "двонапрямлена пріоритетна черга"],
+      "evidence": ["Lecture 7", "Lab 4"]
+    },
+    {
+      "skill_id": "functional_programming",
+      "skill_label": "Functional programming: higher-order functions, composition, currying, pure functions, immutability, functors, Maybe/Either",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Функції вищого порядку", "Композиція функцій (compose, pipe)", "каррінг", "Функтор та операція map", "Maybe та Either"],
+      "evidence": ["Lectures 8-9", "Practical 4"]
+    },
+    {
+      "skill_id": "async_programming_js",
+      "skill_label": "Asynchronous programming with callbacks, Promises and async/await, including error handling and cancellation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["callback, контракт error-first", "Проміси (Promise)", "async/await", "Скасування асинхронних операцій (AbortController)"],
+      "evidence": ["Lectures 10-11", "Lab 5"]
+    },
+    {
+      "skill_id": "event_driven_reactive_programming",
+      "skill_label": "Event-driven and reactive programming with EventEmitter, Observable and the Observer pattern",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["EventEmitter, підписка та відписка", "Патерн «Спостерігач» та Observable"],
+      "evidence": ["Lecture 12", "Lab 6"]
+    },
+    {
+      "skill_id": "stream_processing_nodejs",
+      "skill_label": "Stream-based processing of large datasets in Node.js (Readable/Writable/Transform, pipe, backpressure, async iterators)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Потоки даних (Readable, Writable, Transform, Duplex)", "backpressure", "обробка набору даних, що не вміщується в пам’ять"],
+      "evidence": ["Lecture 13", "Lab 7"]
+    },
+    {
+      "skill_id": "design_patterns",
+      "skill_label": "Applying design patterns (Factory, Composite, Adapter, Proxy, Decorator, Object Pool, Revealing Constructor)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Породжувальні, структурні та поведінкові патерни", "Патерни проєктування. Проксі", "Патерни проєктування. Декоратор"],
+      "evidence": ["Lecture 14", "Labs 8-9"]
+    },
+    {
+      "skill_id": "generic_programming_typescript",
+      "skill_label": "Generic programming and type constraints in TypeScript",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Параметричний поліморфізм", "обмеження типів у TypeScript"],
+      "evidence": ["Lecture 15", "Self-study 11"]
+    },
+    {
+      "skill_id": "binary_data_and_timers_js",
+      "skill_label": "Typed arrays, binary data and timers in Node.js",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["TypedArray, ArrayBuffer, DataView", "setTimeout, setInterval, setImmediate, process.nextTick"],
+      "evidence": ["Lecture 5"]
+    },
+    {
+      "skill_id": "code_review",
+      "skill_label": "Participating in code review and peer review",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["код-рев’ю", "пір-рев’ю коду колег"],
+      "evidence": ["Practicals section", "Methodology section"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Compare imperative, object-oriented and functional paradigms and their application areas",
+      "Explain the iteration protocol, generators and lazy evaluation",
+      "Explain the JavaScript event loop, Promise states and async/await semantics",
+      "Describe the purpose and structure of common creational, structural and behavioral design patterns"
+    ],
+    "practical_implementation": [
+      "Implement iterators and generators including infinite sequences",
+      "Build a multi-module npm library with package.json and MIT license",
+      "Implement memoization with configurable LRU/LFU/TTL eviction",
+      "Implement a bidirectional priority queue",
+      "Write callback- and Promise-based APIs with AbortController cancellation",
+      "Implement event-based interaction with subscribe/unsubscribe and multiple listeners",
+      "Process datasets larger than memory with Node.js streams",
+      "Implement Proxy and Decorator patterns (e.g. auth headers for HTTP requests, configurable logging)"
+    ],
+    "analysis_validation": [
+      "Evaluate complexity of queue and cache operations",
+      "Review classmates' code and justify design decisions during defence"
+    ],
+    "architecture_design": [
+      "Split code into a reusable library and example project",
+      "Choose a suitable paradigm and pattern for a task"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 labs in JavaScript/TypeScript integrated into one project",
+      "7 practicals in workshop and code-review format",
+      "Live-coding segments in lectures",
+      "Modular test with theory and code-writing task"
+    ],
+    "expected_artifacts": [
+      "Git repository with a multi-module library and examples under the MIT license",
+      "Integrated project that becomes the basis of the coursework"
+    ],
+    "implementation_tasks": [
+      "Generators and iterators",
+      "Project and library setup",
+      "Memoization",
+      "Queues",
+      "Asynchronous programming",
+      "Reactive programming",
+      "Data streams",
+      "Proxy pattern",
+      "Decorator pattern"
+    ],
+    "engineering_practices": [
+      "Version control with feature branches and pull requests",
+      "Code review and peer review",
+      "Linting and formatting",
+      "Package management with npm",
+      "Open-source licensing"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "javascript_basics", "to_id": "iterators_and_generators", "from_label": "JavaScript basics", "to_label": "Iterators and generators", "relation": "enables", "reason": "Iteration protocol is a JavaScript language feature" },
+    { "from_id": "js_modules_and_npm", "to_id": "git_workflow", "from_label": "Modules and npm", "to_label": "Git workflow", "relation": "supports", "reason": "Library structure is versioned and reviewed in Git" },
+    { "from_id": "functional_programming", "to_id": "memoization_and_caching", "from_label": "Functional programming", "to_label": "Memoization and caching", "relation": "supports", "reason": "Memoization applies to pure functions" },
+    { "from_id": "async_programming_js", "to_id": "event_driven_reactive_programming", "from_label": "Asynchronous programming", "to_label": "Event-driven and reactive programming", "relation": "enables", "reason": "Reactive interaction builds on asynchronous execution" },
+    { "from_id": "iterators_and_generators", "to_id": "stream_processing_nodejs", "from_label": "Iterators and generators", "to_label": "Stream processing", "relation": "supports", "reason": "Async iterators are used for incremental stream processing" },
+    { "from_id": "async_programming_js", "to_id": "stream_processing_nodejs", "from_label": "Asynchronous programming", "to_label": "Stream processing", "relation": "enables", "reason": "Streams and backpressure are asynchronous mechanisms" },
+    { "from_id": "functional_programming", "to_id": "design_patterns", "from_label": "Functional programming", "to_label": "Design patterns", "relation": "supports", "reason": "Decorators for sync and async functions use higher-order functions" },
+    { "from_id": "design_patterns", "to_id": "generic_programming_typescript", "from_label": "Design patterns", "to_label": "Generic programming", "relation": "extends", "reason": "Generic structures and functions generalize pattern implementations" },
+    { "from_id": "programming_paradigms", "to_id": "functional_programming", "from_label": "Programming paradigms", "to_label": "Functional programming", "relation": "enables", "reason": "Functional style is studied as one of the compared paradigms" },
+    { "from_id": "git_workflow", "to_id": "code_review", "from_label": "Git workflow", "to_label": "Code review", "relation": "enables", "reason": "Code review is done via pull requests" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Differences between programming paradigms and when to use each",
+      "How asynchronous and reactive code executes in Node.js",
+      "Purpose of common design patterns and generic programming"
+    ],
+    "what_student_can_build": [
+      "A multi-module JavaScript/TypeScript library published as an npm-style package in a Git repository",
+      "Caches, priority queues, async utilities with cancellation, event-driven components and stream pipelines"
+    ],
+    "what_student_can_apply": [
+      "Functional composition and patterns such as Proxy and Decorator in real code",
+      "Git feature-branch workflow with pull requests and code review"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course is taught on the JavaScript/Node.js platform", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "асинхронні моделі виконання коду на платформі JavaScript/Node.js" },
+    { "claim": "Labs are integrated into a single Git project under MIT", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "Роботи виконуються мовою JavaScript/TypeScript із використанням системи контролю версій Git та публікацією коду під ліцензією MIT" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "ПО 02.1 «Основи програмування. Частина 1. Базові конструкції», ПО 01.1 «Алгоритми та структури даних. Частина 1», ЗО 01 «Комп’ютерна дискретна математика»" },
+    { "claim": "Async programming with cancellation", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "callback- та Promise-версії функції масиву з підтримкою AbortController" },
+    { "claim": "Streams for data larger than memory", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "обробка набору даних, що не вміщується в пам’ять" },
+    { "claim": "Design patterns lab tasks", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "проксі, що додає облікові дані (API Key, JWT) до HTTP-запитів" }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,391 @@
+{
+  "status": "ok",
+  "course_name": "Алгоритми та структури даних 2. Структури даних",
+  "course_profile": {
+    "one_sentence_summary": "Second-semester data structures course in C covering recursion, dynamic memory, linked lists, stacks and queues, graph theory and graph algorithms, trees, balanced search trees and hash tables, practised in five programming labs.",
+    "short_summary": "Building on Part 1, the course covers recursive algorithms, dynamic memory allocation in C, linked data structures (singly/doubly linked, circular, skip and self-organizing lists), stacks, queues, priority queues and deques, graph definitions and properties, relations and reachability (transitive closure, strongly connected components, condensation), BFS/DFS traversal and topological sorting, shortest paths (Dijkstra) and minimum spanning trees (Kruskal, Prim), ordered and binary trees, Prüfer codes, Polish notation, binary search trees and balancing (AVL), and hash tables with collision resolution. Labs include recursion, linked list programming, graph characteristics, graph traversal and MST, with students building their own Windows GDI tool for drawing graphs.",
+    "discipline_positioning": [
+      "Continuation of 'Algorithms and Data Structures. Part 1' in the first year of the F2/121 bachelor programme",
+      "Listed as a base for databases, system software, networks and AI courses"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "algorithms_and_data_structures", "domain_label": "Algorithms and Data Structures", "score": 0.95 },
+    { "domain_id": "graph_theory", "domain_label": "Graph Theory", "score": 0.6 },
+    { "domain_id": "systems_programming", "domain_label": "Systems Programming (C)", "score": 0.45 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official 2026 syllabus of the Department of Computer Engineering (comsys.kpi.ua), 1st year spring. The header names the OP generically as 'Інженерія програмного забезпечення'. Contains a 15-lecture plan, titles of 5 labs and self-study topics; lab guides were not analysed."
+  },
+  "discipline_tags": [
+    "Data Structures",
+    "Graph Algorithms",
+    "Trees",
+    "Hashing",
+    "Recursion",
+    "C Programming"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "recursion",
+      "dynamic memory and heap",
+      "linked list",
+      "stack",
+      "queue",
+      "priority queue",
+      "deque",
+      "directed and weighted graphs",
+      "Euler and Hamiltonian cycles",
+      "spanning tree",
+      "transitive closure",
+      "strongly connected components",
+      "ordered and binary trees",
+      "associative memory",
+      "balanced trees",
+      "hash table"
+    ],
+    "methods_models": [
+      "breadth-first search",
+      "depth-first search",
+      "topological sorting",
+      "Dijkstra's algorithm",
+      "Kruskal's algorithm",
+      "Prim's algorithm",
+      "greedy algorithms",
+      "Prüfer code",
+      "Polish notation",
+      "AVL tree balancing",
+      "open addressing",
+      "separate chaining"
+    ],
+    "data_modalities": [
+      "graphs",
+      "trees",
+      "linked structures",
+      "key-value data"
+    ],
+    "problem_types": [
+      "graph traversal",
+      "shortest path",
+      "minimum spanning tree",
+      "reachability analysis",
+      "associative search"
+    ],
+    "application_domains": [
+      "general-purpose software",
+      "graph visualization"
+    ],
+    "engineering_aspects": [
+      "manual memory management in C",
+      "stack overflow checks",
+      "building a graph drawing tool with Windows GDI",
+      "version control with Git",
+      "lab reporting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["C"],
+    "libraries_frameworks_tools_explicit": ["Git", "Windows GDI (windows.h)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": ["C compiler"],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "C programming basics",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["алгоритми і структури даних, основи алгоритмізації"],
+      "evidence": ["Prerequisites name Part 1, which is taught in C"]
+    },
+    {
+      "skill_id": "functions_and_parameter_passing",
+      "skill_label": "Writing functions in C and parameter passing",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Recursion and linked list operations are programmed as C functions"]
+    },
+    {
+      "skill_id": "arrays_and_matrices",
+      "skill_label": "Arrays and matrices",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Adjacency and reachability matrices, packed arrays for trees"]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Comparison of associative memory representations and graph algorithms"]
+    },
+    {
+      "skill_id": "binary_relations",
+      "skill_label": "Binary relations and their properties",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": ["Графи та відношення"],
+      "evidence": ["Lecture 8 treats graphs as relations (closures, composition, powers)"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Basic English (A1) for reading technical sources",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базовий рівень володіння англійською мовою не нижче A1"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "recursion",
+      "skill_label": "Designing and implementing recursive algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Рекурсивні алгоритми", "Рекурсивна підпрограма та її реалізація"],
+      "evidence": ["Lecture 1", "Lab 1"]
+    },
+    {
+      "skill_id": "dynamic_memory_management_c",
+      "skill_label": "Dynamic memory allocation and management in C",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Динамічне виділення пам'яті", "Функції для роботи з динамічною пам'яттю", "Купа"],
+      "evidence": ["Lecture 2", "Lab 2 on linked lists"]
+    },
+    {
+      "skill_id": "linked_lists",
+      "skill_label": "Linked lists and their variants (doubly linked, circular, skip, self-organizing)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Лінійний список та його програмування", "Двохзв'язний список", "Список з пропусками"],
+      "evidence": ["Lectures 3-4", "Lab 2"]
+    },
+    {
+      "skill_id": "stacks_and_queues",
+      "skill_label": "Stacks, queues, circular buffers, priority queues and deques",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Стек і черга", "Циклічний буфер як черга", "Черга з пріоритетом", "Дек"],
+      "evidence": ["Lecture 5", "Self-study topics"]
+    },
+    {
+      "skill_id": "graph_theory_basics",
+      "skill_label": "Graph theory basics: graph types, routes, Euler and Hamiltonian cycles, trees, planarity",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Визначення графу", "Граф Ейлера", "Гамільтоновий цикл", "Плоскі графи"],
+      "evidence": ["Lecture 6", "Lab 3 on graph characteristics"]
+    },
+    {
+      "skill_id": "graph_reachability_analysis",
+      "skill_label": "Reachability analysis: transitive closure, reachability matrix, strongly connected components, condensation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Матриця досяжності", "Компоненти сильної зв'язності", "Граф конденсації"],
+      "evidence": ["Lecture 8", "Lab 3 on graph relations"]
+    },
+    {
+      "skill_id": "graph_traversal",
+      "skill_label": "Graph traversal with BFS and DFS, distances and topological sorting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алгоритм пошуку вшир", "Алгоритм пошуку вглиб", "Топологічна сортування"],
+      "evidence": ["Lectures 9-10", "Lab 4"]
+    },
+    {
+      "skill_id": "shortest_path_algorithms",
+      "skill_label": "Shortest path search in weighted graphs (Dijkstra)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Найкоротший шлях", "Алгоритм Дейкстри"],
+      "evidence": ["Lecture 11"]
+    },
+    {
+      "skill_id": "minimum_spanning_tree",
+      "skill_label": "Minimum spanning tree algorithms (Kruskal, Prim)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алгоритм Краскала", "Алгоритм Пріма", "Алгоритми мінімального кістяка"],
+      "evidence": ["Lecture 11", "Lab 5"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Trees: ordered and binary trees, representations, traversals, Prüfer code, Polish notation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Двійкові дерева", "Код Прюфера", "Алгоритми обходу двійкових дерев", "Польські прямі та зворотні нотації"],
+      "evidence": ["Lectures 12-13"]
+    },
+    {
+      "skill_id": "binary_search_trees",
+      "skill_label": "Binary search trees with insertion, deletion and balancing (AVL)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алгоритм вставки в дерево сортування", "Збалансовані дерева", "Алгоритми балансування дерев"],
+      "evidence": ["Lecture 14"]
+    },
+    {
+      "skill_id": "hash_tables",
+      "skill_label": "Hash tables: hash functions and collision resolution (open addressing, chaining)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Хеш-таблиця та її структура", "Методи вирішення конфліктів", "Хешування з відкритою адресацією"],
+      "evidence": ["Lecture 15"]
+    },
+    {
+      "skill_id": "win32_gdi_graphics",
+      "skill_label": "Basic Windows GDI graphics programming for visualizing graphs",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Інтерфейс графічного пристрою (GDI)", "Бібліотека windows.h", "створення власного програмного інструменту для представлення графів"],
+      "evidence": ["Lecture 7", "Self-study section describing a graph representation tool"]
+    },
+    {
+      "skill_id": "git_basics",
+      "skill_label": "Basic use of Git for lab code",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["робота з системою контролю версій Git"],
+      "evidence": ["Self-study section"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain recursion, its forms and trade-offs",
+      "Describe graph types, routes, cycles, spanning trees and reachability",
+      "Explain how balanced trees and hash tables implement associative memory"
+    ],
+    "practical_implementation": [
+      "Implement recursive algorithms in C",
+      "Implement linked lists with dynamic memory and list operations",
+      "Implement BFS, DFS and topological sorting",
+      "Implement Kruskal's or Prim's minimum spanning tree algorithm",
+      "Visualize graphs with a self-built Windows GDI tool"
+    ],
+    "analysis_validation": [
+      "Compute graph characteristics such as degrees, reachability and strongly connected components",
+      "Compare associative memory representations (lists, trees, hash tables)"
+    ],
+    "architecture_design": [
+      "Choose between sequential and linked storage for a data structure"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 programming labs in C",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "C source code for each lab",
+      "Own program tool for graph representation",
+      "Lab reports",
+      "Code kept under Git"
+    ],
+    "implementation_tasks": [
+      "Recursive algorithms",
+      "Linked list programming",
+      "Graph characteristics and relations",
+      "Graph traversal algorithms",
+      "Minimum spanning tree algorithms"
+    ],
+    "engineering_practices": [
+      "Compiling and debugging",
+      "Version control with Git",
+      "Technical reporting"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "dynamic_memory_management_c", "to_id": "linked_lists", "from_label": "Dynamic memory management in C", "to_label": "Linked lists", "relation": "enables", "reason": "List nodes are allocated dynamically" },
+    { "from_id": "linked_lists", "to_id": "stacks_and_queues", "from_label": "Linked lists", "to_label": "Stacks and queues", "relation": "enables", "reason": "Stacks and queues are implemented as linked lists" },
+    { "from_id": "graph_theory_basics", "to_id": "graph_traversal", "from_label": "Graph theory basics", "to_label": "Graph traversal", "relation": "enables", "reason": "Traversal algorithms operate on graph structures" },
+    { "from_id": "stacks_and_queues", "to_id": "graph_traversal", "from_label": "Stacks and queues", "to_label": "Graph traversal", "relation": "supports", "reason": "BFS uses a queue and DFS uses a stack" },
+    { "from_id": "graph_theory_basics", "to_id": "graph_reachability_analysis", "from_label": "Graph theory basics", "to_label": "Reachability analysis", "relation": "extends", "reason": "Reachability is studied via graph relations" },
+    { "from_id": "graph_traversal", "to_id": "shortest_path_algorithms", "from_label": "Graph traversal", "to_label": "Shortest path algorithms", "relation": "extends", "reason": "BFS distances generalize to weighted shortest paths" },
+    { "from_id": "graph_theory_basics", "to_id": "minimum_spanning_tree", "from_label": "Graph theory basics", "to_label": "Minimum spanning tree", "relation": "enables", "reason": "MST algorithms rely on spanning tree concepts" },
+    { "from_id": "recursion", "to_id": "tree_data_structures", "from_label": "Recursion", "to_label": "Tree data structures", "relation": "supports", "reason": "Tree traversals are naturally recursive" },
+    { "from_id": "tree_data_structures", "to_id": "binary_search_trees", "from_label": "Tree data structures", "to_label": "Binary search trees", "relation": "extends", "reason": "Search trees are a specialization of binary trees" },
+    { "from_id": "win32_gdi_graphics", "to_id": "graph_theory_basics", "from_label": "Windows GDI graphics", "to_label": "Graph theory basics", "relation": "applies_to", "reason": "The GDI tool is used to draw graphs in labs" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How linked structures, stacks and queues are organized in memory",
+      "Core graph concepts and the main graph algorithms",
+      "How search trees and hash tables provide fast associative search"
+    ],
+    "what_student_can_build": [
+      "C programs with dynamically allocated linked lists",
+      "Implementations of BFS/DFS and minimum spanning tree algorithms",
+      "A simple Windows GDI program that draws graphs"
+    ],
+    "what_student_can_apply": [
+      "Selecting a suitable data structure for a task",
+      "Modelling problems as graphs and solving them with standard algorithms"
+    ]
+  },
+  "evidence": [
+    { "claim": "Part 1 is a prerequisite", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "алгоритми і структури даних, основи алгоритмізації" },
+    { "claim": "Labs cover recursion, lists and graph algorithms", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "Рекурсивні алгоритми; Програмування зв'язаного списку; Характеристики графа та його відношень; Алгоритми обходу графів; Алгоритми мінімального кістяка" },
+    { "claim": "Students build their own graph representation tool", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "створення власного програмного інструменту для представлення графів" },
+    { "claim": "Windows GDI is used for graphics", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "Інтерфейс графічного пристрою (GDI). Бібліотека windows.h." },
+    { "claim": "Hash tables and balanced trees are covered", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "Збалансовані дерева. ABL-дерево. ... Методи вирішення конфліктів." }
+  ],
+  "confidence": "high"
+}

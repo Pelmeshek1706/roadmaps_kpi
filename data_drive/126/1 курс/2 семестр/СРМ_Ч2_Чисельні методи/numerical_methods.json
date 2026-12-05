@@ -1,0 +1,943 @@
+{
+  "status": "ok",
+  "course_name": "Special Topics in Mathematics. Part 2. Numerical Methods",
+  "course_profile": {
+    "one_sentence_summary": "A numerical-analysis course combining implementation and computational investigation of equation solvers, matrix algorithms, function approximation, quadrature, differential-equation solvers, and optimization methods.",
+    "short_summary": "The course develops the ability to formulate computational problems, choose and implement numerical methods, and assess their accuracy, stability, convergence, and computational demands. Sixteen lecture outlines and fourteen computer practicums cover scalar and system root finding, direct and iterative linear-system solvers, eigenvalue computation, interpolation and approximation, numerical integration and differentiation, initial-value problems for ordinary differential equations, and zero-, first-, and second-order optimization. The course explicitly discusses using mathematical packages and students' own programs. Its application context is information, simulation, cyber-physical, and robotic systems, but no robot-specific implementation is prescribed. Programming, Higher Mathematics, and Theory of Algorithms are explicit prerequisites. The syllabus names Systems Theory and Systems Analysis, Autonomous Robotic Systems, and Information Systems Design as subsequent courses.",
+    "discipline_positioning": [
+      "Numerical Analysis",
+      "Scientific Computing",
+      "Numerical Linear Algebra",
+      "Function Approximation",
+      "Numerical Differential Equations",
+      "Numerical Optimization"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "numerical_analysis",
+      "domain_label": "Numerical Analysis",
+      "score": 1
+    },
+    {
+      "domain_id": "scientific_computing",
+      "domain_label": "Scientific Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "mathematical_modeling",
+      "domain_label": "Mathematical Modeling",
+      "score": 0.6
+    },
+    {
+      "domain_id": "optimization",
+      "domain_label": "Optimization",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 14,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the complete supplied 17-page official syllabus: course aims, prerequisites, eight content sections, sixteen numbered lecture outlines, fourteen computer practicum descriptions, modular-assessment questions, final-assessment topics, and descriptions of optional online courses. Counts refer to outlines embedded in this single document; no separate lab manuals, lectures, linked books, course websites, or online-course materials were accessed. The optional-course descriptions are not counted as separately analyzed extra materials. Programming languages are not specified for the core implementation tasks. Mathcad, Maple, MATLAB, and Mathematica are explicitly named as mathematical packages, without an assignment-to-package mapping or a requirement to master all four. Python, SageMath, and Wolfram Cloud are mentioned only in optional external-course descriptions. Broad degree-program outcomes are not treated as evidence that probability, statistics, PDE solvers, or operational calculus are taught here. Atomic prerequisite skills are conservatively inferred from the three explicitly named prerequisite courses and the actual course tasks. Application levels are limited to 2 because detailed task variants and demonstrated independent performance are unavailable. Research orientation refers to instructed computational experiments rather than original research."
+  },
+  "discipline_tags": [
+    "Numerical Analysis",
+    "Scientific Computing",
+    "Numerical Linear Algebra",
+    "Function Approximation",
+    "Numerical Differential Equations",
+    "Numerical Optimization"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Computational experiments",
+      "Mathematical problem formulation",
+      "Absolute and relative errors",
+      "Input-data errors",
+      "Rounding errors",
+      "Approximation errors",
+      "Numerical stability",
+      "Problem conditioning",
+      "Matrix condition numbers",
+      "Convergence and convergence order",
+      "Stopping criteria",
+      "Root isolation",
+      "Linear and nonlinear equation systems",
+      "Eigenvalues and eigenvectors",
+      "Matrix similarity",
+      "Function approximation",
+      "Interpolation and extrapolation",
+      "Least-squares approximation",
+      "Quadrature accuracy",
+      "Finite differences",
+      "Initial-value problems",
+      "Local and global errors",
+      "Adaptive step-size selection",
+      "Optimization optimality conditions",
+      "Gradients and Hessian matrices"
+    ],
+    "methods_models": [
+      "Bisection",
+      "Chord method",
+      "Secant method",
+      "Newton root finding",
+      "Fixed-point iteration",
+      "Newton method for nonlinear systems",
+      "Gaussian elimination",
+      "LU factorization",
+      "Jacobi linear iteration",
+      "Gauss-Seidel iteration",
+      "Gershgorin eigenvalue bounds",
+      "Power iteration",
+      "LR eigenvalue algorithm",
+      "QR eigenvalue algorithm",
+      "Jacobi rotations",
+      "Givens rotations",
+      "Lagrange interpolation",
+      "Newton interpolation and divided differences",
+      "Piecewise-polynomial interpolation",
+      "Cubic splines",
+      "Least-squares fitting",
+      "Composite rectangle quadrature",
+      "Composite trapezoidal quadrature",
+      "Simpson quadrature",
+      "Newton-Cotes quadrature",
+      "Gaussian quadrature",
+      "Chebyshev quadrature",
+      "Richardson extrapolation",
+      "Forward, backward, and central differences",
+      "Euler methods",
+      "Runge-Kutta methods",
+      "Explicit and implicit Adams methods",
+      "Golden-section search",
+      "Parabolic interpolation for optimization",
+      "Coordinate descent",
+      "Swarm optimization",
+      "Gradient descent",
+      "Newton optimization"
+    ],
+    "data_modalities": [
+      "Scalar numerical values",
+      "Vectors",
+      "Matrices",
+      "Tabulated function values",
+      "Sampled functions",
+      "Numerical solution trajectories",
+      "Experimental data"
+    ],
+    "problem_types": [
+      "Scalar nonlinear root finding",
+      "Nonlinear-system solving",
+      "Linear-system solving",
+      "Eigenvalue and eigenvector computation",
+      "Function interpolation and approximation",
+      "Numerical integration",
+      "Numerical differentiation",
+      "Ordinary differential-equation initial-value problems",
+      "Single-variable optimization",
+      "Multivariable optimization",
+      "Numerical error and convergence assessment"
+    ],
+    "application_domains": [
+      "Information systems",
+      "Simulation systems",
+      "Cyber-physical systems",
+      "Robotic systems"
+    ],
+    "engineering_aspects": [
+      "Problem formalization",
+      "Numerical-method selection",
+      "Custom algorithm implementation",
+      "Use of mathematical software packages",
+      "Program verification",
+      "Computational experiment design",
+      "Comparison of computed results",
+      "Error estimation",
+      "Stability and conditioning assessment",
+      "Convergence and stopping-criterion analysis",
+      "Adaptive accuracy control",
+      "Practical-work demonstration and defense"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Mathcad",
+      "Maple",
+      "MATLAB",
+      "Mathematica"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Python",
+      "SageMath",
+      "Wolfram Cloud"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Вища математики»",
+        "Розв’язування систем лінійних алгебраїчних рівнянь",
+        "Проблема власних значень матриці"
+      ],
+      "evidence": [
+        "Page 2 explicitly names Higher Mathematics as a prerequisite. Basic vector, matrix, and linear-system knowledge is inferred from the matrix-solving and eigenvalue topics on pages 3 and 5–7; the prerequisite course is not decomposed into skills in the source."
+      ]
+    },
+    {
+      "skill_id": "differential_calculus",
+      "skill_label": "Differential calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Вища математики»",
+        "роль похідної",
+        "градієнт, матриця Гессе"
+      ],
+      "evidence": [
+        "Pages 2, 9, and 11: Higher Mathematics is a prerequisite, and Newton methods, gradients, and Hessians require basic differentiation and partial-derivative knowledge. The atomic prerequisite mapping is inferred."
+      ]
+    },
+    {
+      "skill_id": "integral_calculus",
+      "skill_label": "Integral calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Вища математики»",
+        "Постановка задачі чисельного інтегрування"
+      ],
+      "evidence": [
+        "Pages 2 and 4: Higher Mathematics is explicitly required; understanding definite integrals is inferred as a foundation for numerical quadrature, which is taught in this course."
+      ]
+    },
+    {
+      "skill_id": "ordinary_differential_equations",
+      "skill_label": "Ordinary differential-equation concepts",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Вища математики»",
+        "Постановка задачі розв’язування Коші"
+      ],
+      "evidence": [
+        "Pages 2 and 4: prior recognition of differential equations and initial conditions is a conservative recommended foundation for the ODE section. Prior numerical-solver proficiency or independent analytic ODE solving is not assumed."
+      ]
+    },
+    {
+      "skill_id": "loop_programming",
+      "skill_label": "Loop-based programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Програмування»",
+        "власних програм",
+        "оволодіння засобами їх програмної реалізації"
+      ],
+      "evidence": [
+        "Page 2 names Programming as a prerequisite and students' own programs as an implementation route. Repeated numerical iterations and the implementation objectives on page 8 support an inferred requirement for basic loop programming."
+      ]
+    },
+    {
+      "skill_id": "function_definition_and_calls",
+      "skill_label": "Function definition, parameter passing, and calls",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Програмування»",
+        "програму реалізації алгоритму"
+      ],
+      "evidence": [
+        "Page 2 explicitly requires Programming and program implementation. Defining and calling functions is inferred as a foundation for implementing the numerical algorithms; no programming language is prescribed."
+      ]
+    },
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Basic algorithm design and representation",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Теорія алгоритмів»",
+        "формалізувати математичну задачу і підготувати її для розв’язування на комп’ютері"
+      ],
+      "evidence": [
+        "Page 2 names Theory of Algorithms as a prerequisite. The expected model-to-algorithm-to-program workflow supports mapping it to introductory algorithm design."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Теорія алгоритмів»",
+        "оцінити його складність"
+      ],
+      "evidence": [
+        "Page 2 requires Theory of Algorithms and expects evaluation of algorithm complexity. Basic complexity analysis is inferred as a recommended input; this course applies it within numerical computation."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "numerical_error_analysis",
+      "skill_label": "Numerical error and stability analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "методів аналізу стійкості і точності результатів обчислювального експерименту",
+        "Числа обумовленості матриці",
+        "абсолютною та відносною похибкою",
+        "аналіз похибок результатів"
+      ],
+      "evidence": [
+        "Page 2 makes stability and accuracy analysis a course outcome; pages 3 and 5 address condition numbers and linear-system errors.",
+        "Practicums 1–11 on pages 7–8 repeatedly require error analysis; assessment questions on pages 8–10 address rounding, approximation, conditioning, and stability."
+      ]
+    },
+    {
+      "skill_id": "numerical_convergence_analysis",
+      "skill_label": "Numerical convergence analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Збіжність методів розв’язування нелінійних рівнянь",
+        "Умови збіжності ітераційних методів",
+        "критеріїв зупинки"
+      ],
+      "evidence": [
+        "Pages 3–6 explicitly cover convergence of nonlinear solvers, linear iterations, eigenvalue algorithms, and interpolation.",
+        "Page 9 assesses contraction, convergence order, stopping criteria, spectral radius, and diagonal dominance."
+      ]
+    },
+    {
+      "skill_id": "scalar_root_finding",
+      "skill_label": "Scalar nonlinear root finding",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Відокремлення коренів",
+        "Методи бісекції, хорд та січних",
+        "методами Ньютона і простої ітерації"
+      ],
+      "evidence": [
+        "Pages 3 and 5 teach root isolation, chord, Newton, and fixed-point methods.",
+        "Page 7, practicums 1–2 explicitly investigate bisection, chord, secant, Newton, and fixed-point methods and analyze resulting errors."
+      ]
+    },
+    {
+      "skill_id": "nonlinear_system_solving",
+      "skill_label": "Numerical nonlinear-system solving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод Ньютона для систем нелінійних рівнянь",
+        "Метод простої ітерації для систем нелінійних рівнянь"
+      ],
+      "evidence": [
+        "Pages 3 and 5 explicitly teach Newton and fixed-point methods for nonlinear systems.",
+        "Page 7, practicum 3 requires investigation and error analysis; page 9 asks about the Jacobian, increments, and initial approximations."
+      ]
+    },
+    {
+      "skill_id": "direct_linear_system_solving",
+      "skill_label": "Direct numerical linear-system solving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "методу Гауса",
+        "Алгоритм LU-розкладу матриці",
+        "Розв’язування СЛАР на основі LU-розладу матриці",
+        "Обчислення визначника та оберненої матриці"
+      ],
+      "evidence": [
+        "Pages 3 and 5 cover Gaussian elimination, LU factorization, linear-system solutions, determinants, and inverse matrices.",
+        "Page 7, practicum 4 investigates direct methods and numerical errors; page 9 assesses forward/back substitution and reuse of LU factors."
+      ]
+    },
+    {
+      "skill_id": "iterative_linear_system_solving",
+      "skill_label": "Iterative numerical linear-system solving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ітераційні методи розв’язування СЛАР",
+        "Методи Якобі та Зейделя розв’язування СЛАР"
+      ],
+      "evidence": [
+        "Pages 3 and 5 cover iterative linear solvers and convergence conditions.",
+        "Page 7, practicum 5 investigates iterative methods and errors; page 15 explicitly names Jacobi and Gauss-Seidel methods."
+      ]
+    },
+    {
+      "skill_id": "numerical_eigenvalue_computation",
+      "skill_label": "Numerical eigenvalue and eigenvector computation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорема Гершгоріна",
+        "Степеневий метод",
+        "LR-та QR-алгоритми",
+        "Методи обертання Якобі і Гівенса"
+      ],
+      "evidence": [
+        "Pages 3 and 5–6 cover eigenvalue bounds, power iteration, LR and QR algorithms, and rotations.",
+        "Page 7, practicums 6–7 investigate power iteration and similarity, orthogonal, and rotation transformations for eigenvalues and eigenvectors."
+      ]
+    },
+    {
+      "skill_id": "polynomial_interpolation",
+      "skill_label": "Polynomial interpolation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтерполяційний поліном Лагранжа",
+        "Інтерполяційні поліноми Ньютона",
+        "поділені різниці"
+      ],
+      "evidence": [
+        "Pages 3 and 6 teach polynomial interpolation using Lagrange and Newton forms.",
+        "Page 7, practicum 8 requires construction and investigation of interpolation polynomials; page 10 assesses divided differences, uniqueness, accuracy, and node selection."
+      ]
+    },
+    {
+      "skill_id": "spline_interpolation",
+      "skill_label": "Spline interpolation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Кусково-поліноміальна інтерполяція",
+        "Визначення кубічного сплайну та його властивості",
+        "Побудова кубічного сплайну",
+        "сплайнів різних типів"
+      ],
+      "evidence": [
+        "Pages 3 and 6 cover piecewise interpolation and construction of cubic splines.",
+        "Page 7, practicum 8 includes splines; pages 10 and 15 assess smoothness, construction, and linear, quadratic, and cubic spline properties."
+      ]
+    },
+    {
+      "skill_id": "least_squares_approximation",
+      "skill_label": "Least-squares function approximation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Середньоквадратичне наближення",
+        "Метод найменших квадратів"
+      ],
+      "evidence": [
+        "Pages 3 and 6 include mean-square approximation in the function-approximation section; page 15 explicitly names the least-squares method.",
+        "Practicum 8 has a broad approximation topic but its detailed goals emphasize interpolation and splines, so dedicated least-squares implementation requirements remain uncertain. Statistical inference or a regression-modeling curriculum is not established."
+      ]
+    },
+    {
+      "skill_id": "numerical_quadrature",
+      "skill_label": "Numerical quadrature",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Складені формули інтегрування",
+        "Квадратурні формули Ньютона-Котеса",
+        "Квадратурні формули Гауса",
+        "Формули Чебишева",
+        "Автоматичний вибір кроку інтегрування"
+      ],
+      "evidence": [
+        "Pages 4 and 6 teach rectangle, trapezoidal, Simpson, Newton-Cotes, Gaussian, and Chebyshev quadrature, including accuracy and step-size control.",
+        "Page 7, practicum 9 requires numerical integration, error analysis, and accuracy improvement; page 10 also names Richardson extrapolation."
+      ]
+    },
+    {
+      "skill_id": "numerical_differentiation",
+      "skill_label": "Numerical differentiation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Кінцево-різницеві формули чисельного диференціювання",
+        "Формули чисельного диференціювання на основі інтерполяційних поліномів"
+      ],
+      "evidence": [
+        "Pages 4 and 6 explicitly teach finite-difference and interpolation-based differentiation.",
+        "Pages 10 and 15 assess forward, backward, and central differences, accuracy order, and ill-conditioning. No standalone differentiation practicum is listed."
+      ]
+    },
+    {
+      "skill_id": "ode_single_step_methods",
+      "skill_label": "Single-step numerical ODE solving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Постановка задачі розв’язування Коші",
+        "Методи Ейлера і Рунге-Кутта",
+        "Автоматичний вибір кроку"
+      ],
+      "evidence": [
+        "Pages 4 and 6 teach Euler and Runge-Kutta methods, accuracy order, error estimation, and step-size selection.",
+        "Page 8, practicum 10 explicitly requires investigation, software implementation, and error analysis for single-step ODE methods."
+      ]
+    },
+    {
+      "skill_id": "ode_multistep_methods",
+      "skill_label": "Multistep numerical ODE solving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійних багатокрокових методів",
+        "Похибка апроксимації багатокрокових методів",
+        "Явні і неявні методи Адамса"
+      ],
+      "evidence": [
+        "Pages 4 and 6 teach linear multistep methods, their parameters and approximation errors, and explicit and implicit Adams methods.",
+        "Page 8, practicum 11 explicitly requires investigation, software implementation, and error analysis for multistep ODE methods."
+      ]
+    },
+    {
+      "skill_id": "derivative_free_optimization",
+      "skill_label": "Derivative-free numerical optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи оптимізації нульового порядку",
+        "методів координатного спуску та ройовими алгоритмами",
+        "Прямі методи оптимізації"
+      ],
+      "evidence": [
+        "Pages 4 and 6 introduce single-variable and direct multivariable optimization.",
+        "Page 8, practicum 12 explicitly requires zero-order optimization implementation and practical use of coordinate descent and swarm algorithms. No particular swarm algorithm is named.",
+        "Pages 10–11 assess single-variable methods including golden-section search and parabolic interpolation, and direct methods without gradients."
+      ]
+    },
+    {
+      "skill_id": "gradient_based_optimization",
+      "skill_label": "Gradient-based numerical optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Градієнтні методи оптимізації",
+        "Методи оптимізації першого порядку",
+        "напрямок спуску, вибір кроку, критерії зупинки"
+      ],
+      "evidence": [
+        "Pages 4 and 6 teach multivariable and gradient optimization.",
+        "Page 8, practicum 13 requires investigation and implementation of gradient methods; page 11 assesses descent direction, step choice, and stopping criteria."
+      ]
+    },
+    {
+      "skill_id": "newton_optimization",
+      "skill_label": "Newton and second-order numerical optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи оптимізації другого порядку",
+        "метод Ньютона",
+        "матриця Гессе"
+      ],
+      "evidence": [
+        "Page 4, section 8.3 and page 8, practicum 14 explicitly cover second-order optimization and its software implementation.",
+        "Pages 11 and 15 assess Hessian-based optimality conditions and explicitly name Newton optimization. No quasi-Newton or specific Hessian-approximation method is stated."
+      ]
+    },
+    {
+      "skill_id": "computational_experimentation",
+      "skill_label": "Computational experiment design and execution",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "формалізувати математичну задачу",
+        "всебічно перевірити програму реалізації алгоритму",
+        "організувати і провести обчислювальний експеримент",
+        "порівнювати результати експериментальних даних і отриманих рішень"
+      ],
+      "evidence": [
+        "Pages 1–2 explicitly require problem formalization, implementation checking, computational experiments, result comparison, and stability and accuracy analysis.",
+        "Page 8 outlines the sequence from problem statement through model, algorithm, implementation, and result analysis. Practicums on pages 7–8 repeatedly require numerical-method investigation."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the stages of a computational experiment and the roles of mathematical models, algorithms, implementations, and result analysis.",
+      "Distinguish absolute and relative errors, rounding and approximation errors, problem conditioning, method stability, and convergence.",
+      "Explain the main differences between direct and iterative linear solvers and between scalar and system nonlinear solvers.",
+      "Describe eigenvalue computation by power iteration and matrix-transformation methods.",
+      "Distinguish polynomial interpolation, spline interpolation, and least-squares function approximation.",
+      "Explain quadrature and differentiation formulas, their accuracy orders, and adaptive accuracy control.",
+      "Compare single-step and multistep ODE solvers and distinguish derivative-free, gradient-based, and second-order optimization methods."
+    ],
+    "practical_implementation": [
+      "Apply bisection, chord, secant, Newton, and fixed-point methods to scalar nonlinear equations.",
+      "Apply Newton and fixed-point methods to nonlinear systems.",
+      "Solve linear systems with direct factorization-based and iterative methods.",
+      "Compute eigenvalues and eigenvectors using the methods specified in the matrix practicums.",
+      "Construct interpolation polynomials and splines, and apply the taught function-approximation techniques.",
+      "Apply numerical quadrature and finite-difference differentiation formulas.",
+      "Implement and investigate Euler, Runge-Kutta, and Adams methods for initial-value problems.",
+      "Implement and investigate zero-, first-, and second-order optimization methods, including the coordinate-descent and swarm approaches named in the practicum outline."
+    ],
+    "analysis_validation": [
+      "Estimate and analyze numerical errors in computed solutions.",
+      "Check convergence conditions and stopping criteria for iterative algorithms.",
+      "Assess sensitivity to input errors, conditioning, and numerical stability.",
+      "Compare computed solutions and experimental results as part of a computational experiment.",
+      "Verify numerical-program behavior and examine accuracy, convergence, and computational demands.",
+      "Investigate how step size, interpolation choices, and algorithm parameters affect solution accuracy."
+    ],
+    "architecture_design": [
+      "Plan a computational solution by formalizing the problem, choosing a suitable numerical method, and organizing implementation and result validation."
+    ],
+    "research_and_prototyping": [
+      "Conduct small computational experiments to investigate and compare the accuracy, convergence, and stability of numerical methods."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Fourteen computer practicums, each with an explicitly stated numerical-method investigation objective.",
+      "Three practicums on scalar nonlinear equations and nonlinear systems.",
+      "Two practicums on direct and iterative linear-system methods.",
+      "Two practicums on eigenvalues and eigenvectors.",
+      "One practicum on function approximation, interpolation, extrapolation, and splines.",
+      "One practicum on numerical integration.",
+      "Two practicums on single-step and multistep ODE methods.",
+      "Three practicums on zero-, first-, and second-order optimization.",
+      "A modular assessment in two parts, with individual theoretical questions concerning the methods and their properties."
+    ],
+    "expected_artifacts": [
+      "Numerical implementations or mathematical-package computations for the assigned problems.",
+      "Computed roots, linear-system solutions, eigenvalues, and eigenvectors.",
+      "Interpolation polynomials, spline approximations, and other assigned function approximations.",
+      "Numerical integral estimates and ODE initial-value solutions.",
+      "Optimization implementations and numerical results.",
+      "Error estimates and analyses of method behavior.",
+      "Comparisons of computed results and experimental findings.",
+      "Completed practicum work presented for defense; a specific report format is not stated."
+    ],
+    "implementation_tasks": [
+      "Investigate bisection, chord, and secant methods in practicum 1.",
+      "Investigate scalar Newton and fixed-point methods in practicum 2.",
+      "Investigate Newton and fixed-point methods for nonlinear systems in practicum 3.",
+      "Investigate direct linear-system methods in practicum 4 and iterative methods in practicum 5.",
+      "Compute eigenvalue bounds and use power iteration in practicum 6.",
+      "Compute eigenvalues and eigenvectors through similarity, orthogonal, and rotation transformations in practicum 7.",
+      "Construct and investigate interpolation polynomials and splines in practicum 8.",
+      "Investigate numerical integration, error estimates, and accuracy improvement in practicum 9.",
+      "Implement and investigate single-step and multistep ODE solvers in practicums 10 and 11.",
+      "Implement and investigate derivative-free optimization, including coordinate descent and swarm algorithms, in practicum 12.",
+      "Implement and investigate gradient methods in practicum 13.",
+      "Implement and investigate second-order optimization methods in practicum 14.",
+      "Analyze numerical-result errors throughout practicums 1–11."
+    ],
+    "engineering_practices": [
+      "Formalize the mathematical problem before computer implementation.",
+      "Choose methods with regard to their applicability and limitations.",
+      "Use mathematical packages and custom programs, without assuming a mandatory language or package.",
+      "Verify the implemented algorithm and assess complexity, accuracy, and convergence.",
+      "Run computational experiments and compare results.",
+      "Analyze error, stability, conditioning, and stopping behavior.",
+      "Investigate accuracy improvement and adaptive step-size strategies where taught.",
+      "Defend completed computer-practicum assignments."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "linear_algebra",
+      "to_id": "direct_linear_system_solving",
+      "from_label": "Linear algebra",
+      "to_label": "Direct numerical linear-system solving",
+      "relation": "supports",
+      "reason": "The explicitly required Higher Mathematics background supplies the matrix and linear-system concepts used by Gaussian elimination and LU factorization; the atomic prerequisite mapping is inferred."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "numerical_eigenvalue_computation",
+      "from_label": "Linear algebra",
+      "to_label": "Numerical eigenvalue and eigenvector computation",
+      "relation": "supports",
+      "reason": "Eigenvalue, eigenvector, and similarity-transformation topics rely on basic matrix operations and linear transformations; this is an inferred foundational dependency."
+    },
+    {
+      "from_id": "differential_calculus",
+      "to_id": "scalar_root_finding",
+      "from_label": "Differential calculus",
+      "to_label": "Scalar nonlinear root finding",
+      "relation": "supports",
+      "reason": "The assessment explicitly discusses the derivative in Newton and fixed-point methods. This dependency applies to the derivative-based part of scalar root finding, not to every scalar solver."
+    },
+    {
+      "from_id": "differential_calculus",
+      "to_id": "gradient_based_optimization",
+      "from_label": "Differential calculus",
+      "to_label": "Gradient-based numerical optimization",
+      "relation": "supports",
+      "reason": "The gradient-method and optimality-condition questions on page 11 explicitly use derivatives of multivariable functions."
+    },
+    {
+      "from_id": "integral_calculus",
+      "to_id": "numerical_quadrature",
+      "from_label": "Integral calculus",
+      "to_label": "Numerical quadrature",
+      "relation": "supports",
+      "reason": "The quadrature section approximates definite integrals, so basic integral concepts provide an inferred prerequisite foundation."
+    },
+    {
+      "from_id": "numerical_error_analysis",
+      "to_id": "computational_experimentation",
+      "from_label": "Numerical error and stability analysis",
+      "to_label": "Computational experiment design and execution",
+      "relation": "supports",
+      "reason": "The stated experiment outcome on page 2 includes analysis of the stability and accuracy of computed results."
+    },
+    {
+      "from_id": "numerical_convergence_analysis",
+      "to_id": "scalar_root_finding",
+      "from_label": "Numerical convergence analysis",
+      "to_label": "Scalar nonlinear root finding",
+      "relation": "applies_to",
+      "reason": "The nonlinear-equation section and assessment questions explicitly require convergence conditions, orders, initial-guess considerations, and stopping criteria."
+    },
+    {
+      "from_id": "numerical_convergence_analysis",
+      "to_id": "iterative_linear_system_solving",
+      "from_label": "Numerical convergence analysis",
+      "to_label": "Iterative numerical linear-system solving",
+      "relation": "applies_to",
+      "reason": "Convergence conditions for linear iterations are explicitly taught and assessed using spectral radius and diagonal dominance."
+    },
+    {
+      "from_id": "direct_linear_system_solving",
+      "to_id": "nonlinear_system_solving",
+      "from_label": "Direct numerical linear-system solving",
+      "to_label": "Numerical nonlinear-system solving",
+      "relation": "supports",
+      "reason": "The Newton-system assessment discusses Jacobians and computation of increments; solving the resulting linearized system is an inferred numerical dependency."
+    },
+    {
+      "from_id": "direct_linear_system_solving",
+      "to_id": "spline_interpolation",
+      "from_label": "Direct numerical linear-system solving",
+      "to_label": "Spline interpolation",
+      "relation": "supports",
+      "reason": "The cubic-spline assessment on page 10 explicitly asks which system of equations must be solved during construction."
+    },
+    {
+      "from_id": "spline_interpolation",
+      "to_id": "polynomial_interpolation",
+      "from_label": "Spline interpolation",
+      "to_label": "Polynomial interpolation",
+      "relation": "extends",
+      "reason": "The syllabus develops polynomial interpolation into piecewise-polynomial and spline constructions, addressing limitations of global polynomial interpolation."
+    },
+    {
+      "from_id": "polynomial_interpolation",
+      "to_id": "numerical_differentiation",
+      "from_label": "Polynomial interpolation",
+      "to_label": "Numerical differentiation",
+      "relation": "enables",
+      "reason": "The course explicitly derives numerical-differentiation formulas by differentiating interpolation polynomials."
+    },
+    {
+      "from_id": "numerical_error_analysis",
+      "to_id": "ode_single_step_methods",
+      "from_label": "Numerical error and stability analysis",
+      "to_label": "Single-step numerical ODE solving",
+      "relation": "applies_to",
+      "reason": "The single-step ODE section explicitly includes error estimation, accuracy order, and adaptive step-size selection."
+    },
+    {
+      "from_id": "ode_single_step_methods",
+      "to_id": "ode_multistep_methods",
+      "from_label": "Single-step numerical ODE solving",
+      "to_label": "Multistep numerical ODE solving",
+      "relation": "supports",
+      "reason": "The lecture sequence introduces single-step methods before multistep methods, and the assessment asks about startup requirements. The use of single-step calculations to provide starting values is an inferred connection, not a prescribed implementation."
+    },
+    {
+      "from_id": "newton_optimization",
+      "to_id": "gradient_based_optimization",
+      "from_label": "Newton and second-order numerical optimization",
+      "to_label": "Gradient-based numerical optimization",
+      "relation": "extends",
+      "reason": "The curriculum progresses from first-order gradient methods to second-order methods and explicitly names the Hessian and Newton optimization."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Why numerical answers are approximate and how error, conditioning, stability, and convergence affect their reliability.",
+      "How the main equation-solving, matrix, approximation, integration, ODE, and optimization methods work.",
+      "How to select methods and evaluate the limitations of mathematical-package results."
+    ],
+    "what_student_can_build": [
+      "Small numerical implementations and package-based computations for the problems covered in the practicums.",
+      "Polynomial and spline approximations and numerical integration calculations.",
+      "Initial-value ODE solvers and optimization routines within the taught scope.",
+      "Computational experiments with computed solutions, error estimates, and method comparisons."
+    ],
+    "what_student_can_apply": [
+      "Scalar and system equation-solving methods and numerical matrix algorithms.",
+      "Interpolation, least-squares approximation, quadrature, and differentiation formulas.",
+      "Single-step and multistep ODE methods.",
+      "Derivative-free, gradient-based, and second-order optimization methods.",
+      "Error estimation, convergence checks, stability analysis, and numerical-program verification."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course teaches numerical methods for mathematical problems, with information-system, simulation, cyber-physical, and robotics contexts.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 1–2, course description",
+      "evidence_text": "«Спеціальні розділи математики. Частина-2. Чисельні методи» ... Предметом навчальної дисципліни є чисельні методи розв’язування типових математичних задач. ... технології проведення обчислювальних експериментів для опису та дослідження складних кіберфізичних і робототехнічних систем."
+    },
+    {
+      "claim": "Programming, Higher Mathematics, and Theory of Algorithms are explicit prerequisites; three subsequent courses are identified.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 2–3, section 2",
+      "evidence_text": "студенту необхідні наступні навчальні дисципліни: «Програмування», «Вища математики», «Теорія алгоритмів». ... «Теорія систем та системний аналіз», «Автономні робототехнічні системи», «Проектування інформаційних систем»."
+    },
+    {
+      "claim": "Mathematical packages and custom programs are explicitly included, but no mandatory implementation language is given.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — page 2, stated capabilities",
+      "evidence_text": "розв’язання обчислювальних задач своєї предметної галузі як за допомогою математичних пакетів (Mathcad, Maple, Matlab, Mathematica), так і власних програм."
+    },
+    {
+      "claim": "Problem formalization, verification, computational experiments, and result comparison are course-specific outcomes.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — page 2, stated skills and capabilities",
+      "evidence_text": "формалізувати математичну задачу і підготувати її для розв’язування на комп’ютері, всебічно перевірити програму реалізації алгоритму, оцінити його складність, точність та збіжність; ... організувати і провести обчислювальний експеримент ... порівнювати результати експериментальних даних і отриманих рішень."
+    },
+    {
+      "claim": "Error, conditioning, stability, and convergence form a repeated analytical component.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 3, 8–9, content and assessment questions",
+      "evidence_text": "Числа обумовленості матриці. Повна похибка розв’язку СЛАР. ... основні джерела похибок у чисельних методах (вхідні дані, округлення, апроксимація, методична похибка) ... основні вимоги до чисельних методів (збіжність, стійкість, точність, ефективність) ... критеріїв зупинки."
+    },
+    {
+      "claim": "The first three practicums investigate scalar and system nonlinear solvers and their errors.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — page 7, practicums 1–3",
+      "evidence_text": "Практикум 1. Розв’язування нелінійних рівнянь з одним невідомим. Методи бісекції, хорд та січних. ... методами Ньютона і простої ітерації та аналіз похибок результатів ... методів розв’язування систем нелінійних рівнянь методами Ньютона і простої ітерації."
+    },
+    {
+      "claim": "Linear-system work includes direct and iterative methods, with LU, Jacobi, and Gauss-Seidel explicitly named.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 3, 7, and 15",
+      "evidence_text": "Алгоритм LU-розкладу матриці. Розв’язування СЛАР на основі LU-розладу матриці. ... Практикум 4. Дослідження прямих методів розв’язування систем лінійних алгебраїчних рівнянь. ... Практикум 5. Ітераційні методи ... Методи Якобі та Зейделя розв’язування СЛАР."
+    },
+    {
+      "claim": "Two practicums cover eigenvalues and eigenvectors through power iteration and matrix transformations.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 5–7, lectures and practicums 6–7",
+      "evidence_text": "Теорема Гершгоріна. ... Степеневий метод обчислення власних значень. ... LR-та QR-алгоритми ... Методи обертання Якобі і Гівенса. ... оволодіння методами обчислення власних значень та власних векторів матриць ... використовуючи ортогональні перетворення та обертання матриць."
+    },
+    {
+      "claim": "Function approximation includes Lagrange and Newton polynomials, splines, and least-squares approximation.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 6–7 and 15",
+      "evidence_text": "Інтерполяційні поліноми Лагранжа та Ньютона. ... Побудова кубічного сплайну. ... Практикум 8. Чисельні методи наближення функцій. Апроксимація, інтерполяція та екстраполяція. ... Середньоквадратичне наближення функцій. Метод найменших квадратів."
+    },
+    {
+      "claim": "Numerical integration is supported by a dedicated practicum, with accuracy improvement and adaptive strategies.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 6–7 and 10",
+      "evidence_text": "Складені формули інтегрування ... Квадратурні формули Ньютона-Котеса ... Квадратурні формули Гауса. Формули Чебишева. ... Практикум 9. Чисельні методи інтегрування. ... зменшення кроку, екстраполяція Річардсона, адаптивні схеми."
+    },
+    {
+      "claim": "Numerical differentiation is explicitly taught and assessed, although it has no separate practicum.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 6 and 10",
+      "evidence_text": "Кінцево-різницеві формули чисельного диференціювання. Формули чисельного диференціювання на основі інтерполяційних поліномів. ... кінцево-різницеві формули для першої похідної (вперед/назад/центральна) та порівняйте їх порядок точності."
+    },
+    {
+      "claim": "ODE implementation covers both single-step and multistep methods with error analysis.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 6 and 8, lectures and practicums 10–11",
+      "evidence_text": "Методи Ейлера і Рунге-Кутта. ... Явні і неявні методи Адамса. ... Практикум 10. ... Задача Коші. Однокрокові методи. ... Практикум 11. ... Задача Коші. Багатокрокові методи. ... оволодіння засобами їх програмної реалізації та аналіз похибок результатів."
+    },
+    {
+      "claim": "Three optimization practicums explicitly require implementation at zero, first, and second order.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — page 8, practicums 12–14; page 15, final-assessment topics",
+      "evidence_text": "Практикум 12. Методи оптимізації нульового порядку. ... методів координатного спуску та ройовими алгоритмами. ... Практикум 13. Методи оптимізації першого порядку. ... Практикум 14. Методи оптимізації другого порядку. ... Методи оптимізації другого порядку (метод Ньютона)."
+    },
+    {
+      "claim": "The syllabus provides sixteen lecture outlines and fourteen required computer practicums.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 5–8, teaching plan; page 13, assessment structure",
+      "evidence_text": "1 1.1.Обчислювальний експеримент та його етапи. ... 16 8.2. Оптимізація функції кількох змінних. ... виконання завдань 14 комп’ютерних практикумів."
+    },
+    {
+      "claim": "Python, SageMath, and Wolfram Cloud appear in optional external-course descriptions rather than core implementation requirements.",
+      "source_type": "syllabus",
+      "source_title": "Special Topics in Mathematics. Part 2. Numerical Methods — pages 15–16, recognition of external courses",
+      "evidence_text": "За узгодженням із викладачем студент може пройти онлайн-курси за профілем дисципліни ... Computational Science & Computational Learning with Python and MATLAB ... Computational Mathematics with SageMath ... Інтерактивні обчислення у Wolfram Cloud."
+    }
+  ],
+  "confidence": "medium"
+}

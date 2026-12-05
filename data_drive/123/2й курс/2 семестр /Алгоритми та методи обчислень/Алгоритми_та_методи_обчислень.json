@@ -1,0 +1,29 @@
+{
+"status": "ok",
+"course_name": "Алгоритми та методи обчислень",
+"discipline_tags": [
+"Theory of Computation",
+"Algorithm Analysis",
+"Numerical Analysis",
+"Interpolation",
+"Numerical Integration",
+"Numerical Linear Algebra",
+"Differential Equations"
+],
+"technology_tags_explicit": [
+],
+"technology_tags_inferred": [
+],
+"prerequisite_tags": [
+"Calculus",
+"Linear Algebra",
+"Programming Fundamentals",
+"Discrete Mathematics"
+],
+"confidence": "high",
+"evidence": [
+"The document explicitly lists 'Higher Mathematics: Differential Calculus, Linear Algebra', 'Programming', and 'Discrete Mathematics' as prerequisites.",
+"Course topics explicitly include Turing machines, Markov normal algorithms, algorithm complexity, interpolation, numerical integration, and numerical solving of linear, nonlinear, and differential equations.",
+"Laboratory work requires writing software programs using commonly used programming languages and developing graphical user interfaces."
+]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "course_name": "Вступ до операційних систем Linux",
+  "discipline_tags": [
+    "Operating Systems",
+    "Linux Administration",
+    "System Programming",
+    "Shell Scripting",
+    "Network Administration",
+    "System Security",
+    "File Systems",
+    "Process Management"
+  ],
+  "technology_tags_explicit": [
+    "GNU/Linux",
+    "Bash",
+    "Debian",
+    "Red Hat",
+    "Ubuntu",
+    "Rocky Linux",
+    "VirtualBox",
+    "GRUB2",
+    "LVM",
+    "systemd",
+    "TCP/IP",
+    "DNS",
+    "X Window System (X11)",
+    "SELinux",
+    "Wireshark"
+  ],
+  "technology_tags_inferred": [
+    "Docker",
+    "SSH",
+    "Vim"
+  ],
+  "prerequisite_tags": [
+    "Programming Fundamentals",
+    "Computer Architecture",
+    "Data Structures"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers GNU/Linux architecture, command line tools, bash scripting, and system administration[cite: 17, 49, 57, 80].",
+    "Explicitly mentions Debian and Red Hat package managers, LVM, systemd, and X11[cite: 60, 61, 91, 122, 123].",
+    "Prerequisites explicitly state that knowledge of 'Programming' is required for successful completion[cite: 46].",
+    "The course is part of the 'Computer Engineering' specialty, implying foundational computer architecture knowledge[cite: 5]."
+  ]
+}

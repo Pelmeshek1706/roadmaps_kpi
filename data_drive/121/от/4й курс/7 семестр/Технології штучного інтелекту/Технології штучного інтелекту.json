@@ -1,0 +1,329 @@
+{
+  "status": "ok",
+  "course_name": "Технології штучного інтелекту",
+  "course_profile": {
+    "one_sentence_summary": "Artificial intelligence course on rational agents, search and local search including genetic algorithms, knowledge-based agents with propositional logic and theorem proving, probabilistic reasoning under uncertainty, machine learning and deep learning with convolutional neural networks.",
+    "short_summary": "Following Russell and Norvig, students learn the concept of AI and intelligent agents, how agents choose actions, search for better states (search, local search, evolutionary and genetic algorithms), knowledge-based agents with logical reasoning, propositional logic and theorem proving, decision making under uncertainty and probabilistic reasoning, learning from observations, machine learning algorithms, deep learning, specialised neural networks and applications of deep networks, including convolutional networks for visual information. Labs in Jupyter Notebook build intelligent agents, knowledge-based agents and neural networks.",
+    "discipline_positioning": [
+      "Normative 4th-year autumn course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "In the structural-logical scheme it follows Probability Theory, Software for High-Performance Computer Systems and Computer Graphics and VR"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "artificial_intelligence", "domain_label": "Artificial Intelligence and Intelligent Agents", "score": 0.9 },
+    { "domain_id": "machine_learning", "domain_label": "Machine Learning and Deep Learning", "score": 0.7 },
+    { "domain_id": "logic_reasoning", "domain_label": "Logic and Probabilistic Reasoning", "score": 0.45 },
+    { "domain_id": "computer_vision", "domain_label": "Computer Vision with CNNs", "score": 0.25 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: the ОТ syllabus of this normative course (lecturer V. Taran, 2023-2024, comsys.kpi.ua/upload/) could not be downloaded. Used the ОТ syllabus of the elective 'Вступ до штучного інтелекту' by the same lecturer, listed for OP 'Інженерія програмного забезпечення комп'ютерних систем', 3rd year autumn (4 credits). Read via web page text extraction (summarised by the fetch tool); topic list with hours and 4 labs, no per-lecture details. The file is not on disk; the normative course may differ."
+  },
+  "discipline_tags": [
+    "Artificial Intelligence",
+    "Intelligent Agents",
+    "Search Algorithms",
+    "Knowledge Representation",
+    "Probabilistic Reasoning",
+    "Machine Learning",
+    "Deep Learning",
+    "Neural Networks"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "concept of artificial intelligence",
+      "intelligent and rational agents",
+      "state space search",
+      "knowledge-based agents",
+      "propositional logic",
+      "decision making under uncertainty",
+      "learning from observations",
+      "deep learning",
+      "convolutional neural networks"
+    ],
+    "methods_models": [
+      "search and local search",
+      "evolutionary and genetic algorithms",
+      "theorem proving in propositional logic",
+      "probabilistic reasoning",
+      "machine learning algorithms",
+      "specialised neural network architectures"
+    ],
+    "data_modalities": [
+      "images and video",
+      "tabular data",
+      "logical knowledge bases"
+    ],
+    "problem_types": [
+      "agent action selection",
+      "optimisation by search",
+      "logical inference",
+      "classification and prediction",
+      "visual information processing"
+    ],
+    "application_domains": [
+      "intelligent systems",
+      "computer vision (object detection and tracking)"
+    ],
+    "engineering_aspects": [
+      "experiments in Jupyter notebooks"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Jupyter Notebook"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": ["Python"],
+    "technologies_mentioned_in_resources_only": ["TensorFlow Probability", "OpenCV", "YOLO", "AIMA Python code", "Google Machine Learning resources"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "probability_theory_basics",
+      "skill_label": "Probability theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Теорія ймовірності»"],
+      "evidence": ["Prerequisites section; probabilistic reasoning topics"]
+    },
+    {
+      "skill_id": "random_variables_distributions",
+      "skill_label": "Random variables and distributions",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Machine learning and reasoning under uncertainty"]
+    },
+    {
+      "skill_id": "matrix_algebra",
+      "skill_label": "Matrix algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Вища математика»"],
+      "evidence": ["Prerequisites section; neural network computations"]
+    },
+    {
+      "skill_id": "multivariable_differential_calculus",
+      "skill_label": "Multivariable calculus (gradients)",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Вища математика»"],
+      "evidence": ["Prerequisites section; training of neural networks"]
+    },
+    {
+      "skill_id": "boolean_algebra",
+      "skill_label": "Propositional logic and Boolean algebra",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Propositional logic and theorem proving topics"]
+    },
+    {
+      "skill_id": "searching_algorithms",
+      "skill_label": "Algorithms and search",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Алгоритми та методи обчислень»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "graph_traversal",
+      "skill_label": "Graph traversal",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["State space search builds on graph search"]
+    },
+    {
+      "skill_id": "sql_queries",
+      "skill_label": "Databases",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Бази даних»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "regression_correlation_analysis",
+      "skill_label": "Regression analysis",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Machine learning algorithms build on regression"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical literature in English",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Main references (Russell & Norvig, Goodfellow) are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "intelligent_agents",
+      "skill_label": "Designing rational intelligent agents and their action selection",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Інтелектуальні агенти", "створювати базових раціональних агентів", "Обрання агентом дій"],
+      "evidence": ["Topics 2-3", "Lab 2"]
+    },
+    {
+      "skill_id": "ai_search_and_optimization",
+      "skill_label": "Search, local search and evolutionary/genetic algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Знаходження кращого стану (пошук, локальний пошук, еволюційні та генетичні алгоритми)", "використовувати алгоритми пошуку для вибору дій"],
+      "evidence": ["Topic 4"]
+    },
+    {
+      "skill_id": "logical_reasoning_ai",
+      "skill_label": "Knowledge-based agents with propositional logic and theorem proving",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Логічні судження", "Логіка висловлювань", "Доведення теорем логіки висловлювань"],
+      "evidence": ["Topics 5-7", "Lab 3"]
+    },
+    {
+      "skill_id": "probabilistic_reasoning",
+      "skill_label": "Probabilistic reasoning and decisions under uncertainty",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Обрання агентом дій в умовах невизначеності", "Ймовірнісні судження"],
+      "evidence": ["Topics 8-9"]
+    },
+    {
+      "skill_id": "machine_learning_basics",
+      "skill_label": "Machine learning from observations and core ML algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Навчання на основі спостережень", "Алгоритми машинного навчання"],
+      "evidence": ["Topics 10-11"]
+    },
+    {
+      "skill_id": "deep_learning_basics",
+      "skill_label": "Deep learning and neural networks including CNNs for visual data",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Глибоке навчання", "Спеціалізовані нейронні мережі", "застосовувати згорткові нейронні мережі для обробки візуальної інформації"],
+      "evidence": ["Topics 12-14", "Lab 4"]
+    },
+    {
+      "skill_id": "jupyter_experimentation",
+      "skill_label": "Running AI experiments in Jupyter notebooks",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Ознайомлення з середовищем Jupyter Notebook"],
+      "evidence": ["Lab 1"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the agent approach to AI",
+      "Explain logical and probabilistic reasoning",
+      "Explain how machine learning and deep neural networks learn"
+    ],
+    "practical_implementation": [
+      "Build basic rational and knowledge-based agents",
+      "Train neural networks, including CNNs, in Jupyter notebooks"
+    ],
+    "analysis_validation": [
+      "Choose search or learning methods for a task"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Prototype intelligent system components"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "4 labs in Jupyter Notebook"
+    ],
+    "expected_artifacts": [
+      "Notebooks with agents and neural networks and lab protocols"
+    ],
+    "implementation_tasks": [
+      "Jupyter Notebook setup",
+      "Intelligent agents",
+      "Knowledge-based agents",
+      "Neural networks"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "searching_algorithms", "to_id": "ai_search_and_optimization", "from_label": "Search algorithms", "to_label": "AI search", "relation": "enables", "reason": "Agents search state spaces" },
+    { "from_id": "graph_traversal", "to_id": "ai_search_and_optimization", "from_label": "Graph traversal", "to_label": "AI search", "relation": "supports", "reason": "State spaces are graphs" },
+    { "from_id": "intelligent_agents", "to_id": "ai_search_and_optimization", "from_label": "Intelligent agents", "to_label": "AI search", "relation": "enables", "reason": "Agents choose actions by searching" },
+    { "from_id": "boolean_algebra", "to_id": "logical_reasoning_ai", "from_label": "Boolean algebra", "to_label": "Logical reasoning", "relation": "enables", "reason": "Propositional logic is Boolean" },
+    { "from_id": "probability_theory_basics", "to_id": "probabilistic_reasoning", "from_label": "Probability theory", "to_label": "Probabilistic reasoning", "relation": "enables", "reason": "Reasoning under uncertainty uses probability" },
+    { "from_id": "regression_correlation_analysis", "to_id": "machine_learning_basics", "from_label": "Regression", "to_label": "Machine learning", "relation": "supports", "reason": "Regression is a basic learning model" },
+    { "from_id": "matrix_algebra", "to_id": "deep_learning_basics", "from_label": "Matrix algebra", "to_label": "Deep learning", "relation": "enables", "reason": "Neural networks are matrix computations" },
+    { "from_id": "multivariable_differential_calculus", "to_id": "deep_learning_basics", "from_label": "Multivariable calculus", "to_label": "Deep learning", "relation": "enables", "reason": "Training uses gradients" },
+    { "from_id": "machine_learning_basics", "to_id": "deep_learning_basics", "from_label": "Machine learning", "to_label": "Deep learning", "relation": "extends", "reason": "Deep learning is a family of ML methods" },
+    { "from_id": "jupyter_experimentation", "to_id": "deep_learning_basics", "from_label": "Jupyter", "to_label": "Deep learning", "relation": "supports", "reason": "Networks are trained in notebooks" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Main AI paradigms: search, logic, probability and learning",
+      "How neural networks process images"
+    ],
+    "what_student_can_build": [
+      "Simple intelligent agents and neural network models in notebooks"
+    ],
+    "what_student_can_apply": [
+      "Choosing an AI approach for a software task",
+      "Basic ML and CNN techniques in projects"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course subject", "source_type": "syllabus", "source_title": "Вступ до штучного інтелекту, силабус ОТ (замінник)", "evidence_text": "методи логічних суджень; методи ймовірнісних суджень; методи машинного навчання; методи глибокого навчання" },
+    { "claim": "Search topic", "source_type": "syllabus", "source_title": "Вступ до штучного інтелекту, силабус ОТ (замінник)", "evidence_text": "Знаходження кращого стану (пошук, локальний пошук, еволюційні та генетичні алгоритми)" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Вступ до штучного інтелекту, силабус ОТ (замінник)", "evidence_text": "«Алгоритми та методи обчислень», «Бази даних», «Теорія ймовірності», «Вища математика»" },
+    { "claim": "Labs", "source_type": "lab", "source_title": "Вступ до штучного інтелекту, силабус ОТ (замінник)", "evidence_text": "Ознайомлення з середовищем Jupyter Notebook" }
+  ],
+  "confidence": "medium"
+}

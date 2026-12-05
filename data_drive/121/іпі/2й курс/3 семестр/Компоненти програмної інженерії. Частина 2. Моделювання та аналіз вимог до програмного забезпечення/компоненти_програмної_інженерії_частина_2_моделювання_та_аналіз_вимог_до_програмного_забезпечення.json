@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
+  "discipline_tags": [
+    "Requirements Engineering",
+    "Business Analysis",
+    "Business Process Modeling",
+    "Systems Analysis",
+    "Data Modeling",
+    "Agile Methodologies",
+    "Software Development Life Cycle"
+  ],
+  "technology_tags_explicit": [
+    "BPMN",
+    "UML",
+    "JIRA",
+    "Confluence"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Object-Oriented Programming",
+    "Web Development",
+    "Databases"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The document covers requirements engineering, business analysis based on BABOK, and requirements lifecycle management.",
+    "Explicitly mentions modeling notations and tools such as BPMN 2.0, UML, JIRA, and Confluence.",
+    "Prerequisites explicitly list Object-Oriented Programming (Об'єктно-орієнтоване програмування), Web-oriented software development (Веб-орієнтована розробка програмного забезпечення), and Database Modeling (Моделювання Баз Даних)."
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "status": "ok",
+  "course_name": "Practical Course of Foreign Language. Part 1 (English) — Thematic Cluster 3: Information Technologies",
+  "course_profile": {
+    "one_sentence_summary": "A mandatory first-year English language course for IT-related specialties that develops communicative competence (B1→B1+) through domain-specific topics including software engineering, computer science, computer engineering, system analysis, cybersecurity, and applied mathematics.",
+    "short_summary": "The course spans two semesters (3 ECTS, 72 contact hours) and uses a communicative-cognitive, student-centered approach to develop all four language skills (speaking, listening, reading, writing) within IT professional contexts. Semester 1 covers understanding your field, introduction to IT, basic applied mathematics terminology, and software engineering basics. Semester 2 covers computer science (algorithms, AI, machine learning), computer engineering (architecture, embedded systems), system analysis (systems thinking, requirements, process modeling), and cybersecurity (threats, vulnerabilities, network security). Assessment combines continuous practical session evaluation (80%), a modular control test (10%), and a final test (10%), each testing listening, reading, grammar, vocabulary, writing, and speaking.",
+    "discipline_positioning": [
+      "Socio-humanitarian cycle, mandatory for all IT-cluster bachelor programs at KPI",
+      "Targeted at specialties 113, 121, 122, 123, 124, 125, 126",
+      "Part 1 of a two-part sequence; prepares for Part 2 (B1+ consolidation)"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "english_for_specific_purposes",
+      "domain_label": "English for Specific Purposes (IT)",
+      "score": 0.85
+    },
+    {
+      "domain_id": "foreign_language_learning",
+      "domain_label": "Foreign Language Learning",
+      "score": 0.80
+    },
+    {
+      "domain_id": "information_technology",
+      "domain_label": "Information Technology (as content domain)",
+      "score": 0.40
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on the full official syllabus (11 pages) including course description, CEFR-aligned learning outcomes, detailed session-by-session plan (36 sessions), assessment structure (MKR and final test formats), and resource lists. The syllabus is comprehensive. No separate teaching materials or exercise content were available."
+  },
+  "discipline_tags": [
+    "English for Specific Purposes",
+    "Technical English",
+    "Academic English",
+    "Communicative Language Teaching",
+    "IT Terminology",
+    "Professional Communication",
+    "CEFR B1+"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "communicative competence in English",
+      "effective communication skills",
+      "effective writing skills",
+      "effective presentation skills",
+      "IT domain terminology",
+      "CEFR B1 to B1+ transition"
+    ],
+    "methods_models": [
+      "communicative-cognitive teaching approach",
+      "integrated skills development (reading, writing, listening, speaking)",
+      "content-based language instruction"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "listening comprehension of technical content",
+      "reading comprehension of professional texts",
+      "written argumentation and summarization",
+      "monologue and dialogue production on professional topics"
+    ],
+    "application_domains": [
+      "software engineering",
+      "computer science",
+      "computer engineering",
+      "system analysis",
+      "cybersecurity and information protection",
+      "applied mathematics",
+      "artificial intelligence",
+      "information technology"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Sikorsky platform",
+      "Zoom",
+      "Google Meet",
+      "Microsoft Teams",
+      "Discord"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "english_b1_level",
+      "skill_label": "English Language Proficiency at CEFR B1 Level",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовий рівень володіння іноземною мовою не нижче В1 за загальноєвропейською шкалою оцінювання, опанований в результаті проходження шкільної програми"
+      ],
+      "evidence": [
+        "Syllabus explicitly states the prerequisite as English proficiency at no lower than B1 according to CEFR, acquired through secondary school education."
+      ]
+    },
+    {
+      "skill_id": "basic_it_concepts_awareness",
+      "skill_label": "Basic Awareness of IT Concepts and Fields",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Understanding Your Field",
+        "Introduction to Information Technology"
+      ],
+      "evidence": [
+        "The course begins with 'Understanding Your Field' and 'Introduction to IT' topics, suggesting that some baseline awareness of IT as a discipline is helpful, though the course itself introduces these concepts in English."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "english_speaking_b1_plus",
+      "skill_label": "English Speaking at B1+ Level (Monologue and Dialogue)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "говоріння: підтримувати інтеракцію та висловлюватись у цілому ряді контекстів",
+        "без підготовки вступати у розмови на знайомі теми",
+        "проводити підготовлене інтерв'ю",
+        "описувати процес, даючи детальні інструкції"
+      ],
+      "evidence": [
+        "Explicit CEFR B1+ speaking descriptors listed. Assessment includes monologue (10 points) and dialogue (20 points) components in both MKR and final test."
+      ]
+    },
+    {
+      "skill_id": "english_listening_comprehension_b1_plus",
+      "skill_label": "English Listening Comprehension at B1+ Level",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аудіювання: розуміти фактичну інформацію визначаючи як загальний зміст повідомлення, навчально-академічних лекцій, інструкцій, так і конкретні деталі аудіоматеріалів"
+      ],
+      "evidence": [
+        "Explicit CEFR B1+ listening descriptors. Listening tested in MKR/final test (5 questions, 10 points)."
+      ]
+    },
+    {
+      "skill_id": "english_reading_comprehension_b1_plus",
+      "skill_label": "English Reading Comprehension at B1+ Level (including Technical Texts)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "читання: розуміти основний зміст формального письмового спілкування",
+        "отримувати інформацію з автентичного тексту великого обсягу",
+        "вміти використовувати контекст з метою встановлення значення частини тексту"
+      ],
+      "evidence": [
+        "Explicit CEFR B1+ reading descriptors. Reading tested in MKR/final test (10 questions, 20 points)."
+      ]
+    },
+    {
+      "skill_id": "english_writing_b1_plus",
+      "skill_label": "English Writing at B1+ Level (Argumentation and Summarization)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "письма: писати послідовні зв'язні тексти на ряд знайомих тем",
+        "писати повідомлення або твір з розвиненою аргументацією, наводячи докази 'за' і 'проти'",
+        "узагальнювати інформацію та аргументи з певної кількості джерел"
+      ],
+      "evidence": [
+        "Explicit CEFR B1+ writing descriptors. Writing tested in MKR/final test (10 points for written coherent text)."
+      ]
+    },
+    {
+      "skill_id": "it_domain_english_vocabulary",
+      "skill_label": "IT Domain English Vocabulary (Software Engineering, CS, CE, Cybersecurity)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати англійську мову, в тому числі і спеціальну термінологію, для спілкування з фахівцями",
+        "Introduction to Information Technology",
+        "Software Engineering Basics",
+        "Introduction to Computer Science",
+        "Introduction to Computer Engineering",
+        "Introduction to Cybersecurity and Information Protection"
+      ],
+      "evidence": [
+        "Explicit learning outcome on using English with specialized IT terminology. The entire thematic plan (8 major topics, 32 sessions) is built around IT sub-domain vocabulary: SE, CS, CE, system analysis, cybersecurity, applied mathematics."
+      ]
+    },
+    {
+      "skill_id": "english_presentation_skills",
+      "skill_label": "Effective Presentation Skills in English",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Effective presentation skills",
+        "інтерактивні постери та презентації"
+      ],
+      "evidence": [
+        "Theme 1.3 is dedicated to effective presentation skills. Presentations are listed among individual assignment types."
+      ]
+    },
+    {
+      "skill_id": "english_professional_documentation_reading",
+      "skill_label": "Reading Professional Documentation in English",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати документацію, пов'язану з професійною діяльністю",
+        "проведення літературного пошуку та читання текстів за технічною та фаховою тематикою"
+      ],
+      "evidence": [
+        "Explicit learning outcome: using professional documentation and conducting literature searches in technical and professional English."
+      ]
+    },
+    {
+      "skill_id": "english_grammar_intermediate",
+      "skill_label": "English Grammar at Intermediate Level",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "перевірки граматичні навичок студента (20 речень)"
+      ],
+      "evidence": [
+        "Grammar is a significant assessment component: 20 sentences in both MKR and final test (20 points). Grammarway 3 and Murphy's Grammar in Use are core resources."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand IT domain terminology in English across software engineering, computer science, computer engineering, system analysis, and cybersecurity",
+      "Know English grammar structures at the intermediate level sufficient for professional communication"
+    ],
+    "practical_implementation": [
+      "Communicate in English (speaking and writing) on socio-domestic and professional IT topics at B1+ level",
+      "Read and comprehend authentic technical and professional texts in English, extracting specific and general information",
+      "Write coherent argumentative texts summarizing information from multiple sources",
+      "Deliver prepared presentations and participate in discussions in English on IT-related topics"
+    ],
+    "analysis_validation": [
+      "Critically analyze and summarize information from English-language professional sources"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "36 practical sessions (72 hours) across two semesters, 1 session per week",
+      "Entry diagnostic test at the start of each semester (not graded)",
+      "Modular control test in semester 1 (listening, reading, grammar, vocabulary, writing, speaking)",
+      "Final test in semester 2 (same structure as MKR)",
+      "Optional final control work for grade improvement"
+    ],
+    "expected_artifacts": [
+      "Completed exercises on IT-themed English language tasks at each session",
+      "Written argumentative essays and summaries",
+      "Optional: interactive posters, presentations, creative contest works, essays",
+      "MKR and final test written and oral responses"
+    ],
+    "implementation_tasks": [
+      "Practice listening comprehension with IT-related audio materials",
+      "Read and analyze professional texts on software engineering, CS, CE, cybersecurity topics",
+      "Build and use IT-specific English vocabulary across 8 thematic units",
+      "Engage in monologue and dialogue production on professional topics",
+      "Write structured texts with argumentation on IT-related themes",
+      "Prepare and deliver presentations in English"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "english_b1_level",
+      "to_id": "english_speaking_b1_plus",
+      "from_label": "English B1 Level",
+      "to_label": "English Speaking at B1+",
+      "relation": "enables",
+      "reason": "B1 proficiency is the prerequisite foundation that enables development toward B1+ speaking competence."
+    },
+    {
+      "from_id": "english_b1_level",
+      "to_id": "english_reading_comprehension_b1_plus",
+      "from_label": "English B1 Level",
+      "to_label": "English Reading at B1+",
+      "relation": "enables",
+      "reason": "B1 reading ability enables progression to reading authentic professional IT texts at B1+."
+    },
+    {
+      "from_id": "it_domain_english_vocabulary",
+      "to_id": "english_professional_documentation_reading",
+      "from_label": "IT Domain English Vocabulary",
+      "to_label": "Reading Professional Documentation in English",
+      "relation": "enables",
+      "reason": "Acquiring IT-specific vocabulary is necessary to effectively read professional technical documentation."
+    },
+    {
+      "from_id": "it_domain_english_vocabulary",
+      "to_id": "english_speaking_b1_plus",
+      "from_label": "IT Domain English Vocabulary",
+      "to_label": "English Speaking at B1+",
+      "relation": "supports",
+      "reason": "Domain-specific vocabulary supports the ability to discuss professional IT topics in spoken English."
+    },
+    {
+      "from_id": "english_grammar_intermediate",
+      "to_id": "english_writing_b1_plus",
+      "from_label": "English Grammar at Intermediate Level",
+      "to_label": "English Writing at B1+",
+      "relation": "supports",
+      "reason": "Grammar competence directly supports the ability to produce coherent written texts with proper argumentation."
+    },
+    {
+      "from_id": "english_grammar_intermediate",
+      "to_id": "english_speaking_b1_plus",
+      "from_label": "English Grammar at Intermediate Level",
+      "to_label": "English Speaking at B1+",
+      "relation": "supports",
+      "reason": "Grammar accuracy supports fluency and correctness in spoken production."
+    },
+    {
+      "from_id": "english_reading_comprehension_b1_plus",
+      "to_id": "english_writing_b1_plus",
+      "from_label": "English Reading at B1+",
+      "to_label": "English Writing at B1+",
+      "relation": "supports",
+      "reason": "Reading comprehension skills support the ability to summarize and synthesize information from multiple sources in writing."
+    },
+    {
+      "from_id": "english_listening_comprehension_b1_plus",
+      "to_id": "english_speaking_b1_plus",
+      "from_label": "English Listening at B1+",
+      "to_label": "English Speaking at B1+",
+      "relation": "supports",
+      "reason": "Listening comprehension supports interactive spoken communication (following discussions, responding to questions)."
+    },
+    {
+      "from_id": "english_presentation_skills",
+      "to_id": "english_speaking_b1_plus",
+      "from_label": "Presentation Skills in English",
+      "to_label": "English Speaking at B1+",
+      "relation": "extends",
+      "reason": "Presentation skills extend general speaking competence to structured, prepared public communication contexts."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "IT domain terminology in English across software engineering, computer science, computer engineering, system analysis, cybersecurity, and applied mathematics",
+      "Authentic spoken and written English at B1+ level on professional and socio-domestic topics",
+      "The structure and content of professional technical documentation in English"
+    ],
+    "what_student_can_build": [
+      "Coherent written argumentative texts in English synthesizing information from multiple sources",
+      "Structured presentations in English on IT-related professional topics"
+    ],
+    "what_student_can_apply": [
+      "English communication skills (speaking and writing) for discussing professional IT topics with peers and specialists",
+      "Reading strategies for extracting information from technical English texts and documentation",
+      "Listening comprehension skills for understanding IT-related lectures, instructions, and discussions in English"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course is mandatory for IT-cluster specialties (113, 121, 122, 123, 124, 125, 126), 3 ECTS, 1st year, both semesters.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "Статус дисципліни: Нормативна. Спеціальність: Для спеціальностей 113, 121, 122, 123, 124, 125, 126. Обсяг дисципліни: 3 кредити (ECTS). Загальний обсяг 90 год."
+    },
+    {
+      "claim": "Explicit prerequisite: English at CEFR B1 level from secondary school.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "Пререквізити: базовий рівень володіння іноземною мовою не нижче В1 за загальноєвропейською шкалою оцінювання, опанований в результаті проходження шкільної програми."
+    },
+    {
+      "claim": "Course targets transition to B1+ level with explicit CEFR descriptors for all four skills.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "По завершенню опанування освітнього компоненту відбувається перспективний перехід на рівень В1+, дескриптори якого передбачають просунутий рівень мовних навичок та вмінь."
+    },
+    {
+      "claim": "Thematic content is IT-domain-specific across 8 major topics covering SE, CS, CE, system analysis, cybersecurity, and applied math.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "Тематичний план: Тема 1. Understanding Your Field; Тема 2. Introduction to IT; Тема 3. Basic Applied Mathematics; Тема 4. Software Engineering Basics; Тема 5. Introduction to Computer Science; Тема 6. Introduction to Computer Engineering; Тема 7. Introduction to System Analysis; Тема 8. Introduction to Cybersecurity."
+    },
+    {
+      "claim": "Assessment: 80% practical sessions (32 × 2.5), 10% MKR, 10% final test; each test covers listening, reading, grammar, vocabulary, writing, and speaking.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "Робота на практичних заняттях: 80%, ваговий бал 2.5, кількість 32. МКР: 10%. Підсумковий тест: 10%. МКР/ПТ складається з: аудіювання (10), читання (20), лексика (10), граматика (20), письмо (10), говоріння (30)."
+    },
+    {
+      "claim": "Learning outcome explicitly mentions using English with specialized IT terminology for professional communication and literature search.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Практичний курс іноземної мови. Частина 1",
+      "evidence_text": "Використовувати англійську мову, в тому числі і спеціальну термінологію, для спілкування з фахівцями, проведення літературного пошуку та читання текстів за технічною та фаховою тематикою."
+    }
+  ],
+  "confidence": "high"
+}

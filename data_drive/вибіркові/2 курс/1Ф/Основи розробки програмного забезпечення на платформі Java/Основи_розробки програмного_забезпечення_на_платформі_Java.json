@@ -1,0 +1,147 @@
+{
+  "status": "ok",
+  "course_name": "Основи розробки програмного забезпечення на платформі Java",
+  "course_profile": {
+    "one_sentence_summary": "The course provides foundational knowledge and practical skills for developing software applications using the Java platform, focusing on OOP, collections, GUI, and multithreading.",
+    "short_summary": "This course covers core Java programming concepts including object-oriented programming, the Java Collections Framework, GUI development with Swing and AWT, generics, file I/O serialization, reflection, and multithreading. Students build practical software engineering skills through progressive computer practicums.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Computer Science"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.9
+    },
+    {
+      "domain_id": "desktop_application_development",
+      "domain_label": "Desktop Application Development",
+      "score": 0.8
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 8,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the official course syllabus."
+  },
+  "discipline_tags": [
+    "Java Programming",
+    "Software Engineering",
+    "Object-Oriented Programming",
+    "Desktop Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Java Virtual Machine (JVM)",
+      "Object-Oriented Programming",
+      "Generics",
+      "Reflection",
+      "Serialization",
+      "Multithreading"
+    ],
+    "methods_models": [
+      "Event-Driven Programming",
+      "Functional Programming Elements"
+    ],
+    "data_modalities": [
+      "Object Data",
+      "Collections",
+      "Data Streams"
+    ],
+    "problem_types": [
+      "Concurrency Management",
+      "GUI Event Handling",
+      "File I/O"
+    ],
+    "application_domains": [
+      "Software Development",
+      "Desktop Applications"
+    ],
+    "engineering_aspects": [
+      "Thread Synchronization",
+      "Deadlock Prevention",
+      "Event Listeners"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Swing API",
+      "AWT",
+      "Java Collections Framework"
+    ],
+    "systems_platforms_explicit": [
+      "Java Platform"
+    ],
+    "technologies_inferred_strong": [
+      "JDK"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування. Частина 1,2"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 1,2»"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних. Частина 1,2"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання... «Алгоритми та структури даних. Частина 1,2»."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерна дискретна математика"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання... «Комп'ютерна дискретна математика»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "java_programming",
+      "

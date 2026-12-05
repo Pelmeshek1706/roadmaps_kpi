@@ -1,0 +1,404 @@
+{
+  "status": "ok",
+  "course_name": "Розробка програмного забезпечення на платформі Java",
+  "course_profile": {
+    "one_sentence_summary": "This course forms theoretical knowledge and practical skills for software development on the Java platform using modern tools, libraries, and programming approaches[cite: 652].",
+    "short_summary": "It covers the JVM architecture, Java language constructs, OOP principles, Java Collections, Stream API, multithreading, network programming, and database interaction using JDBC, emphasizing an engineering approach with tools like Maven and Git[cite: 653, 654, 655, 656, 657, 711].",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Information Systems",
+      "Computer Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.9
+    },
+    {
+      "domain_id": "object_oriented_programming",
+      "domain_label": "Object-Oriented Programming",
+      "score": 0.9
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.8
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the official syllabus document including 18 lectures and 6 laboratory works[cite: 731, 738, 739, 740, 741, 742, 743]."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Java Programming",
+    "Backend Development",
+    "Object-Oriented Programming"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "JVM architecture",
+      "OOP principles",
+      "multithreading",
+      "functional programming"
+    ],
+    "methods_models": [
+      "SOLID principles",
+      "design patterns"
+    ],
+    "data_modalities": [
+      "collections",
+      "streams",
+      "files",
+      "databases"
+    ],
+    "problem_types": [
+      "exception handling",
+      "concurrency issues",
+      "network communication"
+    ],
+    "application_domains": [
+      "client-server applications",
+      "database applications"
+    ],
+    "engineering_aspects": [
+      "dependency management",
+      "version control",
+      "modular architecture"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "JVM",
+      "JDK",
+      "JRE",
+      "Java Collections Framework",
+      "Stream API",
+      "Java IO",
+      "Java NIO",
+      "Java Socket API",
+      "JDBC",
+      "Maven",
+      "Gradle",
+      "Git",
+      "GitLab"
+    ],
+    "systems_platforms_explicit": [
+      "Linux",
+      "Windows"
+    ],
+    "technologies_inferred_strong": [
+      "SQL"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Spring"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "структур даних та алгоритмів"
+      ],
+      "evidence": [
+        "Для вивчення дисципліни... необхідно мати базові знання з структур даних та алгоритмів[cite: 669]."
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування"
+      ],
+      "evidence": [
+        "Для вивчення дисципліни... необхідно мати базові знання з... програмування[cite: 669]."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретна математики"
+      ],
+      "evidence": [
+        "Для вивчення дисципліни... необхідно мати базові знання з... дискретна математики[cite: 669]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "java_programming",
+      "skill_label": "Java Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки програмного забезпечення на платформі Java",
+        "мовні конструкції та механізми мови Java"
+      ],
+      "evidence": [
+        "Формування у студентів теоретичних знань та практичних навичок розробки програмного забезпечення на платформі Java[cite: 652]."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_design",
+      "skill_label": "Object-Oriented Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "реалізація принципів об'єктно-орієнтованого програмування",
+        "Принципи SOLID"
+      ],
+      "evidence": [
+        "Проєктуванню та реалізації ООП-систем в середовищі Java... Архітектурні підходи та патерни проєктування. Принципи SOLID[cite: 657, 713]."
+      ]
+    },
+    {
+      "skill_id": "concurrent_programming",
+      "skill_label": "Concurrent Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "багатопотокового виконання програм",
+        "Основи багатопотоковості"
+      ],
+      "evidence": [
+        "Організація багатопотокового виконання програм на платформі Java... Синхронізація потоків виконання в Java та Executor Framework[cite: 655, 704]."
+      ]
+    },
+    {
+      "skill_id": "functional_programming_java",
+      "skill_label": "Functional Programming in Java",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття функціонального програмування",
+        "Lambda-вирази",
+        "Java Stream API"
+      ],
+      "evidence": [
+        "Lambda-вирази в Java. Функціональні інтерфейси... Java Stream API. Проміжні та термінальні операції[cite: 693, 695]."
+      ]
+    },
+    {
+      "skill_id": "database_integration",
+      "skill_label": "Database Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "JDBC та взаємодія з БД"
+      ],
+      "evidence": [
+        "JDBC та взаємодія з БД... Розробка прикладного застосунку з використанням JDBC[cite: 709, 743]."
+      ]
+    },
+    {
+      "skill_id": "network_programming",
+      "skill_label": "Network Programming",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мережевого програмування",
+        "Java Socket API"
+      ],
+      "evidence": [
+        "Основи мережевого програмування в Java. Java Socket API. Побудова клієнт-серверних застосунків[cite: 706]."
+      ]
+    },
+    {
+      "skill_id": "build_automation",
+      "skill_label": "Build Automation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інструменти збирання та керування залежностями",
+        "Maven та Gradle"
+      ],
+      "evidence": [
+        "Інструменти збирання та керування залежностями. Використання систем Maven та Gradle для організації Java-проєктів[cite: 711]."
+      ]
+    },
+    {
+      "skill_id": "version_control",
+      "skill_label": "Version Control",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "системою контролю версій Git"
+      ],
+      "evidence": [
+        "Робота з системою контролю версій Git... Протокол на GitLab[cite: 750, 827]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the JVM architecture and the main components of the Java platform[cite: 674].",
+      "Comprehend the principles of Object-Oriented Programming, including inheritance, polymorphism, and abstraction in Java[cite: 680, 682].",
+      "Understand the lifecycle of a thread, concurrency issues, and synchronization mechanisms[cite: 702, 704]."
+    ],
+    "practical_implementation": [
+      "Develop Java applications using fundamental language constructs, collections, generics, and exception handling[cite: 686, 687, 689, 690].",
+      "Implement data processing pipelines utilizing Lambda expressions and the Java Stream API[cite: 693, 695].",
+      "Create client-server applications with Java Socket API and integrate database connectivity via JDBC[cite: 706, 709]."
+    ],
+    "analysis_validation": [
+      "Differentiate between checked and unchecked exceptions and build robust exception handling structures[cite: 686, 687]."
+    ],
+    "architecture_design": [
+      "Apply SOLID principles and implement standard design patterns in Java applications[cite: 713].",
+      "Organize modular software architectures using Java packages, modules, and dependency management tools like Maven and Gradle[cite: 684, 711]."
+    ],
+    "research_and_prototyping": [
+      "Prototype backend applications simulating real engineering tasks utilizing modern Java environments[cite: 656, 736]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Programming assignments",
+      "Git repository submissions",
+      "Laboratory protocols (reports)",
+      "Oral defense and automated testing"
+    ],
+    "expected_artifacts": [
+      "Java source code",
+      "Git repository with commit history",
+      "Laboratory protocols uploaded to Classroom/GitLab"
+    ],
+    "implementation_tasks": [
+      "Developing a basic Java application using classes and encapsulation[cite: 738].",
+      "Implementing inheritance, interfaces, and polymorphism[cite: 739].",
+      "Using the Java Collections Framework, Generics, and exception handling[cite: 740].",
+      "Writing functional code with Lambda expressions and Stream API[cite: 741].",
+      "Building multithreaded applications and performing file I/O operations[cite: 742].",
+      "Developing a practical application utilizing JDBC for database connectivity[cite: 743]."
+    ],
+    "engineering_practices": [
+      "Version control management with Git[cite: 750].",
+      "Dependency management using Maven or Gradle[cite: 711].",
+      "Application of SOLID principles and design patterns[cite: 713]."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "java_programming",
+      "from_label": "Basic Programming",
+      "to_label": "Java Programming",
+      "relation": "enables",
+      "reason": "General programming knowledge enables the acquisition of Java-specific syntax and semantics[cite: 652, 669]."
+    },
+    {
+      "from_id": "data_structures_algorithms",
+      "to_id": "java_programming",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Java Programming",
+      "relation": "supports",
+      "reason": "Understanding data structures supports the effective use of the Java Collections Framework[cite: 669, 689]."
+    },
+    {
+      "from_id": "java_programming",
+      "to_id": "concurrent_programming",
+      "from_label": "Java Programming",
+      "to_label": "Concurrent Programming",
+      "relation": "enables",
+      "reason": "Core Java proficiency is required to understand and implement advanced multithreading and concurrency frameworks[cite: 654, 704]."
+    },
+    {
+      "from_id": "java_programming",
+      "to_id": "database_integration",
+      "from_label": "Java Programming",
+      "to_label": "Database Integration",
+      "relation": "supports",
+      "reason": "Core Java skills are necessary to construct JDBC database connections and execute SQL queries programmatically[cite: 654, 709]."
+    },
+    {
+      "from_id": "object_oriented_design",
+      "to_id": "java_programming",
+      "from_label": "Object-Oriented Design",
+      "to_label": "Java Programming",
+      "relation": "applies_to",
+      "reason": "Object-oriented design principles directly dictate how Java applications should be architected and implemented[cite: 657, 713]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How the Java Virtual Machine operates and executes Java applications[cite: 674].",
+      "The core principles of Object-Oriented Design and SOLID principles[cite: 680, 713]."
+    ],
+    "what_student_can_build": [
+      "Multithreaded Java applications handling file and network I/O[cite: 697, 702, 706].",
+      "Data-driven backend applications utilizing JDBC[cite: 709].",
+      "Modular projects properly managed by Maven or Gradle[cite: 711]."
+    ],
+    "what_student_can_apply": [
+      "Java Collections Framework and Stream API for efficient data manipulation[cite: 689, 695].",
+      "Git and GitLab for version control and collaborative development[cite: 750, 827]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course aims to build deep theoretical knowledge and practical software engineering skills strictly focused on the Java platform.",
+      "source_type": "syllabus",
+      "source_title": "Опис навчальної дисципліни, її мета, предмет вивчення та результати навчання",
+      "evidence_text": "Мета дисципліни «Розробка програмного забезпечення на платформі Java» формування у студентів теоретичних знань та практичних навичок розробки програмного забезпечення на платформі Java з використанням сучасних інструментів, бібліотек і підходів до програмування[cite: 652]."
+    },
+    {
+      "claim": "Prerequisite knowledge includes data structures, discrete mathematics, and basic programming.",
+      "source_type": "syllabus",
+      "source_title": "Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Для вивчення дисципліни «Розробка програмного забезпечення на платформі Java» необхідно мати базові знання з структур даних та алгоритмів, дискретна математики, програмування[cite: 669]."
+    },
+    {
+      "claim": "The course contains a substantial practical component involving Maven, Gradle, Git, and complex programming tasks.",
+      "source_type": "lab",
+      "source_title": "Лабораторні роботи",
+      "evidence_text": "Лабораторна робота 6. Розробка прикладного застосунку з використанням JDBC (4 год)... Інструменти збирання та керування залежностями. Використання систем Maven та Gradle для організації Java-проєктів... Робота з системою контролю версій Git[cite: 711, 743, 750]."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,128 @@
+{
+  "status": "ok",
+  "course_name": "Основи здорового способу життя",
+  "course_profile": {
+    "one_sentence_summary": "Year-long general-education course that builds motivation for a healthy lifestyle and the ability to plan individual physical activity programmes.",
+    "short_summary": "Taught over semesters 1-2 by the Department of Health Technologies and Sports for all programmes (18 h lectures, 54 h practicals). Section 1 covers general foundations of health, health effects of behaviour, health across age periods and nutrition; section 2 covers physical activity for different ages and sexes and individual physical activity programmes.",
+    "discipline_positioning": [
+      "General-education (ЗО) component in the first year of the F2/121 programme",
+      "Not a technical prerequisite for professional courses"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "health_and_wellbeing", "domain_label": "Health and Wellbeing", "score": 0.95 },
+    { "domain_id": "physical_activity", "domain_label": "Physical Activity", "score": 0.8 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "University-wide syllabus ('для всіх') of the Department of Health Technologies and Sports, downloaded from another faculty's site. Only the course description and topic list were analysed."
+  },
+  "discipline_tags": [
+    "Healthy Lifestyle",
+    "Physical Activity",
+    "Nutrition Basics",
+    "Personal Wellbeing"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "foundations of health",
+      "health effects of behaviour",
+      "age periods and health",
+      "nutrition and health"
+    ],
+    "methods_models": [
+      "individual physical activity programmes"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "planning physical activity"
+    ],
+    "application_domains": [
+      "personal health",
+      "active recreation"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "healthy_lifestyle_knowledge",
+      "skill_label": "Understanding of health foundations, behavioural health effects and nutrition",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Загальні основи здоров’я", "Оздоровчі ефекти поведінки", "Харчування і здоров'я"],
+      "evidence": ["Section 1 topics"]
+    },
+    {
+      "skill_id": "physical_activity_planning",
+      "skill_label": "Using forms of physical activity and building an individual activity programme",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Індивідуальні програми рухової активності", "використовувати різні види та форми рухової активності"],
+      "evidence": ["Section 2 topics", "Course goal"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how behaviour, age and nutrition affect health"
+    ],
+    "practical_implementation": [
+      "Apply forms of physical activity for active recreation"
+    ],
+    "analysis_validation": [],
+    "architecture_design": [
+      "Plan an individual physical activity programme"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical physical activity sessions (54 h)",
+      "Modular test, credit test"
+    ],
+    "expected_artifacts": [],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "healthy_lifestyle_knowledge", "to_id": "physical_activity_planning", "from_label": "Healthy lifestyle knowledge", "to_label": "Physical activity planning", "relation": "enables", "reason": "Section 1 motivates and informs the activity programmes of section 2" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Main factors of health and the role of physical activity"
+    ],
+    "what_student_can_build": [
+      "A personal physical activity plan"
+    ],
+    "what_student_can_apply": [
+      "Healthy lifestyle habits during study and work"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal", "source_type": "syllabus", "source_title": "Основи здорового способу життя (загальний)", "evidence_text": "формування у здобувачів вищої освіти мотивації до ведення здорового способу життя" },
+    { "claim": "Spans semesters 1-2", "source_type": "syllabus", "source_title": "Основи здорового способу життя (загальний)", "evidence_text": "1-й курс (перший та другий семестри)" }
+  ],
+  "confidence": "medium"
+}

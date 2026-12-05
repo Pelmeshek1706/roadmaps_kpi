@@ -1,0 +1,310 @@
+{
+  "status": "ok",
+  "course_name": "Філософські основи наукового пізнання",
+  "course_profile": {
+    "one_sentence_summary": "The course introduces students to the process of cognition development, its highest form—science, and research forms, methods, and principles[cite: 292].",
+    "short_summary": "This discipline forms the analytical thinking of a specialist, preparing them for professional practical activity at the design-constructive level and for solving innovative tasks[cite: 291, 293]. It covers the theory of knowledge, the history of science, epistemology, systems theory of scientific knowledge, and the logic and methodology of scientific research[cite: 313, 315, 316, 318, 319].",
+    "discipline_positioning": [
+      "Philosophy [cite: 285]",
+      "Methodology of Science [cite: 327]",
+      "Epistemology [cite: 389]"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "high",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "philosophy_of_science",
+      "domain_label": "Philosophy of Science",
+      "score": 0.95
+    },
+    {
+      "domain_id": "methodology_of_science",
+      "domain_label": "Methodology of Science",
+      "score": 0.90
+    },
+    {
+      "domain_id": "epistemology",
+      "domain_label": "Epistemology",
+      "score": 0.85
+    },
+    {
+      "domain_id": "history_of_science",
+      "domain_label": "History of Science",
+      "score": 0.70
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 9,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The analysis is based on the official syllabus for the course 'Philosophical Foundations of Scientific Cognition'[cite: 286, 287]. It details lecture themes, seminar topics, independent study tasks, and evaluation methods[cite: 362, 437, 549, 567]."
+  },
+  "discipline_tags": [
+    "Philosophy",
+    "Methodology of Scientific Research",
+    "Epistemology",
+    "History of Science",
+    "Logic"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "scientific cognition",
+      "epistemology",
+      "scientific rationality",
+      "scientific truth",
+      "worldview"
+    ],
+    "methods_models": [
+      "theoretical methods",
+      "empirical methods",
+      "formal logic",
+      "scientific modeling",
+      "hypothetico-deductive method"
+    ],
+    "data_modalities": [
+      "scientific theories",
+      "scientific hypotheses",
+      "scientific facts"
+    ],
+    "problem_types": [
+      "problem of truth",
+      "limits of formalization",
+      "pseudoscience",
+      "agnosticism"
+    ],
+    "application_domains": [
+      "fundamental research",
+      "applied research",
+      "engineering creativity",
+      "innovation technologies"
+    ],
+    "engineering_aspects": [
+      "research and innovation activity",
+      "technological forecasting",
+      "engineering design",
+      "technology optimization"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "online meeting resources"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "logic_basics",
+      "skill_label": "Logic Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Логіка [cite: 310]",
+        "Еристика [cite: 310]"
+      ],
+      "evidence": [
+        "Interdisciplinary connections imply logical relationships with the disciplines 'Logic' and 'Eristic', which deepen students' philosophical knowledge[cite: 310]."
+      ]
+    },
+    {
+      "skill_id": "history_basics",
+      "skill_label": "History Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "історичними навчальними дисциплінами [cite: 310]"
+      ],
+      "evidence": [
+        "Interdisciplinary connections imply relationships with historical disciplines[cite: 310]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "scientific_methodology_application",
+      "skill_label": "Scientific Methodology Application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методологія наукового пізнання [cite: 319]",
+        "Методи емпіричного і теоретичного дослідження [cite: 529]"
+      ],
+      "evidence": [
+        "Students study the methodology of scientific cognition, including empirical and theoretical methods, and their interconnections[cite: 319, 424, 425, 529]."
+      ]
+    },
+    {
+      "skill_id": "epistemological_analysis",
+      "skill_label": "Epistemological Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Гносеологія і наукове пізнання [cite: 315]",
+        "Епістемологія і структура наукового пізнання [cite: 392]"
+      ],
+      "evidence": [
+        "The course covers epistemology and the structure of scientific cognition, exploring the problem of truth in philosophy and science[cite: 389, 392, 393]."
+      ]
+    },
+    {
+      "skill_id": "logical_analysis",
+      "skill_label": "Logical Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Логіка наукового пізнання [cite: 318]",
+        "Формальнологічні основи наукового пізнання [cite: 414]"
+      ],
+      "evidence": [
+        "Students learn the formal logical foundations of scientific cognition and logical forms of theoretical thinking[cite: 414, 512]."
+      ]
+    },
+    {
+      "skill_id": "scientific_modeling",
+      "skill_label": "Scientific Modeling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання наукового пізнання [cite: 317]",
+        "Основні моделі наукового пізнання [cite: 405]"
+      ],
+      "evidence": [
+        "The curriculum includes modeling of scientific cognition, covering cumulative, dialectical-materialistic, logical, and sociocultural models[cite: 317, 406, 407, 408, 409]."
+      ]
+    },
+    {
+      "skill_id": "innovation_research_strategy",
+      "skill_label": "Innovation Research Strategy",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Стратегії наукового пізнання як дослідницько-інноваційної діяльності [cite: 433]",
+        "Технологія дослідницько-інноваційної діяльності [cite: 704]"
+      ],
+      "evidence": [
+        "Students are taught the strategies of scientific cognition as a research and innovation activity, as well as the logic and methodology of such activity[cite: 433, 704, 705]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the essence, structure, and historical types of worldview, and philosophy and science as forms of spirituality[cite: 365, 366].",
+      "Comprehend the fundamental processes of scientific cognition, epistemology, and the systemic nature of scientific knowledge[cite: 389, 397].",
+      "Understand the historical development of science from ancient times to the present day, including scientific revolutions and the evolution of rationalism[cite: 448, 452, 489]."
+    ],
+    "practical_implementation": [
+      "Apply acquired knowledge in practical situations to solve problem-oriented professional tasks based on ethical considerations[cite: 299, 303].",
+      "Implement theoretical and empirical methods of scientific research to specific domains[cite: 424, 425, 529]."
+    ],
+    "analysis_validation": [
+      "Analyze and synthesize abstract concepts critically and self-critically[cite: 298, 302].",
+      "Evaluate scientific theories using criteria of scientific knowledge and differentiate genuine science from pseudoscience[cite: 498, 499, 504].",
+      "Analyze the boundaries between empirical and theoretical cognition within the scope of scientific discovery[cite: 541, 542]."
+    ],
+    "architecture_design": [
+      "Structure scientific knowledge into coherent systems and comprehend the concurrent processes of differentiation and integration within science[cite: 400, 401]."
+    ],
+    "research_and_prototyping": [
+      "Generate new ideas and conduct research activity at the design-constructive level to produce new scientific knowledge[cite: 294, 301].",
+      "Construct, verify, or refute scientific hypotheses using the hypothetico-deductive method[cite: 515]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Seminar classes [cite: 437]",
+      "Discussions and debates [cite: 438]"
+    ],
+    "expected_artifacts": [
+      "Oral reports on seminar topics [cite: 550]",
+      "Modular control works [cite: 552]",
+      "Tests and express-surveys [cite: 603]",
+      "Creative works or presentations on course themes [cite: 602]"
+    ],
+    "implementation_tasks": [
+      "Prepare and participate in discussing philosophical problems of science [cite: 551]",
+      "Formulate, logically present, and argue personal thoughts during seminars [cite: 438]",
+      "Answer test tasks that check the knowledge of the categorical apparatus [cite: 587]"
+    ],
+    "engineering_practices": [
+      "Critical literature analysis and review of primary sources [cite: 438, 587]",
+      "Polemics and professional communication [cite: 438]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "logic_basics",
+      "to_id": "logical_analysis",
+      "from_label": "Logic Basics",
+      "to_label": "Logical Analysis",
+      "relation": "supports",
+      "reason": "Foundational knowledge of logic directly supports the advanced logical analysis of scientific cognition taught in the course[cite: 310, 414]."
+    },
+    {
+      "from_id": "epistemological_analysis",
+      "to_id": "scientific_methodology_application",
+      "from_label": "Epistemological Analysis",
+      "to_label": "Scientific Methodology Application",
+      "relation": "enables",
+      "reason": "Understanding epistemology and the problem of truth enables the proper selection and application of scientific research methodologies[cite: 389, 421, 422]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The philosophical and methodological foundations of scientific cognition and its historical evolution[cite: 286, 367].",
+      "The systemic nature of scientific knowledge and its role in modern societal development[cite: 397, 493]."
+    ],
+    "what_student_can_build": [
+      "A comprehensive worldview integrating philosophical reasoning with rigorous scientific approaches[cite: 365, 366].",
+      "Logical arguments to evaluate scientific hypotheses, theories, and models[cite: 438, 515, 670]."
+    ],
+    "what_student_can_apply": [
+      "Epistemological models and methodological tools for conducting innovative research and engineering design[cite: 294, 422, 693].",
+      "Critical analysis skills to differentiate genuine scientific methods from pseudoscience and dogmatic thinking[cite: 302, 463, 504]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course develops analytical thinking and prepares students for innovative problem-solving.",
+      "source_type": "syllabus",
+      "source_title": "Опис навчальної дисципліни",
+      "evidence_text": "Навчальна дисципліна «Філософські основи наукового пізнання»... допоможе бути готовим до професійної практичної діяльності на проектно-конструкторському рівні, до вирішення завдань інноваційного характеру, до продукування і застосування нового знання[cite: 292, 293]."
+    },
+    {
+      "claim": "The course includes practical evaluation through modular control works and seminar participation.",
+      "source_type": "syllabus",
+      "source_title": "Види контролю та рейтингова система оцінювання результатів навчання (РСО)",
+      "evidence_text": "Рейтингова оцінка здобувача складається з балів, отриманих здобувачем за результатами заходів поточного контролю... Робота на семінарських заняттях (72 бали)... МКР (28 балів)[cite: 569, 573]."
+    },
+    {
+      "claim": "The course has interdisciplinary links with logic and historical disciplines.",
+      "source_type": "syllabus",
+      "source_title": "Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Міждисциплінарні зв'язки передбачають логічні взаємини навчальної дисципліни... з історичними, психологічними і правовими навчальними дисциплінами та з дисциплінами... зокрема, «Логіка», «Еристика»[cite: 310]."
+    }
+  ],
+  "confidence": "high"
+}

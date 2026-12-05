@@ -1,0 +1,351 @@
+{
+  "status": "ok",
+  "course_name": "Методи і технології штучного інтелекту",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive overview of artificial intelligence techniques, focusing on fuzzy logic, artificial neural networks, deep learning, and evolutionary algorithms.",
+    "short_summary": "This course covers the theoretical foundations and practical applications of computational intelligence. Students learn to design, model, and implement fuzzy logic controllers, various neural network architectures (including CNNs and LSTMs), hybrid neuro-fuzzy systems (ANFIS), and genetic algorithms for optimization tasks.",
+    "discipline_positioning": [
+      "Artificial Intelligence",
+      "Computational Intelligence",
+      "Machine Learning",
+      "Soft Computing"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence",
+      "score": 0.95
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.90
+    },
+    {
+      "domain_id": "deep_learning",
+      "domain_label": "Deep Learning",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 20,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides detailed lecture topics across 6 major sections, extensive laboratory tasks, and independent study topics."
+  },
+  "discipline_tags": [
+    "Artificial Intelligence",
+    "Fuzzy Logic",
+    "Neural Networks",
+    "Deep Learning",
+    "Evolutionary Computation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Fuzzy Sets",
+      "Linguistic Variables",
+      "Artificial Neurons",
+      "Deep Learning",
+      "Genetic Algorithms",
+      "Neuro-fuzzy Systems"
+    ],
+    "methods_models": [
+      "Mamdani Inference",
+      "Sugeno Inference",
+      "Backpropagation",
+      "Levenberg-Marquardt",
+      "Convolutional Neural Networks (CNN)",
+      "Long Short-Term Memory (LSTM)",
+      "Kohonen Maps",
+      "Adaptive Neuro-Fuzzy Inference System (ANFIS)"
+    ],
+    "data_modalities": [
+      "Images",
+      "Text",
+      "Time Series"
+    ],
+    "problem_types": [
+      "Classification",
+      "Optimization",
+      "Function Approximation",
+      "Forecasting",
+      "Object Detection"
+    ],
+    "application_domains": [
+      "Computer Vision",
+      "Natural Language Processing",
+      "Control Systems"
+    ],
+    "engineering_aspects": [
+      "Transfer Learning",
+      "Data Augmentation",
+      "Model Compression",
+      "Overfitting Prevention"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Keras"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "Python",
+      "TensorFlow"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з алгоритмів та методів обчислень, програмування..."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретної математики"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... дискретної математики"
+      ]
+    },
+    {
+      "skill_id": "higher_mathematics",
+      "skill_label": "Higher Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вищої математики"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... вищої математики"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_computation",
+      "skill_label": "Algorithms and Computation",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмів та методів обчислень"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з алгоритмів та методів обчислень"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "fuzzy_logic_modeling",
+      "skill_label": "Fuzzy Logic Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "моделювати нечіткі системи керування та прийняття рішень",
+        "будувати нечіткі моделі"
+      ],
+      "evidence": [
+        "здатність застосовувати методи, технології та інструментальні засоби для розроблення нечітких систем"
+      ]
+    },
+    {
+      "skill_id": "neural_network_design",
+      "skill_label": "Neural Network Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "будувати та моделювати нейромережеві моделі різної архітектури",
+        "Моделювання функції двох змінних ... на основі нейронних мереж"
+      ],
+      "evidence": [
+        "здатність до розуміння властивостей ШНМ ... застосування різних архітектур ШНМ та методів їх навчання до проєктування систем"
+      ]
+    },
+    {
+      "skill_id": "deep_learning_implementation",
+      "skill_label": "Deep Learning Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання та дослідження згорткової нейронної мережі",
+        "Реалізація згорткових ШНМ засобами Keras"
+      ],
+      "evidence": [
+        "Тема 6.5 Реалізація згорткових ШНМ засобами Keras; Лабораторна робота 5. Моделювання та дослідження згорткової нейронної мережі."
+      ]
+    },
+    {
+      "skill_id": "genetic_algorithms_optimization",
+      "skill_label": "Genetic Algorithms Optimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати генетичні алгоритми для пошуку оптимальних рішень"
+      ],
+      "evidence": [
+        "Знаходження мінімуму та максимуму функцій за допомогою генетичних алгоритмів. Застосування генетичних алгоритмів в задачах оптимізації."
+      ]
+    },
+    {
+      "skill_id": "neuro_fuzzy_systems",
+      "skill_label": "Neuro-Fuzzy Systems Development",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нейро-нечітке моделювання",
+        "Адаптивна Нейро-Нечітка Система (ANFIS)"
+      ],
+      "evidence": [
+        "Лабораторна робота 6. Нейро-нечітке моделювання. Тема 4.4. Адаптивна Нейро-Нечітка Система (ANFIS)."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the foundational concepts of artificial intelligence, fuzzy logic, and intelligent systems.",
+      "Explain the architectures, properties, and training strategies of artificial neural networks, including deep learning models (CNN, LSTM).",
+      "Comprehend the stages and operators of genetic algorithms (initialization, selection, crossover, mutation)."
+    ],
+    "practical_implementation": [
+      "Implement fuzzy sets, linguistic variables, and logic operators to build fuzzy inference systems.",
+      "Design and train neural networks using backpropagation and deep learning frameworks like Keras.",
+      "Develop genetic algorithms for parametric and structural synthesis of neural networks and general optimization tasks."
+    ],
+    "analysis_validation": [
+      "Analyze the performance of various deep learning architectures and optimization methods (e.g., Levenberg-Marquardt).",
+      "Evaluate problems like vanishing/exploding gradients and data imbalance in deep learning pipelines."
+    ],
+    "architecture_design": [
+      "Design hybrid adaptive neuro-fuzzy inference systems (ANFIS) for complex control and modeling tasks."
+    ],
+    "research_and_prototyping": [
+      "Conduct computational experiments applying AI technologies to function approximation, clustering, and computer vision tasks."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Algorithm Implementation",
+      "Computational Experiments",
+      "Modeling Assignments"
+    ],
+    "expected_artifacts": [
+      "Fuzzy control models",
+      "Trained Convolutional Neural Networks (CNNs)",
+      "Neuro-fuzzy (ANFIS) models",
+      "Genetic algorithm optimization scripts",
+      "Electronic lab reports"
+    ],
+    "implementation_tasks": [
+      "Forming fuzzy sets and investigating fuzzy logic operations.",
+      "Modeling functions of two variables using neural networks and neuro-fuzzy approaches.",
+      "Investigating fuzzy clustering algorithms.",
+      "Finding function extrema using genetic algorithms."
+    ],
+    "engineering_practices": [
+      "Hyperparameter tuning (optimizers, activation functions)",
+      "Data augmentation and transfer learning techniques",
+      "Defuzzification strategies selection"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "higher_mathematics",
+      "to_id": "neural_network_design",
+      "from_label": "Higher Mathematics",
+      "to_label": "Neural Network Design",
+      "relation": "supports",
+      "reason": "Calculus and linear algebra are foundational for understanding gradient descent, backpropagation, and CNN operations."
+    },
+    {
+      "from_id": "algorithms_and_computation",
+      "to_id": "genetic_algorithms_optimization",
+      "from_label": "Algorithms and Computation",
+      "to_label": "Genetic Algorithms Optimization",
+      "relation": "enables",
+      "reason": "A strong grasp of computational algorithms is necessary to implement and trace evolutionary search methods."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "deep_learning_implementation",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Deep Learning Implementation",
+      "relation": "enables",
+      "reason": "Programming skills are strictly required to build and train models using libraries like Keras."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical and mathematical underpinnings of soft computing techniques (fuzzy logic, ANNs, genetic algorithms).",
+      "The architecture and troubleshooting (e.g., vanishing gradients, overfitting) of deep neural networks."
+    ],
+    "what_student_can_build": [
+      "Fuzzy logic controllers and inference engines.",
+      "Deep learning models for image classification (CNNs) and sequence prediction (LSTMs).",
+      "Custom genetic algorithms to solve complex optimization problems."
+    ],
+    "what_student_can_apply": [
+      "The Keras library for rapidly prototyping deep neural networks.",
+      "Evolutionary techniques for the structural synthesis and hyperparameter tuning of AI models."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers practical implementation of CNNs using Keras.",
+      "source_type": "syllabus",
+      "source_title": "Методи та технології штучного інтелекту",
+      "evidence_text": "Тема 6.5 Реалізація згорткових ШНМ засобами Keras"
+    },
+    {
+      "claim": "Students will learn both Neural Networks and Fuzzy Logic, culminating in Neuro-Fuzzy systems.",
+      "source_type": "syllabus",
+      "source_title": "Методи та технології штучного інтелекту",
+      "evidence_text": "Розділ 4. Нейро-нечіткі системи. ... Тема 4.4. Адаптивна Нейро-Нечітка Система (ANFIS)."
+    },
+    {
+      "claim": "Genetic algorithms are applied directly to optimization and neural network synthesis.",
+      "source_type": "syllabus",
+      "source_title": "Методи та технології штучного інтелекту",
+      "evidence_text": "Лабораторна робота 8. Застосування генетичних алгоритмів в задачах оптимізації. ... Тема 5.8 Структурний синтез нейронних мереж."
+    }
+  ],
+  "confidence": "high"
+}

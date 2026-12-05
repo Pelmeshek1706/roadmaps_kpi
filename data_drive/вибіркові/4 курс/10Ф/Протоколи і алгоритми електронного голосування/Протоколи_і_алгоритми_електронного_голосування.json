@@ -1,0 +1,766 @@
+{
+  "status": "ok",
+  "course_name": "Protocols and Algorithms of Electronic Voting",
+  "course_profile": {
+    "one_sentence_summary": "This course covers the cryptographic foundations, mathematical algorithms, protocol architectures, and security threat analysis required to model, design, and evaluate remote electronic voting (e-Voting) systems.",
+    "short_summary": "An undergraduate elective course examining how to design and verify secure, anonymous, reliable, and transparent remote electronic voting systems operating over information and telecommunication networks. Students study the formal requirements of an Ideal Voting Protocol alongside core cryptographic primitives—including finite field modular arithmetic, the Extended Euclidean Algorithm, RSA, ElGamal, Diffie-Hellman, digital signatures (including DSA/DSS), blind signatures, ANDOS anonymization, homomorphic authority splitting, and multi-layer ballot mixing. Through six laboratory works, students model protocols, demonstrate security threats, visualize data flows, build and test a multi-tier voting protocol prototype, and analyze both Ukrainian experimental (KNUBA) and international e-Voting systems.",
+    "discipline_positioning": [
+      "Applied Cryptography and Cryptographic Protocols",
+      "Information Security and Cybersecurity",
+      "Electronic Voting (e-Voting) Systems",
+      "Information Systems Architecture"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "cryptography",
+      "domain_label": "Applied Cryptography",
+      "score": 0.95
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity and Information Security",
+      "score": 0.9
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.6
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed and Multi-Party Protocols",
+      "score": 0.55
+    },
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Secure Network Communications",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a single comprehensive 17-page official university syllabus that includes course objectives, prerequisites, 18 lecture outlines, 6 graded laboratory work descriptions, independent study topics, assessment policy, bibliography, and Appendix 1 containing 124 detailed theoretical exam questions. External lecture recordings, full lab manuals, and software templates referenced on a shared Google Drive link were not accessible; consequently, exact programming languages and coding frameworks used in labs are not verified."
+  },
+  "discipline_tags": [
+    "Applied Cryptography",
+    "Cybersecurity",
+    "Information Security",
+    "Electronic Voting Systems",
+    "Cryptographic Protocols",
+    "Information Systems",
+    "Network Security",
+    "Discrete Mathematics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Ideal Voting Protocol requirements",
+      "Voter anonymity and ballot secrecy",
+      "Election integrity and verifiability",
+      "Transparency and auditability",
+      "Public-key cryptography",
+      "Blind digital signatures",
+      "Confidentiality, integrity, and authenticity",
+      "Receipt-freeness and coercion resistance",
+      "Finite field arithmetic GF(p)",
+      "Modular multiplicative inversion",
+      "Discrete logarithm problem",
+      "Stakeholder incentive and threat modeling",
+      "Anonymous electronic documents"
+    ],
+    "methods_models": [
+      "RSA encryption and digital signatures",
+      "RSA blind signature protocol",
+      "ElGamal encryption and digital signature scheme",
+      "Diffie-Hellman key exchange",
+      "Euclidean and Extended Euclidean algorithms",
+      "Cut-and-choose verification technique",
+      "ANDOS (All-or-Nothing Disclosure of Secrets) protocol",
+      "Homomorphic arithmetic operations for authority splitting",
+      "Multi-layer encryption and random ballot mixing",
+      "Digital Signature Algorithm (DSA / DSS)",
+      "Secure multi-party computation",
+      "Timestamped digital signatures",
+      "Square-and-multiply modular exponentiation"
+    ],
+    "data_modalities": [
+      "Electronic ballots",
+      "Cryptographic key pairs",
+      "Digital signatures and message hash digests",
+      "Voter registries and anonymized voter IDs",
+      "Encrypted communication messages"
+    ],
+    "problem_types": [
+      "Remote electronic voting protocol design",
+      "Cryptographic threat and fraud analysis",
+      "Voter authentication without de-anonymization",
+      "Prevention of double voting and ballot tampering",
+      "Mitigation of vote buying and social engineering",
+      "Electoral authority splitting and decentralization",
+      "Confidential key agreement and message exchange"
+    ],
+    "application_domains": [
+      "Digital democracy and e-governance",
+      "Public and institutional elections",
+      "Student self-governance elections",
+      "Trusted electronic document workflows"
+    ],
+    "engineering_aspects": [
+      "Cryptographic protocol modeling and simulation",
+      "Actor data-flow visualization",
+      "Multi-tier electoral authority architecture",
+      "Protocol security testing and validation",
+      "Hardware and software e-Voting infrastructure evaluation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Microsoft Excel"
+    ],
+    "systems_platforms_explicit": [
+      "e-Voting Systems",
+      "Information and Telecommunication Systems"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "C"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "higher_mathematics",
+      "skill_label": "Higher Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Дисципліна Протоколи і алгоритми електронного голосування базується на наступних дисциплінах: Вища математика; ...'"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics and Number Theory Foundations",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Спеціальні розділи математики"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Спеціальні розділи математики'",
+        "Додаток 1 (питання 61, 81): 'Алгоритм RSA. Поясніть перетворення малої теореми Ферма', 'Розкрийте процедури додавання/віднімання у GF(p).'"
+      ]
+    },
+    {
+      "skill_id": "information_and_coding_theory",
+      "skill_label": "Information and Coding Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія інформації та кодування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Теорія інформації та кодування'"
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability Theory and Mathematical Statistics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірностей та математична статистика"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Теорія ймовірностей та математична статистика'"
+      ]
+    },
+    {
+      "skill_id": "computer_networking_basics",
+      "skill_label": "Computer Networking Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерні мережі"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Комп'ютерні мережі'"
+      ]
+    },
+    {
+      "skill_id": "information_security_basics",
+      "skill_label": "Information Systems Security Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Безпека інформаційних систем"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Безпека інформаційних систем'"
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "High-Level Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування",
+        "навички програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Програмування'",
+        "Розділ 5 (ЛР 6): 'Проведіть тестування розробленої програмної реалізації Протоколу е-голосування.'"
+      ]
+    },
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Операційні системи"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Операційні системи'"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Бази даних'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "evoting_requirements_analysis",
+      "skill_label": "E-Voting Protocol Requirements Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вимоги до ідеального Протоколу (ІП) голосування",
+        "формулювати і перевіряти вимоги до організації і проведення безпечного е-голосування"
+      ],
+      "evidence": [
+        "Розділ 2 (Уміння): 'формулювати і перевіряти вимоги до організації і проведення безпечного е-голосування'",
+        "Розділ 3 (Лекція 1): 'Вимоги до ідеального Протоколу (ІП) голосування. Конфіденційність... Безпечність... Надійність... Транспарентність (прозорість)...'"
+      ]
+    },
+    {
+      "skill_id": "modular_arithmetic_finite_fields",
+      "skill_label": "Modular Arithmetic and Finite Field GF(p) Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритм Евкліда. Розширений алгоритм Евкліда",
+        "Обернення ключів у Протоколах і алгоритмах електронного голосування",
+        "процедури додавання/віднімання у GF(p)",
+        "раціональну процедуру піднесення до степені чисел у GF(p) за методом «квадратів»"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 10): 'Обернення ключів у Протоколах і алгоритмах електронного голосування. Алгоритм Евкліда. Розширений алгоритм Евкліда.'",
+        "Додаток 1 (питання 81, 86, 87): 'Розкрийте процедури додавання/віднімання у GF(p).', 'Розкрийте раціональну процедуру піднесення до степені чисел у GF(p) за методом «квадратів».', 'Розкрийте процедуру мультиплікативного обернення числа у GF(p).'"
+      ]
+    },
+    {
+      "skill_id": "rsa_cryptosystem_application",
+      "skill_label": "RSA Encryption and Digital Signature Application",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритм RSA. Режими функціонування RSA",
+        "Процедура генерації ключів RSA",
+        "Електронний цифровий підпис RSA"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 5): 'Електронний цифровий підпис (ЕЦП). Алгоритм RSA. Режими функціонування RSA. Конфіденційність, цілісність, автентичність повідомлень та сторін е-голосування.'",
+        "Додаток 1 (питання 40, 68, 104): 'Процедура генерації ключів RSA (для кожного суб'єкта комунікацій).', 'Опишіть і поясніть процедури шифрування/дешифрування RSA.', 'ЕЦП RSA НСП. Актори, сценарій, протокол підпису і верифікації.'"
+      ]
+    },
+    {
+      "skill_id": "elgamal_cryptography",
+      "skill_label": "ElGamal Encryption and Digital Signature Schemes",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Електронний цифровий підпис за схемою Ель-Гамаль",
+        "Конфіденційна комунікація на базі Протоколу Діффі-Хеллмана та схеми El-Gamal",
+        "Базовий варіант ЕЦП за схемою ElGamal над GF(p)"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 8): 'Електронний цифровий підпис за схемою Ель-Гамаль. Застосування у Протоколах е-голосування зі сліпим підписом.'",
+        "Додаток 1 (питання 95, 111): 'Алгоритм ElGamal. Забезпечення конфіденційності. Склад, основні властивості.', 'Базовий варіант ЕЦП за схемою ElGamal над GF(p).'"
+      ]
+    },
+    {
+      "skill_id": "diffie_hellman_key_exchange",
+      "skill_label": "Diffie-Hellman Key Exchange",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Конфіденційна комунікація на базі Протоколу Діффі-Хеллмана",
+        "Алгоритм Діффі-Хеллмана"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 9): 'Конфіденційна комунікація на базі Протоколу Діффі-Хеллмана та схеми El-Gamal.'",
+        "Додаток 1 (питання 89, 90): 'Алгоритм Діффі-Хеллмана. Призначення, особливості, переваги, недоліки.', 'Опишіть процедуру узгодження єдиного секретного ключа на двох комунікаційних станціях.'"
+      ]
+    },
+    {
+      "skill_id": "blind_signature_protocols",
+      "skill_label": "Blind Digital Signature Protocols",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Голосування зі сліпими підписами (СП)",
+        "Протокол е-голосування зі сліпими підписами на базі алгоритму RSA",
+        "Сутність техніки «розрізати та обрати»"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 6–7): 'Протокол е-голосування зі сліпими підписами на базі алгоритму RSA.', 'Моделювання Протоколу сліпого е-підпису (СП) з алгоритмом RSA.'",
+        "Розділ 5 (ЛР 2): 'Проаналізувати, змоделювати та дослідити протокол е-голосування зі сліпими підписами. ... Приділити увагу алгоритмам і механізмам сліпого підпису.'"
+      ]
+    },
+    {
+      "skill_id": "digital_signature_verification",
+      "skill_label": "Digital Signature Schemes and Verification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Електронний цифровий підпис (ЕЦП)",
+        "Протокол ЕГ з не сліпим (звичайним) підписом",
+        "Підпис документа М з відміткою часу",
+        "DSA (Digital Signature Algorithm)",
+        "DSS (Digital Signature Standard)"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 12): 'Загальні принципи, характеристики та властивості Протоколу ЕГ з не сліпим (звичайним) підписом, переваги та недоліки.'",
+        "Додаток 1 (питання 57, 113, 117, 118): 'Підпис документа М з відміткою часу.', 'Опишіть процедуру верифікації ЕЦП документа m на боці отримувача.', 'Опишіть стандарт США ЕЦП DSS (Digital Signature Standard).', 'Опишіть DSA (Digital Signature Algorithm).'"
+      ]
+    },
+    {
+      "skill_id": "multi_authority_evoting_modeling",
+      "skill_label": "Multi-Commission and Authority-Splitting E-Voting Protocols",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протокол електронного голосування з двома ВК",
+        "Поліпшений протокол електронного голосування з однією Виборчою Комісією",
+        "Розподіл повноважень між частинами ЦВК (ВК)"
+      ],
+      "evidence": [
+        "Розділ 2 (Уміння): 'моделювати і виконувати протоколи е-голосування із двома виборчими комісіями; моделювати і виконувати протоколи безпечного е-голосування з однією виборчою комісією'",
+        "Розділ 5 (ЛР 3): 'Розподіл повноважень між частинами ЦВК (ВК) у протоколах Е-голосування. Частина 1. Протокол е-голосування з двома виборчими комісіями.'"
+      ]
+    },
+    {
+      "skill_id": "homomorphic_evoting_operations",
+      "skill_label": "Homomorphic Arithmetic in E-Voting Authority Splitting",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "протокол е-голосування з двома виборчими комісіями ВК на базі застосування гомоморфних арифметичних операцій",
+        "процедурам розподілу повноважень ВК на базі застосування гомоморфних арифметичних операцій"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 4): 'Проаналізувати, змоделювати та дослідити протокол е-голосування з двома виборчими комісіями ВК на базі застосування гомоморфних арифметичних операцій.'"
+      ]
+    },
+    {
+      "skill_id": "decentralized_ballot_mixing",
+      "skill_label": "Decentralized E-Voting and Random Ballot Mixing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протокол електронного голосування без Виборчої Комісії",
+        "Протокол Е-голосування без виборчої комісії (з багатошаровим шифруванням та випадковим перемішуванням бюлетенів виборців)"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 11): 'Протокол електронного голосування без Виборчої Комісії. Протокол електронного голосування з випадковим перемішуванням бюлетенів.'",
+        "Розділ 5 (ЛР 5): 'Проаналізувати, змоделювати та дослідити Протокол Е-голосування без виборчої комісії (з багатошаровим шифруванням та випадковим перемішуванням бюлетенів виборців).'"
+      ]
+    },
+    {
+      "skill_id": "voter_anonymization_andos",
+      "skill_label": "Voter ID Anonymization and ANDOS Protocol",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "анонімне широкомовне передавання повідомлень, Протокол ANDOS",
+        "Протокол анонімізації ідентифікаторів Виборців ID на базі принципів Протоколу ANDOS"
+      ],
+      "evidence": [
+        "Розділ 2 (Уміння): 'моделювати анонімне широкомовне передавання повідомлень, Протокол ANDOS.'",
+        "Розділ 5 (Лекція 13): 'Протокол анонімізації ідентифікаторів Виборців ID на базі принципів Протоколу ANDOS.'"
+      ]
+    },
+    {
+      "skill_id": "receipt_free_coercion_resistant_voting",
+      "skill_label": "Receipt-Free and Coercion-Resistant E-Voting Protocols",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "протоколів без підтвердження (убезпечують від покупки та продажу голосів виборців)",
+        "моделювати і виконувати протоколи безпечного е-голосування без підтвердження"
+      ],
+      "evidence": [
+        "Розділ 2 (Уміння): 'моделювати і виконувати протоколи безпечного е-голосування без підтвердження'",
+        "Розділ 3 (Лабораторні заняття, тема 6): 'Протоколи без підтвердження (уникнення ефектів соціальної інженерії: агресивних впливів, чи покупки та продажу голосів виборців).'"
+      ]
+    },
+    {
+      "skill_id": "cryptographic_threat_modeling",
+      "skill_label": "E-Voting Security Threat and Fraud Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз і демонстрація загроз правильному виконанню Протоколу",
+        "Аналіз загроз інформаційній безпеці у сценаріях протоколів е-голосування",
+        "Які способи шахраювання доступні виборцю / ВК"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 1–5): 'Аналіз і демонстрація загроз правильному виконанню Протоколу.'",
+        "Додаток 1 (питання 47, 48): 'Які способи шахраювання доступні виборцю при Е-голосуванні зі сліпим підписом?', 'Які способи шахраювання доступні ВК при е-голосуванні зі сліпим підписом?'"
+      ]
+    },
+    {
+      "skill_id": "cryptographic_protocol_design_and_testing",
+      "skill_label": "Cryptographic Voting Protocol Design and Software Prototyping",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проектування Протоколу Е-голосування",
+        "Створіть візуальне подання переміщення потоків даних між учасниками Протоколу е-голосування",
+        "Проведіть тестування розробленої програмної реалізації Протоколу е-голосування"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 6): 'Проектування Протоколу Е-голосування з втіленням наступних вимог та характеристик: сліпий ЕЦП, розділення е-бюлетеня на частини, бюро реєстрації (частина ЦВК), виборча комісія (інша частина ЦВК), дві ВК середньої ланки, чотири ВК нижньої ланки. ... Створіть візуальне подання переміщення потоків даних між учасниками Протоколу е-голосування. Проведіть тестування розробленої програмної реалізації Протоколу е-голосування.'"
+      ]
+    },
+    {
+      "skill_id": "secure_multiparty_computation_basics",
+      "skill_label": "Secure Multi-Party Computation Concepts",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "протоколів безпечних обчислень із кількома учасниками"
+      ],
+      "evidence": [
+        "Розділ 2 (Знання): 'протоколів безпечних обчислень із кількома учасниками'"
+      ]
+    },
+    {
+      "skill_id": "evoting_system_evaluation",
+      "skill_label": "Real-World and Prototype E-Voting System Evaluation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Експериментальна система електронного голосування, досвід в Україні (КНУБА, м. Київ)",
+        "Програмне забезпечення вітчизняної експериментальної системи електронного голосування КНУБА",
+        "Сучасний стан і перспективи розвитку систем e-Voting. Світовий досвід"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 16–18): 'Експериментальна система електронного голосування, досвід в Україні (КНУБА, м. Київ).', 'Програмне забезпечення вітчизняної експериментальної системи електронного голосування КНУБА, м. Київ (В.М. Вишняков).', 'Сучасний стан і перспективи розвитку систем e-Voting. Світовий досвід.'"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Formulate and explain the core properties of an Ideal Voting Protocol, including voter eligibility, single-vote enforcement, ballot secrecy, verifiability, reliability, and transparency.",
+      "Explain the mathematical foundations of asymmetric cryptography over finite fields GF(p), including Fermat's Little Theorem, Euler's totient relation, modular multiplicative inversion via the Extended Euclidean Algorithm, and the discrete logarithm problem.",
+      "Compare the properties, trust assumptions, and trade-offs of basic key-based voting schemes, blind-signature protocols, non-blind mediated signature schemes, multi-commission protocols, ANDOS anonymization, receipt-free protocols, and commission-free ballot mixing.",
+      "Describe the mechanisms and security guarantees of RSA, ElGamal, Diffie-Hellman key exchange, timestamped signatures, and DSA/DSS standards."
+    ],
+    "practical_implementation": [
+      "Perform modular arithmetic in GF(p), square-and-multiply exponentiation, key generation, and multiplicative key inversion using the Extended Euclidean Algorithm.",
+      "Model and execute workflows for basic e-Voting protocols, RSA blind-signature voting, two-commission protocols with homomorphic operations, and commission-free protocols with multi-layer encryption and random ballot shuffling.",
+      "Develop and test a software implementation of a composite hierarchical e-Voting protocol combining blind signatures, ballot splitting, a registration bureau, and multi-tier election commissions."
+    ],
+    "analysis_validation": [
+      "Audit e-Voting protocols against Ideal Voting Protocol criteria to verify anonymity, accuracy, and resistance to manipulation.",
+      "Identify and demonstrate fraud and security threat scenarios initiated by voters, election commissions, or external actors, including double voting, vote buying, collusion, and social engineering.",
+      "Evaluate the hardware/software architecture, strengths, and limitations of experimental and real-world e-Voting implementations such as the KNUBA prototype and international systems."
+    ],
+    "architecture_design": [
+      "Design multi-tier e-Voting protocol architectures that partition electoral authority across a registration bureau, central commission, mid-tier commissions, and lower-tier commissions.",
+      "Specify actor roles, key usage orders, voter registry structures, and visual data-flow diagrams for end-to-end electronic voting scenarios."
+    ],
+    "research_and_prototyping": [
+      "Construct functional protocol models and prototypes to investigate authority separation, blind signing, homomorphic ballot handling, and decentralized mixing.",
+      "Conduct comparative technical analyses of domestic experimental e-Voting systems and international e-Voting deployments."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Six structured protocol modeling and security analysis laboratory works",
+      "Two-stage laboratory defense requiring an admission check followed by defense with a formal lab report and electronic protocol",
+      "Modular control work (4 analytical/problem-solving tasks) and independent comparative study assignments"
+    ],
+    "expected_artifacts": [
+      "Executable or computational models of e-Voting protocols and their components",
+      "Structured laboratory reports documenting protocol mechanisms, execution steps, and threat demonstrations",
+      "Electronic protocols confirming completed laboratory work",
+      "Visual data-flow diagrams showing message and ballot flows among multi-tier protocol participants",
+      "Tested software implementation of a custom hierarchical e-Voting protocol (Lab 6)",
+      "Comparative security and threat-resilience analyses against Ideal Voting Protocol requirements"
+    ],
+    "implementation_tasks": [
+      "Analyze, model, and demonstrate security threats in a basic e-Voting protocol (Lab 1)",
+      "Analyze, model, and test blind-signature mechanisms and threat scenarios in a blind-signature e-Voting protocol (Lab 2)",
+      "Model a two-commission e-Voting protocol focusing on authority splitting and secure voter-commission communication (Lab 3)",
+      "Model a two-commission e-Voting protocol applying homomorphic arithmetic operations to authority distribution (Lab 4)",
+      "Model a commission-free e-Voting protocol using multi-layer encryption and random ballot mixing (Lab 5)",
+      "Design, diagram data flows for, implement in software, and test a hierarchical e-Voting protocol with blind digital signatures, ballot splitting, a registration bureau, a central commission, two mid-tier commissions, and four lower-tier commissions (Lab 6)"
+    ],
+    "engineering_practices": [
+      "Adversarial threat modeling and attack demonstration",
+      "Compliance verification against formal Ideal Voting Protocol requirements",
+      "Data-flow diagramming and multi-actor workflow specification",
+      "Functional and security testing of protocol software prototypes",
+      "Architectural review of experimental e-Voting hardware and software systems"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "modular_arithmetic_finite_fields",
+      "from_label": "Discrete Mathematics and Number Theory Foundations",
+      "to_label": "Modular Arithmetic and Finite Field GF(p) Operations",
+      "relation": "enables",
+      "reason": "Foundational number theory and discrete math enable finite field GF(p) computations and the Extended Euclidean Algorithm."
+    },
+    {
+      "from_id": "modular_arithmetic_finite_fields",
+      "to_id": "rsa_cryptosystem_application",
+      "from_label": "Modular Arithmetic and Finite Field GF(p) Operations",
+      "to_label": "RSA Encryption and Digital Signature Application",
+      "relation": "enables",
+      "reason": "Modular exponentiation and multiplicative inversion via the Extended Euclidean Algorithm are required to compute RSA key pairs and execute encryption/signing."
+    },
+    {
+      "from_id": "modular_arithmetic_finite_fields",
+      "to_id": "diffie_hellman_key_exchange",
+      "from_label": "Modular Arithmetic and Finite Field GF(p) Operations",
+      "to_label": "Diffie-Hellman Key Exchange",
+      "relation": "enables",
+      "reason": "Discrete exponentiation over finite fields underpins Diffie-Hellman shared secret derivation."
+    },
+    {
+      "from_id": "diffie_hellman_key_exchange",
+      "to_id": "elgamal_cryptography",
+      "from_label": "Diffie-Hellman Key Exchange",
+      "to_label": "ElGamal Encryption and Digital Signature Schemes",
+      "relation": "supports",
+      "reason": "ElGamal confidential communication builds directly on the discrete logarithm hardness and key agreement principles of Diffie-Hellman."
+    },
+    {
+      "from_id": "rsa_cryptosystem_application",
+      "to_id": "blind_signature_protocols",
+      "from_label": "RSA Encryption and Digital Signature Application",
+      "to_label": "Blind Digital Signature Protocols",
+      "relation": "enables",
+      "reason": "RSA algebraic properties and key inversion are directly used to construct and model RSA blind signature voting protocols."
+    },
+    {
+      "from_id": "elgamal_cryptography",
+      "to_id": "digital_signature_verification",
+      "from_label": "ElGamal Encryption and Digital Signature Schemes",
+      "to_label": "Digital Signature Schemes and Verification",
+      "relation": "extends",
+      "reason": "ElGamal signature schemes and their modifications extend general digital signature verification and lead into DSA/DSS standards."
+    },
+    {
+      "from_id": "evoting_requirements_analysis",
+      "to_id": "cryptographic_threat_modeling",
+      "from_label": "E-Voting Protocol Requirements Analysis",
+      "to_label": "E-Voting Security Threat and Fraud Analysis",
+      "relation": "supports",
+      "reason": "Ideal Voting Protocol criteria serve as the formal baseline for identifying protocol weaknesses and fraud vectors."
+    },
+    {
+      "from_id": "blind_signature_protocols",
+      "to_id": "multi_authority_evoting_modeling",
+      "from_label": "Blind Digital Signature Protocols",
+      "to_label": "Multi-Commission and Authority-Splitting E-Voting Protocols",
+      "relation": "supports",
+      "reason": "Blind signing is combined with split election commissions to separate voter eligibility verification from ballot tallying."
+    },
+    {
+      "from_id": "voter_anonymization_andos",
+      "to_id": "multi_authority_evoting_modeling",
+      "from_label": "Voter ID Anonymization and ANDOS Protocol",
+      "to_label": "Multi-Commission and Authority-Splitting E-Voting Protocols",
+      "relation": "applies_to",
+      "reason": "ANDOS-based voter ID anonymization is applied within two-commission voting protocols to preserve voter privacy."
+    },
+    {
+      "from_id": "homomorphic_evoting_operations",
+      "to_id": "multi_authority_evoting_modeling",
+      "from_label": "Homomorphic Arithmetic in E-Voting Authority Splitting",
+      "to_label": "Multi-Commission and Authority-Splitting E-Voting Protocols",
+      "relation": "extends",
+      "reason": "Homomorphic arithmetic operations extend dual-commission protocols by enabling secure distributed authority handling."
+    },
+    {
+      "from_id": "multi_authority_evoting_modeling",
+      "to_id": "cryptographic_protocol_design_and_testing",
+      "from_label": "Multi-Commission and Authority-Splitting E-Voting Protocols",
+      "to_label": "Cryptographic Voting Protocol Design and Software Prototyping",
+      "relation": "culminates_in",
+      "reason": "Authority-splitting patterns culminate in Lab 6, where students design and implement a multi-tier voting architecture with blind signatures and ballot splitting."
+    },
+    {
+      "from_id": "cryptographic_threat_modeling",
+      "to_id": "cryptographic_protocol_design_and_testing",
+      "from_label": "E-Voting Security Threat and Fraud Analysis",
+      "to_label": "Cryptographic Voting Protocol Design and Software Prototyping",
+      "relation": "applies_to",
+      "reason": "Threat modeling is applied to verify that the student-designed Lab 6 protocol prototype resists Ideal Voting Protocol threats."
+    },
+    {
+      "from_id": "cryptographic_protocol_design_and_testing",
+      "to_id": "evoting_system_evaluation",
+      "from_label": "Cryptographic Voting Protocol Design and Software Prototyping",
+      "to_label": "Real-World and Prototype E-Voting System Evaluation",
+      "relation": "supports",
+      "reason": "Hands-on protocol design and testing support critical evaluation of real-world and experimental e-Voting systems such as KNUBA."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How asymmetric cryptography (RSA, ElGamal, Diffie-Hellman, DSA) and finite-field modular arithmetic underpin secure remote voting and digital signatures.",
+      "How conflicting stakeholder incentives among voters, candidates, and election organizers create security challenges that require balancing anonymity, integrity, and transparency.",
+      "How blind signatures, authority splitting, homomorphic operations, ANDOS anonymization, receipt-free schemes, and multi-layer ballot mixing address specific election threats."
+    ],
+    "what_student_can_build": [
+      "Computational models of basic, blind-signature, two-commission, homomorphic, and commission-free ballot-mixing e-Voting protocols.",
+      "A tested software prototype and participant data-flow architecture for a multi-tier e-Voting protocol combining blind signatures and ballot splitting."
+    ],
+    "what_student_can_apply": [
+      "Modular arithmetic and the Extended Euclidean Algorithm to derive and verify cryptographic keys, signatures, and decryption inverses.",
+      "Structured cryptographic threat analysis to expose and demonstrate fraud vectors such as double voting, voter de-anonymization, ballot tampering, and commission manipulation.",
+      "Ideal Voting Protocol criteria to audit and compare experimental or deployed electronic voting systems."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on processes, algorithms, and protocols for remote electronic voting over information and telecommunication systems, balancing conflicting interests of voters, candidates, and organizers.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1: 'студенти познайомляться з поняттями, що дозволяють описати процеси, алгоритми та протоколи електронного голосування, що відбувається віддалено за допомогою Інформаційно-телекомунікаційної системи (ІТКС) на базі ІТ технології. ... три зацікавлені сторони: виборці, кандидати, третя (довірена?) сторона організатор голосування (виборів)'"
+    },
+    {
+      "claim": "Explicit prerequisites span mathematics, coding theory, probability, networks, information security, programming, operating systems, and databases.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2: 'Дисципліна Протоколи і алгоритми електронного голосування базується на наступних дисциплінах: Вища математика; Спеціальні розділи математики; Теорія інформації та кодування; Теорія ймовірностей та математична статистика; Комп'ютерні мережі; Безпека інформаційних систем; Програмування; Операційні системи; Бази даних.'"
+    },
+    {
+      "claim": "Core cryptographic curriculum covers RSA, blind signatures, ElGamal, Diffie-Hellman, Extended Euclidean Algorithm, finite field GF(p) arithmetic, and DSA/DSS.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 5, 6, 8, 9, 10) та Додаток 1: 'Електронний цифровий підпис (ЕЦП). Алгоритм RSA. Режими функціонування RSA.'; 'Протокол е-голосування зі сліпими підписами на базі алгоритму RSA.'; 'Електронний цифровий підпис за схемою Ель-Гамаль.'; 'Конфіденційна комунікація на базі Протоколу Діффі-Хеллмана та схеми El-Gamal.'; 'Обернення ключів у Протоколах і алгоритмах електронного голосування. Алгоритм Евкліда. Розширений алгоритм Евкліда.'; 'Розкрийте процедури додавання/віднімання у GF(p).'; 'Опишіть стандарт США ЕЦП DSS (Digital Signature Standard).'; 'Опишіть DSA (Digital Signature Algorithm).'"
+    },
+    {
+      "claim": "Advanced e-Voting protocols include dual-commission schemes, ANDOS voter ID anonymization, homomorphic authority splitting, commission-free random ballot mixing, and receipt-free voting.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Знання), Розділ 5 (Лекція 13, ЛР 4, ЛР 5): 'протоколів без підтвердження (убезпечують від покупки та продажу голосів виборців)'; 'Протокол електронного голосування з двома ВК. Протокол анонімізації ідентифікаторів Виборців ID на базі принципів Протоколу ANDOS.'; 'протокол е-голосування з двома виборчими комісіями ВК на базі застосування гомоморфних арифметичних операцій'; 'Протокол Е-голосування без виборчої комісії (з багатошаровим шифруванням та випадковим перемішуванням бюлетенів виборців)'"
+    },
+    {
+      "claim": "Lab 6 requires designing, visualizing data flows for, implementing in software, and security-testing a multi-tier e-Voting protocol.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (ЛР 6): 'Проектування Протоколу Е-голосування з втіленням наступних вимог та характеристик: сліпий ЕЦП, розділення е-бюлетеня на частини, бюро реєстрації (частина ЦВК), виборча комісія (інша частина ЦВК), дві ВК середньої ланки, чотири ВК нижньої ланки. Опишіть порядок виконання розробленого Протоколу. Створіть візуальне подання переміщення потоків даних між учасниками Протоколу е-голосування. Проведіть тестування розробленої програмної реалізації Протоколу е-голосування.'"
+    },
+    {
+      "claim": "Course includes evaluation of a real Ukrainian experimental e-Voting system (KNUBA) and international e-Voting experience.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 16–18): 'Експериментальна система електронного голосування, досвід в Україні (КНУБА, м. Київ).'; 'Програмне забезпечення вітчизняної експериментальної системи електронного голосування КНУБА, м. Київ (В.М. Вишняков).'; 'Сучасний стан і перспективи розвитку систем e-Voting. Світовий досвід.'"
+    },
+    {
+      "claim": "Microsoft Excel or similar spreadsheets and auxiliary programs are explicitly mentioned for demonstrating problem solutions in class, while no specific programming language is mandated.",
+      "source_type": "syllabus",
+      "source_title": "Протоколи і алгоритми електронного голосування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 6 (Політика навчальної дисципліни): 'відпрацьовує приклади розв'язку задач за темами в електронних таблицях (Excel, чи подібних), або в допоміжних програмах'"
+    },
+    {
+      "claim": "C programming language appears only in an auxiliary bibliography reference.",
+      "source_type": "resource",
+      "source_title": "Допоміжна література — Bruce Schneier, Applied Cryptography",
+      "evidence_text": "Розділ 4 (Допоміжна література, п. 5): 'Bruce Schneier. Applied Cryptography, Second Edition: Protocols, Algorthms, and Source Code in C'"
+    }
+  ],
+  "confidence": "medium"
+}

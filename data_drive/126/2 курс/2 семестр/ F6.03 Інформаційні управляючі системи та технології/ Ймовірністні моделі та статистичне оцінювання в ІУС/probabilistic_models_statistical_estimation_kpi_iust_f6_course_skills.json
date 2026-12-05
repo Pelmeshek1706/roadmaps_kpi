@@ -1,0 +1,697 @@
+{
+  "status": "ok",
+  "course_name": "Probabilistic Models and Statistical Estimation in Information Control Systems",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering mathematical statistics (empirical distributions, point and interval estimation, parametric and nonparametric hypothesis testing, ANOVA, correlation, and linear/multiple/nonlinear regression) and applied stochastic processes (autocorrelation, Markov chains, and queueing systems), reinforced by programmatic lab implementations.",
+    "short_summary": "This course equips bachelor's students with statistical inference, regression modeling, and stochastic process methods for analyzing and optimizing information control systems under uncertainty. Across 16 lectures, 14 practical problem-solving classes, 5 programming-based computer labs, and a 10-task calculation-graphic assignment, students build empirical distributions and technological process control charts, compute point and confidence interval estimates, run parametric (mean, variance, proportion, independence) and nonparametric (Pearson, Kolmogorov, Kolmogorov-Smirnov) hypothesis tests, apply one-way and two-way ANOVA, develop and diagnose simple, multiple, and nonlinear OLS regression models (including multicollinearity and heteroscedasticity checks), and model stochastic processes, event flows, discrete/continuous-time Markov chains via Kolmogorov equations, and single- and multi-channel queueing systems.",
+    "discipline_positioning": [
+      "Core undergraduate professional-training course for Bachelor's in Information Control Systems and Technologies (Specialty F6)",
+      "Applied mathematical statistics, regression diagnostics, statistical programming, and stochastic/queueing modeling",
+      "Direct bridge from Probability Theory to Data Analysis, Operations Research, and Artificial Intelligence Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "probability_and_statistics",
+      "domain_label": "Probability and Statistics",
+      "score": 0.98
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.72
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.65
+    },
+    {
+      "domain_id": "operations_research",
+      "domain_label": "Operations Research",
+      "score": 0.4
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 1,
+    "coverage_comment": "Extracted from a complete 12-page official course syllabus PDF containing competencies, program learning outcomes, explicit prerequisites and postrequisites, 16 detailed lecture descriptions across 2 sections and 9 topics, 14 practical class topics, 5 programming-based laboratory works, 10 calculation-graphic assignment (RGR) task mappings, assessment criteria, and 12 credit examination topics. Note that specific programming languages or statistical libraries for the 5 labs are not prescribed in the syllabus text (MATLAB appears only in supporting literature), and standalone lab manuals were not provided."
+  },
+  "discipline_tags": [
+    "Mathematical Statistics",
+    "Stochastic Processes",
+    "Statistical Inference",
+    "Regression Analysis",
+    "Queueing Theory",
+    "Markov Chains",
+    "Data Analysis",
+    "Applied Mathematics",
+    "Statistical Quality Control"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Population and statistical sample",
+      "Variation series and empirical distribution function",
+      "Point estimators and estimator properties (unbiasedness, corrected variance)",
+      "Confidence probability and confidence intervals",
+      "Null and alternative hypotheses, Type I/II errors, and test power",
+      "Analysis of variance (ANOVA)",
+      "Bivariate sample distributions and conditional distributions",
+      "Correlation and rank correlation",
+      "Multicollinearity and heteroscedasticity",
+      "Random functions, phase space, trajectories, and autocorrelation",
+      "Event flows (Poisson, Palm, Erlang) and Markov chains",
+      "Queueing systems (loss and waiting systems)"
+    ],
+    "methods_models": [
+      "Discrete and interval empirical distributions (histograms, polygons, cumulates)",
+      "Arithmetic mean (X-bar) control charts",
+      "Normal and Chebyshev confidence interval estimation",
+      "Parametric hypothesis tests (mean, variance, binomial proportions, two-sample equality, independence)",
+      "Nonparametric goodness-of-fit tests (Pearson chi-squared, Kolmogorov, Kolmogorov-Smirnov)",
+      "One-way and two-way ANOVA",
+      "Pearson, Spearman, and Kendall correlation significance tests",
+      "Ordinary Least Squares (OLS) simple, multiple, polynomial, and nonlinear regression",
+      "Standardized regression coefficients and elasticity coefficients",
+      "Kolmogorov differential equations, birth-and-death, and cyclic Markov schemes",
+      "Single-channel and multi-channel queueing models (bounded/unbounded queues, rejections)"
+    ],
+    "data_modalities": [
+      "Univariate discrete and continuous statistical samples",
+      "Bivariate and multivariate tabular numerical datasets",
+      "Sequential technological process measurements",
+      "Discrete-time and continuous-time stochastic process trajectories"
+    ],
+    "problem_types": [
+      "Parameter estimation and uncertainty quantification",
+      "Statistical process quality monitoring",
+      "Distribution goodness-of-fit and two-sample hypothesis verification",
+      "Multi-factor variance decomposition",
+      "Predictive linear and nonlinear regression modeling and diagnostics",
+      "Markov state transition probability computation",
+      "Queueing system capacity, loss, and waiting performance analysis"
+    ],
+    "application_domains": [
+      "Information control systems",
+      "Technological process statistical quality control",
+      "Decision-making under uncertainty",
+      "Service and queueing operations",
+      "Financial mathematics and risk theory (conceptual context)"
+    ],
+    "engineering_aspects": [
+      "Independent development and verification of statistical analysis software programs",
+      "Computational experimentation and experimental-versus-theoretical comparison",
+      "Regression model diagnostics (coefficient significance, multicollinearity, heteroscedasticity)",
+      "Analytical and graphical reporting for labs and calculation-graphic assignments"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "MATLAB"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "probability_theory_fundamentals",
+      "skill_label": "Probability Theory Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: вивчення навчальної дисципліни ... вимагає від студентів комплексу знань, вмінь на навичок, отриманих при вивченні дисципліни «Теорія ймовірностей і математична статистика» (ЗО 10)"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Probability Theory and Mathematical Statistics (ЗО 10) as the required prerequisite course."
+      ]
+    },
+    {
+      "skill_id": "random_variables_and_distributions",
+      "skill_label": "Random Variables and Probability Distributions",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дисципліни «Теорія ймовірностей і математична статистика» (ЗО 10)",
+        "Надійні інтервали для параметрів нормального закону",
+        "нерівності Чебишова",
+        "рівність параметрів двох біноміальних розподілів"
+      ],
+      "evidence": [
+        "Built directly on the prerequisite course (ЗО 10) and used throughout Lectures 2-6 for normal, binomial, and general discrete/continuous distribution inference and Chebyshev bounds."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні завдання циклу лабораторних: продемонструвати працездатність написаних самостійно програм за допомогою ЕОМ",
+        "ФК 15 Здатність до алгоритмічного мислення при розробці програмного забезпечення інформаційно-управляючих систем"
+      ],
+      "evidence": [
+        "Section 5 (Laboratory Works) and Section 8 grading criteria require students to independently write and demonstrate working computer programs for all 5 statistical labs."
+      ]
+    },
+    {
+      "skill_id": "differential_and_integral_calculus",
+      "skill_label": "Differential and Integral Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПРН 01: диференціальне та інтегральне числення, теорію функцій багатьох змінних",
+        "Метод найменших квадратів",
+        "Перевірка гіпотез для основних законів розподілу дискретних і неперервних випадкових величин"
+      ],
+      "evidence": [
+        "Referenced in ПРН 01 and mathematically required for Ordinary Least Squares optimization, continuous distribution goodness-of-fit calculations, and stochastic process characteristics."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra_basics",
+      "skill_label": "Linear Algebra and Matrix Operations",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПРН 01: лінійну та векторну алгебру",
+        "Множинна лінійна регресія",
+        "Перевірка моделі на мультиколінеарність",
+        "Ланцюги Маркова з дискретним часом"
+      ],
+      "evidence": [
+        "Referenced in ПРН 01 and supports multiple linear regression parameter estimation, multicollinearity analysis, and discrete-time Markov transition matrix calculations."
+      ]
+    },
+    {
+      "skill_id": "ordinary_differential_equations_basics",
+      "skill_label": "Ordinary Differential Equations Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПРН 01: диференціальні рівняння для функції однієї та багатьох змінних",
+        "Диференціальні рівняння Колмогорова",
+        "Ланцюги Маркова з неперервним часом"
+      ],
+      "evidence": [
+        "Referenced in ПРН 01 and required to formulate and solve Kolmogorov differential equations for continuous-time Markov chains in Lecture 15 and Practical 13."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "empirical_distributions_and_descriptive_statistics",
+      "skill_label": "Empirical Distributions and Descriptive Statistical Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Варіаційні ряди та статистичні розподіли. Дискретний статистичний (незгрупований) розподіл. Інтервальний (згрупований) статистичний розподіл. Полігон та гістограма. Емпірична функція розподілу",
+        "Емпіричні моменти. Знаходження квартилів, децилів та персентилів",
+        "Лабораторна 1. Дослідження статистичних розподілів вибірки"
+      ],
+      "evidence": [
+        "Lectures 1-2, Practical 1, Lab 1 (4h), and Credit Questions 1-3 require constructing discrete/interval variation series, empirical CDFs, histograms, polygons, cumulates, moments, and quantiles/quartiles/deciles/percentiles."
+      ]
+    },
+    {
+      "skill_id": "statistical_quality_control_charts",
+      "skill_label": "Statistical Quality Control and Control Charts",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Статистичний контроль якості",
+        "Лабораторна 1. Дослідження статистичних розподілів вибірки. Побудова контрольних карт середніх арифметичних технологічного процесу"
+      ],
+      "evidence": [
+        "Lecture 2 introduces statistical quality control and Lab 1 (4h) requires programmatically constructing arithmetic mean (X-bar) control charts for a technological process."
+      ]
+    },
+    {
+      "skill_id": "point_and_interval_estimation",
+      "skill_label": "Point and Confidence Interval Estimation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Точкові статистичні оцінки параметрів розподілу. Властивості точкових оцінок для середнього та дисперсії. Виправлена дисперсія",
+        "Довірча ймовірність та довірчий інтервал. Надійні інтервали для параметрів нормального закону",
+        "Побудова довірчого інтервалу для математичного сподівання за допомогою нерівності Чебишова",
+        "Практична робота 2. Визначення довірчих інтервалів для різних оцінок"
+      ],
+      "evidence": [
+        "Lectures 2, 3, and 9, Practical 2, RGR Task 1, and Credit Questions 4-5 cover unbiased/corrected point estimators and confidence intervals for normal means (known/unknown sigma), variances, correlation coefficients, and Chebyshev bounds."
+      ]
+    },
+    {
+      "skill_id": "parametric_hypothesis_testing",
+      "skill_label": "Parametric Statistical Hypothesis Testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нульові та альтернативні гіпотези. Помилки першого та другого роду. Потужність критерію. Порядок визначення критичних точок та критичних областей",
+        "Перевірка правильності нульової гіпотези про значення генеральної середньої; рівності виправленої вибіркової дисперсії; рівність двох генеральних середніх; рівність двох дисперсій; незалежність системи двох випадкових величин; рівність параметрів двох біноміальних розподілів",
+        "Практична робота 3. Перевірка правильності параметричних гіпотез"
+      ],
+      "evidence": [
+        "Lectures 4-5, Practical 3, and Credit Question 6 cover hypothesis testing theory (Type I/II errors, power, critical regions) and one-/two-sample parametric tests for means, variances, proportions, and independence."
+      ]
+    },
+    {
+      "skill_id": "nonparametric_goodness_of_fit_testing",
+      "skill_label": "Nonparametric Goodness-of-Fit Hypothesis Testing (Pearson, Kolmogorov, K-S)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перевірка правильності непараметричних гіпотез за допомогою критерію Пірсона",
+        "Перевірка правильності непараметричних гіпотез за критерієм Колмогорова; за критерієм Колмогорова-Смирнова",
+        "Лабораторна 2. Дослідження гіпотез про закон розподілу ознаки генеральної сукупності при заданому рівні значущості"
+      ],
+      "evidence": [
+        "Lectures 6-7, Practicals 4-5, Lab 2, RGR Task 2, and Credit Questions 7-8 train analytical and programmatic goodness-of-fit testing using Pearson chi-squared, Kolmogorov, and two-sample Kolmogorov-Smirnov criteria."
+      ]
+    },
+    {
+      "skill_id": "analysis_of_variance",
+      "skill_label": "Analysis of Variance (One-Way and Two-Way ANOVA)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 4. Елементи дисперсійного аналізу. Лекція 8. Однофакторний та двофакторний дисперсійний аналіз",
+        "Практична робота 6. Дисперсійний аналіз даних"
+      ],
+      "evidence": [
+        "Lecture 8, Practical 6, RGR Task 3, and Credit Question 9 cover performing one-way and two-way ANOVA."
+      ]
+    },
+    {
+      "skill_id": "bivariate_statistical_and_correlation_analysis",
+      "skill_label": "Bivariate Statistical Analysis and Correlation Significance Testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Двовимірний статистичний розподіл вибірки та його числові характеристики. Умовні статистичні розподіли. Кореляційний момент, вибірковий коефіцієнт кореляції. Довірчий інтервал для коефіцієнта кореляції",
+        "Ранговий коефіцієнт кореляції. Перевірка гіпотез про значущість коефіцієнтів кореляції Кендела, Спірмена та Пірсона",
+        "Практична робота 7. Двовимірний розподіл"
+      ],
+      "evidence": [
+        "Lectures 9-10, Practical 7, and Credit Question 10 cover bivariate and conditional sample distributions, covariance, Pearson/Spearman/Kendall correlation coefficients, confidence intervals, and significance tests."
+      ]
+    },
+    {
+      "skill_id": "ols_simple_linear_regression",
+      "skill_label": "Simple Linear Regression (OLS)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод найменших квадратів. Парна лінійна регресія. Дослідження рівняння парної лінійної регресії",
+        "Практична робота 8. Лінійна регресія",
+        "Лабораторна 3. Дослідження парної лінійної регресії"
+      ],
+      "evidence": [
+        "Lecture 11, Practical 8, Lab 3 (4h), RGR Task 4, and Credit Question 10 require building, programmatically implementing, and evaluating simple linear regression models using Ordinary Least Squares."
+      ]
+    },
+    {
+      "skill_id": "multiple_linear_regression_and_diagnostics",
+      "skill_label": "Multiple Linear Regression and Model Diagnostics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Множинна лінійна регресія. Оцінка статистичної значущості коефіцієнтів регресії. Побудова довірчих інтервалів для коефіцієнтів рівняння регресії. Знаходження стандартизованих коефіцієнтів регресії. Знаходження коефіцієнтів еластичності. Перевірка моделі на мультиколінеарність. Перевірка моделі на гетероскедастичність",
+        "Лабораторна 4. Дослідження множинної лінійної регресії"
+      ],
+      "evidence": [
+        "Lecture 12, Practical 9, Lab 4, and Credit Question 10 require fitting multiple linear regression models, evaluating coefficient significance, confidence intervals, standardized/elasticity coefficients, and testing for multicollinearity and heteroscedasticity."
+      ]
+    },
+    {
+      "skill_id": "nonlinear_regression_modeling",
+      "skill_label": "Nonlinear and Polynomial Regression Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нелінійна регресія. Парна нелінійна регресія. Побудова та дослідження рівняння нелінійної регресії. Множинна нелінійна регресія",
+        "Практична робота 10. Нелінійна регресія",
+        "Лабораторна 5. Дослідження нелінійної регресії",
+        "Оцінки лінійної, поліноміальної та багатофакторної регресії за методом найменших квадратів"
+      ],
+      "evidence": [
+        "Lecture 13, Practical 10, Lab 5, and Credit Question 10 require formulating, programmatically implementing, and evaluating paired, polynomial, and multiple nonlinear regression models."
+      ]
+    },
+    {
+      "skill_id": "stochastic_processes_analysis",
+      "skill_label": "Stochastic Processes and Correlation Function Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Випадкова функція, її перерізи. Випадковий процес. Фазовий простір. Траєкторія випадкового процесу. Математичне сподівання. Центрований випадковий процес. Дисперсія. Автокореляційна функція. Взаємно кореляційна функція двох випадкових процесів",
+        "гауссові випадкові процеси; стаціонарні процеси",
+        "Практична робота 12. Випадкові процеси"
+      ],
+      "evidence": [
+        "Section 1, Lecture 14, Practical 12, and RGR Task 5 cover random functions, cross-sections, trajectories, expectation, variance, autocorrelation/cross-correlation functions, and conceptual properties of Gaussian and stationary processes."
+      ]
+    },
+    {
+      "skill_id": "markov_chains_and_event_flows",
+      "skill_label": "Event Flows and Discrete/Continuous-Time Markov Chains",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Потоки подій. Найпростіший потік подій. Потік Пальма. Потоки Ерланга. Ланцюги Маркова з дискретним часом. Ланцюги Маркова з неперервним часом. Диференціальні рівняння Колмогорова. Однорідні процеси розмноження та вимирання",
+        "Практична робота 13. Марківські випадкові процеси",
+        "задання за допомогою графу, система рівнянь Колмогорова, схеми «народження та загибелі», «циклічна»"
+      ],
+      "evidence": [
+        "Lecture 15, Practical 13, RGR Tasks 6-7, and Credit Question 11 require modeling Poisson/Palm/Erlang flows, discrete- and continuous-time Markov chains, state transition graphs, Kolmogorov differential equations, and birth-and-death/cyclic schemes."
+      ]
+    },
+    {
+      "skill_id": "queueing_theory_modeling",
+      "skill_label": "Queueing Systems Modeling and Performance Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Одноканальна та багатоканальна СМО з відмовами, з очікуванням. СМО з обмеженою та необмеженою чергою",
+        "Практична робота 14. Системи масового обслуговування",
+        "РГР, завдання №8; №9 та №10"
+      ],
+      "evidence": [
+        "Lecture 16, Practical 14, RGR Tasks 8-10, and Credit Question 12 require analyzing single-channel and multi-channel queueing systems with rejections or waiting (bounded and unbounded queues)."
+      ]
+    },
+    {
+      "skill_id": "statistical_software_implementation",
+      "skill_label": "Programmatic Implementation of Statistical Analysis Algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні завдання циклу лабораторних: продемонструвати працездатність написаних самостійно програм за допомогою ЕОМ",
+        "Написана студентом програма працює, але містить невідповідності до результату або використовує неефективні алгоритми"
+      ],
+      "evidence": [
+        "Section 5 (Labs 1-5) and Section 8 grading criteria require independently writing, executing, and defending error-free programs implementing empirical distributions, control charts, distribution hypothesis tests, and linear/multiple/nonlinear regression."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain population versus sample statistics, properties of point estimators (unbiasedness, corrected variance), and confidence interval construction principles.",
+      "Explain parametric and nonparametric statistical hypothesis testing concepts including Type I/II errors, test power, critical regions, Pearson chi-squared, Kolmogorov, and Kolmogorov-Smirnov criteria, and ANOVA.",
+      "Formulate OLS estimation theory for simple, multiple, polynomial, and nonlinear regression alongside standardized coefficients, elasticity, multicollinearity, and heteroscedasticity.",
+      "Explain stochastic process characteristics (phase space, trajectories, expectation, variance, autocorrelation, cross-correlation, Gaussian and stationary processes), event flows (Poisson, Palm, Erlang), Markov chains, Kolmogorov equations, and queueing system classifications."
+    ],
+    "practical_implementation": [
+      "Write, test, and defend standalone computer programs for statistical sample distribution analysis, X-bar process control charts, goodness-of-fit hypothesis testing, and simple, multiple, and nonlinear regression.",
+      "Compute point estimates, empirical moments, quantiles (quartiles, deciles, percentiles), and confidence intervals for normal parameters, correlation coefficients, and Chebyshev bounds.",
+      "Execute one-sample and two-sample parametric tests, Pearson/Kolmogorov/Kolmogorov-Smirnov goodness-of-fit tests, one-way and two-way ANOVA, and Pearson/Spearman/Kendall correlation significance tests.",
+      "Solve discrete- and continuous-time Markov chain transition problems via Kolmogorov equations and compute operational metrics for single- and multi-channel queueing systems."
+    ],
+    "analysis_validation": [
+      "Validate distributional assumptions of empirical data against theoretical discrete and continuous laws at given significance levels.",
+      "Evaluate linear and nonlinear regression quality by testing coefficient statistical significance, building parameter confidence intervals, and diagnosing multicollinearity and heteroscedasticity.",
+      "Compare computational experiment outputs against analytical solutions and verify technological process stability using arithmetic mean control charts."
+    ],
+    "architecture_design": [
+      "Select and synthesize appropriate statistical estimation, regression, Markov, or queueing mathematical models to analyze and optimize information control systems under uncertainty."
+    ],
+    "research_and_prototyping": [
+      "Conduct computational experiments using custom statistical programs to investigate empirical datasets, regression fits, and process control behavior."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 independent programming laboratory works (14 classroom hours total) requiring working custom programs, Moodle reports, and oral defense",
+      "14 practical problem-solving sessions (28 classroom hours total) covering statistical inference, regression, stochastic processes, Markov chains, and queueing systems",
+      "10-task Individual Calculation and Graphic Work (RGR) aligned with course lectures, submitted to Moodle and defended via interview",
+      "1 Modular Control Work (4 problems) conducted after Section 1",
+      "Credit assessment (automatic credit by semester rating or 100-point credit test with 2 theoretical questions and 2 practical tasks)"
+    ],
+    "expected_artifacts": [
+      "Working custom computer programs and formal lab reports for statistical distributions and X-bar control charts (Lab 1)",
+      "Working custom computer program and report for distribution goodness-of-fit hypothesis testing (Lab 2)",
+      "Working custom computer programs and reports for simple linear, multiple linear, and nonlinear regression investigations (Labs 3-5)",
+      "Complete 10-task RGR calculation dossier covering confidence intervals, Pearson test, ANOVA, linear regression, stochastic processes, Markov chains, and queueing models",
+      "Worked written solutions for the Section 1 Modular Control Work"
+    ],
+    "implementation_tasks": [
+      "Programmatically analyze sample distributions and construct arithmetic mean control charts for a technological process (Lab 1)",
+      "Programmatically test statistical hypotheses about population distribution laws at a specified significance level (Lab 2)",
+      "Programmatically implement and analyze simple linear regression, multiple linear regression, and nonlinear regression models (Labs 3-5)",
+      "Analytically solve problems on empirical distributions, confidence intervals, parametric/nonparametric tests, ANOVA, bivariate distributions, and regression (Practicals 1-10; RGR tasks 1-4)",
+      "Analytically solve problems on stochastic process correlation functions, discrete/continuous Markov chains, Kolmogorov equations, and single-/multi-channel queueing systems (Practicals 12-14; RGR tasks 5-10)"
+    ],
+    "engineering_practices": [
+      "Independent algorithm implementation and verification of statistical procedures in code",
+      "Formal statistical model diagnostics (goodness-of-fit, significance testing, multicollinearity, heteroscedasticity)",
+      "Statistical process control charting for technological monitoring",
+      "Structured calculation documentation, report submission, and technical oral defense"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "probability_theory_fundamentals",
+      "to_id": "empirical_distributions_and_descriptive_statistics",
+      "from_label": "Probability Theory Fundamentals",
+      "to_label": "Empirical Distributions and Descriptive Statistical Analysis",
+      "relation": "enables",
+      "reason": "Foundational probability theory concepts enable transitioning from theoretical probability distributions to empirical sample distributions and moments."
+    },
+    {
+      "from_id": "random_variables_and_distributions",
+      "to_id": "point_and_interval_estimation",
+      "from_label": "Random Variables and Probability Distributions",
+      "to_label": "Point and Confidence Interval Estimation",
+      "relation": "enables",
+      "reason": "Knowledge of normal distributions, expectations, variances, and Chebyshev's inequality enables deriving point estimators and confidence intervals."
+    },
+    {
+      "from_id": "empirical_distributions_and_descriptive_statistics",
+      "to_id": "statistical_quality_control_charts",
+      "from_label": "Empirical Distributions and Descriptive Statistical Analysis",
+      "to_label": "Statistical Quality Control and Control Charts",
+      "relation": "applies_to",
+      "reason": "Sample means, empirical variances, and distribution characteristics are directly applied to construct X-bar control charts in Lab 1."
+    },
+    {
+      "from_id": "point_and_interval_estimation",
+      "to_id": "parametric_hypothesis_testing",
+      "from_label": "Point and Confidence Interval Estimation",
+      "to_label": "Parametric Statistical Hypothesis Testing",
+      "relation": "enables",
+      "reason": "Sample mean, variance, and proportion estimators form the test statistics used in one- and two-sample parametric hypothesis tests."
+    },
+    {
+      "from_id": "empirical_distributions_and_descriptive_statistics",
+      "to_id": "nonparametric_goodness_of_fit_testing",
+      "from_label": "Empirical Distributions and Descriptive Statistical Analysis",
+      "to_label": "Nonparametric Goodness-of-Fit Hypothesis Testing (Pearson, Kolmogorov, K-S)",
+      "relation": "enables",
+      "reason": "Grouped frequency histograms and empirical CDFs are directly tested against theoretical distributions via Pearson, Kolmogorov, and K-S criteria."
+    },
+    {
+      "from_id": "parametric_hypothesis_testing",
+      "to_id": "analysis_of_variance",
+      "from_label": "Parametric Statistical Hypothesis Testing",
+      "to_label": "Analysis of Variance (One-Way and Two-Way ANOVA)",
+      "relation": "extends",
+      "reason": "ANOVA extends parametric variance and mean equality testing to one-factor and two-factor group comparisons."
+    },
+    {
+      "from_id": "bivariate_statistical_and_correlation_analysis",
+      "to_id": "ols_simple_linear_regression",
+      "from_label": "Bivariate Statistical Analysis and Correlation Significance Testing",
+      "to_label": "Simple Linear Regression (OLS)",
+      "relation": "enables",
+      "reason": "Bivariate sample distributions, covariance, and correlation significance establish the basis for fitting and interpreting paired linear regression models."
+    },
+    {
+      "from_id": "differential_and_integral_calculus",
+      "to_id": "ols_simple_linear_regression",
+      "from_label": "Differential and Integral Calculus",
+      "to_label": "Simple Linear Regression (OLS)",
+      "relation": "supports",
+      "reason": "Calculus-based minimization underlies deriving Ordinary Least Squares parameter estimates."
+    },
+    {
+      "from_id": "linear_algebra_basics",
+      "to_id": "multiple_linear_regression_and_diagnostics",
+      "from_label": "Linear Algebra and Matrix Operations",
+      "to_label": "Multiple Linear Regression and Model Diagnostics",
+      "relation": "supports",
+      "reason": "Matrix algebra supports solving multifactor regression normal equations and analyzing multicollinearity."
+    },
+    {
+      "from_id": "multiple_linear_regression_and_diagnostics",
+      "to_id": "ols_simple_linear_regression",
+      "from_label": "Multiple Linear Regression and Model Diagnostics",
+      "to_label": "Simple Linear Regression (OLS)",
+      "relation": "extends",
+      "reason": "Multiple linear regression generalizes simple linear regression to multiple predictors with standardized/elasticity metrics and multicollinearity/heteroscedasticity checks."
+    },
+    {
+      "from_id": "nonlinear_regression_modeling",
+      "to_id": "multiple_linear_regression_and_diagnostics",
+      "from_label": "Nonlinear and Polynomial Regression Modeling",
+      "to_label": "Multiple Linear Regression and Model Diagnostics",
+      "relation": "extends",
+      "reason": "Paired, polynomial, and multiple nonlinear regression generalize linear regression frameworks to nonlinear functional relationships."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "statistical_software_implementation",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Programmatic Implementation of Statistical Analysis Algorithms",
+      "relation": "enables",
+      "reason": "Prior programming skills enable students to write, debug, and defend standalone programs across Labs 1-5."
+    },
+    {
+      "from_id": "ordinary_differential_equations_basics",
+      "to_id": "markov_chains_and_event_flows",
+      "from_label": "Ordinary Differential Equations Basics",
+      "to_label": "Event Flows and Discrete/Continuous-Time Markov Chains",
+      "relation": "supports",
+      "reason": "Ordinary differential equations are required to formulate and solve Kolmogorov differential equations for continuous-time Markov chains."
+    },
+    {
+      "from_id": "stochastic_processes_analysis",
+      "to_id": "markov_chains_and_event_flows",
+      "from_label": "Stochastic Processes and Correlation Function Analysis",
+      "to_label": "Event Flows and Discrete/Continuous-Time Markov Chains",
+      "relation": "enables",
+      "reason": "General stochastic process phase spaces, trajectories, and distributions establish the framework for Markovian state-transition processes."
+    },
+    {
+      "from_id": "markov_chains_and_event_flows",
+      "to_id": "queueing_theory_modeling",
+      "from_label": "Event Flows and Discrete/Continuous-Time Markov Chains",
+      "to_label": "Queueing Systems Modeling and Performance Analysis",
+      "relation": "enables",
+      "reason": "Event flows (Poisson, Palm, Erlang), Kolmogorov equations, and birth-and-death Markov processes directly model single- and multi-channel queueing systems."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Foundations of statistical estimation, confidence intervals, parametric/nonparametric hypothesis testing (Type I/II errors, power, Pearson, Kolmogorov, K-S), and ANOVA.",
+      "Correlation significance testing, Ordinary Least Squares regression (simple, multiple, polynomial, nonlinear), and regression diagnostics (multicollinearity, heteroscedasticity).",
+      "Stochastic process properties (autocorrelation, cross-correlation, Gaussian and stationary processes), event flows, discrete/continuous Markov chains, Kolmogorov equations, and queueing theory models."
+    ],
+    "what_student_can_build": [
+      "Standalone computer programs for empirical distribution analysis, technological X-bar control charts, goodness-of-fit hypothesis testing, and linear/multiple/nonlinear regression.",
+      "Confidence interval estimators, ANOVA tables, and diagnostic regression models for univariate and multivariate datasets.",
+      "Markov state-transition graph models, Kolmogorov equation systems, and analytical performance models for single- and multi-channel queueing systems."
+    ],
+    "what_student_can_apply": [
+      "Parametric and nonparametric statistical tests to validate hypotheses about population means, variances, independence, and underlying distribution laws.",
+      "Regression diagnostics (significance tests, elasticity, multicollinearity, and heteroscedasticity checks) to evaluate predictive statistical models.",
+      "Markov birth-and-death and queueing models to analyze service systems with rejections, waiting lines, and bounded or unbounded queues."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers mathematical statistics (samples, descriptive analysis, estimation, confidence intervals, hypothesis testing, regression) and stochastic processes (Gaussian, stationary, Markov, queueing, financial math, risk theory).",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 1 (Course Subject)",
+      "evidence_text": "Предмет дисципліни принципи, моделі та технології опрацювання даних, що включають основні поняття математичної статистики: вибірка, варіаційний ряд; елементи дескриптивного аналізу; оцінки та їх властивості, інтервальні оцінки, критерії перевірки гіпотез, найпростіша лінійна регресія тощо. Використовувати методи теорії випадкових процесів, зокрема, характеристики та властивості випадкових процесів; гауссові випадкові процеси; стаціонарні процеси; марківські процеси; випадкові процеси у фінансовій математиці, теорії масового обслуговування та теорії ризику."
+    },
+    {
+      "claim": "The explicit prerequisite is Probability Theory and Mathematical Statistics (ЗО 10), and postrequisites are Data Analysis, Operations Research, and Artificial Intelligence Systems.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 2 (Prerequisites and Postrequisites)",
+      "evidence_text": "Пререквізити: вивчення навчальної дисципліни «Ймовірнісні моделі та статистичне оцінювання в інформаційно-управляючих системах» (шифр ПО 11) вимагає від студентів комплексу знань, вмінь на навичок, отриманих при вивченні дисципліни «Теорія ймовірностей і математична статистика» (ЗО 10). Постреквізити: «Аналіз даних в інформаційно-управляючих системах» (ПО 12); «Дослідження операцій в інформаційно-управляючих системах» (ПО 15) та курсова робота (ПО 16); «Системи штучного інтелекту» (ПО 17)."
+    },
+    {
+      "claim": "MATLAB is mentioned only in supporting literature and is not required as a mandatory course tool.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 4 (Supporting Literature)",
+      "evidence_text": "Допоміжна література: 1. Єгоршин О.О. Довідник з математичної статистики з прикладами обчислень у MatLab: навчально-практичний посібник."
+    },
+    {
+      "claim": "Lectures 1-8 and Practicals 1-6 cover empirical distributions, point/interval estimation, statistical quality control, parametric and nonparametric hypothesis testing (Pearson, Kolmogorov, K-S), and one-/two-way ANOVA.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 5 (Lectures 1-8, Practicals 1-6)",
+      "evidence_text": "Лекції 1-8: Варіаційні ряди, полігон, гістограма, емпірична функція розподілу, точкові оцінки, виправлена дисперсія, статистичний контроль якості, квартилі/децилі/персентилі; довірчі інтервали (нормальний закон, Чебишов); параметричні гіпотези (середнє, дисперсія, дві вибірки, незалежність, біноміальні); непараметричні критерії Пірсона, Колмогорова, Колмогорова-Смирнова; однофакторний та двофакторний дисперсійний аналіз."
+    },
+    {
+      "claim": "Lectures 9-13 and Practicals 7-10 cover bivariate distributions, rank correlations (Kendall, Spearman, Pearson), OLS simple linear regression, multiple linear regression with diagnostics, and nonlinear regression.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 5 (Lectures 9-13, Practicals 7-10)",
+      "evidence_text": "Лекції 9-13: Двовимірний розподіл, довірчий інтервал для коефіцієнта кореляції; перевірка значущості коефіцієнтів кореляції Кендела, Спірмена та Пірсона; метод найменших квадратів, парна лінійна регресія; множинна лінійна регресія (значущість коефіцієнтів, стандартизовані коефіцієнти, еластичність, мультиколінеарність, гетероскедастичність); парна та множинна нелінійна регресія."
+    },
+    {
+      "claim": "Lectures 14-16 and Practicals 12-14 cover stochastic processes (autocorrelation and cross-correlation), event flows (Poisson, Palm, Erlang), discrete/continuous Markov chains, Kolmogorov equations, birth-and-death models, and single-/multi-channel queueing systems.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 5 (Lectures 14-16, Practicals 12-14)",
+      "evidence_text": "Лекції 14-16: Випадковий процес, автокореляційна і взаємно кореляційна функції; найпростіший потік подій, потік Пальма, потоки Ерланга, ланцюги Маркова з дискретним і неперервним часом, диференціальні рівняння Колмогорова, однорідні процеси розмноження та вимирання; одноканальна та багатоканальна СМО з відмовами, з очікуванням, з обмеженою та необмеженою чергою."
+    },
+    {
+      "claim": "5 programming laboratory works require students to independently write and demonstrate working computer programs for distributions, X-bar control charts, distribution hypothesis testing, and linear/multiple/nonlinear regression.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Section 5 (Laboratory Works) and Section 8",
+      "evidence_text": "Основні завдання циклу лабораторних: продемонструвати працездатність написаних самостійно програм за допомогою ЕОМ. ЛР 1: Дослідження статистичних розподілів вибірки. Побудова контрольних карт середніх арифметичних технологічного процесу (4 год); ЛР 2: Дослідження гіпотез про закон розподілу (2 год); ЛР 3-5: Дослідження парної лінійної (4 год), множинної лінійної (2 год) та нелінійної регресії (2 год)."
+    },
+    {
+      "claim": "Assessment combines 5 programming labs, a 10-task RGR covering both statistical and stochastic process sections, a 4-problem MKR on Section 1, and a credit assessment.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf — Sections 7 and 8",
+      "evidence_text": "Поточний контроль: виконання та захист 5 лабораторних робіт (30 балів), виконання 10 завдань РГР (50 балів), виконання МКР із 4 задач після розділу 1 (20 балів); семестровий контроль — залік / залікова контрольна робота."
+    }
+  ],
+  "confidence": "high"
+}

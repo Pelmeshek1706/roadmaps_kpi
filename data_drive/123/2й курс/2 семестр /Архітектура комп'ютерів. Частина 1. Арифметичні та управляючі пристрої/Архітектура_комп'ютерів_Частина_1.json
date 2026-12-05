@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "course_name": "Архітектура комп'ютерів. Частина 1",
+  "discipline_tags": [
+    "Computer Architecture",
+    "Von Neumann Architecture",
+    "Arithmetic Logic Units",
+    "Control Units",
+    "Microprogramming",
+    "Instruction Set Architecture",
+    "Data Representation"
+  ],
+  "technology_tags_explicit": [
+    "AFDK",
+    "Microassembler"
+  ],
+  "technology_tags_inferred": [
+    "Assembly",
+    "Logic Simulators"
+  ],
+  "prerequisite_tags": [
+    "Discrete Mathematics",
+    "Practical Electronics",
+    "Computer Logic"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers typical computer architecture, Von Neumann and Harvard architectures, arithmetic-logic units (ALUs), and control units.",
+    "Topics explicitly include instruction set architecture (RISC and CISC), microprogramming, and the use of a microassembler.",
+    "FPGA (ПЛІС) and Linux are mentioned in the program learning outcomes (ПРН).",
+    "Prerequisites are explicitly listed in Section 2 as Discrete Mathematics, Practical Electronics, and Computer Logic."
+  ]
+}

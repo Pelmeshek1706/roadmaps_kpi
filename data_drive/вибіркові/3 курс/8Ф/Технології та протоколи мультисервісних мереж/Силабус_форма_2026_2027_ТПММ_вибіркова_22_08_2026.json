@@ -1,0 +1,473 @@
+{
+  "status": "ok",
+  "course_name": "Technologies and Protocols of Multiservice Networks",
+  "course_profile": {
+    "one_sentence_summary": "Comprehensive course on telecommunication infrastructures, OSI stack protocols, optical and wireless access technologies, and traffic capture and analysis in multiservice networks.",
+    "short_summary": "This course covers the design and operational principles of multiservice telecommunication networks. Students explore the full OSI stack protocols (from physical and data link layers up to application protocols), access network architectures (PON, FTTx, CATV, wireless, mobile), transport and core switching technologies (SDH, ATM, WDM, MPLS, NGN, IMS), and gain hands-on skills in network traffic analysis using Wireshark, remote administration, and traffic encryption/VPN setup.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Telecommunications and Network Engineering",
+      "Information Systems and Technologies"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_networking",
+      "domain_label": "Computer Networking",
+      "score": 0.95
+    },
+    {
+      "domain_id": "telecommunications",
+      "domain_label": "Telecommunications",
+      "score": 0.9
+    },
+    {
+      "domain_id": "network_security",
+      "domain_label": "Network Security",
+      "score": 0.5
+    },
+    {
+      "domain_id": "systems_engineering",
+      "domain_label": "Systems Engineering",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a complete official university syllabus containing detailed lecture topics (18 lectures), 8 laboratory exercises, self-study hours, examination criteria, and test questions."
+  },
+  "discipline_tags": [
+    "Computer Networks",
+    "Telecommunications",
+    "Network Architecture",
+    "Network Protocols",
+    "Information Security"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "OSI reference model",
+      "TCP/IP stack",
+      "Next Generation Networks (NGN)",
+      "IP Multimedia Subsystem (IMS)",
+      "Multiservice Access Nodes",
+      "Global Information Infrastructure (GII)"
+    ],
+    "methods_models": [
+      "Packet switching",
+      "Wavelength-division multiplexing (WDM)",
+      "Time-division multiplexing (TDM/SDH)",
+      "Label switching (MPLS)",
+      "Encapsulation and decapsulation",
+      "Client-server model"
+    ],
+    "data_modalities": [
+      "Network packet captures (PCAP)",
+      "Multiservice traffic (voice, video, data)"
+    ],
+    "problem_types": [
+      "Network traffic monitoring",
+      "Network troubleshooting and diagnostics",
+      "Protocol stack decomposition",
+      "Secure tunnel configuration",
+      "Traffic encryption and decryption"
+    ],
+    "application_domains": [
+      "Telecommunications operator backbones",
+      "Broadband access networks",
+      "Cellular communication infrastructure",
+      "Enterprise WAN/LAN integration"
+    ],
+    "engineering_aspects": [
+      "Packet inspection",
+      "Network protocol analysis",
+      "VPN configuration",
+      "Address resolution and routing diagnostics"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Wireshark"
+    ],
+    "systems_platforms_explicit": [
+      "Softswitch",
+      "IMS",
+      "PON",
+      "FTTx",
+      "DOCSIS",
+      "SDH",
+      "SONET",
+      "ATM",
+      "MPLS",
+      "WiMAX",
+      "GSM",
+      "LTE"
+    ],
+    "technologies_inferred_strong": [
+      "SSH",
+      "Telnet",
+      "IPsec",
+      "OpenVPN"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Cisco Systems L2F"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_networks_fundamentals",
+      "skill_label": "Computer Networks Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп’ютерні мережі"
+      ],
+      "evidence": [
+        "Цей курс базується на таких забезпечуючих дисциплінах: фізика, комп’ютерні мережі, теорія інформації та кодування."
+      ]
+    },
+    {
+      "skill_id": "information_theory_and_coding",
+      "skill_label": "Information Theory and Coding",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія інформації та кодування"
+      ],
+      "evidence": [
+        "Цей курс базується на таких забезпечуючих дисциплінах: фізика, комп’ютерні мережі, теорія інформації та кодування."
+      ]
+    },
+    {
+      "skill_id": "general_physics_telecom",
+      "skill_label": "General Physics Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "фізика"
+      ],
+      "evidence": [
+        "Цей курс базується на таких забезпечуючих дисциплінах: фізика, комп’ютерні мережі..."
+      ]
+    },
+    {
+      "skill_id": "ict_practical_usage",
+      "skill_label": "ICT Practical Application Skills",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "здатність застосовувати знання у практичних ситуаціях, навички використання інформаційних і комунікаційних технологій"
+      ],
+      "evidence": [
+        "Пререквізити: здатність застосовувати знання у практичних ситуаціях, навички використання інформаційних і комунікаційних технологій."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "osi_model_analysis",
+      "skill_label": "OSI and TCP/IP Reference Model Protocol Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мережева модель OSI",
+        "Протоколи трьох нижніх рівнів моделі взаємодії відкритих систем",
+        "Протоколи транспортного, сеансового та представницького рівнів моделі OSI"
+      ],
+      "evidence": [
+        "Лабораторна робота 1. Мережева модель OSI. Мета роботи: ознайомитись з базовою еталонною моделлю взаємодії відкритих систем, зрозуміти важливість декомпозиції..."
+      ]
+    },
+    {
+      "skill_id": "packet_sniffing_wireshark",
+      "skill_label": "Network Traffic Sniffing and Inspection with Wireshark",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програма моніторингу Wireshark",
+        "моніторинг мережевого стеку"
+      ],
+      "evidence": [
+        "Лабораторна робота 2. Програма моніторингу Wireshark. Мета роботи: розглянути програму моніторингу мережевого трафіку та сфери застосування, отримати практичні навички моніторингу мережевого стеку."
+      ]
+    },
+    {
+      "skill_id": "network_layer_diagnostics",
+      "skill_label": "Network and Data Link Layer Troubleshooting (ARP, IPv4, ICMP)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Канальний та мережевий рівні моделі OSI",
+        "протоколи ARP & IPv4 & ICMP",
+        "діагностика за допомогою ICMP протоколу"
+      ],
+      "evidence": [
+        "Лабораторна робота 3. Канальний та мережевий рівні моделі OSI... отримати розуміння IPv4 адрес та маршрутизації, отримати навички діагностики за допомогою ICMP протоколу."
+      ]
+    },
+    {
+      "skill_id": "transport_protocols_analysis",
+      "skill_label": "Transport Layer Protocol Analysis (TCP/UDP)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Транспортний рівень моделі OSI",
+        "протоколи TCP & UDP"
+      ],
+      "evidence": [
+        "Лабораторна робота 4. Транспортний рівень моделі OSI. Мета роботи: засвоїти розуміння клієнт-серверної архітектури, ознайомитись з протоколами TCP & UDP..."
+      ]
+    },
+    {
+      "skill_id": "network_services_configuration_analysis",
+      "skill_label": "Application Protocol Inspection (DHCP, DNS, HTTP)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протоколи прикладного рівня DHCP & DNS",
+        "Протокол прикладного рівня HTTP"
+      ],
+      "evidence": [
+        "Лабораторна робота 5. Протоколи прикладного рівня DHCP & DNS... процедуру отримання IP-адреси, засвоїти процедуру перетворення імені хоста в IP-адресу.",
+        "Лабораторна робота 7. Протокол прикладного рівня HTTP."
+      ]
+    },
+    {
+      "skill_id": "remote_management_protocol_analysis",
+      "skill_label": "Remote Access Protocols Evaluation (SSH, Telnet)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протоколи прикладного рівня SSH & Telnet"
+      ],
+      "evidence": [
+        "Лабораторна робота 6. Протоколи прикладного рівня SSH & Telnet... засвоїти процедуру встановлення з’єднань та основні відмінності даних протоколів."
+      ]
+    },
+    {
+      "skill_id": "traffic_encryption_and_vpn",
+      "skill_label": "Network Traffic Encryption and Host-to-Host VPN Setup",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Шифрування у комп’ютерних мережах",
+        "VPN типу host-to-host",
+        "розшифрування HTTPS у програмі Wireshark"
+      ],
+      "evidence": [
+        "Лабораторна робота 8. Шифрування у комп’ютерних мережах... отримати навички підключення до VPN типу host-to-host, отримати навички розшифрування HTTPS у програмі Wireshark."
+      ]
+    },
+    {
+      "skill_id": "telecom_access_technologies_evaluation",
+      "skill_label": "Broadband and Optical Access Technologies Evaluation (PON, FTTx, DOCSIS)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології оптичних мереж доступу (PON, FTTx)",
+        "Технологія кабельного телебачення (СаТV)"
+      ],
+      "evidence": [
+        "Лекція 10. Технології оптичних мереж доступу (PON, FTTx)",
+        "Лекція 11. Технологія кабельного телебачення (СаТV)... DOCSIS 1.x і DOCSIS 2.0"
+      ]
+    },
+    {
+      "skill_id": "carrier_core_technologies_analysis",
+      "skill_label": "Core and Transport Network Design Principles (MPLS, SDH, WDM)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технологія синхронної цифрової ієрархії (SDH)",
+        "Технологія хвильового мультиплексування (WDM)",
+        "Технології швидкої комутації пакетів (MPLS)"
+      ],
+      "evidence": [
+        "Лекція 14. Технологія синхронної цифрової ієрархії (SDH)",
+        "Лекція 16. Технологія хвильового мультиплексування (WDM)",
+        "Лекція 17. Технології швидкої комутації пакетів (MPLS)"
+      ]
+    },
+    {
+      "skill_id": "next_gen_multimedia_networks",
+      "skill_label": "Next Generation Network Architecture (NGN/IMS)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мережа наступного покоління (NGN)",
+        "Технологія IMS",
+        "Softswitch"
+      ],
+      "evidence": [
+        "Лекція 3. Мережа наступного покоління (NGN)... Softswitch",
+        "Лекція 4. Технологія IMS. Загальні принцип IMS. Ключові фактори переходу до IMS."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the layered decomposition of communication networks according to OSI and TCP/IP models.",
+      "Understand the structural principles and switching paradigms in telecommunication networks (NGN, IMS, Softswitch, MPLS, SDH, ATM, DWDM).",
+      "Understand wireline, optical (PON, FTTx), and wireless (Wi-Fi, WiMAX, GSM, LTE) access network technologies and standards."
+    ],
+    "practical_implementation": [
+      "Capture, inspect, and filter network protocol packets across different OSI layers using Wireshark.",
+      "Establish host-to-host VPN connections and examine traffic encapsulation.",
+      "Inspect and trace network protocol transactions (ARP resolution, DHCP lease acquisition, DNS queries, SSH/Telnet sessions, HTTP transfers)."
+    ],
+    "analysis_validation": [
+      "Diagnose connectivity, delay, and routing problems using ICMP utilities and packet header inspection.",
+      "Analyze encrypted traffic mechanisms and decrypt HTTPS sessions within Wireshark for debugging."
+    ],
+    "architecture_design": [
+      "Analyze structural schemes of multiservice access networks and choose suitable transport technologies based on bandwidth and deployment criteria."
+    ],
+    "research_and_prototyping": [
+      "Evaluate performance differences between transport and session layer protocols under diverse networking scenarios."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer lab practicum sessions using packet analyzer software (Wireshark) and network diagnostic tools"
+    ],
+    "expected_artifacts": [
+      "Electronic lab reports documenting captured network sessions, protocol header breakdowns, and configuration outputs"
+    ],
+    "implementation_tasks": [
+      "Capturing and dissecting OSI layer headers in Wireshark",
+      "Analyzing ARP tables and performing ICMP network diagnostics",
+      "Evaluating TCP connection handshakes and UDP datagram flows",
+      "Tracing DHCP lease exchange and DNS name resolution processes",
+      "Configuring host-to-host VPN connectivity and decrypting SSL/TLS (HTTPS) traffic"
+    ],
+    "engineering_practices": [
+      "Packet capture analysis",
+      "Network security audit through cleartext vs encrypted comparison (Telnet vs SSH, HTTP vs HTTPS)",
+      "Systematic multi-layer troubleshooting"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_networks_fundamentals",
+      "to_id": "osi_model_analysis",
+      "from_label": "Computer Networks Fundamentals",
+      "to_label": "OSI and TCP/IP Reference Model Protocol Analysis",
+      "relation": "enables",
+      "reason": "Prior basic networking knowledge is required to analyze deep OSI layering and encapsulation."
+    },
+    {
+      "from_id": "osi_model_analysis",
+      "to_id": "packet_sniffing_wireshark",
+      "from_label": "OSI and TCP/IP Reference Model Protocol Analysis",
+      "to_label": "Network Traffic Sniffing and Inspection with Wireshark",
+      "relation": "supports",
+      "reason": "Understanding the OSI model enables correct identification and filtering of protocol layers in Wireshark."
+    },
+    {
+      "from_id": "packet_sniffing_wireshark",
+      "to_id": "network_layer_diagnostics",
+      "from_label": "Network Traffic Sniffing and Inspection with Wireshark",
+      "to_label": "Network and Data Link Layer Troubleshooting (ARP, IPv4, ICMP)",
+      "relation": "applies_to",
+      "reason": "Wireshark sniffing is used to inspect ARP resolution and ICMP diagnostic messages."
+    },
+    {
+      "from_id": "packet_sniffing_wireshark",
+      "to_id": "transport_protocols_analysis",
+      "from_label": "Network Traffic Sniffing and Inspection with Wireshark",
+      "to_label": "Transport Layer Protocol Analysis (TCP/UDP)",
+      "relation": "applies_to",
+      "reason": "Transport handshakes and flow control are examined via captured packet traces."
+    },
+    {
+      "from_id": "packet_sniffing_wireshark",
+      "to_id": "traffic_encryption_and_vpn",
+      "from_label": "Network Traffic Sniffing and Inspection with Wireshark",
+      "to_label": "Network Traffic Encryption and Host-to-Host VPN Setup",
+      "relation": "culminates_in",
+      "reason": "Wireshark packet inspection skills culminate in verifying VPN tunnel traffic encapsulation and decrypting HTTPS payloads."
+    },
+    {
+      "from_id": "carrier_core_technologies_analysis",
+      "to_id": "next_gen_multimedia_networks",
+      "from_label": "Core and Transport Network Design Principles (MPLS, SDH, WDM)",
+      "to_label": "Next Generation Network Architecture (NGN/IMS)",
+      "relation": "supports",
+      "reason": "Optical and switching transport layers form the physical and transport basis for NGN and IMS architectures."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The role and interaction of communication protocols across all layers of the OSI and TCP/IP reference architectures.",
+      "The architectural foundations of modern broadband access (PON, FTTx, DOCSIS, WiMAX) and telecom core networks (SDH, WDM, MPLS, NGN, IMS)."
+    ],
+    "what_student_can_build": [
+      "Host-to-host encrypted VPN tunnels for secure communication.",
+      "Comprehensive network traffic monitoring and packet capture pipelines using Wireshark."
+    ],
+    "what_student_can_apply": [
+      "Network troubleshooting tools (ICMP ping, ARP checks) to resolve connectivity problems.",
+      "Packet sniffing techniques to inspect protocols, verify security posture, and decrypt SSL/TLS sessions."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers NGN, IMS, OSI protocols, and access/backbone technologies.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус) - Технології та протоколи мультисервісних мереж",
+      "evidence_text": "Розділ 1. Протоколи рівнів моделі взаємодії відкритих систем... Розділ 2. Структурна організація мультисервісних мереж (PON, SDH, ATM, WDM, MPLS, Wi-Max, мобільний зв'язок)."
+    },
+    {
+      "claim": "Wireshark is the primary software tool for lab works covering monitoring, protocol analysis, and encryption.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус) - Лабораторні заняття",
+      "evidence_text": "Лабораторна робота 2. Програма моніторингу Wireshark... Лабораторна робота 8. Шифрування у комп’ютерних мережах... отримати навички розшифрування HTTPS у програмі Wireshark."
+    },
+    {
+      "claim": "Prerequisites include Computer Networks, Physics, and Information Theory & Coding.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус) - Пререквізити",
+      "evidence_text": "Цей курс базується на таких забезпечуючих дисциплінах: фізика, комп’ютерні мережі, теорія інформації та кодування."
+    }
+  ],
+  "confidence": "high"
+}

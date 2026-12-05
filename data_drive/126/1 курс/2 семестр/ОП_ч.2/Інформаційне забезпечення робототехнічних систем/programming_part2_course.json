@@ -1,0 +1,768 @@
+{
+  "status": "ok",
+  "course_name": "Programming. Part 2. Data Structures and Algorithms",
+  "course_profile": {
+    "one_sentence_summary": "An application-oriented C# course covering collections, LINQ, JSON, version control, and object-oriented programming, with introductory coverage of asynchronous methods and REST APIs.",
+    "short_summary": "The course develops collection-processing and object-oriented programming capabilities through five computer practicums involving C# collections, JSON conversion, LINQ queries, GitHub repositories, classes, inheritance, polymorphism, interfaces, and abstract classes. Lecture and self-study topics additionally include delegates, lambdas, events, indexers, partial classes, asynchronous methods, and REST API integration and creation. Despite the broad official title, the detailed schedule emphasizes C# language features and application development rather than a systematic treatment of algorithm design or complexity analysis.",
+    "discipline_positioning": [
+      "A continuation of introductory programming.",
+      "A practical foundation in C# collections and object-oriented software development.",
+      "An explicitly identified prerequisite for the subsequent Databases course."
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_development",
+      "domain_label": "Software Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "data_structures_and_algorithms",
+      "domain_label": "Data Structures and Algorithms",
+      "score": 0.65
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.2
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 15,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The complete 11-page syllabus was read, including its prerequisite statement, topic schedule, 15 instructional lecture outlines, five practicum descriptions, self-study tasks, reporting requirements, and examination-topic appendix. Lecture and practicum counts refer to identifiable outlines within this syllabus, not separately accessed teaching materials. The assessment occupying lecture slot 14 is excluded from the lecture count. Linked textbooks and websites were not accessed. The document names the prerequisite course but does not enumerate prerequisite skills; their atomic decomposition is therefore inferred. Detailed assignment specifications and student work are unavailable, so practical skill levels are conservatively limited to guided application. REST API creation is treated as awareness because it appears in a lecture outline without an accompanying implementation assignment. Editorial inconsistencies include an asynchronous-programming lecture mislabeled as partial classes and a reference to ten practicums despite the five-item practicum table."
+  },
+  "discipline_tags": [
+    "C# Programming",
+    "Object-Oriented Programming",
+    "Data Structures",
+    "Collection Processing",
+    "Software Development",
+    "Version Control",
+    "Web API Integration"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Lists and doubly linked lists",
+      "Stacks and queues",
+      "Dictionaries",
+      "Classes and objects",
+      "Constructors, destructors, and initializers",
+      "Access modifiers and encapsulation",
+      "Inheritance and polymorphism",
+      "Interfaces and abstract classes",
+      "Virtual methods and properties",
+      "Static members",
+      "Delegates, lambdas, and events",
+      "Indexers and partial classes",
+      "Structures",
+      "Object base class",
+      "IComparable and ICloneable interfaces"
+    ],
+    "methods_models": [
+      "LINQ projection, sorting, and grouping",
+      "Collection union, intersection, and difference",
+      "Aggregate functions",
+      "JSON serialization and deserialization",
+      "Method overloading",
+      "Interface implementation",
+      "Asynchronous methods and result retrieval",
+      "List-versus-array processing-speed comparison"
+    ],
+    "data_modalities": [
+      "In-memory collections",
+      "Key-value data",
+      "JSON documents"
+    ],
+    "problem_types": [
+      "Storing and processing collections",
+      "Querying and aggregating collection data",
+      "Converting program data to and from JSON",
+      "Organizing code into classes and abstractions",
+      "Maintaining versions of programming projects",
+      "Connecting programs to external REST APIs",
+      "Creating a basic REST API"
+    ],
+    "application_domains": [
+      "General-purpose application development",
+      "Information systems software"
+    ],
+    "engineering_aspects": [
+      "Repository-based version control",
+      "Development in Visual Studio",
+      "Access control within program structures",
+      "Selecting interfaces or abstract classes",
+      "Splitting partial classes across files",
+      "Checking program-result correctness",
+      "Documenting implementations with screenshots and explanations"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "LINQ",
+      "JSON",
+      "Microsoft Visual Studio",
+      "GitHub",
+      "GitLab",
+      "Gitee"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      ".NET"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "MSDN"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "variables_and_data_types",
+      "skill_label": "Use variables and basic data types",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування. Частина 1. Основи програмування",
+        "Використання колекцій в C#"
+      ],
+      "evidence": [
+        "Section 2, page 2, explicitly requires the preceding Fundamentals of Programming course. Familiarity with variables and types is inferred from this prerequisite and the collection-programming tasks in practicum 1; the prerequisite language is not specified."
+      ]
+    },
+    {
+      "skill_id": "control_flow",
+      "skill_label": "Use conditional statements and loops",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування. Частина 1. Основи програмування",
+        "Застосування словників в задачах"
+      ],
+      "evidence": [
+        "Section 2, page 2, names introductory programming as the prerequisite. Basic control flow is a conservatively inferred foundation for the collection-processing exercises described in sections 5 and 6."
+      ]
+    },
+    {
+      "skill_id": "function_definition_and_calling",
+      "skill_label": "Define and call basic functions",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмування. Частина 1. Основи програмування",
+        "Перевантаження методів"
+      ],
+      "evidence": [
+        "The prerequisite course is identified in section 2, page 2. Basic function use is inferred as preparation for method overloading and class-based programming in lectures 5–8 and practicums 3–4; prior knowledge of object-oriented methods is not assumed."
+      ]
+    },
+    {
+      "skill_id": "array_processing",
+      "skill_label": "Access and process array elements",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Порівняння швидкості обробки даних списку та масиву."
+      ],
+      "evidence": [
+        "Lecture 1 self-study, page 4, and section 6, page 6, require comparing list and array processing speed. Prior array familiarity is inferred because arrays serve as the comparison baseline, but no explicit array prerequisite is stated."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "sequence_collection_usage",
+      "skill_label": "Use lists, linked lists, stacks, and queues",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Список, двозв’язний список",
+        "Стек. Черга",
+        "Використання колекцій в C#"
+      ],
+      "evidence": [
+        "Lecture 1, pages 3–4, covers lists, doubly linked lists, stacks, and queues. Practicum 1, page 5, requires using C# collections; hands-on evidence is strongest for lists."
+      ]
+    },
+    {
+      "skill_id": "dictionary_usage",
+      "skill_label": "Use dictionaries for key-value data",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Словники, як елемент динамічного зберігання даних.",
+        "Застосування словників в задачах.",
+        "Колекції C#. Списки. Словники. JSON. LINQ"
+      ],
+      "evidence": [
+        "Lecture 2, page 4, explains dictionary use. Dictionaries are named in practicum 1, page 5, and their application is assigned for self-study."
+      ]
+    },
+    {
+      "skill_id": "linq_querying",
+      "skill_label": "Query and transform collections using LINQ",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проекція даних. Сортування даних.",
+        "Об’єднання, перетин та різниця колекцій. Агрегатні функції.",
+        "Групування в LINQ.",
+        "Написання запитів LINQ"
+      ],
+      "evidence": [
+        "Lecture 3, page 4, specifies projection, sorting, set operations, and aggregation, with grouping assigned for self-study. Practicum 1, page 5, explicitly requires LINQ queries."
+      ]
+    },
+    {
+      "skill_id": "json_serialization",
+      "skill_label": "Serialize and deserialize data in JSON",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Серіалізація та десеріалізація даних в формат JSON.",
+        "Перетворення колекцій в JSON формат."
+      ],
+      "evidence": [
+        "Lecture 2, page 4, covers both serialization and deserialization. Practicum 1, page 5, requires converting collections into JSON."
+      ]
+    },
+    {
+      "skill_id": "version_control_basics",
+      "skill_label": "Store projects and maintain versions in a repository",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання GitHub для контролю версій",
+        "Збереження проектів створених в Visual Studio на GitHub.",
+        "Контроль за версіями"
+      ],
+      "evidence": [
+        "Lecture 4, page 4, introduces GitHub-based version control. Practicum 2, page 5, requires storing Visual Studio projects on GitHub and controlling versions. Branching, merging, and collaborative review workflows are not specified."
+      ]
+    },
+    {
+      "skill_id": "class_implementation",
+      "skill_label": "Define classes and construct object instances",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення класів та екземплярів класів.",
+        "Об’єкти. Конструктори. Деструктори.",
+        "Створення класу та необхідних конструкторів."
+      ],
+      "evidence": [
+        "Lecture 5, page 4, covers classes, instances, constructors, and destructors. Practicum 3, page 5, requires implementing a class and its constructors."
+      ]
+    },
+    {
+      "skill_id": "encapsulation",
+      "skill_label": "Apply encapsulation and access modifiers",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосування модифікаторів доступу для різних елементів програмування.",
+        "Інкапсуляція.",
+        "Використання модифікаторів доступу"
+      ],
+      "evidence": [
+        "Lectures 6–7, page 4, cover access modifiers and encapsulation. Practicum 3, page 5, explicitly requires access modifiers."
+      ]
+    },
+    {
+      "skill_id": "class_inheritance",
+      "skill_label": "Implement inheritance between classes",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Наслідування.",
+        "Застосування принципів ООП: Поліморфізму та наслідування."
+      ],
+      "evidence": [
+        "Lecture 7, page 4, introduces inheritance. Practicum 4, page 5, requires applying inheritance in code."
+      ]
+    },
+    {
+      "skill_id": "subtype_polymorphism",
+      "skill_label": "Implement polymorphic behavior through inheritance and virtual members",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поліморфізм.",
+        "Віртуальні методи і властивості",
+        "Особливості визначення віртуальних методів."
+      ],
+      "evidence": [
+        "Practicum 4, page 5, requires polymorphism. Lecture 11, page 5, covers virtual methods and assigns virtual properties for self-study."
+      ]
+    },
+    {
+      "skill_id": "method_overloading",
+      "skill_label": "Implement overloaded methods",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перевантаження методів в C#.",
+        "Використання перевантаження в вложених класах.",
+        "Перевантаження методів"
+      ],
+      "evidence": [
+        "Lecture 8, page 4, covers method overloading in C#. Practicum 4, page 5, includes its implementation."
+      ]
+    },
+    {
+      "skill_id": "interface_implementation",
+      "skill_label": "Define and implement interfaces",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначення та застосування інтерфейсів. Реалізація інтерфейсів.",
+        "Наслідування інтерфейсів.",
+        "Використання інтерфейсів та абстрактних класів"
+      ],
+      "evidence": [
+        "Lecture 10, page 4, covers interface definition and implementation, with interface inheritance assigned for self-study. Practicum 5, pages 5–6, requires using interfaces and selecting an abstraction approach."
+      ]
+    },
+    {
+      "skill_id": "abstract_class_implementation",
+      "skill_label": "Implement abstract classes and select an abstraction approach",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосування абстрактних класів.",
+        "Відмінність абстрактних класів від інтерфейсів.",
+        "Вибір способу абстракції."
+      ],
+      "evidence": [
+        "Lecture 11, page 5, compares abstract classes with interfaces. Practicum 5, pages 5–6, requires selecting and using these abstraction mechanisms."
+      ]
+    },
+    {
+      "skill_id": "delegate_lambda_usage",
+      "skill_label": "Use delegates and lambda expressions",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Використання делегатів.",
+        "Лямбда вирази та лямбда методи."
+      ],
+      "evidence": [
+        "Lecture 12, page 5, explicitly covers delegate and lambda usage. Lambdas also appear in the examination appendix, page 11, but no dedicated practicum is specified."
+      ]
+    },
+    {
+      "skill_id": "event_definition",
+      "skill_label": "Define basic program events",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Делегати. Лямбди. Події",
+        "Створення подій."
+      ],
+      "evidence": [
+        "Lecture 12, page 5, includes events and assigns event creation for self-study. Section 6, page 6, repeats this task; no dedicated event-based application practicum is described."
+      ]
+    },
+    {
+      "skill_id": "asynchronous_programming",
+      "skill_label": "Write basic asynchronous methods and obtain their results",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Асинхронне програмування",
+        "Асинхронні методи. Повернення результату з асинхронного методу.",
+        "Асинхронні методи для консоль."
+      ],
+      "evidence": [
+        "Topic 6.4 in lecture slot 15, page 5, covers asynchronous methods and result retrieval. Console-oriented asynchronous methods are assigned for self-study. Concurrency control and performance optimization are not specified."
+      ]
+    },
+    {
+      "skill_id": "rest_api_consumption",
+      "skill_label": "Connect a program to external REST APIs",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Підключення до зовнішньої Rest Api.",
+        "Підключення до кількох Rest Api."
+      ],
+      "evidence": [
+        "Lecture 16, page 5, covers connecting to an external REST API and assigns connections to multiple APIs for self-study. No client library, authentication method, or detailed integration assignment is specified."
+      ]
+    },
+    {
+      "skill_id": "rest_api_development",
+      "skill_label": "Explain the basic process of creating a REST API",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Створення Rest Api",
+        "Створення власної Rest Api."
+      ],
+      "evidence": [
+        "Lecture 16, page 5, explicitly includes creating a REST API. No corresponding practicum, implementation framework, deployment requirement, or API-creation self-study task is specified, so only awareness-level attainment is supported."
+      ]
+    },
+    {
+      "skill_id": "collection_performance_comparison",
+      "skill_label": "Compare list and array processing performance",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Порівняння швидкості обробки даних списку та масиву."
+      ],
+      "evidence": [
+        "Lecture 1 self-study, page 4, and section 6, page 6, explicitly require comparing list and array processing speed. Benchmarking tools, experimental protocols, and formal complexity analysis are not specified."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the purposes and basic usage differences of lists, doubly linked lists, stacks, queues, and dictionaries.",
+      "Explain how LINQ operations transform, combine, group, sort, and aggregate collections.",
+      "Distinguish encapsulation, inheritance, subtype polymorphism, and method overloading.",
+      "Explain the differences between interfaces and abstract classes.",
+      "Describe delegates, lambda expressions, events, and asynchronous method results.",
+      "Describe the basic distinction between consuming an external REST API and creating an API."
+    ],
+    "practical_implementation": [
+      "Use C# collections and dictionaries in bounded programming exercises.",
+      "Write LINQ queries and convert collection data to and from JSON.",
+      "Store Visual Studio projects on GitHub and maintain their versions.",
+      "Implement classes, constructors, access modifiers, inheritance, polymorphic behavior, and overloaded methods.",
+      "Implement interfaces and abstract classes for a specified exercise.",
+      "Complete introductory exercises involving delegates, lambdas, events, asynchronous methods, and external API connections."
+    ],
+    "analysis_validation": [
+      "Compare list and array processing speed within the scope of the assigned self-study exercise.",
+      "Explain the choice of an interface or abstract class for a programming task."
+    ],
+    "architecture_design": [
+      "Organize a small program into classes with controlled access to members.",
+      "Construct simple inheritance and abstraction relationships using interfaces, abstract classes, and polymorphic behavior."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Five computer practicums with implementation tasks and oral defense.",
+      "A collections practicum covering C# lists, dictionaries, JSON conversion, and LINQ queries.",
+      "A repository practicum covering Visual Studio project storage and version control on GitHub.",
+      "Three object-oriented programming practicums covering classes and access modifiers, inheritance and polymorphism, and interfaces and abstract classes.",
+      "Self-study exercises extending lecture topics to collection-performance comparison, events, asynchronous methods, and connections to multiple REST APIs."
+    ],
+    "expected_artifacts": [
+      "C# programs implementing the specified collection and object-oriented programming tasks.",
+      "LINQ queries and JSON representations of collection data.",
+      "Visual Studio projects stored in GitHub repositories.",
+      "Electronic practicum reports containing screenshots, explanations, and conclusions."
+    ],
+    "implementation_tasks": [
+      "Process lists and dictionaries.",
+      "Convert collections into JSON.",
+      "Write collection queries using LINQ.",
+      "Upload programming projects and maintain their versions.",
+      "Create classes and constructors and apply access modifiers.",
+      "Implement inheritance, polymorphism, and method overloading.",
+      "Select and implement interfaces or abstract classes.",
+      "Practice event creation and asynchronous console methods through self-study.",
+      "Connect to multiple REST APIs through self-study."
+    ],
+    "engineering_practices": [
+      "Track project versions in a repository.",
+      "Choose an abstraction mechanism appropriate to the exercise.",
+      "Check that program results satisfy assignment requirements.",
+      "Explain implementations during practicum defense.",
+      "Document implementation results with screenshots, explanations, and conclusions."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "course_programming_part_2_data_structures_and_algorithms",
+      "to_id": "course_programming_part_1_fundamentals",
+      "from_label": "Programming. Part 2. Data Structures and Algorithms",
+      "to_label": "Programming. Part 1. Fundamentals of Programming",
+      "relation": "requires",
+      "reason": "Section 2 explicitly names Programming Part 1 as the prerequisite course."
+    },
+    {
+      "from_id": "course_programming_part_2_data_structures_and_algorithms",
+      "to_id": "course_databases",
+      "from_label": "Programming. Part 2. Data Structures and Algorithms",
+      "to_label": "Databases",
+      "relation": "supports",
+      "reason": "Section 2 explicitly identifies the course's competencies as necessary for subsequent study of Databases; it does not identify a particular database technology."
+    },
+    {
+      "from_id": "sequence_collection_usage",
+      "to_id": "linq_querying",
+      "from_label": "Use lists, linked lists, stacks, and queues",
+      "to_label": "Query and transform collections using LINQ",
+      "relation": "enables",
+      "reason": "Lecture 3 and practicum 1 apply LINQ operations to collections introduced earlier in the course."
+    },
+    {
+      "from_id": "json_serialization",
+      "to_id": "sequence_collection_usage",
+      "from_label": "Serialize and deserialize data in JSON",
+      "to_label": "Use lists, linked lists, stacks, and queues",
+      "relation": "applies_to",
+      "reason": "Practicum 1 explicitly requires converting collections into JSON; lists are explicitly named in the practicum."
+    },
+    {
+      "from_id": "array_processing",
+      "to_id": "collection_performance_comparison",
+      "from_label": "Access and process array elements",
+      "to_label": "Compare list and array processing performance",
+      "relation": "supports",
+      "reason": "Array familiarity is an inferred foundation for the explicit self-study task comparing array and list processing speed."
+    },
+    {
+      "from_id": "sequence_collection_usage",
+      "to_id": "collection_performance_comparison",
+      "from_label": "Use lists, linked lists, stacks, and queues",
+      "to_label": "Compare list and array processing performance",
+      "relation": "supports",
+      "reason": "List usage is covered immediately before the assigned comparison of list and array processing speed."
+    },
+    {
+      "from_id": "class_implementation",
+      "to_id": "encapsulation",
+      "from_label": "Define classes and construct object instances",
+      "to_label": "Apply encapsulation and access modifiers",
+      "relation": "enables",
+      "reason": "Practicum 3 combines class implementation with access modifiers, while lectures 6–7 connect access control with encapsulation."
+    },
+    {
+      "from_id": "class_inheritance",
+      "to_id": "class_implementation",
+      "from_label": "Implement inheritance between classes",
+      "to_label": "Define classes and construct object instances",
+      "relation": "extends",
+      "reason": "The course progresses from implementing classes in practicum 3 to implementing inheritance in practicum 4."
+    },
+    {
+      "from_id": "class_inheritance",
+      "to_id": "subtype_polymorphism",
+      "from_label": "Implement inheritance between classes",
+      "to_label": "Implement polymorphic behavior through inheritance and virtual members",
+      "relation": "supports",
+      "reason": "Practicum 4 jointly requires inheritance and polymorphism, with virtual members covered in lecture 11."
+    },
+    {
+      "from_id": "function_definition_and_calling",
+      "to_id": "method_overloading",
+      "from_label": "Define and call basic functions",
+      "to_label": "Implement overloaded methods",
+      "relation": "supports",
+      "reason": "Basic callable-definition knowledge is an inferred foundation for the explicit method-overloading tasks in lecture 8 and practicum 4."
+    },
+    {
+      "from_id": "class_implementation",
+      "to_id": "interface_implementation",
+      "from_label": "Define classes and construct object instances",
+      "to_label": "Define and implement interfaces",
+      "relation": "supports",
+      "reason": "The syllabus establishes class implementation before interface implementation and later requires using interfaces in practicum 5."
+    },
+    {
+      "from_id": "abstract_class_implementation",
+      "to_id": "class_implementation",
+      "from_label": "Implement abstract classes and select an abstraction approach",
+      "to_label": "Define classes and construct object instances",
+      "relation": "extends",
+      "reason": "Lectures and practicums progress from ordinary classes to abstract classes and the selection of abstraction mechanisms."
+    },
+    {
+      "from_id": "interface_implementation",
+      "to_id": "abstract_class_implementation",
+      "from_label": "Define and implement interfaces",
+      "to_label": "Implement abstract classes and select an abstraction approach",
+      "relation": "supports",
+      "reason": "Lecture 11 explicitly compares abstract classes with interfaces, and practicum 5 requires choosing between abstraction approaches."
+    },
+    {
+      "from_id": "delegate_lambda_usage",
+      "to_id": "event_definition",
+      "from_label": "Use delegates and lambda expressions",
+      "to_label": "Define basic program events",
+      "relation": "supports",
+      "reason": "Lecture 12 groups delegates, lambdas, and events, then assigns event creation. The supporting dependency is inferred from this instructional grouping."
+    },
+    {
+      "from_id": "version_control_basics",
+      "to_id": "class_implementation",
+      "from_label": "Store projects and maintain versions in a repository",
+      "to_label": "Define classes and construct object instances",
+      "relation": "supports",
+      "reason": "Practicum 2 establishes repository storage and version control for Visual Studio projects before the class-implementation practicums. Their continued use is a curricular inference, not an explicitly stated requirement for every later assignment."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How common collections organize data and how LINQ and JSON support collection processing and representation.",
+      "How classes, access modifiers, inheritance, interfaces, and abstract classes organize program behavior.",
+      "The basic roles of delegates, lambdas, events, asynchronous methods, and REST APIs."
+    ],
+    "what_student_can_build": [
+      "Small C# programs that process collections, run LINQ queries, and convert data to and from JSON.",
+      "Small class-based programs using constructors, encapsulation, inheritance, polymorphism, and overloaded methods.",
+      "Exercise solutions using interfaces or abstract classes.",
+      "Guided examples involving events, asynchronous methods, and external API connections."
+    ],
+    "what_student_can_apply": [
+      "Basic GitHub repository workflows for storing and versioning Visual Studio projects.",
+      "Collection operations and elementary comparisons of list and array processing speed.",
+      "Interface-versus-abstract-class choices in bounded programming tasks."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The official course title is Programming. Part 2. Data Structures and Algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — title page, p. 1",
+      "evidence_text": "ПРОГРАМУВАННЯ. ЧАСТИНА 2. СТРУКТУРИ ДАНИХ ТА АЛГОРИТМИ"
+    },
+    {
+      "claim": "Introductory programming is the explicit course prerequisite; individual prerequisite skills are not enumerated.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — section 2, p. 2",
+      "evidence_text": "Пререквізити: для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами із таких дисциплін: «Програмування. Частина 1. Основи програмування»."
+    },
+    {
+      "claim": "The course explicitly supports subsequent study of Databases.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — section 2, p. 2",
+      "evidence_text": "The postrequisite paragraph states that the acquired competencies, knowledge, and skills are necessary for the subsequent educational component «Бази даних»."
+    },
+    {
+      "claim": "The practical collection-processing core explicitly uses C#, JSON, and LINQ.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — practicum 1, p. 5",
+      "evidence_text": "Комп’ютерний практикум 1. Колекції C#. Списки. Словники. JSON. LINQ. Використання колекцій в C#. Перетворення колекцій в JSON формат. Написання запитів LINQ"
+    },
+    {
+      "claim": "LINQ coverage includes projection, sorting, set operations, aggregation, and grouping.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture 3, p. 4",
+      "evidence_text": "Основи застосування LINQ. Проекція даних. Сортування даних. Об’єднання, перетин та різниця колекцій. Агрегатні функції. Завдання на СРС: Групування в LINQ."
+    },
+    {
+      "claim": "GitHub and Visual Studio are directly used in a practicum; GitLab and Gitee are lecture mentions.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture 4 and practicum 2, pp. 4–5",
+      "evidence_text": "Lecture 4 names GitHub, GitLab, and Gitee. Practicum 2 states: «Збереження проектів створених в Visual Studio на GitHub. Контроль за версіями»."
+    },
+    {
+      "claim": "Class construction and access modifiers have direct practical support.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — practicum 3, p. 5",
+      "evidence_text": "Створення класу та необхідних конструкторів. Використання модифікаторів доступу"
+    },
+    {
+      "claim": "Inheritance, polymorphism, and method overloading have direct practical support.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — practicum 4, p. 5",
+      "evidence_text": "Застосування принципів ООП: Поліморфізму та наслідування. Перевантаження методів"
+    },
+    {
+      "claim": "Students practice selecting and using interfaces and abstract classes.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — practicum 5, pp. 5–6",
+      "evidence_text": "Вибір способу абстракції. Використання інтерфейсів та абстрактних класів"
+    },
+    {
+      "claim": "Delegates, lambdas, and events are explicitly taught, but their practical evidence is limited to self-study.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture 12, p. 5",
+      "evidence_text": "Використання делегатів. Лямбда вирази та лямбда методи. Завдання на СРС: Створення подій."
+    },
+    {
+      "claim": "Asynchronous methods and REST API interactions are explicit later topics with limited implementation detail.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture slots 15–16, p. 5",
+      "evidence_text": "Асинхронні методи. Повернення результату з асинхронного методу. Підключення до зовнішньої Rest Api. Створення власної Rest Api. Завдання на СРС: Підключення до кількох Rest Api."
+    },
+    {
+      "claim": "Collection-performance comparison is an explicit self-study task.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture 1 self-study and section 6, pp. 4 and 6",
+      "evidence_text": "Порівняння швидкості обробки даних списку та масиву."
+    },
+    {
+      "claim": "Practical work requires electronic reporting and correct results.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — sections 8–9, p. 7",
+      "evidence_text": "The policy requires an electronic report for practicum credit. The evaluation criteria require correct results and a report containing screenshots, explanations, and conclusions."
+    },
+    {
+      "claim": ".NET is a strong ecosystem inference rather than an explicit platform statement, while MSDN appears only as a supporting resource.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — sections 4–5, pp. 3–5",
+      "evidence_text": "The syllabus explicitly combines C#, LINQ, and Visual Studio, supporting the .NET inference without identifying a runtime version or web framework. «Головна сторінка MSDN» appears in the supplementary-resource list."
+    },
+    {
+      "claim": "Some language features have examination or lecture coverage without a dedicated practicum.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 2. Data Structures and Algorithms — lecture 13 and examination appendix, pp. 5 and 11",
+      "evidence_text": "Lecture 13 covers indexers and partial classes. The examination appendix additionally names structures, properties, static members, the Object class, IComparable, and ICloneable."
+    }
+  ],
+  "confidence": "medium"
+}
+

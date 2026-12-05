@@ -1,0 +1,509 @@
+{
+  "status": "ok",
+  "course_name": "Fundamentals of Healthy Lifestyle",
+  "course_profile": {
+    "one_sentence_summary": "A mandatory first-year physical education and health course that covers theoretical foundations of health, nutrition, psychosomatic regulation, and practical motor activity programs to develop students' motivation and skills for maintaining a healthy lifestyle.",
+    "short_summary": "The course spans two semesters (3 ECTS) and is structured in two sections: (1) theoretical-methodological foundations of healthy lifestyle motivation, covering health concepts, age-related changes, psychosomatic states, stress management, rational nutrition, and ecological aspects of food; and (2) practical formation of healthy lifestyle skills through motor activity, including wellness systems (breathing exercises, balneology, Pilates, Feldenkrais), individualized training programs, and methods for developing physical qualities (endurance, strength, flexibility, coordination). Assessment combines express-surveys at practical sessions with a modular control test.",
+    "discipline_positioning": [
+      "General education / physical education cycle for all bachelor programs at KPI",
+      "Mandatory discipline spanning 1st year (both semesters), 3 ECTS credits",
+      "Delivered by the Department of Wellness Technologies and Sports (FBMI)"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "health_and_wellness",
+      "domain_label": "Health and Wellness",
+      "score": 0.90
+    },
+    {
+      "domain_id": "physical_education",
+      "domain_label": "Physical Education and Motor Activity",
+      "score": 0.85
+    },
+    {
+      "domain_id": "nutrition_science",
+      "domain_label": "Nutrition Science",
+      "score": 0.50
+    },
+    {
+      "domain_id": "psychosomatic_health",
+      "domain_label": "Psychosomatic Health and Stress Management",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on the full official syllabus (9 pages) including course description, learning outcomes, detailed lecture and practical session plans (8 lectures, 22 practical sessions), assessment criteria, and resource lists. The syllabus is comprehensive for extraction, though practical session descriptions are brief (topic + express-survey). No separate lab or lecture materials were provided."
+  },
+  "discipline_tags": [
+    "Healthy Lifestyle",
+    "Physical Education",
+    "Nutrition",
+    "Motor Activity",
+    "Wellness Systems",
+    "Psychosomatic Health",
+    "Stress Management",
+    "Physical Fitness"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "health as a multidimensional concept (physical, mental, social)",
+      "healthy lifestyle components",
+      "deviant behavior prevention",
+      "biorhythms and health",
+      "biological age and aging theories",
+      "psychosomatic state and disorders",
+      "rational nutrition principles",
+      "motor activity as biological need",
+      "hypokinesia and hypodynamia"
+    ],
+    "methods_models": [
+      "self-monitoring of body state",
+      "body mass component analysis",
+      "training load structuring",
+      "methods for developing physical qualities",
+      "breathing wellness systems (Buteyko, Strelnikova)",
+      "Pilates system",
+      "Feldenkrais method",
+      "somatic education (Hanna)",
+      "balneological systems (Zalmanov, Kneipp, Wim Hof)",
+      "interval fasting",
+      "Luscher color perception theory"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "individual fitness program design",
+      "body composition correction",
+      "fatigue and overwork prevention",
+      "stress resilience building",
+      "nutritional deficiency assessment"
+    ],
+    "application_domains": [
+      "personal health management",
+      "occupational health and work capacity",
+      "recreational physical activity",
+      "sports nutrition",
+      "ecological nutrition in wartime conditions"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_biology",
+      "skill_label": "Secondary-school-level Biology (Human Body Basics)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Опорно-руховий апарат людини",
+        "обмінні процеси в організмі"
+      ],
+      "evidence": [
+        "The course covers human anatomy and physiology topics (musculoskeletal system, metabolism, biorhythms) at an introductory level, implying basic secondary-school biology as a foundation."
+      ]
+    },
+    {
+      "skill_id": "basic_physical_fitness",
+      "skill_label": "Basic Physical Fitness and Motor Skills",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "використовувати засоби рухової активності"
+      ],
+      "evidence": [
+        "Course includes practical sessions on various physical activity types; some baseline fitness level and familiarity with exercise is assumed for a university-level course."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "healthy_lifestyle_components_knowledge",
+      "skill_label": "Knowledge of Healthy Lifestyle Components",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати складові здорового способу життя, з метою досягнення особистісних і професійних цілей",
+        "Складові ЗСЖ сучасної людини: спосіб, рівень, якість, стиль життя"
+      ],
+      "evidence": [
+        "Explicitly stated learning outcome. Multiple practical sessions (1-3) cover health components, lifestyle factors, and motivation for healthy living."
+      ]
+    },
+    {
+      "skill_id": "rational_nutrition_application",
+      "skill_label": "Application of Rational Nutrition Principles",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати принципи раціонального харчування",
+        "Режим збалансованого раціонального харчування: норма, періодичність, добовий розподіл споживання речовин, їхня калорійність"
+      ],
+      "evidence": [
+        "Explicitly stated learning outcome. Lectures 3-4 and practical sessions 8-11 are dedicated to nutrition, including balanced diet, food additives, body composition, somatotypes, and the healthy eating pyramid."
+      ]
+    },
+    {
+      "skill_id": "body_state_self_monitoring",
+      "skill_label": "Self-monitoring of Body State and Physical Condition",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "здійснювати контроль та самоконтроль за станом організму людини",
+        "Контроль та самоконтроль за станом організму"
+      ],
+      "evidence": [
+        "Explicitly stated learning outcome. Practical session 19 specifically covers self-monitoring during training."
+      ]
+    },
+    {
+      "skill_id": "motor_activity_programs_usage",
+      "skill_label": "Usage of Motor Activity Programs for Fitness and Work Capacity",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати засоби рухової активності, з метою підвищення фізичної та розумової працездатності, розвитку фізичних якостей",
+        "програми з рухової активності різного спрямування"
+      ],
+      "evidence": [
+        "Explicitly stated learning outcome. Lectures 7-8 and practical sessions 19-22 cover training program design, load structuring, and methods for developing endurance, strength, flexibility, and coordination."
+      ]
+    },
+    {
+      "skill_id": "psychosomatic_state_regulation",
+      "skill_label": "Regulation and Self-regulation of Psychosomatic State",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Засоби регуляції психосоматичного стану",
+        "Психоемоційні і розумові засоби регуляції і саморегуляції психосоматичного стану людини"
+      ],
+      "evidence": [
+        "Lecture 2 and practical sessions 6-7 cover psychosomatic disorders, stress management, emotional regulation, and temperament types."
+      ]
+    },
+    {
+      "skill_id": "stress_management_fundamentals",
+      "skill_label": "Stress Management and Prevention Fundamentals",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Стрес, його концепція. Стресові фактори. Стресова стійкість в різні періоди життя, профілактика розладів"
+      ],
+      "evidence": [
+        "Practical session 7 is fully dedicated to stress concepts, factors, resilience, and prevention of psychosomatic disorders."
+      ]
+    },
+    {
+      "skill_id": "wellness_systems_awareness",
+      "skill_label": "Awareness of Wellness and Rehabilitation Systems",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системи оздоровлення на сучасному етапі",
+        "Дихальні системи оздоровлення: дихання за К. Бутейко; дихання за О. Стрельніковою",
+        "Система Дж. Пілатеса. Система Моше Фельденкрайза. Соматика Т. Ханни"
+      ],
+      "evidence": [
+        "Lecture 6 and practical sessions 15-18 cover a wide range of wellness systems: breathing (Buteyko, Strelnikova), balneological (Zalmanov, Kneipp, Wim Hof), physical (Nishi, Pilates, Feldenkrais, Hanna), and dietary systems. Breadth suggests awareness-level coverage."
+      ]
+    },
+    {
+      "skill_id": "aging_and_biological_age_understanding",
+      "skill_label": "Understanding of Aging Processes and Biological Age",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Визначення біологічного віку людини. Теорії старіння людини",
+        "Біомаркери старіння та засоби впливу на них"
+      ],
+      "evidence": [
+        "Lecture 2 and practical session 4 cover biological age determination, aging theories, and biomarkers of aging."
+      ]
+    },
+    {
+      "skill_id": "deviant_behavior_prevention_awareness",
+      "skill_label": "Awareness of Deviant Behavior Prevention (Substance Abuse)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Девіантна поведінка (вживання алкоголю, наркотиків, тютюнопаління і паління електронних цигарок, токсикоманія, тощо.) та її профілактика"
+      ],
+      "evidence": [
+        "Lecture 1 explicitly covers deviant behavior including alcohol, drugs, tobacco/vaping, and substance abuse prevention."
+      ]
+    },
+    {
+      "skill_id": "body_composition_assessment",
+      "skill_label": "Body Composition Assessment and Correction Methods",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Визначення компонентів маси тіла та методи її корекції",
+        "Особливості харчування у представників різних соматотипів"
+      ],
+      "evidence": [
+        "Practical session 10 covers body mass component analysis, correction methods, and somatotype-specific nutrition."
+      ]
+    },
+    {
+      "skill_id": "physical_qualities_development_methods",
+      "skill_label": "Methods for Developing Physical Qualities (Endurance, Strength, Flexibility, Coordination)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методики розвитку фізичних якостей людини",
+        "Методики розвитку витривалості та швидкісних здібностей",
+        "Методики силового тренування",
+        "Методики розвитку гнучкості. Методики розвитку координаційних здібностей та спритності"
+      ],
+      "evidence": [
+        "Lecture 8 and practical sessions 20-22 are each dedicated to specific methods for developing individual physical qualities: endurance, speed, strength, flexibility, and coordination."
+      ]
+    },
+    {
+      "skill_id": "ecological_nutrition_awareness",
+      "skill_label": "Awareness of Ecological Aspects of Nutrition",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Екологічні аспекти харчування",
+        "Забрудненість навколишнього середовища в умовах бойових дій та основні методи захисту довкілля"
+      ],
+      "evidence": [
+        "Lecture 4 covers ecological aspects of nutrition including environmental contamination during wartime and food purification technologies."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand health as a multidimensional phenomenon (physical, mental, social) and the components of a healthy lifestyle",
+      "Know the principles of rational and balanced nutrition, including caloric norms, meal periodicity, and somatotype-specific dietary needs",
+      "Understand the concept of psychosomatic state, stress factors, and prevention of psychosomatic disorders",
+      "Know the main theories of aging and biological age biomarkers",
+      "Understand the effects of hypokinesia and hypodynamia on the human body"
+    ],
+    "practical_implementation": [
+      "Apply self-monitoring techniques to assess body state during physical activity",
+      "Use body composition assessment methods and correction approaches",
+      "Apply methods for developing endurance, strength, flexibility, and coordination in training programs"
+    ],
+    "analysis_validation": [
+      "Evaluate individual training loads and their appropriateness based on personal physical condition",
+      "Assess nutritional quality considering food additives, micronutrient deficiencies, and ecological factors"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "22 practical sessions across two semesters with express-survey assessment at each",
+      "1 modular control test (37 questions, 90 minutes) in the first semester",
+      "Optional final control test (75 questions, 90 minutes) in the second semester",
+      "30 hours of independent self-study"
+    ],
+    "expected_artifacts": [
+      "Express-survey responses at each practical session",
+      "Modular control test answers",
+      "Optional analytical work on a topic agreed with the instructor (up to 10 bonus points)"
+    ],
+    "implementation_tasks": [
+      "Analyze personal health components and lifestyle factors",
+      "Evaluate personal nutritional habits against rational nutrition principles",
+      "Assess body composition and determine correction strategies based on somatotype",
+      "Practice self-monitoring techniques during physical activity",
+      "Study and compare different wellness systems (breathing, balneological, physical)"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "healthy_lifestyle_components_knowledge",
+      "to_id": "rational_nutrition_application",
+      "from_label": "Knowledge of Healthy Lifestyle Components",
+      "to_label": "Application of Rational Nutrition Principles",
+      "relation": "supports",
+      "reason": "Understanding the broad components of a healthy lifestyle provides the framework for applying specific nutritional principles."
+    },
+    {
+      "from_id": "healthy_lifestyle_components_knowledge",
+      "to_id": "motor_activity_programs_usage",
+      "from_label": "Knowledge of Healthy Lifestyle Components",
+      "to_label": "Usage of Motor Activity Programs",
+      "relation": "supports",
+      "reason": "Foundational health knowledge motivates and contextualizes the adoption of motor activity programs."
+    },
+    {
+      "from_id": "rational_nutrition_application",
+      "to_id": "body_composition_assessment",
+      "from_label": "Application of Rational Nutrition Principles",
+      "to_label": "Body Composition Assessment and Correction",
+      "relation": "enables",
+      "reason": "Nutritional principles are directly applied to body composition correction strategies."
+    },
+    {
+      "from_id": "psychosomatic_state_regulation",
+      "to_id": "stress_management_fundamentals",
+      "from_label": "Psychosomatic State Regulation",
+      "to_label": "Stress Management Fundamentals",
+      "relation": "supports",
+      "reason": "Understanding psychosomatic regulation provides the basis for specific stress management and prevention techniques."
+    },
+    {
+      "from_id": "motor_activity_programs_usage",
+      "to_id": "physical_qualities_development_methods",
+      "from_label": "Usage of Motor Activity Programs",
+      "to_label": "Methods for Developing Physical Qualities",
+      "relation": "enables",
+      "reason": "General understanding of motor activity programs enables the application of specific methods for developing endurance, strength, flexibility, and coordination."
+    },
+    {
+      "from_id": "body_state_self_monitoring",
+      "to_id": "motor_activity_programs_usage",
+      "from_label": "Self-monitoring of Body State",
+      "to_label": "Usage of Motor Activity Programs",
+      "relation": "supports",
+      "reason": "Self-monitoring skills are essential for safe and effective application of motor activity programs."
+    },
+    {
+      "from_id": "body_state_self_monitoring",
+      "to_id": "physical_qualities_development_methods",
+      "from_label": "Self-monitoring of Body State",
+      "to_label": "Methods for Developing Physical Qualities",
+      "relation": "supports",
+      "reason": "Monitoring body state allows proper load management when applying physical quality development methods."
+    },
+    {
+      "from_id": "wellness_systems_awareness",
+      "to_id": "motor_activity_programs_usage",
+      "from_label": "Awareness of Wellness Systems",
+      "to_label": "Usage of Motor Activity Programs",
+      "relation": "extends",
+      "reason": "Knowledge of diverse wellness systems (breathing, balneological, Pilates, etc.) extends the range of approaches available for motor activity programming."
+    },
+    {
+      "from_id": "aging_and_biological_age_understanding",
+      "to_id": "motor_activity_programs_usage",
+      "from_label": "Understanding of Aging Processes",
+      "to_label": "Usage of Motor Activity Programs",
+      "relation": "applies_to",
+      "reason": "Knowledge of age-related changes informs individualization of motor activity programs across different life stages."
+    },
+    {
+      "from_id": "rational_nutrition_application",
+      "to_id": "ecological_nutrition_awareness",
+      "from_label": "Rational Nutrition Principles",
+      "to_label": "Ecological Aspects of Nutrition",
+      "relation": "extends",
+      "reason": "Ecological nutrition awareness extends rational nutrition knowledge with environmental and food safety considerations."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The multidimensional nature of health (physical, mental, social) and the key components of a healthy lifestyle",
+      "Principles of balanced rational nutrition including caloric norms, somatotype-specific needs, and ecological food safety",
+      "How psychosomatic states, stress, and aging processes affect personal health and work capacity",
+      "The diversity of wellness systems (breathing, balneological, physical) and their applications"
+    ],
+    "what_student_can_build": [
+      "An individualized motor activity program considering personal physical condition and goals",
+      "A rational nutrition plan accounting for body composition and somatotype"
+    ],
+    "what_student_can_apply": [
+      "Self-monitoring techniques to track physical condition during exercise",
+      "Methods for developing specific physical qualities: endurance, strength, flexibility, and coordination",
+      "Stress management and psychosomatic self-regulation strategies in daily life",
+      "Body composition assessment and correction methods"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course is a mandatory 1st-year general-education discipline for all specialties at KPI, 3 ECTS credits, spanning two semesters.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Статус дисципліни: Нормативна. Рік підготовки, семестр: 1-й курс (перший та другий семестри). Обсяг дисципліни: 3 кредити ЄКТС."
+    },
+    {
+      "claim": "Four explicit learning outcomes cover nutrition, healthy lifestyle application, self-monitoring, and motor activity for fitness.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Після засвоєння навчальної дисципліни здобувачі мають продемонструвати: використовувати принципи раціонального харчування та програми з рухової активності різного спрямування; застосовувати складові здорового способу життя; здійснювати контроль та самоконтроль за станом організму людини; використовувати засоби рухової активності."
+    },
+    {
+      "claim": "Course has two main sections: (1) motivation for healthy lifestyle (theory + nutrition) and (2) motor activity skills and methods.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Розділ 1. Формування мотивації до здорового способу життя. Розділ 2. Формування вмінь та навичок здорового способу життя засобами та методами рухової активності."
+    },
+    {
+      "claim": "Practical sessions cover diverse wellness systems including Buteyko breathing, Strelnikova breathing, Pilates, Feldenkrais, Wim Hof, and others.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Практичне заняття № 15. Дихальні системи оздоровлення: дихання за К. Бутейко; дихання за О. Стрельніковою. Практичне заняття № 17. Системи бальнеологічного впливу: система О.Залманова; система С. Кнейпа; система Вімма Хофа. Практичне заняття № 18. Система Дж. Пілатеса. Система Моше Фельденкрайза. Соматика Т. Ханни."
+    },
+    {
+      "claim": "Assessment: first semester max 55 points (18 express-survey + 37 MKR), second semester max 45 points (15 express-surveys × 3 points).",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Максимальний бал за перший семестр – 55 балів. Максимальна кількість балів за відповіді на практичних заняттях [2-й семестр] – 45 балів."
+    },
+    {
+      "claim": "No explicit prerequisites; discipline belongs to the general education cycle.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Дисципліна «Основи здорового способу життя» відноситься до циклу дисциплін загальної підготовки, вона є обов'язковим компонентом Освітньої програми."
+    },
+    {
+      "claim": "Course covers ecological aspects of nutrition including environmental contamination during wartime.",
+      "source_type": "syllabus",
+      "source_title": "Силабус ОЗСЖ",
+      "evidence_text": "Лекція 4. Екологічні аспекти харчування. Забрудненість навколишнього середовища в умовах бойових дій та основні методи захисту довкілля."
+    }
+  ],
+  "confidence": "high"
+}

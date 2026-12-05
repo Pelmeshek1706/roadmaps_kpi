@@ -1,0 +1,330 @@
+{
+  "status": "ok",
+  "course_name": "Програмування. Частина 2. Об'єктно-орієнтоване програмування",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on Object-Oriented Programming (OOP) principles, focusing on classes, inheritance, polymorphism, and practical software design.",
+    "short_summary": "This course covers advanced programming concepts using the Object-Oriented Programming paradigm. Students learn about classes, encapsulation, inheritance, polymorphism, collections, exception handling, memory management, and event-driven programming, preparing them to build complex modular software for diverse computer systems.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Software Development",
+      "Information Technologies"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_science",
+      "domain_label": "Computer Science",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a detailed syllabus containing learning outcomes, prerequisites, thematic plans, and assessment methods."
+  },
+  "discipline_tags": [
+    "Object-Oriented Programming",
+    "Computer Engineering",
+    "Software Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Classes and Objects",
+      "Inheritance",
+      "Polymorphism",
+      "Encapsulation",
+      "Interfaces and Packages",
+      "Garbage Collection",
+      "Event-Driven Programming"
+    ],
+    "methods_models": [
+      "Method Overloading",
+      "Method Overriding",
+      "Early and Late Binding",
+      "Map-Reduce",
+      "Observer Pattern",
+      "Unit Testing",
+      "Exception Handling"
+    ],
+    "data_modalities": [
+      "Arrays as Objects",
+      "Strings as Objects",
+      "Collections",
+      "Linked Lists"
+    ],
+    "problem_types": [
+      "Hierarchy Design",
+      "Memory Management",
+      "Error Handling"
+    ],
+    "application_domains": [
+      "System Software",
+      "Application Software"
+    ],
+    "engineering_aspects": [
+      "Modular Programming",
+      "Unit Testing"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "Java"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "C++",
+      "Python",
+      "C#"      
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування. Частина 1. Програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: \"Програмування. Частина 1. Програмування\""
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... \"Структури даних та алгоритми\""
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Аналітична геометрія та лінійна алгебра",
+        "Вища математика. Частина 1"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... \"Вища математика. Частина 1\", \"Аналітична геометрія та лінійна алгебра\"."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "object_oriented_design",
+      "skill_label": "Object-Oriented Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об'єктно-орієнтоване програмування",
+        "Наслідування, інкапсуляція та поліморфізм",
+        "Створення багаторівневих ієрархій"
+      ],
+      "evidence": [
+        "Дисципліна ... спрямована на опанування студентами методів та засобів програмування задач довільної складності з використанням методології, що базується на об'єктно-орієнтованій парадигмі."
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Exception Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробка виключень",
+        "Класи опису виключних ситуацій"
+      ],
+      "evidence": [
+        "Створити власний клас для представлення та обробки власної виключної ситуації."
+      ]
+    },
+    {
+      "skill_id": "unit_testing",
+      "skill_label": "Unit Testing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "модульне тестування",
+        "Побудова та використання модульних тестів"
+      ],
+      "evidence": [
+        "Створити власний клас з методами для модульного тестування одного з класу написаного в рамках однієї з лабораторних."
+      ]
+    },
+    {
+      "skill_id": "event_driven_programming",
+      "skill_label": "Event-Driven Programming",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Події",
+        "орієнтоване на події управління поведінкою програми",
+        "Observer"
+      ],
+      "evidence": [
+        "Реалізувати програму, яка використовує механізм подій."
+      ]
+    },
+    {
+      "skill_id": "memory_management",
+      "skill_label": "Memory Management",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління пам'яттю",
+        "Garbage Collector",
+        "деструктори об'єктів"
+      ],
+      "evidence": [
+        "Ознайомитися з алгоритмами роботи системи «збору сміття» (Garbage Collector)."
+      ]
+    },
+    {
+      "skill_id": "functional_programming_basics",
+      "skill_label": "Functional Programming Basics",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Потоковий принцип обробки даних",
+        "Функціональний стиль програмування",
+        "Технологія map-reduce"
+      ],
+      "evidence": [
+        "Реалізувати алгоритм виборки з масиву за критерієм за допомогою реалізації технології map-reduce."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the four pillars of OOP: encapsulation, inheritance, polymorphism, and abstraction.",
+      "Comprehend memory management mechanisms such as garbage collection and destructors.",
+      "Understand the functional style of programming, including pure functions and map-reduce concepts."
+    ],
+    "practical_implementation": [
+      "Implement multi-level class hierarchies, packages, and interfaces.",
+      "Handle custom exceptions and manipulate collections, including linked lists.",
+      "Apply event-driven programming techniques and the Observer pattern."
+    ],
+    "analysis_validation": [
+      "Write unit tests to validate object-oriented code behavior.",
+      "Analyze object equivalence and iterate through collections safely."
+    ],
+    "architecture_design": [
+      "Design flexible architectures utilizing early and late binding, method overriding, and anonymous classes.",
+      "Control variable and method scope using access modifiers."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Programming assignments",
+      "Code defense via interview"
+    ],
+    "expected_artifacts": [
+      "Source code files",
+      "Unit tests"
+    ],
+    "implementation_tasks": [
+      "Manipulate arrays and strings as objects.",
+      "Build custom classes with specific scope properties and inheritances.",
+      "Implement sorting on arrays of objects using anonymous classes.",
+      "Create custom exception classes and unit testing suites."
+    ],
+    "engineering_practices": [
+      "Code refactoring and modification during defense",
+      "Modular design through packages",
+      "Test-driven validation"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "object_oriented_design",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Object-Oriented Design",
+      "relation": "enables",
+      "reason": "Basic procedural programming concepts are necessary before learning object-oriented paradigms."
+    },
+    {
+      "from_id": "data_structures_algorithms",
+      "to_id": "object_oriented_design",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Object-Oriented Design",
+      "relation": "enables",
+      "reason": "Knowledge of lists and arrays is necessary to implement collections and multi-level class hierarchies."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical foundations of Object-Oriented Programming and its advantage in complex systems."
+    ],
+    "what_student_can_build": [
+      "Robust, modular software applications utilizing complex class hierarchies, collections, and event-driven architectures."
+    ],
+    "what_student_can_apply": [
+      "Unit testing, strict exception handling, and polymorphism in everyday software engineering tasks."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course serves as a prerequisite for Software Engineering and Parallel Programming.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Програмування. Частина 2 2025 Очн.pdf",
+      "evidence_text": "Дисципліни, які базуються на результатах навчання з даної дисципліни: \"Інженерія програмного забезпечення\", \"Паралельне програмування\"."
+    },
+    {
+      "claim": "Students are required to defend their code through a technical interview and potentially modify it.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Програмування. Частина 2 2025 Очн.pdf",
+      "evidence_text": "студент має право захищати програмний код, який був написаний не лише ним, але в цьому випадку студент має розуміти «що» та «як» виконує цей код, вміти використати його як основу для внесення модифікацій, які можуть бути запропоновані викладачем."
+    },
+    {
+      "claim": "Students write modular unit tests for their class logic.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Програмування. Частина 2 2025 Очн.pdf",
+      "evidence_text": "Створити власний клас з методами для модульного тестування одного з класу написаного в рамках однієї з лабораторних."
+    }
+  ],
+  "confidence": "high"
+}

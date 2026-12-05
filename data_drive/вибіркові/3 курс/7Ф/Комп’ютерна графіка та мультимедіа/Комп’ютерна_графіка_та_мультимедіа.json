@@ -1,0 +1,350 @@
+{
+  "status": "ok",
+  "course_name": "Комп'ютерна графіка та мультимедіа",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on the theoretical foundations and practical implementation of computer graphics, focusing on 2D and 3D rendering pipelines using WebGL and JavaScript.",
+    "short_summary": "This course covers fundamental concepts of computer graphics, including color models, affine transformations, projections, and lighting. Practical components are heavily focused on developing interactive 3D web applications using WebGL, shader programming, event-driven interactions, and texture mapping.",
+    "discipline_positioning": [
+      "Computer Graphics",
+      "Software Engineering",
+      "Interactive Media",
+      "Web Development"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_graphics",
+      "domain_label": "Computer Graphics",
+      "score": 0.95
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.75
+    },
+    {
+      "domain_id": "mathematics",
+      "domain_label": "Mathematics (Linear Algebra & Geometry)",
+      "score": 0.70
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides a detailed breakdown of 18 lecture topics, 8 computer practicums, and specific independent study assignments."
+  },
+  "discipline_tags": [
+    "Computer Graphics",
+    "Multimedia",
+    "Interactive Systems",
+    "Web Graphics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Color Models",
+      "Affine Transformations",
+      "Rendering Pipeline",
+      "Projections",
+      "Ray Tracing",
+      "Z-buffer"
+    ],
+    "methods_models": [
+      "Phong Shading",
+      "Gouraud Shading",
+      "Bezier Curves",
+      "Splines",
+      "Mipmapping",
+      "Bilinear Interpolation"
+    ],
+    "data_modalities": [
+      "3D Models",
+      "Textures",
+      "Raster Images",
+      "Vector Graphics"
+    ],
+    "problem_types": [
+      "Rendering",
+      "Hidden Surface Removal",
+      "Texture Mapping",
+      "Animation"
+    ],
+    "application_domains": [
+      "Game Development",
+      "Interactive Web Applications",
+      "Virtual Reality",
+      "Scientific Visualization"
+    ],
+    "engineering_aspects": [
+      "Event-Driven Programming",
+      "Shader Programming",
+      "GPU Resource Management",
+      "Buffer Blending"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "WebGL",
+      "Google Classroom"
+    ],
+    "systems_platforms_explicit": [
+      "GPU",
+      "CPU"
+    ],
+    "technologies_inferred_strong": [
+      "HTML5 Canvas",
+      "GLSL (OpenGL Shading Language)"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "навички програмування на мові високого рівня"
+      ],
+      "evidence": [
+        "При вивченні дисципліни використовуються знання... навички програмування на мові високого рівня"
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "знання лінійної алгебри",
+        "знання векторів, матриць",
+        "вміння розв'язувати системи рівнянь"
+      ],
+      "evidence": [
+        "При вивченні дисципліни використовуються знання... лінійної алгебри... знання векторів, матриць"
+      ]
+    },
+    {
+      "skill_id": "geometry_and_trigonometry",
+      "skill_label": "Geometry and Trigonometry",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "геометрії та тригонометрії"
+      ],
+      "evidence": [
+        "При вивченні дисципліни використовуються знання... геометрії та тригонометрії"
+      ]
+    },
+    {
+      "skill_id": "calculus_basics",
+      "skill_label": "Calculus Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розв'язування рівнянь, похідних, інтегралів"
+      ],
+      "evidence": [
+        "При вивченні дисципліни використовуються знання... розв'язування рівнянь, похідних, інтегралів"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "webgl_programming",
+      "skill_label": "WebGL Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування 3D-графіки",
+        "WebGL API",
+        "Створення найпростішої WebGL-програми"
+      ],
+      "evidence": [
+        "Принципи роботи WebGL API. Поняття примітивів (точки, лінії, трикутники) та їхні атрибути.",
+        "Основи створення найпростішої WebGL-програми."
+      ]
+    },
+    {
+      "skill_id": "3d_transformations",
+      "skill_label": "3D Transformations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Афінні геометричні перетворення",
+        "переміщення",
+        "обертання",
+        "масштабування"
+      ],
+      "evidence": [
+        "Вивчення афінних перетворень: переміщення (Translation), обертання (Rotation) та масштабування (Scaling)."
+      ]
+    },
+    {
+      "skill_id": "shader_programming",
+      "skill_label": "Shader Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Полігональне та вершинне затінення",
+        "Освітлення та затінення"
+      ],
+      "evidence": [
+        "Різні техніки затінення: полігональне, за методами Гуро та Фонга."
+      ]
+    },
+    {
+      "skill_id": "texture_mapping",
+      "skill_label": "Texture Mapping",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Текстурування об'єктів",
+        "Рельєфне текстурування",
+        "відображення текстур"
+      ],
+      "evidence": [
+        "Методи відображення 2D-зображень на 3D-об'єктах (UV-координати). Вступ до 3D-текстур та мапування оточення."
+      ]
+    },
+    {
+      "skill_id": "interactive_graphics_development",
+      "skill_label": "Interactive Graphics Development",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи анімації та взаємодії",
+        "Подійно-орієнтоване програмування"
+      ],
+      "evidence": [
+        "Створення подійно-орієнтованих програм у браузері. Робота з об'єктом подій. Принципи дизайну та розробки інтерактивних графічних інтерфейсів."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the physical and psychological foundations of color models (RGB, CMYK, HSB/HSL).",
+      "Comprehend the mathematical principles of 3D graphics, including vectors, matrices, affine transformations, and projections.",
+      "Understand local lighting models (Phong) and shading techniques (Gouraud, Phong)."
+    ],
+    "practical_implementation": [
+      "Develop interactive 3D web applications using JavaScript and WebGL API.",
+      "Implement event-driven programming architectures for handling user input in browser-based graphic environments.",
+      "Apply 2D textures to 3D objects using UV mapping and mipmapping techniques."
+    ],
+    "analysis_validation": [
+      "Analyze the computational complexity and visual differences between Gouraud and Phong shading.",
+      "Compare fundamental differences between rasterization pipelines and ray tracing algorithms."
+    ],
+    "architecture_design": [
+      "Design effective rendering loops and manage GPU resources, including frame buffers, depth buffers, and stencil buffers."
+    ],
+    "research_and_prototyping": [
+      "Investigate the evolution of GPU architectures and their impact on real-time interactive graphics rendering."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer Practicums (Coding Labs)"
+    ],
+    "expected_artifacts": [
+      "WebGL rendering applications",
+      "Animated 3D scenes",
+      "Textured and shaded 3D models"
+    ],
+    "implementation_tasks": [
+      "Creating foundational WebGL programs and rendering pipelines.",
+      "Handling user device inputs for interactive scene manipulation.",
+      "Calculating and composing transformation matrices for rotations and translations.",
+      "Implementing lighting and projection shadows."
+    ],
+    "engineering_practices": [
+      "Event-driven UI design",
+      "Matrix concatenation and optimization",
+      "Multipass rendering and buffer blending"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "linear_algebra",
+      "to_id": "3d_transformations",
+      "from_label": "Linear Algebra",
+      "to_label": "3D Transformations",
+      "relation": "enables",
+      "reason": "Matrix multiplication and vector operations are fundamentally required to implement affine transformations and projections in 3D space."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "webgl_programming",
+      "from_label": "Programming Fundamentals",
+      "to_label": "WebGL Programming",
+      "relation": "enables",
+      "reason": "General programming knowledge is necessary to write JavaScript code and manage the WebGL API state machine."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The underlying mathematics and geometry that power modern 3D rendering pipelines.",
+      "The differences between rendering techniques like rasterization and ray tracing."
+    ],
+    "what_student_can_build": [
+      "Interactive, browser-based 3D applications and scenes using raw WebGL.",
+      "Custom shaders for lighting, shadowing, and texturing."
+    ],
+    "what_student_can_apply": [
+      "JavaScript-based event handling for 3D interactions.",
+      "Mathematical transformations (matrices, quaternions) for object manipulation."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course focuses strongly on WebGL and JavaScript for 3D graphics.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та мультимедіа",
+      "evidence_text": "Вступ до середовищ програмування КГ та використання JavaScript для WebGL... Архітектура 2D та 3D додатків. Принципи роботи WebGL API."
+    },
+    {
+      "claim": "Mathematical foundations like matrices and vectors are a core requirement and learning outcome.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та мультимедіа",
+      "evidence_text": "Основні математичні поняття: скаляри, точки та вектори... Вступ до матриць та їх використання у 3D-графіці. Вивчення афінних перетворень: переміщення, обертання та масштабування."
+    },
+    {
+      "claim": "Practicums involve concrete coding tasks like setting up shaders, textures, and shadows.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та мультимедіа",
+      "evidence_text": "Основи створення найпростішої WebGL-програми... Освітлення та затінення... Робота з відображенням текстур... Проекційні тіні та конвеєр візуалізації."
+    }
+  ],
+  "confidence": "high"
+}

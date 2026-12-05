@@ -1,0 +1,330 @@
+{
+"status": "ok",
+"course_name": "Розроблення застосунків з використанням Spring Framework",
+"course_profile": {
+"one_sentence_summary": "Метою навчальної дисципліни є сформувати у студентів систему знань і вмінь, необхідних для проєктування та розроблення вебзастосунків на основі Spring Framework.",
+"short_summary": "Курс охоплює основи компонентно-базованого проєктування, використання Spring IoC, створення вебзастосунків (Spring MVC, Thymeleaf, JSP) та RESTful вебсервісів. Студенти навчаться взаємодіяти з СУБД через JDBC, JdbcTemplate, JdbcClient та Spring Data, а також декларативно керувати транзакціями.",
+"discipline_positioning": [
+"Інженерія програмного забезпечення",
+"Веб-розробка",
+"Back-end розробка"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "high"
+}
+},
+"domain_scores": [
+{
+"domain_id": "backend_development",
+"domain_label": "Back-end розробка",
+"score": 0.95
+},
+{
+"domain_id": "software_architecture",
+"domain_label": "Архітектура ПЗ",
+"score": 0.75
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 6,
+"lectures_used_count": 17,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Програмування",
+"Розробка вебзастосунків",
+"Back-end розробка"
+],
+"topic_tags": {
+"core_concepts": [
+"Inversion of Control (IoC)",
+"Dependency Injection (DI)",
+"RESTful вебсервіси",
+"Об'єктно-реляційне перетворення (ORM)"
+],
+"methods_models": [
+"Шаблон Model-View-Controller (MVC)",
+"Шаблон Front Controller",
+"Аспектно-орієнтоване програмування",
+"Декларативне керування транзакціями"
+],
+"data_modalities": [
+"JSON",
+"HTML-документи"
+],
+"problem_types": [
+"Валідація даних",
+"Взаємодія з СУБД",
+"Оброблення помилок"
+],
+"application_domains": [
+"Вебзастосунки",
+"Вебсервіси"
+],
+"engineering_aspects": [
+"Конфігурування застосунків",
+"Розгортання на вебсервері",
+"Тестування за допомогою Postman"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Java"
+],
+"libraries_frameworks_tools_explicit": [
+"Spring Framework",
+"Spring Boot",
+"Spring MVC",
+"Thymeleaf",
+"JSP",
+"Servlet API",
+"Swagger",
+"OpenAPI",
+"JDBC",
+"Spring Data",
+"Postman",
+"Lombok",
+"JPA"
+],
+"systems_platforms_explicit": [
+"Jakarta Persistence"
+],
+"technologies_inferred_strong": [
+"SQL"
+],
+"technologies_mentioned_in_resources_only": [
+"Java Development Kit Version 25"
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Основи програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"базовими знаннями з програмування"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування, структур даних та алгоритмів, баз даних."
+]
+},
+{
+"skill_id": "data_structures_algorithms",
+"skill_label": "Структури даних та алгоритми",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"структур даних та алгоритмів"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування, структур даних та алгоритмів, баз даних."
+]
+},
+{
+"skill_id": "databases_basics",
+"skill_label": "Основи баз даних",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"баз даних"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування, структур даних та алгоритмів, баз даних."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "spring_framework_development",
+"skill_label": "Розроблення застосунків на Spring Framework",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"здатність застосовувати Spring Framework та Spring Boot для розроблення застосунків"
+],
+"evidence": [
+"здатність застосовувати Spring Framework та Spring Boot для розроблення застосунків."
+]
+},
+{
+"skill_id": "web_applications_design",
+"skill_label": "Проєктування вебзастосунків та вебсервісів",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"проєктувати, реалізовувати та тестувати вебзастосунки і вебсервіси"
+],
+"evidence": [
+"здатність проєктувати, реалізовувати та тестувати вебзастосунки і вебсервіси."
+]
+},
+{
+"skill_id": "ioc_di_application",
+"skill_label": "Використання IoC та DI",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"застосовувати принципи інверсії управління (IoC) і впровадження залежностей (DI)"
+],
+"evidence": [
+"вміння застосовувати принципи інверсії управління (IoC) і впровадження залежностей (DI)."
+]
+},
+{
+"skill_id": "restful_api_development",
+"skill_label": "Створення RESTful веб-сервісів",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"RESTful веб-сервіси",
+"Створення RESTful вебсервісів за допомогою модуля Spring Web"
+],
+"evidence": [
+"вміння проєктувати та реалізовувати серверні компоненти, зокрема сервлети, JSP, RESTful веб-сервіси."
+]
+},
+{
+"skill_id": "database_integration",
+"skill_label": "Інтеграція баз даних",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інтегрувати бази даних через JPA та Spring Data",
+"організовувати взаємодію застосунків з базами даних"
+],
+"evidence": [
+"вміння інтегрувати бази даних через JPA та Spring Data, управляти транзакціями."
+]
+},
+{
+"skill_id": "spring_mvc_templating",
+"skill_label": "Шаблонізація веб-застосунків (Thymeleaf, JSP)",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"генерацією контента на боці сервера за допомогою шаблонізатора Thymeleaf та JSP"
+],
+"evidence": [
+"Навчитись створювати веб-застосунки з генерацією контента на боці сервера за допомогою шаблонізатора Thymeleaf та JSP."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння принципів Inversion of Control (IoC) та Dependency Injection (DI)",
+"Знання архітектурних шаблонів, зокрема MVC та Front Controller"
+],
+"practical_implementation": [
+"Створення вебзастосунків з використанням Spring Boot та Spring MVC",
+"Розробка RESTful вебсервісів та клієнтів (RestTemplate, WebClient)",
+"Взаємодія з СУБД через JDBC, JdbcTemplate, JdbcClient та Spring Data"
+],
+"analysis_validation": [
+"Валідація даних (JSR-303, JSR-380)",
+"Тестування вебсервісів за допомогою утиліти Postman"
+],
+"architecture_design": [
+"Проєктування багатошарових програмних рішень",
+"Організація взаємодії застосунків з базами даних з використанням об'єктно-реляційних перетворень"
+],
+"research_and_prototyping": []
+},
+"practical_components": {
+"lab_formats": [
+"Виконання лабораторних робіт у середовищі розроблення",
+"Робота в бригаді з індивідуальним захистом"
+],
+"expected_artifacts": [
+"Програмні застосунки на базі Spring Framework",
+"RESTful веб-сервіси",
+"Протоколи лабораторних робіт"
+],
+"implementation_tasks": [
+"Встановлення та налаштування середовища розроблення",
+"Створення та зв'язування компонентів через IoC",
+"Використання шаблонізаторів Thymeleaf та JSP",
+"Розроблення компонентів рівня доступу до даних"
+],
+"engineering_practices": [
+"Дотримання принципів SOLID",
+"Документування вебсервісів за допомогою Swagger та OpenAPI",
+"Декларативне керування транзакціями"
+]
+},
+"curricular_relations": [
+{
+"from_id": "ioc_di_application",
+"to_id": "spring_framework_development",
+"from_label": "Використання IoC та DI",
+"to_label": "Розроблення застосунків на Spring Framework",
+"relation": "supports",
+"reason": "Концепції інверсії управління та впровадження залежностей є фундаментальними для роботи зі Spring Framework."
+},
+{
+"from_id": "database_integration",
+"to_id": "restful_api_development",
+"from_label": "Інтеграція баз даних",
+"to_label": "Створення RESTful веб-сервісів",
+"relation": "extends",
+"reason": "Компоненти доступу до даних використовуються в REST API для здійснення CRUD-операцій з базою даних."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Принципи компонентно-базованого проєктування та багатошарової архітектури"
+],
+"what_student_can_build": [
+"Серверні вебзастосунки та RESTful вебсервіси на базі Spring Framework та реляційних баз даних"
+],
+"what_student_can_apply": [
+"Сучасні інструменти Java розробки, такі як Spring Boot, Spring Data, та Swagger"
+]
+},
+"evidence": [
+{
+"claim": "Курс вимагає базових знань з програмування, баз даних, структур даних та алгоритмів.",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Розроблення_застосунків_з_використанням_Spring_Framework_Букасов_25-26.pdf",
+"evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування, структур даних та алгоритмів, баз даних."
+},
+{
+"claim": "Студенти працюватимуть з RESTful архітектурою та інструментами документування.",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Розроблення_застосунків_з_використанням_Spring_Framework_Букасов_25-26.pdf",
+"evidence_text": "Документування вебсервісів за допомогою Swagger та OpenAPI."
+},
+{
+"claim": "Лабораторні роботи фокусуються на розробці компонентів доступу до даних та RESTful вебсервісів.",
+"source_type": "lab",
+"source_title": "ІСТ_3курс_Розроблення_застосунків_з_використанням_Spring_Framework_Букасов_25-26.pdf",
+"evidence_text": "Навчитися розробляти компоненти рівня доступу до даних за допомогою компонента JdbcTemplate та JdbcClient."
+}
+],
+"confidence": "high"
+}

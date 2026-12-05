@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "course_name": "Структури даних і алгоритми",
+  "discipline_tags": [
+    "Data Structures",
+    "Algorithms",
+    "C Programming",
+    "Sorting and Searching",
+    "Dynamic Programming",
+    "Recursion"
+  ],
+  "technology_tags_explicit": [
+    "C"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "High School Mathematics",
+    "A1 English proficiency"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers the C programming language, structural programming, time and space complexity, dynamic programming, and data structures such as arrays and matrices.",
+    "Topics also include linear and binary search, pattern matching (KMP, Rabin-Karp), various sorting algorithms (quicksort, merge sort, counting sort), and recursion.",
+    "Prerequisites explicitly list A1 English proficiency and high school level mathematical preparation."
+  ]
+}

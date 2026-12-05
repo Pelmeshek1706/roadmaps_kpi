@@ -1,0 +1,184 @@
+{
+  "status": "ok",
+  "course_name": "Основи клієнтської розробки",
+  "course_profile": {
+    "one_sentence_summary": "The course provides foundational knowledge and practical skills in client-side web development using HTML, CSS, JavaScript, and Git version control.",
+    "short_summary": "This frontend development course covers the creation of interactive web pages and collaborative project management. Students learn to structure documents with HTML, style them with CSS, add interactivity using JavaScript (including DOM manipulation and event handling), and manage team workflows using Git and GitHub.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Web Development",
+      "Frontend Development"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "frontend_development",
+      "domain_label": "Frontend Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.7
+    },
+    {
+      "domain_id": "web_design",
+      "domain_label": "Web Design",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the official syllabus detailing 18 lectures, 8 lab works, and independent study topics."
+  },
+  "discipline_tags": [
+    "Frontend Development",
+    "Web Technologies",
+    "Software Development Lifecycle"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Client-side Architecture",
+      "Document Object Model (DOM)",
+      "Browser Object Model (BOM)",
+      "Event Bubbling and Delegation",
+      "Version Control"
+    ],
+    "methods_models": [
+      "Semantic HTML Markup",
+      "CSS Positioning and Layout",
+      "Distributed Version Control Workflows"
+    ],
+    "data_modalities": [
+      "HTML Documents",
+      "CSS Stylesheets",
+      "JavaScript Objects"
+    ],
+    "problem_types": [
+      "User Interface Implementation",
+      "Client-side Interactivity",
+      "Code Merging and Conflict Resolution"
+    ],
+    "application_domains": [
+      "Web Applications",
+      "Websites"
+    ],
+    "engineering_aspects": [
+      "Collaborative Development",
+      "Code Versioning",
+      "UI/UX Implementation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Git"
+    ],
+    "systems_platforms_explicit": [
+      "GitHub"
+    ],
+    "technologies_inferred_strong": [
+      "Web Browsers"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Visual Studio Code"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові знання з основ програмування"
+      ],
+      "evidence": [
+        "Пререквізити: Базові знання з основ програмування"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "git_version_control",
+      "skill_label": "Git Version Control",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "систем контролю версій",
+        "Git",
+        "GitHub",
+        "командна робота"
+      ],
+      "evidence": [
+        "працювати з проєктом в СКВ, додавати проєкти, створювати гілки для розподілу функцій в проєкті",
+        "Усунути конфлікти за допомогою засобів СКВ."
+      ]
+    },
+    {
+      "skill_id": "html_markup",
+      "skill_label": "HTML Markup",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мови розмітки HTML",
+        "HTML. Структура документа"
+      ],
+      "evidence": [
+        "володіти мовою HTML, застосовувати її конструкції для побудови веб-сторінок"
+      ]
+    },
+    {
+      "skill_id": "css_styling",
+      "skill_label": "CSS Styling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "каскадних таблиць стилів CSS",
+        "верстки"
+      ],
+      "evidence": [
+        "володіти мовою ССЅ, застосовувати правила та конструкції для стилізації веб-сторінок"
+      ]
+    },
+    {
+      "skill_id": "javascript_programming",
+      "skill_label": "JavaScript Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мова JavaScript",
+        "написанням стриптів"
+      ],
+      "evidence": [
+        "володіти мовою JavaScript, писати скрипти"
+      ]
+    },
+    {
+      "skill_id": "dom_manipulation",
+      "skill

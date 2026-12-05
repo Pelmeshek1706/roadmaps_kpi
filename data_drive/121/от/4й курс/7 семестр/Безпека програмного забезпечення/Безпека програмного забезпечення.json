@@ -1,0 +1,427 @@
+{
+  "status": "ok",
+  "course_name": "Безпека програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Fourth-year information security course on protecting computer systems from unauthorized access: threat models, formal security models (Adept, Bell-LaPadula), password-based identification and logging, discretionary and mandatory access control, classical, symmetric (DES/3-DES) and asymmetric (RSA, ElGamal) cryptography, authentication, digital signatures, certificates and electronic payment systems.",
+    "short_summary": "Students study unauthorized access threats, leakage channels and intrusion schemes, the legal framework of information protection, provably sufficient security models (Adept, Denning, Landwehr, Bell-LaPadula), access monitors and anomaly-based security monitoring. They analyse password systems (requirements, Unix password storage, Anderson's formula, one- and two-way handshake), audit logs in Unix and Windows, access lists, rights inheritance and mandatory access with least privilege. Cryptography covers substitution and transposition ciphers, Vigenère and Wheatstone, stream ciphers, Shannon's secrecy systems, Lucifer, DES, 3-DES and its modes, Diffie-Hellman, RSA with modular arithmetic and fast exponentiation, large prime generation (Rabin test, Fermat), extended Euclid, cryptographic strength, ElGamal, trust establishment protocols, public key certificates, digital signatures, open-order protocols, electronic payment systems with cards, POS and processing centres, multilevel key management and SSL/SET. Labs build and verify prototype subsystems: discretionary access control, password identification with logs, challenge-response authentication, anomaly monitoring, big-number fast exponentiation, large prime generation, RSA and DES subsystems, plus an individual project.",
+    "discipline_positioning": [
+      "Normative 4th-year autumn course for OP 'Software Engineering of Computer Systems' (F2/121), taught by department ІПІ",
+      "Builds on Programming Fundamentals, Discrete Mathematics, Systems Programming, Algorithms and Data Structures, Software Engineering Components, Operating Systems and Networks; prepares for Pre-diploma Practice and the Diploma Project"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "information_security", "domain_label": "Information Security and Access Control", "score": 0.9 },
+    { "domain_id": "cryptography", "domain_label": "Cryptography", "score": 0.85 },
+    { "domain_id": "operating_systems", "domain_label": "OS Security Mechanisms", "score": 0.3 },
+    { "domain_id": "payment_systems", "domain_label": "Electronic Payment Systems", "score": 0.2 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Syllabus (2025) of department ІПІ written for OPs including 'Інженерія програмного забезпечення комп'ютерних систем', 4th year autumn. Detailed: 10 sections with topics, 18 lectures and 7 labs (including the РГР). Lecture videos and lab guides were not analysed."
+  },
+  "discipline_tags": [
+    "Information Security",
+    "Cryptography",
+    "Access Control",
+    "Authentication",
+    "Security Models",
+    "Digital Signatures",
+    "Electronic Payments"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "unauthorized access threats and leakage channels",
+      "active and passive intrusions",
+      "legal framework of information protection",
+      "provably sufficient security models",
+      "subject, rights vector and access monitor",
+      "security monitoring and statistical anomaly",
+      "password requirements and storage",
+      "audit logs",
+      "access lists and rights inheritance",
+      "mandatory access and least privilege",
+      "Shannon secrecy systems",
+      "one-way functions",
+      "public key certificates",
+      "digital signatures",
+      "electronic payment systems"
+    ],
+    "methods_models": [
+      "Adept, Denning and Landwehr models",
+      "Bell-LaPadula model",
+      "Anderson's formula",
+      "one- and two-way handshake",
+      "substitution, transposition, Vigenère and Wheatstone ciphers",
+      "stream ciphers (gamma encryption)",
+      "Lucifer, DES and 3-DES with modes",
+      "Diffie-Hellman",
+      "RSA with fast modular exponentiation",
+      "Rabin primality test and Fermat's little theorem",
+      "extended Euclidean algorithm",
+      "ElGamal",
+      "SSL and SET protocols"
+    ],
+    "data_modalities": [
+      "files and directories",
+      "passwords and logs",
+      "large integers",
+      "encrypted messages"
+    ],
+    "problem_types": [
+      "designing access control subsystems",
+      "authenticating users",
+      "detecting security anomalies",
+      "implementing and verifying cryptographic algorithms",
+      "estimating cryptographic strength"
+    ],
+    "application_domains": [
+      "protected distributed computer systems",
+      "operating system security",
+      "e-commerce and card payments"
+    ],
+    "engineering_aspects": [
+      "security administrator GUI",
+      "key management hierarchy",
+      "deployment of protection software on workstations and networks",
+      "step-by-step algorithm verification"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": ["Unix", "Windows"],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Основи програмування»"],
+      "evidence": ["Prerequisites section; labs implement prototype subsystems"]
+    },
+    {
+      "skill_id": "elementary_number_theory",
+      "skill_label": "Elementary number theory (modular arithmetic, primes, gcd)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Дискретна математика»"],
+      "evidence": ["Prerequisites section; RSA, Euclid and primality tests"]
+    },
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Discrete mathematics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Дискретна математика»"],
+      "evidence": ["Prerequisites section; matrix access models"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Data structures and algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Структури даних та алгоритми»"],
+      "evidence": ["Prerequisites section; directory trees in access control lab"]
+    },
+    {
+      "skill_id": "systems_programming_basics",
+      "skill_label": "Systems programming",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Системне програмування»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "os_kernel_architecture",
+      "skill_label": "Operating system internals",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Операційні системи»"],
+      "evidence": ["Prerequisites section; OS protection mechanisms"]
+    },
+    {
+      "skill_id": "linux_users_and_permissions",
+      "skill_label": "Unix users and file permissions",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Unix password storage, access lists and mandatory access"]
+    },
+    {
+      "skill_id": "tls_basics",
+      "skill_label": "TLS and computer networks",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Комп’ютерні мережі»"],
+      "evidence": ["Prerequisites section; SSL and trust protocols"]
+    },
+    {
+      "skill_id": "probability_theory_basics",
+      "skill_label": "Probability theory",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Password guessing probability (Anderson's formula), anomaly detection"]
+    },
+    {
+      "skill_id": "information_theory_entropy",
+      "skill_label": "Entropy",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Shannon secrecy systems and entropy maximization"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "security_threat_analysis",
+      "skill_label": "Analysing unauthorized access threats, leakage channels and intrusion schemes",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Основні напрямки загроз НСД та канали витоку інформації", "схеми активних та пасивних вторгнень"],
+      "evidence": ["Section 1"]
+    },
+    {
+      "skill_id": "security_models",
+      "skill_label": "Formal security models: Adept, Denning, Landwehr, Bell-LaPadula; access monitor",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделі систем доказово достатнього захисту", "Матрична модель системи захисту Белла і Ла-Падули"],
+      "evidence": ["Section 2"]
+    },
+    {
+      "skill_id": "access_control_implementation",
+      "skill_label": "Implementing discretionary and mandatory access control with access lists and least privilege",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Списки доступу та формування категорій користувачів", "Мандатні списки та реалізація принципу „мінімальних привілей”", "підсистеми дискретного управління доступом"],
+      "evidence": ["Section 4", "Lab 1"]
+    },
+    {
+      "skill_id": "authentication_mechanisms",
+      "skill_label": "Password-based identification, challenge-response authentication and their analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Ідентифікація користувачів на основі системи паролів", "Формула Андерсона", "„питань-відповідей” та таємних функцій"],
+      "evidence": ["Section 3", "Labs 2.1-2.2"]
+    },
+    {
+      "skill_id": "security_monitoring_logging",
+      "skill_label": "Security monitoring with audit logs and anomaly detection",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Log-журнали: реєстраційний та операційний", "підсистеми моніторингу для виявлення аномалій"],
+      "evidence": ["Topic 3.4", "Lab 3.1"]
+    },
+    {
+      "skill_id": "classical_cryptography",
+      "skill_label": "Classical ciphers and cryptanalysis (substitution, transposition, Vigenère, stream ciphers)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Шифрування на основі одно та багато алфавітних підстановок", "Шифр Віжинера", "Потокові шифри"],
+      "evidence": ["Section 5"]
+    },
+    {
+      "skill_id": "symmetric_cryptography",
+      "skill_label": "Symmetric encryption: Shannon principles, Lucifer, DES, 3-DES and modes",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Cтандарт шифрування DataEncryption Standard. (DES)", "Алгоритм 3-DES та чотири режими", "DES - підсистеми"],
+      "evidence": ["Section 6", "Lab 6"]
+    },
+    {
+      "skill_id": "asymmetric_cryptography",
+      "skill_label": "Public-key cryptography: Diffie-Hellman, RSA key generation and encryption, ElGamal",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Нове направлення в криптографії по Діффі і Хелману", "Система RSA", "Система шифрування Ель-Гамаля", "RSA - підсистеми управління ключами"],
+      "evidence": ["Sections 7-8", "Lab 5"]
+    },
+    {
+      "skill_id": "big_number_arithmetic_primality",
+      "skill_label": "Arbitrary-precision arithmetic, fast modular exponentiation and large prime generation",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["алгоритму швидкого дискретного потенцюювання та інших операцій з довільною довжиною операндів", "генерації великих простих чисел", "Тест Рабіна"],
+      "evidence": ["Topic 7.3", "Labs 3.2, 4"]
+    },
+    {
+      "skill_id": "crypto_strength_estimation",
+      "skill_label": "Estimating cryptographic strength and implementation complexity",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Оцінки криптостійкості алгоритму RSA", "оцінити крипостійкості алгоритмів"],
+      "evidence": ["Topic 8.1", "Learning outcomes"]
+    },
+    {
+      "skill_id": "digital_signatures_pki",
+      "skill_label": "Digital signatures, public key certificates and trust protocols",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Поняття сертифікату відкритого ключа", "Поняття цифрового підпису", "Протоколи встановлення зв’язку"],
+      "evidence": ["Section 9"]
+    },
+    {
+      "skill_id": "payment_systems_security",
+      "skill_label": "Structure and security of electronic payment systems (cards, POS, processing, SSL/SET)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Системи електронних платежів", "POS- термінали", "Протоколи SSL та SET"],
+      "evidence": ["Section 10"]
+    },
+    {
+      "skill_id": "information_security_regulations",
+      "skill_label": "Legal framework and security evaluation criteria (confidentiality, integrity, availability, accountability)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Нормативно-правова база захисту інформації", "конфіденційності, цілісності, доступності, контрольованості"],
+      "evidence": ["Topic 2.1", "Knowledge outcomes"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain formal security models and access control mechanisms in operating systems",
+      "Explain symmetric and asymmetric cryptosystems and their strength",
+      "Explain authentication protocols, certificates and digital signatures"
+    ],
+    "practical_implementation": [
+      "Implement discretionary access control for a storage medium",
+      "Implement password and challenge-response authentication with logs",
+      "Implement RSA and DES subsystems with key management",
+      "Implement big-number arithmetic and prime generation"
+    ],
+    "analysis_validation": [
+      "Evaluate password system characteristics",
+      "Estimate cryptographic strength",
+      "Detect anomalies in security monitoring"
+    ],
+    "architecture_design": [
+      "Design protection subsystems and a security administrator console"
+    ],
+    "research_and_prototyping": [
+      "Run model experiments and verify algorithms step by step"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 labs with prototype security subsystems",
+      "Individual project (РГР) with AI tools",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Prototype programs with verification results and reports",
+      "Security administrator interface"
+    ],
+    "implementation_tasks": [
+      "Discretionary access control for a directory tree",
+      "Password identification with logs",
+      "Challenge-response authentication",
+      "Anomaly monitoring",
+      "Fast modular exponentiation with arbitrary-length operands",
+      "Large prime generation database",
+      "RSA subsystem",
+      "DES subsystem"
+    ],
+    "engineering_practices": [
+      "Step-by-step algorithm verification",
+      "Model experiments"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "elementary_number_theory", "to_id": "asymmetric_cryptography", "from_label": "Number theory", "to_label": "Asymmetric cryptography", "relation": "enables", "reason": "RSA and ElGamal use modular arithmetic" },
+    { "from_id": "elementary_number_theory", "to_id": "big_number_arithmetic_primality", "from_label": "Number theory", "to_label": "Prime generation", "relation": "enables", "reason": "Primality tests rely on Fermat's theorem" },
+    { "from_id": "big_number_arithmetic_primality", "to_id": "asymmetric_cryptography", "from_label": "Big-number arithmetic", "to_label": "Asymmetric cryptography", "relation": "supports", "reason": "RSA keys need large primes and fast exponentiation" },
+    { "from_id": "information_theory_entropy", "to_id": "symmetric_cryptography", "from_label": "Entropy", "to_label": "Symmetric cryptography", "relation": "supports", "reason": "Shannon secrecy theory" },
+    { "from_id": "classical_cryptography", "to_id": "symmetric_cryptography", "from_label": "Classical ciphers", "to_label": "Symmetric cryptography", "relation": "enables", "reason": "DES combines substitutions and permutations" },
+    { "from_id": "security_models", "to_id": "access_control_implementation", "from_label": "Security models", "to_label": "Access control", "relation": "enables", "reason": "Access control implements the matrix model" },
+    { "from_id": "linux_users_and_permissions", "to_id": "access_control_implementation", "from_label": "Unix permissions", "to_label": "Access control", "relation": "supports", "reason": "Unix ACLs and mandatory access are examples" },
+    { "from_id": "probability_theory_basics", "to_id": "authentication_mechanisms", "from_label": "Probability", "to_label": "Authentication", "relation": "supports", "reason": "Password strength is estimated probabilistically" },
+    { "from_id": "asymmetric_cryptography", "to_id": "digital_signatures_pki", "from_label": "Asymmetric cryptography", "to_label": "Digital signatures and PKI", "relation": "enables", "reason": "Signatures and certificates use public keys" },
+    { "from_id": "asymmetric_cryptography", "to_id": "crypto_strength_estimation", "from_label": "Asymmetric cryptography", "to_label": "Strength estimation", "relation": "supports", "reason": "RSA strength is compared with DES" },
+    { "from_id": "digital_signatures_pki", "to_id": "payment_systems_security", "from_label": "Digital signatures", "to_label": "Payment security", "relation": "applies_to", "reason": "SET uses signature hierarchies" },
+    { "from_id": "authentication_mechanisms", "to_id": "security_monitoring_logging", "from_label": "Authentication", "to_label": "Monitoring and logging", "relation": "supports", "reason": "Login events are logged and monitored" },
+    { "from_id": "security_threat_analysis", "to_id": "security_models", "from_label": "Threat analysis", "to_label": "Security models", "relation": "enables", "reason": "Models are built against identified threats" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How access control, authentication and cryptography protect computer systems",
+      "Why RSA, DES and certificates are secure and where their limits are"
+    ],
+    "what_student_can_build": [
+      "Access control, authentication, monitoring and encryption subsystems",
+      "RSA and DES implementations with key management"
+    ],
+    "what_student_can_apply": [
+      "Least-privilege access design and password policies",
+      "Cryptographic primitives and signatures in software systems"
+    ]
+  },
+  "evidence": [
+    { "claim": "Syllabus written for ІПЗКС", "source_type": "syllabus", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025", "evidence_text": "Освітня програма Інженерія програмного забезпечення комп’ютерних систем" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025", "evidence_text": "«Основи програмування», «Дискретна математика», «Системне програмування»" },
+    { "claim": "Bell-LaPadula", "source_type": "syllabus", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025", "evidence_text": "Матрична модель системи захисту Белла і Ла-Падули" },
+    { "claim": "RSA lab", "source_type": "lab", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025 — ЛР5", "evidence_text": "RSA - підсистеми управління ключами, шифрування та дешифрування повідомлень" },
+    { "claim": "Prime generation lab", "source_type": "lab", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025 — ЛР4", "evidence_text": "алгоритмів генерації великих простих чисел" }
+  ],
+  "confidence": "high"
+}

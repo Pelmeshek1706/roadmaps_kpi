@@ -1,0 +1,448 @@
+{
+  "status": "ok",
+  "course_name": "Розробка програмного забезпечення на платформі Node.js",
+  "course_profile": {
+    "one_sentence_summary": "Цей курс формує теоретичні знання та практичні навички створення сучасних бекенд-застосунків на платформі Node.js, охоплюючи проєктування архітектури, асинхронну обробку даних, тестування та розгортання.",
+    "short_summary": "Курс охоплює повний цикл розробки програмного забезпечення для платформи Node.js. Студенти вивчають асинхронне та конкурентне програмування, проєктування архітектури (MVC, CQRS), клієнт-серверну взаємодію (REST, GraphQL, WebSocket), інтеграцію з базами даних через ORM, налаштування CI/CD, тестування, профілювання продуктивності та рефакторинг коду на TypeScript.",
+    "discipline_positioning": [
+      "Бекенд-розробка",
+      "Інженерія програмного забезпечення",
+      "Веб-технології"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.90
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано офіційний силабус дисципліни, включаючи 18 тем лекцій та 8 лабораторних робіт."
+  },
+  "discipline_tags": [
+    "Інженерія програмного забезпечення",
+    "Бекенд-розробка",
+    "Веб-розробка",
+    "Архітектура програмного забезпечення"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "асинхронне програмування",
+      "Event Loop",
+      "конкурентне програмування",
+      "клієнт-серверна взаємодія",
+      "системи типів"
+    ],
+    "methods_models": [
+      "CQRS",
+      "MVC",
+      "шарова архітектура",
+      "REST API",
+      "GraphQL",
+      "UML-моделювання",
+      "мікросервіси"
+    ],
+    "data_modalities": [
+      "віддалені джерела даних",
+      "бази даних",
+      "кеш"
+    ],
+    "problem_types": [
+      "оптимізація продуктивності",
+      "аналіз ботлнеків",
+      "синхронізація даних",
+      "обробка помилок"
+    ],
+    "application_domains": [
+      "серверне програмне забезпечення",
+      "веб-застосунки",
+      "стартап-проєкти"
+    ],
+    "engineering_aspects": [
+      "налаштування CI/CD",
+      "профілювання CPU та RAM",
+      "мутаційне тестування",
+      "рефакторинг",
+      "контроль версій"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Node.js",
+      "NPM",
+      "Redis",
+      "Libuv",
+      "GitHub Actions",
+      "Lighthouse",
+      "Worker Threads",
+      "EventEmitter",
+      "UML"
+    ],
+    "systems_platforms_explicit": [
+      "GitHub"
+    ],
+    "technologies_inferred_strong": [
+      "Git",
+      "Jest",
+      "Express.js"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Основи програмування",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з програмування (змінні, типи даних, керуючі конструкції, функції, модульна організація коду)"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з програмування (змінні, типи даних, керуючі конструкції, функції, модульна організація коду)."
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Структури даних та алгоритми",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розуміння основ алгоритмів та структур даних"
+      ],
+      "evidence": [
+        "Пререквізити: розуміння основ алгоритмів та структур даних."
+      ]
+    },
+    {
+      "skill_id": "database_basics",
+      "skill_label": "Основи баз даних",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з баз даних (реляційна модель, SQL-запити)"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з баз даних (реляційна модель, SQL-запити)."
+      ]
+    },
+    {
+      "skill_id": "software_modeling_basics",
+      "skill_label": "Основи моделювання ПЗ",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "загальне уявлення про моделювання програмного забезпечення"
+      ],
+      "evidence": [
+        "Пререквізити: загальне уявлення про моделювання програмного забезпечення."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "nodejs_development",
+      "skill_label": "Розробка на платформі Node.js",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки застосунків для платформи Node.js",
+        "створення програмних продуктів повного циклу на платформі Node.js"
+      ],
+      "evidence": [
+        "Досвід: створення програмних продуктів повного циклу на платформі Node.js із застосуванням сучасних практик промислової розробки."
+      ]
+    },
+    {
+      "skill_id": "asynchronous_programming",
+      "skill_label": "Асинхронне програмування",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "асинхронного та конкурентного програмування",
+        "асинхронні примітиви та патерни",
+        "Event Loop"
+      ],
+      "evidence": [
+        "Уміння: використовувати асинхронні примітиви та патерни для побудови ефективних застосунків."
+      ]
+    },
+    {
+      "skill_id": "software_architecture_design",
+      "skill_label": "Проєктування архітектури ПЗ",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "проєктування та моделювання архітектури",
+        "UML-діаграми",
+        "декомпозиція на модулі"
+      ],
+      "evidence": [
+        "Уміння: застосовувати методи проєктування та моделювання архітектури для реалізації програмних продуктів."
+      ]
+    },
+    {
+      "skill_id": "api_development",
+      "skill_label": "Розробка API",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "клієнт-серверна взаємодія",
+        "REST API, HTTP-протокол, WebSocket, GraphQL"
+      ],
+      "evidence": [
+        "Уміння: реалізовувати клієнт-серверну взаємодію."
+      ]
+    },
+    {
+      "skill_id": "database_integration",
+      "skill_label": "Інтеграція з базами даних",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтеграція з віддаленими джерелами даних",
+        "ORM, Query Builder"
+      ],
+      "evidence": [
+        "Уміння: реалізовувати... інтеграцію з віддаленими джерелами даних."
+      ]
+    },
+    {
+      "skill_id": "software_testing",
+      "skill_label": "Тестування ПЗ",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування програмного забезпечення",
+        "Unit, інтеграційне, Е2Е, мутаційне"
+      ],
+      "evidence": [
+        "Лабораторна робота 5: Покрити модуль Unit-тестами, налаштувати інтеграційні та Е2Е тести, провести мутаційне тестування."
+      ]
+    },
+    {
+      "skill_id": "ci_cd_pipeline_setup",
+      "skill_label": "Налаштування CI/CD",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "CI/CD процеси",
+        "розгортати програмне забезпечення",
+        "GitHub Actions"
+      ],
+      "evidence": [
+        "Уміння: налаштовувати CI/CD процеси та розгортати програмне забезпечення."
+      ]
+    },
+    {
+      "skill_id": "performance_optimization",
+      "skill_label": "Оптимізація продуктивності",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "оптимізувати продуктивність застосунків",
+        "аналіз ботлнеків",
+        "Lighthouse, Web Vitals"
+      ],
+      "evidence": [
+        "Уміння: аналізувати та оптимізувати продуктивність застосунків."
+      ]
+    },
+    {
+      "skill_id": "typescript_programming",
+      "skill_label": "Програмування на TypeScript",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "TypeScript",
+        "основ системи типів"
+      ],
+      "evidence": [
+        "Знання: основ системи типів TypeScript. Лабораторна робота 8: переписати на TypeScript."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння архітектури платформи Node.js, неблокуючої моделі вводу-виводу та роботи Event Loop.",
+      "Знання моделей конкурентного програмування (потоки, процеси, акторна модель) та їх застосування в Node.js.",
+      "Розуміння загальних принципів проєктування архітектури ПЗ (шарова архітектура, MVC, CQRS)."
+    ],
+    "practical_implementation": [
+      "Розробка та налаштування повноцінного бекенд-застосунку з використанням менеджерів пакетів, лінтерів та форматерів.",
+      "Реалізація клієнт-серверної взаємодії за допомогою REST API, WebSocket та GraphQL.",
+      "Інтеграція застосунку з базами даних через ORM та використання кешування (Redis)."
+    ],
+    "analysis_validation": [
+      "Проведення юніт, інтеграційного, E2E та мутаційного тестування програмного забезпечення.",
+      "Профілювання CPU та RAM, аналіз запитів до БД та метрик фронтенду (Lighthouse)."
+    ],
+    "architecture_design": [
+      "Моделювання предметної області та проєктування архітектури системи за допомогою UML-діаграм.",
+      "Декомпозиція системи на модулі та рефакторинг монолітного коду у незалежні бібліотеки."
+    ],
+    "research_and_prototyping": [
+      "Створення інтерактивного прототипу власного стартапу з подальшою інтеграцією реальних баз даних та розгортанням у хмарі."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Індивідуальна робота над проєктом-стартапом",
+      "Поетапна імплементація (від прототипу до розгортання)",
+      "Захист коду та архітектурних рішень",
+      "Командна розробка"
+    ],
+    "expected_artifacts": [
+      "Вихідний код у репозиторії GitHub",
+      "UML та ER-діаграми архітектури",
+      "Налаштовані CI/CD пайплайни (GitHub Actions)",
+      "Розгорнутий на стейдж-сервері застосунок"
+    ],
+    "implementation_tasks": [
+      "Налаштування середовища (лінтери, Git-hooks)",
+      "Розробка інтерактивного прототипу на статичних даних",
+      "Інтеграція застосунку з реальною БД",
+      "Покриття коду тестами",
+      "Налаштування автоматичного розгортання",
+      "Аналіз ботлнеків та переписування модуля на TypeScript"
+    ],
+    "engineering_practices": [
+      "Continuous Integration / Continuous Deployment (CI/CD)",
+      "Code review та використання лінтерів",
+      "Написання автоматизованих тестів",
+      "Профілювання та моніторинг продуктивності",
+      "Рефакторинг та використання суворої типізації"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "nodejs_development",
+      "from_label": "Основи програмування",
+      "to_label": "Розробка на платформі Node.js",
+      "relation": "enables",
+      "reason": "Базові знання змінних, типів даних та функцій є необхідними для початку написання коду для Node.js."
+    },
+    {
+      "from_id": "nodejs_development",
+      "to_id": "asynchronous_programming",
+      "from_label": "Розробка на платформі Node.js",
+      "to_label": "Асинхронне програмування",
+      "relation": "requires",
+      "reason": "Ефективна розробка на Node.js вимагає глибокого розуміння асинхронної природи JavaScript та Event Loop."
+    },
+    {
+      "from_id": "software_modeling_basics",
+      "to_id": "software_architecture_design",
+      "from_label": "Основи моделювання ПЗ",
+      "to_label": "Проєктування архітектури ПЗ",
+      "relation": "supports",
+      "reason": "Загальне уявлення про моделювання допомагає у створенні UML-діаграм та проєктуванні шарової архітектури."
+    },
+    {
+      "from_id": "database_basics",
+      "to_id": "database_integration",
+      "from_label": "Основи баз даних",
+      "to_label": "Інтеграція з базами даних",
+      "relation": "enables",
+      "reason": "Знання реляційної моделі та SQL необхідні для правильного використання ORM та Query Builder."
+    },
+    {
+      "from_id": "typescript_programming",
+      "to_id": "nodejs_development",
+      "from_label": "Програмування на TypeScript",
+      "to_label": "Розробка на платформі Node.js",
+      "relation": "extends",
+      "reason": "Використання TypeScript розширює можливості розробки на Node.js завдяки статичній типізації та кращому контролю помилок."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Внутрішню архітектуру Node.js, роботу Event Loop та механізми асинхронного виконання коду.",
+      "Принципи побудови масштабованої серверної архітектури та організації клієнт-серверної взаємодії."
+    ],
+    "what_student_can_build": [
+      "Повноцінні серверні застосунки та мікросервіси з використанням Node.js та TypeScript.",
+      "Надійні REST/GraphQL API з підключенням до баз даних та кешуванням.",
+      "Автоматизовані CI/CD пайплайни для тестування та розгортання коду."
+    ],
+    "what_student_can_apply": [
+      "Сучасні практики забезпечення якості ПЗ через різнорівневе тестування.",
+      "Інструменти профілювання для пошуку та оптимізації вузьких місць (ботлнеків) у продуктивності."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс охоплює повний цикл розробки програмного продукту, включаючи архітектуру, тестування та розгортання.",
+      "source_type": "syllabus",
+      "source_title": "Опис навчальної дисципліни, її мета, предмет вивчання та результати навчання",
+      "evidence_text": "Метою дисципліни... є набуття ключових фахових компетентностей... створення сучасних програмних продуктів на платформі Node.js, включаючи проєктування архітектури, організацію асинхронної обробки даних, роботу з віддаленими джерелами даних, тестування, розгортання та оптимізацію продуктивності."
+    },
+    {
+      "claim": "Для успішного проходження курсу необхідні базові навички програмування та розуміння баз даних.",
+      "source_type": "syllabus",
+      "source_title": "Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Пререквізити: базові знання з програмування (змінні, типи даних, керуючі конструкції, функції, модульна організація коду), розуміння основ алгоритмів та структур даних, базові знання з баз даних."
+    },
+    {
+      "claim": "Лабораторні роботи побудовані навколо створення власного стартап-проєкту та його оптимізації.",
+      "source_type": "lab",
+      "source_title": "Лабораторні заняття",
+      "evidence_text": "Студенти працюють над власним проєктом-стартапом протягом семестру... Лабораторна робота 8. Оптимізація ботлнеків та винесення коду в бібліотеку: Визначити вразливий модуль, проаналізувати проблеми дизайну, абстрагувати модуль... переписати на TypeScript."
+    }
+  ],
+  "confidence": "high"
+}

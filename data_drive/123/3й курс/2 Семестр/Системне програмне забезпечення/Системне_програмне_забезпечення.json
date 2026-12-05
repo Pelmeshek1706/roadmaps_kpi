@@ -1,0 +1,398 @@
+{
+  "status": "ok",
+  "course_name": "System Software",
+  "course_profile": {
+    "one_sentence_summary": "An in-depth study of the principles of operation, design, and implementation of general-purpose operating system kernels, focusing on process management, multi-threading, file systems, and memory management.",
+    "short_summary": "This course provides comprehensive knowledge on solving low-level kernel tasks. Students explore Unix-like and other kernel architectures, studying execution environments, hardware and software interrupts, system calls, synchronization, virtual and physical memory management, and file system abstractions. Practical labs require students to implement complex kernel-level mechanisms such as custom memory allocators, page replacement algorithms, and file system components.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "System Programming",
+      "Operating Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "operating_systems",
+      "domain_label": "Operating Systems",
+      "score": 0.95
+    },
+    {
+      "domain_id": "system_programming",
+      "domain_label": "System Programming",
+      "score": 0.85
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.60
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the official university course syllabus (Силабус), which provides a comprehensive outline of theoretical topics, explicitly listed prerequisites, and a specific list of practical laboratory implementation choices."
+  },
+  "discipline_tags": [
+    "Operating Systems",
+    "System Architecture",
+    "Low-Level Programming",
+    "Computer Engineering"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Operating System Kernels",
+      "Process Management",
+      "Context Switching",
+      "Interrupts",
+      "System Calls",
+      "Multi-threading",
+      "Virtual Memory",
+      "File Systems"
+    ],
+    "methods_models": [
+      "Monolithic Kernel",
+      "Microkernel",
+      "Thread Models (N:1, 1:1, N:M)",
+      "Virtual File System (VFS)",
+      "Stackable File Systems",
+      "Journaling",
+      "Segmentation",
+      "Paging",
+      "Page Replacement Algorithms",
+      "Copy-on-write"
+    ],
+    "data_modalities": [
+      "Memory Pages",
+      "File Descriptors"
+    ],
+    "problem_types": [
+      "Concurrency",
+      "Thread Synchronization",
+      "Resource Allocation",
+      "Hardware Interrupt Handling",
+      "Memory Fragmentation"
+    ],
+    "application_domains": [
+      "Kernel Development",
+      "Systems Engineering"
+    ],
+    "engineering_aspects": [
+      "Low-level Implementation",
+      "Memory Allocator Design",
+      "Algorithm Implementation",
+      "Source Code Analysis"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "Unix"
+    ],
+    "technologies_inferred_strong": [
+      "C",
+      "C++",
+      "POSIX"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: Програмування..."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... Структури даних та алгоритми..."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture",
+      "skill_label": "Computer Architecture",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп'ютерів"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... Архітектура комп'ютерів..."
+      ]
+    },
+    {
+      "skill_id": "system_programming",
+      "skill_label": "System Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системне програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... Системне програмування."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "os_kernel_architecture",
+      "skill_label": "OS Kernel Architecture Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розуміння принципів функціонування ядра операційної системи",
+        "Монолітне ядро та мікроядро"
+      ],
+      "evidence": [
+        "За результатами вивчення дисципліни студент має мати розуміння принципів функціонування ядра операційної системи загального призначення"
+      ]
+    },
+    {
+      "skill_id": "process_and_thread_management",
+      "skill_label": "Process and Thread Management",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління процесами",
+        "Підтримування багатопотокових програм"
+      ],
+      "evidence": [
+        "Дисципліна має підготувати студентів до розуміння частин вихідних кодів ... які реалізують управління процесами та потоками"
+      ]
+    },
+    {
+      "skill_id": "memory_allocator_implementation",
+      "skill_label": "Memory Allocator Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алокатор пам'яті загального призначення з використанням тегів",
+        "Алокатор пам'яті загального призначення з використанням розподілу slab"
+      ],
+      "evidence": [
+        "Лабораторні роботи: 1. Алокатор пам'яті загального призначення з використанням тегів 2. Алокатор пам'яті загального призначення з використанням розподілу slab"
+      ]
+    },
+    {
+      "skill_id": "page_replacement_implementation",
+      "skill_label": "Page Replacement Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми заміни сторінок"
+      ],
+      "evidence": [
+        "Лабораторні роботи: 3. Алгоритми заміни сторінок"
+      ]
+    },
+    {
+      "skill_id": "file_system_design",
+      "skill_label": "File System Architecture & Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Файлові системи",
+        "Віртуальна файлова система"
+      ],
+      "evidence": [
+        "Лабораторні роботи: 4. Файлова система, частина 1 5. Файлова система, частина 2"
+      ]
+    },
+    {
+      "skill_id": "concurrency_and_synchronization",
+      "skill_label": "Concurrency and Synchronization Mechanisms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Синхронізація, атомарні дії",
+        "Синхронізація, бар'єр компілятора",
+        "Синхронізація, бар'єр пам'яті"
+      ],
+      "evidence": [
+        "Тема 2.1. ... Синхронізація, атомарні дії. Синхронізація, бар'єр компілятора. Синхронізація, бар'єр пам'яті."
+      ]
+    },
+    {
+      "skill_id": "interrupt_and_syscall_handling",
+      "skill_label": "Interrupt and System Call Handling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Системні виклики",
+        "Опрацювання апаратних переривань"
+      ],
+      "evidence": [
+        "Тема 1.3. Перехід у режим ядра ... Апаратні переривання. Програмні переривання.",
+        "Тема 1.5. Системні виклики."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the principles of general-purpose OS kernel operation.",
+      "Analyze process state diagrams, context switching mechanics, and system call execution.",
+      "Compare monolithic kernel and microkernel architectures.",
+      "Understand various multi-threading models (N:1, 1:1, N:M) and concurrency synchronization mechanisms.",
+      "Understand virtual memory concepts including segmentation, paging, address translation, and page replacement strategies.",
+      "Analyze file system abstractions, including Virtual File Systems (VFS), stackable, synthetic, and journaled file systems."
+    ],
+    "practical_implementation": [
+      "Implement a general-purpose memory allocator using tag-based or slab allocation strategies.",
+      "Implement and test page replacement algorithms.",
+      "Develop components of a file system."
+    ],
+    "analysis_validation": [
+      "Analyze parts of existing general-purpose OS kernel source codes."
+    ],
+    "architecture_design": [
+      "Design low-level software components capable of functioning securely within a system's memory hierarchy and CPU execution modes."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Independent implementation projects",
+      "Algorithm design and coding",
+      "Lab reports"
+    ],
+    "expected_artifacts": [
+      "Memory allocator module (Tag-based or Slab)",
+      "Page replacement algorithm implementation",
+      "File system software components",
+      "Written lab reports"
+    ],
+    "implementation_tasks": [
+      "Developing a custom memory allocation system.",
+      "Programming page replacement logic based on theoretical models.",
+      "Structuring and coding elements of a file system."
+    ],
+    "engineering_practices": [
+      "Low-level software implementation.",
+      "Applying data structures for system resource management.",
+      "Independent problem solving."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "memory_allocator_implementation",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Memory Allocator Implementation",
+      "relation": "enables",
+      "reason": "Basic programming skills are strictly necessary to implement low-level allocators."
+    },
+    {
+      "from_id": "data_structures_and_algorithms",
+      "to_id": "memory_allocator_implementation",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Memory Allocator Implementation",
+      "relation": "applies_to",
+      "reason": "Writing allocators and paging systems relies heavily on trees, lists, and hashing structures."
+    },
+    {
+      "from_id": "computer_architecture",
+      "to_id": "interrupt_and_syscall_handling",
+      "from_label": "Computer Architecture",
+      "to_label": "Interrupt and System Call Handling",
+      "relation": "supports",
+      "reason": "Understanding processor execution modes and hardware interrupts requires computer architecture foundations."
+    },
+    {
+      "from_id": "system_programming",
+      "to_id": "os_kernel_architecture",
+      "from_label": "System Programming",
+      "to_label": "OS Kernel Architecture Analysis",
+      "relation": "extends",
+      "reason": "This course deeply extends basic system programming into kernel space execution."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How modern operating system kernels transition between user and kernel modes, handle interrupts, and manage processes.",
+      "The underlying mechanics of thread synchronization, atomic actions, and memory barriers.",
+      "How memory is segmented, paged, and shared at the lowest software levels.",
+      "How file systems are layered through virtual file system abstractions."
+    ],
+    "what_student_can_build": [
+      "Custom memory allocators utilizing tag-based or slab distribution methods.",
+      "Simulations or real implementations of page replacement algorithms.",
+      "Structural components of low-level file systems."
+    ],
+    "what_student_can_apply": [
+      "Source code reading and analysis skills applied to real-world OS kernel repositories.",
+      "Advanced system-level knowledge for writing highly efficient application and system software."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course focuses on the principles of OS kernel design, specifically UNIX-like systems.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Дисципліна «Системне програмне забезпечення» спрямована на вивчення принципів функціонування, проєктування та реалізацій ядер операційних систем загального призначення. За основу взято реалізації ядер Unix-подібних систем"
+    },
+    {
+      "claim": "Prerequisites include programming, algorithms, computer architecture, and system programming.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Необхідні дисципліни: Програмування, Структури даних та алгоритми, Архітектура комп'ютерів, Системне програмування."
+    },
+    {
+      "claim": "Students implement custom memory allocators in labs.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "1. Алокатор пам'яті загального призначення з використанням тегів. 2. Алокатор пам'яті загального призначення з використанням розподілу slab"
+    },
+    {
+      "claim": "The course covers specific thread synchronization mechanisms including memory barriers.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Тема 2.1. ... Синхронізація, атомарні дії. Синхронізація, бар'єр компілятора. Синхронізація, бар'єр пам'яті."
+    }
+  ],
+  "confidence": "high"
+}

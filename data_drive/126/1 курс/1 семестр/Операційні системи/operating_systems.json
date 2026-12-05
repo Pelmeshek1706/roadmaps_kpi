@@ -1,0 +1,773 @@
+{
+  "status": "ok",
+  "course_name": "Operating Systems",
+  "course_profile": {
+    "one_sentence_summary": "An introductory operating systems course combining theoretical study of resource management, networking, and security with guided Windows administration exercises.",
+    "short_summary": "The course covers computer and operating system architecture, processes and threads, scheduling, synchronization, memory management, file systems, and input/output. It also introduces Windows networking, TCP/IP, authentication, and cryptographic security. Four computer practicums address local users and groups, file and folder permissions, local security policies, and command-line network inspection and routing-table modification. The syllabus does not establish programming projects, operating system implementation, or advanced administration competence.",
+    "discipline_positioning": [
+      "Foundational operating systems education within information systems and technologies",
+      "Introductory Windows system administration and network security",
+      "Preparation for subsequent courses in Computer Networks, Computer Systems Architecture, and Information Systems Security"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "operating_systems",
+      "domain_label": "Operating Systems",
+      "score": 0.98
+    },
+    {
+      "domain_id": "system_administration",
+      "domain_label": "System Administration",
+      "score": 0.6
+    },
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 0.5
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity",
+      "score": 0.45
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 4,
+    "lectures_used_count": 13,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "All nine pages of the supplied official syllabus were read. The counts represent four embedded practicum descriptions and thirteen separately listed lecture-outline entries covering sixteen numbered lectures; they do not represent separately accessed laboratory manuals or full lecture notes. Bibliographic links and the course classroom were not accessed. The accompanying base_prompt.md supplies extraction instructions and is not an additional course source. Theory-only skills are assigned awareness level 1, and directly described practical activities are assigned guided-application level 2. Specific programming languages, command names, code deliverables, and independent implementation requirements are not established. The syllabus inconsistently names the educational program in its metadata and introductory description; no robotics specialization is inferred from that inconsistency. Broad program-level outcomes are not treated as proof that this course teaches database development, web development, or object-oriented programming."
+  },
+  "discipline_tags": [
+    "Operating Systems",
+    "System Administration",
+    "Computer Networks",
+    "Information Security",
+    "Computer Architecture"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Operating system functions and classification",
+      "Computer hardware and program execution",
+      "Processes and threads",
+      "Context switching and interrupts",
+      "CPU scheduling",
+      "Process synchronization",
+      "Virtual memory and address translation",
+      "File system organization",
+      "Input/output subsystems",
+      "Windows networking architecture",
+      "User accounts and group membership",
+      "Workgroups, domains, and domain trust",
+      "Authentication, authorization, and auditing",
+      "Confidentiality, integrity, and availability"
+    ],
+    "methods_models": [
+      "Von Neumann architecture",
+      "Preemptive and non-preemptive scheduling",
+      "Multilevel feedback queues",
+      "Peterson's algorithm",
+      "Bakery algorithm",
+      "Page-table-based memory management",
+      "Sequential, direct, and indexed file access",
+      "Synchronous and asynchronous input/output",
+      "Spooling and data caching",
+      "OSI reference model",
+      "TCP/IP protocol stack",
+      "UDP transport",
+      "Subnet masks and routing tables",
+      "Domain Name System (DNS)",
+      "Dynamic Host Configuration Protocol (DHCP)",
+      "Symmetric, asymmetric, and hybrid cryptography",
+      "Digital signatures and certificates"
+    ],
+    "data_modalities": [
+      "File and folder attributes",
+      "User and group records",
+      "Access permissions and security policy settings",
+      "Host network configuration",
+      "Routing-table entries",
+      "Network connection status and statistics"
+    ],
+    "problem_types": [
+      "Coordinating concurrent processes",
+      "Allocating processor time and memory",
+      "Organizing file access and input/output",
+      "Managing local user access",
+      "Controlling local and network file permissions",
+      "Configuring local security settings",
+      "Inspecting network configuration and connections",
+      "Modifying host routing information"
+    ],
+    "application_domains": [
+      "Windows workstation administration",
+      "Operating system resource management",
+      "Local and network access control",
+      "Host networking"
+    ],
+    "engineering_aspects": [
+      "Graphical administration through Windows management panels",
+      "Command-line network inspection",
+      "User-rights assignment",
+      "Audit-policy configuration",
+      "Routing-table maintenance"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Local Users and Groups",
+      "Local Security Policy"
+    ],
+    "systems_platforms_explicit": [
+      "Windows"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_computer_operation",
+      "skill_label": "Basic computer operation",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "студент повинен вміти користуватися комп’ютером"
+      ],
+      "evidence": [
+        "Section 2, p. 2 explicitly requires the ability to use a computer. No particular operating system or administration experience is specified."
+      ]
+    },
+    {
+      "skill_id": "informatics_fundamentals",
+      "skill_label": "Foundational informatics knowledge",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "володіти базовими знаннями з інформатики"
+      ],
+      "evidence": [
+        "Section 2, p. 2 explicitly requires basic informatics knowledge but does not identify narrower prerequisite topics."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Basic programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "мати навики програмування"
+      ],
+      "evidence": [
+        "Section 2, p. 2 explicitly requires programming skills. Level 2 is a conservative interpretation of basic practical familiarity; the syllabus specifies neither a language nor a required programming paradigm."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "computer_architecture_fundamentals",
+      "skill_label": "Explain basic computer architecture",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Принципи Неймана",
+        "Структура ОбС. Апаратні засоби ОбС.",
+        "Архітектура персонального комп'ютера",
+        "Схеми виконання програм"
+      ],
+      "evidence": [
+        "Section 5, lectures 1–2, p. 4 introduces Von Neumann principles, computer structure, hardware, and program execution. No hardware design exercise is described."
+      ]
+    },
+    {
+      "skill_id": "operating_system_architecture",
+      "skill_label": "Explain operating system architecture and classification",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Типи архітектур операційних систем",
+        "Класифікація ОС з погляду користувача",
+        "Класифікація операційних систем за призначенням"
+      ],
+      "evidence": [
+        "Section 5, lectures 1–3, p. 4 covers operating system concepts, architectural types, and classification. No kernel or operating system construction task is specified."
+      ]
+    },
+    {
+      "skill_id": "process_thread_lifecycle",
+      "skill_label": "Explain process and thread lifecycles",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделі процесів і потоків",
+        "Стани процесів і потоків",
+        "Створення і завершення процесів і потоків",
+        "Перемикання контексту і обробка переривань"
+      ],
+      "evidence": [
+        "Section 5, lectures 4–5, p. 4 covers process and thread models, states, creation, termination, multithreading, and associated self-study on context switching and interrupts."
+      ]
+    },
+    {
+      "skill_id": "cpu_scheduling",
+      "skill_label": "Explain CPU scheduling approaches",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Довготермінове планування",
+        "Середньотермінове планування",
+        "Короткотермінове планування",
+        "Витісняюче і невитісняюче планування",
+        "Багаторівневі черги зі зворотним зв'язком"
+      ],
+      "evidence": [
+        "Section 5, lectures 6–7, p. 5 identifies scheduling levels, preemptive and non-preemptive approaches, scheduling algorithms, and multilevel feedback queues. Implementation or quantitative evaluation requirements are not provided."
+      ]
+    },
+    {
+      "skill_id": "process_synchronization",
+      "skill_label": "Explain process synchronization algorithms",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Заборона переривань",
+        "Змінна-Замок",
+        "Строге чергування",
+        "Прапорці готовності",
+        "Алгоритм Петерсона",
+        "Алгоритм булочній"
+      ],
+      "evidence": [
+        "Section 5, lecture 8, p. 5 lists software synchronization approaches, Peterson's algorithm, and the bakery algorithm. No concurrent-program implementation assignment is described."
+      ]
+    },
+    {
+      "skill_id": "virtual_memory_management",
+      "skill_label": "Explain virtual memory and paging",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Віртуальна пам'ять",
+        "Логічна і фізична адресація пам’яті",
+        "Розподіл пам'яті",
+        "Метод таблиці сторінок",
+        "Сторінково - орієнтоване керування пам'яттю"
+      ],
+      "evidence": [
+        "Section 5, lecture 9, p. 5 and section 6, p. 7 cover virtual memory, logical and physical addressing, allocation, page tables, and page-oriented memory management."
+      ]
+    },
+    {
+      "skill_id": "file_system_organization",
+      "skill_label": "Explain file system organization and access methods",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Функції управління файлами",
+        "Атрибути файлів",
+        "Організація інформації у файловій системі",
+        "Прямий та послідовний доступ до файлу",
+        "Індексовані файли"
+      ],
+      "evidence": [
+        "Section 5, lecture 10, p. 5 covers file management, attributes, file system organization, access methods, and indexed files."
+      ]
+    },
+    {
+      "skill_id": "io_subsystem_operation",
+      "skill_label": "Explain operating system input/output mechanisms",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Організація підсистеми введення-виведення",
+        "Підтримка синхронних і асинхронних операцій введення-виведення",
+        "СПУЛІНГ",
+        "Узгодження швидкостей обміну і кешування даних"
+      ],
+      "evidence": [
+        "Section 3, topic 8.3, p. 3 names spooling. Section 5, lecture 11, p. 5 covers input/output organization, synchronous and asynchronous operations, transfer-rate coordination, and caching."
+      ]
+    },
+    {
+      "skill_id": "layered_network_architecture",
+      "skill_label": "Explain layered network architecture",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура мережевих засобів Windows",
+        "Модель стандарту OSI",
+        "Опис рівнів моделі OSI",
+        "Транспортні протоколи"
+      ],
+      "evidence": [
+        "Section 5, lecture 12, p. 5 explicitly covers the OSI model, its layers, Windows networking architecture, and transport protocols."
+      ]
+    },
+    {
+      "skill_id": "ip_networking_fundamentals",
+      "skill_label": "Explain TCP/IP addressing and network services",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Передавання даних стеком протоколів Інтернету",
+        "Маски підмереж",
+        "Доменна система імен DNS",
+        "Маршрутизація і мережеві шлюзи",
+        "Протокол динамічної конфігурації хост-комп'ютерів"
+      ],
+      "evidence": [
+        "Section 5, lectures 14–15, p. 5 covers the Internet protocol stack, subnet masks, DNS, routing, gateways, and routing-table structure. Section 6, p. 7 explicitly assigns DHCP for self-study."
+      ]
+    },
+    {
+      "skill_id": "windows_domain_concepts",
+      "skill_label": "Explain Windows workgroups, domains, and trust relationships",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робочі станції і сервери Windows",
+        "Робочі групи і домени",
+        "Довірчі взаємини між доменами",
+        "Наскрізна аутентифікація користувачів"
+      ],
+      "evidence": [
+        "Section 5, lecture 13, p. 5 and section 6, p. 7 introduce Windows workstations and servers, workgroups, domains, trust relationships, and user authentication across systems. No domain deployment practicum is specified."
+      ]
+    },
+    {
+      "skill_id": "local_user_group_administration",
+      "skill_label": "Administer local Windows users and groups",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Користувачі і паролі",
+        "Локальні користувачі та групи",
+        "створювати користувачів на комп'ютері",
+        "змінювати їх властивості",
+        "додавати користувачів в групи"
+      ],
+      "evidence": [
+        "Section 5, computer practicum 1, p. 6 explicitly requires working with Local Users and Groups to create users, modify their properties, and manage group membership."
+      ]
+    },
+    {
+      "skill_id": "file_permission_configuration",
+      "skill_label": "Configure local and network file access permissions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дозволи файлів і папок",
+        "робота з властивостями файлів і папок щодо локального доступу та доступу по мережі"
+      ],
+      "evidence": [
+        "Section 5, computer practicum 2, p. 6 explicitly addresses file and folder properties governing local and network access. No particular file system or sharing protocol is named."
+      ]
+    },
+    {
+      "skill_id": "local_security_policy_configuration",
+      "skill_label": "Configure local Windows security policies",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління параметрами безпеки",
+        "політики аудиту",
+        "призначення прав користувача",
+        "завдання параметрів безпеки"
+      ],
+      "evidence": [
+        "Section 5, computer practicum 3, p. 6 requires using the local security policy panel to manage audit policy, user-rights assignments, and security settings."
+      ]
+    },
+    {
+      "skill_id": "tcp_ip_diagnostics",
+      "skill_label": "Inspect host TCP/IP configuration and connection statistics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "робота у командному рядку комп’ютера",
+        "Моніторінг локального ім'я вузла і поточні налаштування TCP/IP",
+        "Відображення поточного статусу і статистики підключень по протоколам TCP/ IP або UDP"
+      ],
+      "evidence": [
+        "Section 5, computer practicum 4, p. 6 requires command-line inspection of the local host name, current TCP/IP settings, and connection status and statistics. Specific commands and a fault-remediation workflow are not supplied."
+      ]
+    },
+    {
+      "skill_id": "routing_table_management",
+      "skill_label": "Inspect and modify a host routing table",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структура таблиці маршрутизації",
+        "Перегляд та редагування таблиці маршрутизації"
+      ],
+      "evidence": [
+        "Section 5, lectures 14–15, p. 5 introduces routing-table structure. Computer practicum 4, p. 6 explicitly requires viewing and editing the routing table."
+      ]
+    },
+    {
+      "skill_id": "authentication_authorization_fundamentals",
+      "skill_label": "Explain authentication, authorization, and security auditing",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вхід у систему і аутентифікація",
+        "Віддалений вхід в систему",
+        "Аутентифікація. Авторизація. Аудит.",
+        "Конфіденційність, цілісність і доступність даних"
+      ],
+      "evidence": [
+        "Section 5, lectures 13 and 16, p. 5 covers login, authentication, authorization, auditing, and the confidentiality, integrity, and availability objectives."
+      ]
+    },
+    {
+      "skill_id": "cryptographic_security_fundamentals",
+      "skill_label": "Explain basic cryptographic protection mechanisms",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Криптографічні алгоритми з секретним ключем",
+        "Криптографічні алгоритми з відкритим ключем",
+        "Гібридні криптосистеми",
+        "Цифрові підписи",
+        "СЕРТИФІКАТИ"
+      ],
+      "evidence": [
+        "Section 5, lecture 16, pp. 5–6 covers symmetric, asymmetric, and hybrid cryptography and assigns digital signatures for self-study. Section 3, topic 12.4, p. 3 also lists certificates. No cryptographic implementation or certificate-administration task is described."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe basic computer organization and distinguish operating system architectural types and classifications.",
+      "Explain process and thread states, lifecycle events, context switching, and the purposes of scheduling and synchronization.",
+      "Recognize preemptive and non-preemptive scheduling, multilevel feedback queues, Peterson's algorithm, and the bakery algorithm.",
+      "Explain virtual memory, logical and physical addressing, paging, file organization, and input/output mechanisms.",
+      "Describe the OSI model, Windows networking architecture, TCP/IP addressing, subnet masks, DNS, DHCP, routing, and gateways.",
+      "Explain Windows workgroups, domains, trust relationships, authentication, authorization, and auditing.",
+      "Distinguish symmetric, asymmetric, and hybrid cryptographic approaches and describe the purposes of digital signatures and certificates."
+    ],
+    "practical_implementation": [
+      "Create local Windows users, change account properties, and assign group membership in guided exercises.",
+      "Configure file and folder access properties for local and network access.",
+      "Configure local audit policy, user-rights assignments, and security settings.",
+      "Use a computer command line to inspect host identity, TCP/IP settings, and connection statistics.",
+      "View and modify a host routing table."
+    ],
+    "analysis_validation": [
+      "Inspect current host network settings and network connection status using command-line output.",
+      "Examine routing-table entries in relation to the routing and gateway concepts covered in lectures."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Guided computer practicum using the Local Users and Groups panel.",
+      "Guided computer practicum working with file and folder access properties.",
+      "Guided computer practicum using the Local Security Policy panel.",
+      "Guided command-line computer practicum on TCP/IP configuration inspection, connection statistics, and routing tables."
+    ],
+    "expected_artifacts": [
+      "Local user accounts with modified properties and group memberships, as direct results of practicum 1.",
+      "Configured file and folder access properties, as direct results of practicum 2.",
+      "Configured audit policy, user-rights assignments, and local security settings, as direct results of practicum 3.",
+      "Displayed host network information and connection statistics, together with modified routing-table entries, as direct results of practicum 4."
+    ],
+    "implementation_tasks": [
+      "Create local user accounts.",
+      "Modify user properties and add users to groups.",
+      "Work with file and folder permissions for local and network access.",
+      "Manage audit-policy settings.",
+      "Assign user rights and configure local security parameters.",
+      "Inspect the local host name and current TCP/IP configuration.",
+      "Display connection status and statistics for TCP/IP or UDP.",
+      "View and edit the routing table."
+    ],
+    "engineering_practices": [
+      "Perform administrative configuration through graphical management panels.",
+      "Inspect current system and network state through command-line output.",
+      "Manage account membership, access permissions, and security policies.",
+      "Maintain host routing information."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_architecture_fundamentals",
+      "to_id": "operating_system_architecture",
+      "from_label": "Explain basic computer architecture",
+      "to_label": "Explain operating system architecture and classification",
+      "relation": "supports",
+      "reason": "Inferred from lectures 1–2, which introduce computer hardware and program execution alongside operating system architectural types."
+    },
+    {
+      "from_id": "process_thread_lifecycle",
+      "to_id": "cpu_scheduling",
+      "from_label": "Explain process and thread lifecycles",
+      "to_label": "Explain CPU scheduling approaches",
+      "relation": "supports",
+      "reason": "Inferred from the progression from process and thread states in lectures 4–5 to scheduling in lectures 6–7."
+    },
+    {
+      "from_id": "process_thread_lifecycle",
+      "to_id": "process_synchronization",
+      "from_label": "Explain process and thread lifecycles",
+      "to_label": "Explain process synchronization algorithms",
+      "relation": "supports",
+      "reason": "Inferred because lecture 8 studies interaction and synchronization of the processes introduced in lectures 4–5."
+    },
+    {
+      "from_id": "file_system_organization",
+      "to_id": "file_permission_configuration",
+      "from_label": "Explain file system organization and access methods",
+      "to_label": "Configure local and network file access permissions",
+      "relation": "supports",
+      "reason": "Lecture 10 introduces file attributes and management; practicum 2 applies file and folder properties to access permissions."
+    },
+    {
+      "from_id": "layered_network_architecture",
+      "to_id": "ip_networking_fundamentals",
+      "from_label": "Explain layered network architecture",
+      "to_label": "Explain TCP/IP addressing and network services",
+      "relation": "supports",
+      "reason": "Inferred from the progression from the OSI model and Windows network architecture in lecture 12 to the Internet protocol stack in lectures 14–15."
+    },
+    {
+      "from_id": "ip_networking_fundamentals",
+      "to_id": "tcp_ip_diagnostics",
+      "from_label": "Explain TCP/IP addressing and network services",
+      "to_label": "Inspect host TCP/IP configuration and connection statistics",
+      "relation": "supports",
+      "reason": "Practicum 4 inspects the TCP/IP configuration and connections whose concepts are introduced in lectures 14–15."
+    },
+    {
+      "from_id": "ip_networking_fundamentals",
+      "to_id": "routing_table_management",
+      "from_label": "Explain TCP/IP addressing and network services",
+      "to_label": "Inspect and modify a host routing table",
+      "relation": "supports",
+      "reason": "Lectures 14–15 cover routing, gateways, and routing-table structure; practicum 4 requires viewing and editing the routing table."
+    },
+    {
+      "from_id": "authentication_authorization_fundamentals",
+      "to_id": "local_user_group_administration",
+      "from_label": "Explain authentication, authorization, and security auditing",
+      "to_label": "Administer local Windows users and groups",
+      "relation": "supports",
+      "reason": "Inferred conceptual support: lectures 13 and 16 discuss identity and access, while practicum 1 manages local user identities and memberships."
+    },
+    {
+      "from_id": "authentication_authorization_fundamentals",
+      "to_id": "file_permission_configuration",
+      "from_label": "Explain authentication, authorization, and security auditing",
+      "to_label": "Configure local and network file access permissions",
+      "relation": "supports",
+      "reason": "Inferred conceptual support: authorization in lecture 16 provides the security context for file access permissions in practicum 2."
+    },
+    {
+      "from_id": "authentication_authorization_fundamentals",
+      "to_id": "local_security_policy_configuration",
+      "from_label": "Explain authentication, authorization, and security auditing",
+      "to_label": "Configure local Windows security policies",
+      "relation": "supports",
+      "reason": "Lecture 16 introduces authorization and auditing; practicum 3 configures user rights and audit policy."
+    },
+    {
+      "from_id": "local_user_group_administration",
+      "to_id": "file_permission_configuration",
+      "from_label": "Administer local Windows users and groups",
+      "to_label": "Configure local and network file access permissions",
+      "relation": "supports",
+      "reason": "Inferred connection between practicums 1 and 2: understanding local accounts and groups supports configuring access for those identities. This is not stated as a formal prerequisite."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "process_synchronization",
+      "from_label": "Basic programming",
+      "to_label": "Explain process synchronization algorithms",
+      "relation": "supports",
+      "reason": "Inferred connection between the explicit programming prerequisite and lecture 8's software synchronization algorithms; it does not imply a coding assignment."
+    },
+    {
+      "from_id": "course_operating_systems",
+      "to_id": "course_computer_networks",
+      "from_label": "Operating Systems",
+      "to_label": "Computer Networks",
+      "relation": "supports",
+      "reason": "Section 2, p. 2 explicitly lists Computer Networks as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
+    },
+    {
+      "from_id": "course_operating_systems",
+      "to_id": "course_computer_systems_architecture",
+      "from_label": "Operating Systems",
+      "to_label": "Computer Systems Architecture",
+      "relation": "supports",
+      "reason": "Section 2, p. 2 explicitly lists Computer Systems Architecture as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
+    },
+    {
+      "from_id": "course_operating_systems",
+      "to_id": "course_information_systems_security",
+      "from_label": "Operating Systems",
+      "to_label": "Information Systems Security",
+      "relation": "supports",
+      "reason": "Section 2, p. 2 explicitly lists Information Systems Security as a subsequent course based on the learning results of Operating Systems. These endpoints identify courses."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How operating systems organize execution and manage processor time, memory, files, and input/output.",
+      "Why processes require scheduling and synchronization, and which introductory approaches the course discusses.",
+      "How Windows networking relates to layered network models, TCP/IP configuration, and routing.",
+      "How accounts, permissions, authentication, auditing, and basic cryptographic mechanisms contribute to system security."
+    ],
+    "what_student_can_build": [
+      "A local Windows user-and-group configuration through guided administration exercises.",
+      "A file-access and local-security configuration using the settings covered in the practicums.",
+      "A modified host routing-table configuration within a guided TCP/IP exercise."
+    ],
+    "what_student_can_apply": [
+      "Local user creation, account-property changes, and group membership management.",
+      "File and folder permission settings for local and network access.",
+      "Local audit-policy and user-rights settings.",
+      "Command-line inspection of host network settings and connection statistics.",
+      "Routing-table viewing and editing."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The source is an official Operating Systems syllabus focused on operating system management technologies, methods, and tools.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 1, course title and section 1",
+      "evidence_text": "The document is titled «ОПЕРАЦІЙНІ СИСТЕМИ» and «Робоча програма навчальної дисципліни (Силабус)». It states: «Предметом вивчення дисципліни є технології, методи та засоби управління в операційних системах»."
+    },
+    {
+      "claim": "Computer use, basic informatics knowledge, and programming skills are explicit prerequisites.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 2, section 2",
+      "evidence_text": "«Для успішного засвоєння дисципліни студент повинен вміти користуватися комп’ютером, володіти базовими знаннями з інформатики, мати навики програмування»."
+    },
+    {
+      "claim": "The course explicitly supports three subsequent courses.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 2, section 2",
+      "evidence_text": "The postrequisites section names «Комп’ютерні мережі», «Архітектура комп'ютерних систем», and «Безпека інформаційних систем» as courses based on this course's learning results."
+    },
+    {
+      "claim": "Computer architecture, operating system architecture, and process lifecycles are theoretical course components.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 4, section 5, lectures 1–5",
+      "evidence_text": "The lecture outlines name «Принципи Неймана», «Типи архітектур операційних систем», «Моделі процесів і потоків», «Стани процесів і потоків», and «Створення і завершення процесів і потоків»."
+    },
+    {
+      "claim": "Scheduling and synchronization include specific mechanisms and algorithms, without a described programming deliverable.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 5, section 5, lectures 6–8",
+      "evidence_text": "The outlines list preemptive and non-preemptive scheduling, multilevel feedback queues, interrupt disabling, lock variables, strict alternation, readiness flags, «Алгоритм Петерсона», and «Алгоритм булочній»."
+    },
+    {
+      "claim": "Memory, files, and input/output form substantial operating system theory coverage.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — pp. 3 and 5, section 3 and section 5, lectures 9–11",
+      "evidence_text": "The document identifies virtual memory, logical and physical addressing, page tables, file attributes and access methods, input/output organization, synchronous and asynchronous operations, spooling, and caching."
+    },
+    {
+      "claim": "Networking coverage explicitly includes Windows, OSI, TCP/IP, DNS, and DHCP.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — pp. 5 and 7, section 5, lectures 12–15, and section 6",
+      "evidence_text": "Named topics include «Архітектура мережевих засобів Windows», «Модель стандарту OSI», «Мережеві концепції для TCP/IP», «Доменна система імен DNS», subnet masks, routing and gateways, and self-study of the dynamic host configuration protocol."
+    },
+    {
+      "claim": "Windows domain and authentication topics are described theoretically, while the account-management practicum concerns local users.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — pp. 5–6, section 5, lecture 13 and practicum 1",
+      "evidence_text": "Lecture 13 lists workstations and servers, workgroups and domains, trust relationships, login, and authentication. Practicum 1 names the «Локальні користувачі та групи» panel and local account creation and modification."
+    },
+    {
+      "claim": "Security theory includes authentication, authorization, auditing, cryptographic approaches, digital signatures, and certificates.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — pp. 3 and 5–6, section 3 and section 5, lecture 16",
+      "evidence_text": "Lecture 16 lists «Аутентифікація. Авторизація. Аудит.», confidentiality, integrity, availability, secret-key and public-key algorithms, hybrid cryptosystems, and digital signatures. Topic 12.4 lists certificates."
+    },
+    {
+      "claim": "Practicum 1 directly supports guided local user and group administration.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 6, section 5, computer practicum 1",
+      "evidence_text": "Students work with «Локальні користувачі та групи» to «створювати користувачів на комп'ютері, змінювати їх властивості, а також додавати користувачів в групи»."
+    },
+    {
+      "claim": "Practicum 2 directly supports guided local and network file-access configuration.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 6, section 5, computer practicum 2",
+      "evidence_text": "The practicum is titled «Дозволи файлів і папок» and requires working with file and folder properties concerning «локального доступу та доступу по мережі»."
+    },
+    {
+      "claim": "Practicum 3 directly supports guided local security policy configuration.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 6, section 5, computer practicum 3",
+      "evidence_text": "The practicum describes using the local security policy panel to manage audit-policy parameters, user-rights assignments, and security settings."
+    },
+    {
+      "claim": "Practicum 4 directly supports network inspection and routing-table modification through a command line.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_1курс_ОС_Анікін_26-27.pdf — p. 6, section 5, computer practicum 4",
+      "evidence_text": "The description requires command-line work, monitoring the local host name and TCP/IP settings, «Перегляд та редагування таблиці маршрутизації», and displaying connection status and statistics for TCP/IP or UDP."
+    }
+  ],
+  "confidence": "medium"
+}

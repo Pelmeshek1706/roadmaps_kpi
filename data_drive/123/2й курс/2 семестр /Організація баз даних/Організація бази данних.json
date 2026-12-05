@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "course_name": "Організація бази данних",
+  "discipline_tags": [
+    "Database Design",
+    "Relational Databases",
+    "SQL",
+    "Database Normalization",
+    "Data Modeling",
+    "Object-Relational Mapping",
+    "Schema Migration",
+    "OLAP & OLTP"
+  ],
+  "technology_tags_explicit": [
+    "PostgreSQL",
+    "pgAdmin",
+    "Prisma ORM",
+    "Node.js",
+    "Docker Compose",
+    "Git",
+    "Markdown"
+  ],
+  "technology_tags_inferred": [
+    "JavaScript",
+    "Docker",
+    "npm"
+  ],
+  "prerequisite_tags": [
+    "Programming Fundamentals",
+    "Version Control (Git)",
+    "Command Line Basics"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The document is a sequence of 6 labs covering requirements gathering, ER diagrams, PostgreSQL schema creation, SQL DML/DDL, OLTP/OLAP queries, normalization up to 3NF, and Prisma ORM migrations.",
+    "PostgreSQL, pgAdmin, Prisma ORM, Node.js, Docker Compose, and Git are explicitly mentioned as tools required to complete and submit the assignments.",
+    "The labs require students to commit code to a Git repository, run Prisma CLI commands, and write a Node.js database script, which strongly implies foundational prerequisites in programming and basic command-line usage."
+  ]
+}

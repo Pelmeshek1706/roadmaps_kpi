@@ -1,0 +1,265 @@
+{
+  "status": "ok",
+  "course_name": "Теорія формальних граматик",
+  "course_profile": {
+    "one_sentence_summary": "This course explores the theoretical foundations of formal grammars, finite automata, and computational models for analyzing and constructing programming languages[cite: 1].",
+    "short_summary": "The course covers the classification of formal grammars according to Chomsky, context-free and regular grammars, finite state machines, and Turing machines[cite: 1]. Students will learn syntax analysis techniques and apply formal methods to describe languages and automate complex problem-solving processes[cite: 1].",
+    "discipline_positioning": [
+      "Theoretical Computer Science[cite: 1]",
+      "Software Engineering[cite: 1]"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "theoretical_computer_science",
+      "domain_label": "Theoretical Computer Science",
+      "score": 0.9
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 13,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The provided text is a comprehensive syllabus (робоча програма) detailing 13 lecture topics, 7 laboratory themes, prerequisites, and grading criteria[cite: 1]."
+  },
+  "discipline_tags": [
+    "Theoretical Computer Science[cite: 1]",
+    "Formal Languages[cite: 1]",
+    "Automata Theory[cite: 1]",
+    "Compiler Construction[cite: 1]"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Formal Grammars[cite: 1]",
+      "Finite Automata[cite: 1]",
+      "Chomsky Hierarchy[cite: 1]",
+      "Context-Free Languages[cite: 1]",
+      "Turing Machines[cite: 1]"
+    ],
+    "methods_models": [
+      "Deterministic Finite Automata (DFA)[cite: 1]",
+      "Nondeterministic Finite Automata (NFA)[cite: 1]",
+      "Pushdown Automata (PDA)[cite: 1]",
+      "Syntax Analysis[cite: 1]"
+    ],
+    "data_modalities": [
+      "Formal Texts[cite: 1]",
+      "Language Strings[cite: 1]"
+    ],
+    "problem_types": [
+      "Language Recognition[cite: 1]",
+      "Syntax Parsing[cite: 1]"
+    ],
+    "application_domains": [
+      "Programming Language Design[cite: 1]",
+      "Software Systems Analysis[cite: 1]"
+    ],
+    "engineering_aspects": [
+      "Parser Generation[cite: 1]",
+      "Automata Minimization[cite: 1]"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Lisp[cite: 1]"
+    ],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретної математики[cite: 1]"
+      ],
+      "evidence": [
+        "Для успішного вивчення дисципліни даного курсу потрібно базові знання з дискретної математики та теорії ймовірностей.[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "probability_theory",
+      "skill_label": "Probability Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії ймовірностей[cite: 1]"
+      ],
+      "evidence": [
+        "Для успішного вивчення дисципліни даного курсу потрібно базові знання з дискретної математики та теорії ймовірностей.[cite: 1]"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "formal_grammar_design",
+      "skill_label": "Formal Grammar Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати методи формальних граматик різних класів для опису мов[cite: 1]",
+        "Побудова граматик[cite: 1]"
+      ],
+      "evidence": [
+        "застосовувати методи формальних граматик різних класів для опису мов, процесів, різних практичних застосувань[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "finite_automata_construction",
+      "skill_label": "Finite Automata Construction",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Скінченні автомати[cite: 1]",
+        "Детерміновані скінченні автомати (DFA)[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторні роботи: Детерміновані скінченні автомати (DFA), Формальні мови і скінченні автомати[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "syntax_analysis",
+      "skill_label": "Syntax Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синтаксичний аналіз А-мов[cite: 1]",
+        "Синтаксичний аналіз КВ-мов[cite: 1]",
+        "Аналізатор[cite: 1]"
+      ],
+      "evidence": [
+        "Схема алгоритму та програма, що аналізує належність ланцюжка заданій А-мові, будуватиметься тривіально за графом станів А-граматики.[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "regular_expression_modeling",
+      "skill_label": "Regular Expression Modeling",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Регулярні вирази і регулярні граматики[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 6: Регулярні вирази і регулярні граматики[cite: 1]"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the Chomsky hierarchy and classification of formal grammars[cite: 1].",
+      "Comprehend the properties of regular and context-free languages[cite: 1].",
+      "Understand theoretical computation models including Turing machines and finite automata[cite: 1]."
+    ],
+    "practical_implementation": [
+      "Construct deterministic and nondeterministic finite automata (DFA and NFA)[cite: 1].",
+      "Build context-free and regular grammars to describe language syntax[cite: 1].",
+      "Develop syntax analyzers for formal languages[cite: 1]."
+    ],
+    "analysis_validation": [
+      "Analyze algorithms and software systems using formal grammar techniques[cite: 1].",
+      "Convert regular expressions into finite automata and minimize them[cite: 1]."
+    ],
+    "architecture_design": [
+      "Design structural models for recognizing formal language strings[cite: 1]."
+    ],
+    "research_and_prototyping": [
+      "Utilize formal methods for modeling and resolving complex algorithmic problems[cite: 1]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums (комп'ютерний практикум)[cite: 1]",
+      "Individual laboratory works and defense[cite: 1]"
+    ],
+    "expected_artifacts": [
+      "Grammar definitions for provided text or programming functions (e.g., LISP COND)[cite: 1]",
+      "Syntax analyzer models[cite: 1]",
+      "Finite automata representations[cite: 1]"
+    ],
+    "implementation_tasks": [
+      "Constructing a grammar based on language text[cite: 1]",
+      "Building a grammar for the LISP COND function[cite: 1]",
+      "Implementing and testing deterministic finite automata (DFA)[cite: 1]"
+    ],
+    "engineering_practices": [
+      "Stepwise refinement by breaking down sequences into components and non-terminals[cite: 1]",
+      "Mapping algorithmic states directly from grammar graphs[cite: 1]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "formal_grammar_design",
+      "from_label": "Discrete Mathematics",
+      "to_label": "Formal Grammar Design",
+      "relation": "enables",
+      "reason": "Basic knowledge of discrete mathematics is explicitly required as a foundation for understanding formal grammars and automata theory[cite: 1]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The mathematical foundations of formal languages and grammar classifications[cite: 1].",
+      "The capabilities and limits of computation via Turing and Post machines[cite: 1].",
+      "The theoretical difference between deterministic and non-deterministic machines[cite: 1]."
+    ],
+    "what_student_can_build": [
+      "Syntax parsers and analyzers for specific language rules[cite: 1].",
+      "Finite state machines corresponding to regular expressions[cite: 1]."
+    ],
+    "what_student_can_apply": [
+      "Formal grammar techniques for software engineering and programming language analysis[cite: 1].",
+      "Context-free rules for step-by-step structural decomposition of strings[cite: 1]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on formal grammars and automata theory.",
+      "source_type": "syllabus",
+      "source_title": "ТЕОРІЯ ФОРМАЛЬНИХ ГРАМАТИК",
+      "evidence_text": "основи формальних граматик як формальних систем; класифікація і ієрархія формальних граматик... автоматні граматики і скінченні автомати[cite: 1]"
+    },
+    {
+      "claim": "Students are required to know discrete mathematics and probability.",
+      "source_type": "syllabus",
+      "source_title": "ТЕОРІЯ ФОРМАЛЬНИХ ГРАМАТИК",
+      "evidence_text": "Для успішного вивчення дисципліни даного курсу потрібно базові знання з дискретної математики та теорії ймовірностей.[cite: 1]"
+    },
+    {
+      "claim": "The course includes 7 practical lab topics.",
+      "source_type": "syllabus",
+      "source_title": "ТЕОРІЯ ФОРМАЛЬНИХ ГРАМАТИК",
+      "evidence_text": "Лабораторні роботи: 1. Побудова граматики на основі мовного тексту... 7. Властивості регулярних мов[cite: 1]"
+    }
+  ],
+  "confidence": "high"
+}

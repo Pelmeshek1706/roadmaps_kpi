@@ -1,0 +1,383 @@
+{
+"status": "ok",
+"course_name": "Основи front-end технологій",
+"course_profile": {
+"one_sentence_summary": "Дисципліна орієнтована на вивчення основ проєктування та розробки front-end (клієнтської) частини веб-застосунків з використанням HTML, CSS, JavaScript, а також сучасних фреймворків.",
+"short_summary": "Студенти опановують опис структури веб-документів за допомогою HTML, стилізацію та адаптивний дизайн засобами CSS, а також додавання інтерактивності та взаємодію із зовнішніми сервісами через JavaScript. Курс охоплює роботу з DOM, асинхронне програмування, використання front-end інструментарію (npm) та розробку компонентів за допомогою бібліотеки React.",
+"discipline_positioning": [
+"Front-end розробка",
+"Веб-технології"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "frontend_development",
+"domain_label": "Front-end розробка",
+"score": 0.95
+},
+{
+"domain_id": "web_technologies",
+"domain_label": "Веб-технології",
+"score": 0.85
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 8,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Розробка веб-застосунків",
+"Front-end",
+"Клієнтське програмування",
+"Інтерфейс користувача"
+],
+"topic_tags": {
+"core_concepts": [
+"Структура веб-документів",
+"DOM модель",
+"Асинхронне програмування",
+"Адаптивний дизайн",
+"Компонентна архітектура"
+],
+"methods_models": [
+"Box model",
+"Flex та Grid",
+"Promises API",
+"React hooks"
+],
+"data_modalities": [
+"JSON",
+"DOM об'єкти",
+"Web storage (Local/Session)"
+],
+"problem_types": [
+"Валідація даних",
+"Взаємодія з back-end",
+"Підтримання стану (state)",
+"Розташування елементів (layout)"
+],
+"application_domains": [
+"Веб-сайти",
+"Веб-застосунки",
+"Мобільні веб-платформи"
+],
+"engineering_aspects": [
+"Front-end toolchain",
+"Менеджмент пакетів (npm)",
+"Розгортання на GitHub Pages"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"HTML",
+"CSS",
+"JavaScript",
+"JSX"
+],
+"libraries_frameworks_tools_explicit": [
+"React",
+"Redux",
+"MobX",
+"Angular",
+"Vue",
+"Svelte",
+"Bootstrap",
+"Tailwind",
+"Sass",
+"npm",
+"Next.js"
+],
+"systems_platforms_explicit": [
+"GitHub Pages"
+],
+"technologies_inferred_strong": [
+"Node.js"
+],
+"technologies_mentioned_in_resources_only": [
+"TypeScript"
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Основи програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Основи програмування",
+"Програмування. Частина 1"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами 'Програмування. Частина 1. Основи програмування'."
+]
+},
+{
+"skill_id": "data_structures_algorithms",
+"skill_label": "Структури даних та алгоритми",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Структури даних та алгоритми"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... 'Програмування. Частина 2. Структури даних та алгоритми'."
+]
+},
+{
+"skill_id": "databases_basics",
+"skill_label": "Основи баз даних",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Бази даних"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... 'Бази даних'."
+]
+},
+{
+"skill_id": "computer_networks_basics",
+"skill_label": "Основи комп'ютерних мереж",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Комп'ютерні мережі"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... 'Комп'ютерні мережі'."
+]
+},
+{
+"skill_id": "web_development_basics",
+"skill_label": "Розроблення WEB-застосувань",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Розроблення WEB-застосувань"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... 'Розроблення WEB-застосувань'."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "html_structuring",
+"skill_label": "Опис структури веб-документів HTML",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"описувати структуру веб-документів з використанням мови HTML",
+"Мова HTML"
+],
+"evidence": [
+"На лабораторних роботах студенти навчаться описувати структуру веб-документів з використанням мови HTML."
+]
+},
+{
+"skill_id": "css_styling_and_layout",
+"skill_label": "Стилізація та розташування засобами CSS",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"задавати зовнішній вигляд веб-сторінок з використанням мови CSS",
+"Розташування елементів засобами CSS"
+],
+"evidence": [
+"Вивчити підходи до розташування елементів засобами CSS, порівняти можливості flex, grid, float."
+]
+},
+{
+"skill_id": "javascript_programming",
+"skill_label": "Програмування мовою JavaScript",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"додавати інтерактивність та взаємодіяти з зовнішніми сервісами з використанням мови JavaScript"
+],
+"evidence": [
+"Вивчити основні можливості мови JavaScript, реалізувати функції для роботи з елементами сторінки, реалізувати обробники подій."
+]
+},
+{
+"skill_id": "dom_manipulation",
+"skill_label": "Робота з DOM API",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Робота зі структурою веб-документів в JavaScript, засоби DOM"
+],
+"evidence": [
+"Пошук елементів. Внесення змін до елементів. Додавання нових елементів. Видалення елементів."
+]
+},
+{
+"skill_id": "async_api_integration",
+"skill_label": "Асинхронна взаємодія (Fetch API)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Асинхронне програмування в JavaScript, засоби promises API",
+"Взаємодія з back-end засобами JavaScript"
+],
+"evidence": [
+"Вивчити механізми взаємодії з back-end, реалізувати отримання даних з зовнішнього web API та їх візуалізацію у front-end застосунку."
+]
+},
+{
+"skill_id": "react_component_development",
+"skill_label": "Розробка компонентів React",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"розробка компонентів",
+"Створення компонентів React"
+],
+"evidence": [
+"Реалізувати базовий застосунок з розбиттям на компоненти, взаємодією компонентів через props."
+]
+},
+{
+"skill_id": "responsive_web_design",
+"skill_label": "Адаптивний веб-дизайн",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Адаптивний дизайн",
+"принципи адаптивного дизайну"
+],
+"evidence": [
+"Створювати веб-застосунки, які використовують принципи адаптивного дизайну для підтримки різноманітних платформ."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння архітектури веб-застосунків (клієнтська та серверна частини)",
+"Знання принципів роботи DOM моделі та асинхронного програмування",
+"Розуміння компонентного підходу у розробці інтерфейсів за допомогою React"
+],
+"practical_implementation": [
+"Створення семантичної структури веб-сторінок засобами HTML",
+"Стилізація та позиціонування елементів (flex, grid) засобами CSS",
+"Реалізація клієнтської валідації даних з використанням регулярних виразів",
+"Отримання та візуалізація даних з зовнішніх web API"
+],
+"analysis_validation": [
+"Використання валідаторів HTML для перевірки коду",
+"Застосування клієнтської валідації даних форм"
+],
+"architecture_design": [
+"Проєктування компонентів клієнтської частини та їх взаємодії",
+"Побудова ієрархії компонентів React та управління станом"
+],
+"research_and_prototyping": [
+"Огляд та вибір альтернативних бібліотек (Angular, Vue, Svelte) залежно від специфіки проєкту"
+]
+},
+"practical_components": {
+"lab_formats": [
+"Розробка веб-сторінок",
+"Написання скриптів JavaScript",
+"Створення компонентів React"
+],
+"expected_artifacts": [
+"Розгорнуті веб-сторінки та застосунки на GitHub Pages",
+"Веб-сторінка, зверстана за заданим макетом з адаптивним дизайном",
+"Протоколи лабораторних робіт"
+],
+"implementation_tasks": [
+"Написання HTML-коду з таблицями",
+"Реалізація розташування елементів (flex, grid, float)",
+"Реалізація обробників подій в JavaScript",
+"Створення React-застосунку з передачею даних через props"
+],
+"engineering_practices": [
+"Використання менеджера пакетів npm",
+"Розгортання застосунків на зовнішніх сервісах (GitHub Pages)",
+"Розділення структури (HTML) та зовнішнього вигляду (CSS)"
+]
+},
+"curricular_relations": [
+{
+"from_id": "html_structuring",
+"to_id": "dom_manipulation",
+"from_label": "Опис структури веб-документів HTML",
+"to_label": "Робота з DOM API",
+"relation": "supports",
+"reason": "Для модифікації структури документа через DOM API необхідно розуміти базову HTML-розмітку."
+},
+{
+"from_id": "javascript_programming",
+"to_id": "react_component_development",
+"from_label": "Програмування мовою JavaScript",
+"to_label": "Розробка компонентів React",
+"relation": "enables",
+"reason": "Володіння базовими конструкціями JavaScript та стандартом ES6+ є необхідним для розробки React-компонентів."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Принципи побудови сучасних front-end застосунків та екосистеми JavaScript",
+"Механізми управління станом у компонентних фреймворках (React, Redux, MobX)"
+],
+"what_student_can_build": [
+"Інтерактивні веб-сторінки з адаптивним дизайном",
+"Single Page Applications (SPA) на базі React"
+],
+"what_student_can_apply": [
+"Інструментальні засоби розробки (front-end toolchain, npm)",
+"Асинхронні запити (fetch API) для інтеграції з серверними API"
+]
+},
+"evidence": [
+{
+"claim": "Курс охоплює верстку, програмування та використання фреймворків",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Front_end_25-26.pdf",
+"evidence_text": "навчаться описувати структуру веб-документів з використанням мови HTML, задавати зовнішній вигляд веб-сторінок з використанням мови CSS, додавати інтерактивність ... з використанням мови JavaScript, а також використовувати сучасні фреймворки, зокрема React, Bootstrap, Tailwind."
+},
+{
+"claim": "Лабораторні роботи вимагають використання GitHub Pages",
+"source_type": "lab",
+"source_title": "ІСТ_3курс_Front_end_25-26.pdf",
+"evidence_text": "Навчитись розгортати веб-сторінки на GitHub Pages."
+}
+],
+"confidence": "high"
+}

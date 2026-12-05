@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "course_name": "Проєктування алгоритмів",
+  "discipline_tags": [
+    "Algorithm Design",
+    "External Sorting",
+    "State-Space Search",
+    "Adversarial Search",
+    "Game Theory",
+    "Advanced Data Structures",
+    "Metaheuristics"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Programming Fundamentals",
+    "Discrete Mathematics",
+    "Data Structures and Algorithms"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course topics explicitly include external sorting algorithms, state-space search, adversarial search, complex data structures, and metaheuristic algorithms.",
+    "The document mentions C++ and Python but explicitly adds 'та ін.' (etc.), making the laboratory work language-agnostic.",
+    "The prerequisites section explicitly requires basic knowledge in 'Основи програмування', 'Комп'ютерна дискретна математика', and 'Алгоритми і структури даних'."
+  ]
+}

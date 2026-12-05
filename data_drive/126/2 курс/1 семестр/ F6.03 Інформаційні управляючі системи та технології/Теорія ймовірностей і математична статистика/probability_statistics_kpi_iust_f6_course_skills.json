@@ -1,0 +1,701 @@
+{
+  "status": "ok",
+  "course_name": "Probability Theory and Mathematical Statistics",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate foundational mathematics course in Information Control Systems and Technologies covering probability spaces, conditional and Bayesian probability, repeated independent trials, univariate and bivariate random variables, limit theorems, introductory stochastic and Markov processes, and foundational descriptive statistics.",
+    "short_summary": "This course provides bachelor's students with the mathematical theory and applied problem-solving techniques of probability theory, introductory stochastic processes, and descriptive mathematical statistics. Across 32 lecture hours, 28 practical problem-solving hours, and a 21-task individual calculation-graphic assignment, students compute classical, geometric, conditional, and Bayesian probabilities, apply Bernoulli, Poisson, and Moivre-Laplace schemes, analyze discrete and continuous distributions and their numerical characteristics, work with transformations and two-dimensional systems of random variables, compute correlation coefficients, apply laws of large numbers and the central limit theorem, and gain introductory exposure to information entropy, Markov processes, queueing systems, and statistical sampling using manual methods alongside Wolfram Alpha and Microsoft Excel.",
+    "discipline_positioning": [
+      "Core undergraduate mathematics course for Bachelor's in Information Control Systems and Technologies (Specialty F6)",
+      "Foundational probabilistic modeling, random variable analysis, and basic statistical calculation",
+      "Direct prerequisite for Probabilistic Models and Statistical Estimation in Information Control Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "probability_and_statistics",
+      "domain_label": "Probability and Statistics",
+      "score": 0.98
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.78
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.45
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 14,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 2,
+    "coverage_comment": "Extracted from a 14-page official course syllabus PDF containing objectives, competencies, prerequisites, 23 syllabus topics, 16 lectures (32 hours), 14 practical problem-solving sessions (28 hours; counted in lab_works_used_count), modular control work outlines, self-study hours, and two complete sample assessment sets (a 21-problem individual calculation-graphic assignment and a 12-problem credit control test). Note that Topics 22-23 (point/interval estimation and hypothesis testing) appear in Section 3's content list but lack dedicated lecture, practical, or sample-task hours in Sections 5, 6, and 9, so statistical inference skills are rated conservatively at awareness level."
+  },
+  "discipline_tags": [
+    "Probability Theory",
+    "Mathematical Statistics",
+    "Applied Mathematics",
+    "Stochastic Processes",
+    "Statistical Analysis",
+    "Information Theory",
+    "Queueing Theory"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Random events and probability spaces",
+      "Classical, geometric, and statistical probability",
+      "Probability paradoxes",
+      "Conditional probability and event independence",
+      "Information entropy and self-information",
+      "Discrete and continuous random variables",
+      "Cumulative distribution and probability density functions",
+      "Expectation, variance, moments, skewness, kurtosis, and quantiles",
+      "Bivariate random systems and covariance",
+      "Markov processes and event flows",
+      "Statistical samples and empirical distributions"
+    ],
+    "methods_models": [
+      "Combinatorial probability methods",
+      "Law of total probability and Bayes' theorem",
+      "Naive Bayes classifier",
+      "Bernoulli, Poisson, multinomial, and Moivre-Laplace schemes",
+      "Discrete distributions (Binomial, Poisson, Geometric, Hypergeometric, Pascal, Uniform)",
+      "Continuous distributions (Uniform, Normal, Exponential, Lognormal, Chi-Square, Student-t, Fisher-Snedecor, Pareto, Erlang, Rayleigh, Gamma)",
+      "Transformations and generating functions of random variables",
+      "Correlation analysis (Pearson, Spearman, Kendall, Fechner; Chaddock scale)",
+      "Markov and Chebyshev inequalities, Laws of Large Numbers, and Central Limit Theorem (Lyapunov)",
+      "Kolmogorov differential equations, birth-and-death models, and transition matrices",
+      "Variation series, histograms, frequency polygons, cumulates, and ogives"
+    ],
+    "data_modalities": [
+      "Discrete random event counts",
+      "Continuous univariate and bivariate numerical measurements",
+      "Tabular statistical samples and grouped frequency series",
+      "Discrete-state Markov transition matrices"
+    ],
+    "problem_types": [
+      "Combinatorial and geometric probability calculation",
+      "Bayesian posterior probability updating",
+      "Reliability estimation of simple electrical and structural circuits",
+      "Asymptotic probability approximation in repeated independent trials",
+      "Distribution parameter recovery and moment/quantile computation",
+      "Density derivation for functions of random variables",
+      "Dependence and correlation strength evaluation for bivariate systems",
+      "Sample size and deviation probability bounding via LLN and CLT"
+    ],
+    "application_domains": [
+      "Quality control and defect inspection",
+      "Simple electrical circuit reliability analysis",
+      "Queueing and service systems",
+      "Engineering and operational decision modeling"
+    ],
+    "engineering_aspects": [
+      "Manual analytical derivation and probability table lookup",
+      "Graphical plotting of CDF, PDF, histograms, and frequency polygons",
+      "Computational verification using Wolfram Alpha and Microsoft Excel",
+      "Mathematical modeling of stochastic processes and system reliability"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Wolfram Alpha",
+      "Microsoft Excel"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "differential_and_integral_calculus",
+      "skill_label": "Single-Variable Differential and Integral Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: Вища математика",
+        "диференціальне та інтегральне числення"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Higher Mathematics as the prerequisite, and practical/assessment tasks (e.g., ІРГЗ tasks 12, 14, 21) require differentiating CDFs to obtain PDFs and integrating densities for moments and probabilities."
+      ]
+    },
+    {
+      "skill_id": "multivariable_calculus",
+      "skill_label": "Multivariable Calculus and Double Integration",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: Вища математика",
+        "теорію функцій багатьох змінних",
+        "Система неперервних випадкових величин задана щільністю розподілу",
+        "Двовимірна випадкова величина має щільність розподілу"
+      ],
+      "evidence": [
+        "Required by bivariate continuous random variable tasks in Lecture 12, Practical 11, ІРГЗ task 19, and Credit Test task 12 (integrating a joint PDF over a circular domain)."
+      ]
+    },
+    {
+      "skill_id": "set_theory_basics",
+      "skill_label": "Set Theory and Set Operations",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "простір елементарних подій",
+        "ДІЇ НАД ПОДІЯМИ",
+        "Виразіть подію C через A, B"
+      ],
+      "evidence": [
+        "Inferred as a direct prerequisite for representing random events via unions, intersections, and complements in Lectures 1-3, Practical 3, and ІРГЗ task 4."
+      ]
+    },
+    {
+      "skill_id": "series_and_limits",
+      "skill_label": "Mathematical Series and Limits",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Пререквізити: Вища математика",
+        "теорію рядів",
+        "Закони великих чисел",
+        "Центральна Гранична Теорема"
+      ],
+      "evidence": [
+        "Inferred from Higher Mathematics prerequisite and course coverage of infinite discrete series (Poisson, Geometric distributions), generating functions, and asymptotic limit theorems."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra_basics",
+      "skill_label": "Linear Algebra and Matrix Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Пререквізити: Вища математика",
+        "лінійну та векторну алгебру",
+        "матриця переходів",
+        "матриця розподілу системи двох випадкових величин"
+      ],
+      "evidence": [
+        "Inferred from Higher Mathematics prerequisite and syllabus use of distribution matrices (Lecture 12) and Markov transition matrices and linear algebraic limiting-state systems (Lecture 15)."
+      ]
+    },
+    {
+      "skill_id": "spreadsheet_basics",
+      "skill_label": "Spreadsheet Operations Basics",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Програмне забезпечення: Wolfram Alpha, Microsoft Excel",
+        "Вміння проводити стандартні статистичні розрахунки вручну та з використанням комп'ютерних програм"
+      ],
+      "evidence": [
+        "Inferred from Section 1 and Section 5 specifying Microsoft Excel for performing standard statistical calculations."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "probability_axioms_and_event_algebra",
+      "skill_label": "Probability Spaces, Combinatorial and Geometric Probability",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "класичне означення ймовірності, геометричне означення ймовірності, статистична ймовірність",
+        "способи перерахунку елементів скінчених множин",
+        "теореми додавання та множення ймовірностей"
+      ],
+      "evidence": [
+        "Lectures 1-3, Practicals 1-3, MKR Part 1, ІРГЗ tasks 1-5, and Credit Test tasks 1-2 extensively train combinatorial, geometric, and event-algebra probability problem solving."
+      ]
+    },
+    {
+      "skill_id": "conditional_probability_and_bayes_theorem",
+      "skill_label": "Conditional Probability, Law of Total Probability, and Bayes' Theorem",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "умовна ймовірність, незалежні події, несумісні події",
+        "формула повної ймовірності, формула Баєса",
+        "наївний баєсівський класифікатор"
+      ],
+      "evidence": [
+        "Lectures 2-3, Practical 4, MKR Part 1, ІРГЗ task 6, and Credit Test task 3 require applying conditional probability, total probability, and Bayesian posterior updating, plus introductory naive Bayes concepts."
+      ]
+    },
+    {
+      "skill_id": "system_reliability_probabilistic_modeling",
+      "skill_label": "Probabilistic Reliability Assessment of Simple Systems",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ОЦІНЮВАННЯ НАДІЙНОСТІ РОБОТИ ПРОСТИХ СХЕМ ЗА ДОПОМОГОЮ ФОРМУЛ ТЕОРІЇ ЙМОВІРНОСТЕЙ",
+        "надійність роботи простих електричних схем"
+      ],
+      "evidence": [
+        "Lecture 3 and SRS Topic 7 explicitly teach applying probability addition/multiplication and at-least-one-event rules to assess reliability of simple electrical circuits."
+      ]
+    },
+    {
+      "skill_id": "independent_trials_and_limit_approximations",
+      "skill_label": "Repeated Independent Trials and Asymptotic Approximations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Схема (формула) Бернуллі, локальна та інтегральна теореми Муавра-Лапласа, формула Пуассона, Поліноміальна схема",
+        "ВІДХИЛЕННЯ ВІДНОСНОЇ ЧАСТОТИ ВІД ПОСТІЙНОЇ ЙМОВІРНОСТІ В НЕЗАЛЕЖНИХ ВИПРОБУВАННЯХ"
+      ],
+      "evidence": [
+        "Lecture 4, Practicals 5-6, MKR Part 1, ІРГЗ tasks 7-10, and Credit Test tasks 4-6 require applying Bernoulli, Poisson, multinomial, and local/integral Moivre-Laplace formulas."
+      ]
+    },
+    {
+      "skill_id": "information_theory_basics",
+      "skill_label": "Information Theory Basics (Self-Information and Entropy)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ЕЛЕМЕНТИ ТЕОРІЇ ІНФОРМАЦІЇ",
+        "власна інформація, інформаційна ентропія",
+        "Композиція двох незалежних випробувань"
+      ],
+      "evidence": [
+        "Lecture 5 and SRS Topic 10-11 introduce composition of independent experiments, self-information, and information entropy without a dedicated lab or assessment block."
+      ]
+    },
+    {
+      "skill_id": "univariate_random_variables_analysis",
+      "skill_label": "Univariate Random Variable Distributions and Numerical Characteristics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ряд розподілу дискретної випадкової величини, функція розподілу випадкової величини, щільність випадкової величини, мода та медіана",
+        "математичне сподівання, дисперсія, середньоквадратичне відхилення, початковий та центральний моменти k-го порядку, коефіцієнт асиметрії, ексцес, квантиль",
+        "побудувати твірну функцію випадкової величини"
+      ],
+      "evidence": [
+        "Lectures 6-7, Practicals 8-9, MKR Part 2, ІРГЗ tasks 11-14, and Credit Test tasks 7-9 thoroughly assess computing and plotting PMFs, PDFs, CDFs, moments, skewness, kurtosis, quantiles, medians, modes, and generating functions."
+      ]
+    },
+    {
+      "skill_id": "discrete_probability_distributions",
+      "skill_label": "Discrete Probability Distributions Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Біноміальний розподіл, розподіл Пуассона, геометричний розподіл, гіпергеометричний розподіл, розподіл Паскаля, уніформний розподіл"
+      ],
+      "evidence": [
+        "Lecture 8, Practicals 5 and 8-9, SRS Topic 13, ІРГЗ task 15, and Credit Test task 8 train modeling discrete stochastic phenomena using standard discrete distributions."
+      ]
+    },
+    {
+      "skill_id": "continuous_probability_distributions",
+      "skill_label": "Continuous Probability Distributions Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рівномірний розподіл, нормальний розподіл, показниковий (експоненційний) розподіл, логнормальний розподіл, розподіл Хі-квадрат, розподіл Стьюдента, розподіл Фішера-Снедекора, розподіл Парето, розподіл Ерланга, розподіл Релея, Гамма-розподіл"
+      ],
+      "evidence": [
+        "Lectures 9-10 (4 hours), Practicals 8-9, and ІРГЗ task 16 cover continuous distributions with hands-on emphasis on normal, uniform, and exponential distributions and awareness of sampling/reliability distributions (Chi-Square, Student-t, F, Gamma, Pareto, Erlang, Rayleigh, Lognormal)."
+      ]
+    },
+    {
+      "skill_id": "functions_of_random_variables",
+      "skill_label": "Operations and Transformations of Random Variables",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Додавання, віднімання, множення, ділення двох незалежних випадкових величин",
+        "функція випадкового аргументу, функція від двох випадкових аргументів",
+        "Знайти щільність розподілу ймовірностей випадкової величини η = φ(ξ)"
+      ],
+      "evidence": [
+        "Lecture 11, Practical 10, SRS Topics 15-16, and ІРГЗ task 21 require deriving probability distributions and densities for algebraic operations and transformations of random variables."
+      ]
+    },
+    {
+      "skill_id": "bivariate_random_variables_and_correlation",
+      "skill_label": "Bivariate Random Systems and Correlation Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Система двох випадкових величин, матриця розподілу, умови незалежності, коефіцієнт кореляції, шкала Чеддока",
+        "коефіцієнти кореляції Пірсона, Спірмена, Кендалла, Фехнера"
+      ],
+      "evidence": [
+        "Lectures 12-13, Practical 11, MKR Part 2, ІРГЗ tasks 18-20, and Credit Test tasks 10 and 12 require deriving joint/marginal distributions, testing independence, computing covariance and correlation coefficients, and interpreting dependence strength."
+      ]
+    },
+    {
+      "skill_id": "laws_of_large_numbers_and_clt",
+      "skill_label": "Probability Inequalities, Laws of Large Numbers, and Central Limit Theorem",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нерівність Маркова, нерівність Чебишева, теорема Чебишева, Теорема Бернуллі, теорема Маркова, Центральна Гранична Теорема, теорема Ляпунова"
+      ],
+      "evidence": [
+        "Lecture 14, Practical 12, MKR Part 2, ІРГЗ task 17, and Credit Test task 11 apply Markov/Chebyshev inequalities, LLN, and CLT to bound tail probabilities and estimate required sample sizes."
+      ]
+    },
+    {
+      "skill_id": "stochastic_and_markov_processes_basics",
+      "skill_label": "Stochastic Processes, Markov Chains, and Queueing Theory Basics",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Марківські процеси, система рівнянь Колмогорова, система рівнянь граничних станів, схема «загибелі та розмноження», циклічна схема, матриця переходів, основні поняття СМО"
+      ],
+      "evidence": [
+        "Lecture 15 and SRS Topic 20 introduce Markov processes, Kolmogorov and limiting-state equations, birth-and-death schemes, transition matrices, and basic queueing theory concepts at a lecture/introductory level."
+      ]
+    },
+    {
+      "skill_id": "descriptive_statistics_and_sampling",
+      "skill_label": "Statistical Sampling and Descriptive Statistical Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Статистична вибірка, варіативний ряд, емпірична функція розподілу, полігон, гістограма, кумулята, огіва, порівняння статистичної вибірки з часовими рядами",
+        "розрахунків середніх, дисперсій, моментів, коефіцієнтів кореляції"
+      ],
+      "evidence": [
+        "Section 1, Lecture 16, and SRS Topic 21 cover constructing variation series, empirical distribution functions, histograms, polygons, cumulates, ogives, and computing sample means, variances, moments, and correlations."
+      ]
+    },
+    {
+      "skill_id": "statistical_inference_awareness",
+      "skill_label": "Point/Interval Estimation and Statistical Hypothesis Testing Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Тема 22. ТОЧКОВІ ТА ІНТЕРВАЛЬНІ ОЦІНКИ ПАРАМЕТРІВ РОЗПОДІЛУ",
+        "Тема 23. ПЕРЕВІРКА СТАТИСТИЧНИХ ГІПОТЕЗ",
+        "степінь свободи, рівень значущості"
+      ],
+      "evidence": [
+        "Listed in Section 3 (Topics 22-23) with supporting concepts (degrees of freedom, significance level) in Lectures 9-10, though without dedicated lecture or practical hours in Sections 5-6."
+      ]
+    },
+    {
+      "skill_id": "computational_probability_verification",
+      "skill_label": "Software-Assisted Probability and Statistical Calculations",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Вміння проводити стандартні статистичні розрахунки вручну та з використанням комп'ютерних програм",
+        "Програмне забезпечення: Wolfram Alpha, Microsoft Excel",
+        "ФК-13. Здатність проводити обчислювальні експерименти, порівнювати результати експериментальних даних і отриманих рішень"
+      ],
+      "evidence": [
+        "Sections 1 and 5 specify using Wolfram Alpha and Microsoft Excel alongside manual calculations for statistical computations and computational experiments."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain probability spaces, classical, geometric, and statistical probability definitions, probability paradoxes, conditional probability, and independence.",
+      "Formulate and distinguish standard discrete (Binomial, Poisson, Geometric, Hypergeometric, Pascal, Uniform) and continuous (Uniform, Normal, Exponential, Lognormal, Chi-Square, Student-t, F, Gamma, Pareto, Erlang, Rayleigh) probability distributions.",
+      "Explain probability inequalities (Markov, Chebyshev), Laws of Large Numbers (Chebyshev, Bernoulli, Markov), and the Central Limit Theorem (Lyapunov).",
+      "Describe introductory concepts of information entropy, Markov processes, Kolmogorov and limiting-state equations, birth-and-death queueing models, statistical sampling, parameter estimation, and hypothesis testing."
+    ],
+    "practical_implementation": [
+      "Compute probabilities for complex event combinations, geometric domains, conditional scenarios, Bayesian updates, and repeated independent trials using Bernoulli, Poisson, multinomial, and Moivre-Laplace formulas.",
+      "Construct and plot discrete distribution tables, continuous PDFs, and CDFs, and calculate numerical characteristics including expectation, variance, standard deviation, moments, skewness, kurtosis, mode, median, quantiles, and generating functions.",
+      "Derive distributions for functions of random variables and compute joint distributions, marginals, covariances, and correlation coefficients (Pearson, Spearman, Kendall, Fechner) for bivariate systems.",
+      "Perform standard statistical calculations and empirical distribution visualizations (variation series, histograms, polygons, cumulates, ogives) manually and with Wolfram Alpha or Microsoft Excel."
+    ],
+    "analysis_validation": [
+      "Classify applied probability problems by structural features and select the appropriate analytical or asymptotic method.",
+      "Verify independence and evaluate correlation strength between components of discrete and continuous bivariate random systems using the Chaddock scale.",
+      "Bound deviation probabilities and determine required sample sizes using Chebyshev/Markov inequalities, Moivre-Laplace approximations, and the Central Limit Theorem.",
+      "Compare experimental statistical samples against theoretical distributions and distinguish statistical samples from time series."
+    ],
+    "architecture_design": [
+      "Formulate mathematical probabilistic models for real-world engineering processes, quality inspection workflows, and simple electrical circuit reliability schemes."
+    ],
+    "research_and_prototyping": [
+      "Consult mathematical handbooks, probability tables, and computational tools (Wolfram Alpha, Microsoft Excel) to solve non-standard applied probability and statistical problems."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "14 practical problem-solving sessions (28 classroom hours total) applying probability theory and random variable methods",
+      "11 post-practice Moodle quizzes (or alternative homework assignments)",
+      "Two-part modular control work (MKR Part 1 on events and independent trials; MKR Part 2 on random variables, bivariate systems, and LLN)",
+      "21-problem Individual Calculation and Graphic Assignment (ІРГЗ) with written submission and oral defense",
+      "Final credit assessment (automatic credit by semester rating or 10-task written credit control work)"
+    ],
+    "expected_artifacts": [
+      "Solved problem sets from 14 practical classes and 11 Moodle tests/homeworks",
+      "Written solutions for Modular Control Work Parts 1 and 2",
+      "Individual Calculation and Graphic Assignment (ІРГЗ) containing 21 worked analytical solutions, PDF/CDF plots, distribution tables, and conclusions",
+      "Statistical tables and visualizations (variation series, empirical CDF, histograms, polygons) computed manually or via Wolfram Alpha / Microsoft Excel"
+    ],
+    "implementation_tasks": [
+      "Solve classical, statistical, and geometric probability problems (Practicals 1-2; ІРГЗ tasks 1-3)",
+      "Perform event algebra and compute total and Bayesian posterior probabilities (Practicals 3-4; ІРГЗ tasks 4-6)",
+      "Compute probabilities and frequency deviations using Bernoulli, Poisson, multinomial, and Moivre-Laplace theorems (Practicals 5-6; ІРГЗ tasks 7-10)",
+      "Analyze discrete and continuous random variables, plot PDF/CDF graphs, and compute moments, skewness, kurtosis, quantiles, and generating functions (Practicals 8-9; ІРГЗ tasks 11-16)",
+      "Derive densities for transformations of random variables (Practical 10; ІРГЗ task 21)",
+      "Analyze discrete and continuous bivariate systems, test independence, and calculate correlation coefficients (Practical 11; ІРГЗ tasks 18-20)",
+      "Apply Markov/Chebyshev inequalities, LLN, and CLT for probability bounds and sample size estimation (Practical 12; ІРГЗ task 17)"
+    ],
+    "engineering_practices": [
+      "Problem classification and formula selection from probability theory and distribution handbooks",
+      "Analytical derivation combined with graphical plotting of distribution functions",
+      "Computational verification using Wolfram Alpha and Microsoft Excel",
+      "Structured technical calculation reporting and defense of individual analytical work"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "set_theory_basics",
+      "to_id": "probability_axioms_and_event_algebra",
+      "from_label": "Set Theory and Set Operations",
+      "to_label": "Probability Spaces, Combinatorial and Geometric Probability",
+      "relation": "enables",
+      "reason": "Set unions, intersections, and complements directly underpin event algebra and sample space probability rules."
+    },
+    {
+      "from_id": "probability_axioms_and_event_algebra",
+      "to_id": "conditional_probability_and_bayes_theorem",
+      "from_label": "Probability Spaces, Combinatorial and Geometric Probability",
+      "to_label": "Conditional Probability, Law of Total Probability, and Bayes' Theorem",
+      "relation": "enables",
+      "reason": "Event algebra and addition/multiplication theorems establish the foundation for conditional probability, total probability, and Bayes' theorem."
+    },
+    {
+      "from_id": "probability_axioms_and_event_algebra",
+      "to_id": "system_reliability_probabilistic_modeling",
+      "from_label": "Probability Spaces, Combinatorial and Geometric Probability",
+      "to_label": "Probabilistic Reliability Assessment of Simple Systems",
+      "relation": "applies_to",
+      "reason": "Probability rules for independent events and at-least-one-event occurrence are applied directly to evaluate simple electrical circuit reliability."
+    },
+    {
+      "from_id": "conditional_probability_and_bayes_theorem",
+      "to_id": "independent_trials_and_limit_approximations",
+      "from_label": "Conditional Probability, Law of Total Probability, and Bayes' Theorem",
+      "to_label": "Repeated Independent Trials and Asymptotic Approximations",
+      "relation": "supports",
+      "reason": "Understanding event independence and multiplication rules supports modeling repeated independent trials under Bernoulli, Poisson, and Moivre-Laplace schemes."
+    },
+    {
+      "from_id": "differential_and_integral_calculus",
+      "to_id": "univariate_random_variables_analysis",
+      "from_label": "Single-Variable Differential and Integral Calculus",
+      "to_label": "Univariate Random Variable Distributions and Numerical Characteristics",
+      "relation": "enables",
+      "reason": "Differentiation and integration are required to convert between CDFs and PDFs and compute continuous expectations, variances, and interval probabilities."
+    },
+    {
+      "from_id": "independent_trials_and_limit_approximations",
+      "to_id": "discrete_probability_distributions",
+      "from_label": "Repeated Independent Trials and Asymptotic Approximations",
+      "to_label": "Discrete Probability Distributions Modeling",
+      "relation": "extends",
+      "reason": "Bernoulli and Poisson trial schemes generalize into formal discrete random variable distributions such as Binomial, Poisson, Geometric, and Pascal."
+    },
+    {
+      "from_id": "univariate_random_variables_analysis",
+      "to_id": "continuous_probability_distributions",
+      "from_label": "Univariate Random Variable Distributions and Numerical Characteristics",
+      "to_label": "Continuous Probability Distributions Modeling",
+      "relation": "enables",
+      "reason": "General PDF, CDF, moment, and quantile analysis enables working with normal, exponential, uniform, Chi-Square, Student-t, and Gamma distributions."
+    },
+    {
+      "from_id": "continuous_probability_distributions",
+      "to_id": "functions_of_random_variables",
+      "from_label": "Continuous Probability Distributions Modeling",
+      "to_label": "Operations and Transformations of Random Variables",
+      "relation": "supports",
+      "reason": "Knowledge of continuous PDFs and CDFs supports deriving transformed densities p_eta(y) for functions of random arguments."
+    },
+    {
+      "from_id": "multivariable_calculus",
+      "to_id": "bivariate_random_variables_and_correlation",
+      "from_label": "Multivariable Calculus and Double Integration",
+      "to_label": "Bivariate Random Systems and Correlation Analysis",
+      "relation": "enables",
+      "reason": "Double integration is required to normalize joint continuous densities, derive marginal distributions, and compute covariance for 2D random vectors."
+    },
+    {
+      "from_id": "univariate_random_variables_analysis",
+      "to_id": "bivariate_random_variables_and_correlation",
+      "from_label": "Univariate Random Variable Distributions and Numerical Characteristics",
+      "to_label": "Bivariate Random Systems and Correlation Analysis",
+      "relation": "enables",
+      "reason": "Univariate expectation and variance calculations extend directly to marginal characteristics, covariance, and correlation coefficients."
+    },
+    {
+      "from_id": "series_and_limits",
+      "to_id": "laws_of_large_numbers_and_clt",
+      "from_label": "Mathematical Series and Limits",
+      "to_label": "Probability Inequalities, Laws of Large Numbers, and Central Limit Theorem",
+      "relation": "supports",
+      "reason": "Convergence and limit concepts underpin the Laws of Large Numbers and the Central Limit Theorem."
+    },
+    {
+      "from_id": "continuous_probability_distributions",
+      "to_id": "laws_of_large_numbers_and_clt",
+      "from_label": "Continuous Probability Distributions Modeling",
+      "to_label": "Probability Inequalities, Laws of Large Numbers, and Central Limit Theorem",
+      "relation": "supports",
+      "reason": "The normal distribution serves as the limiting distribution for applying the Central Limit Theorem and Laplace approximations."
+    },
+    {
+      "from_id": "linear_algebra_basics",
+      "to_id": "stochastic_and_markov_processes_basics",
+      "from_label": "Linear Algebra and Matrix Basics",
+      "to_label": "Stochastic Processes, Markov Chains, and Queueing Theory Basics",
+      "relation": "supports",
+      "reason": "Matrix representations and linear equation systems support Markov transition matrices and limiting-state equations."
+    },
+    {
+      "from_id": "univariate_random_variables_analysis",
+      "to_id": "descriptive_statistics_and_sampling",
+      "from_label": "Univariate Random Variable Distributions and Numerical Characteristics",
+      "to_label": "Statistical Sampling and Descriptive Statistical Analysis",
+      "relation": "enables",
+      "reason": "Theoretical CDFs, densities, and moments directly correspond to empirical distribution functions, histograms, sample means, and sample variances."
+    },
+    {
+      "from_id": "spreadsheet_basics",
+      "to_id": "computational_probability_verification",
+      "from_label": "Spreadsheet Operations Basics",
+      "to_label": "Software-Assisted Probability and Statistical Calculations",
+      "relation": "supports",
+      "reason": "Basic spreadsheet proficiency supports performing statistical computations and visualizations in Microsoft Excel."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Probability axioms, conditional and Bayesian reasoning, probability paradoxes, and information entropy basics.",
+      "Major discrete and continuous probability distributions, transformations of random variables, and bivariate dependence.",
+      "Probability inequalities (Markov, Chebyshev), Laws of Large Numbers, Central Limit Theorem, and introductory Markov processes and queueing systems.",
+      "Foundational statistical sampling concepts and high-level awareness of parameter estimation and hypothesis testing."
+    ],
+    "what_student_can_build": [
+      "Probabilistic mathematical models for discrete/continuous engineering experiments, quality control scenarios, and simple circuit reliability schemes.",
+      "Analytical and graphical representations of discrete PMFs, continuous PDFs, CDFs, joint distribution tables, and empirical histograms/ogives.",
+      "Worked statistical calculation tables and verification workflows using Microsoft Excel and Wolfram Alpha."
+    ],
+    "what_student_can_apply": [
+      "Combinatorial, geometric, Bayesian, Bernoulli, Poisson, and Moivre-Laplace formulas to solve applied probability problems.",
+      "Moment, quantile, skewness, kurtosis, covariance, and correlation analyses (Pearson, Spearman, Kendall, Fechner) for random variables and data samples.",
+      "Chebyshev bounds and Central Limit Theorem approximations to estimate deviation probabilities and required sample sizes."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers mathematical probability theory, stochastic processes, combinatorial/classical probability, discrete and continuous distributions, LLN/CLT, and manual/computer-assisted statistical calculations.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 1 (Description and Outcomes)",
+      "evidence_text": "Дисципліна «Теорія ймовірностей і математична статистика» має на меті вивчення основ математичної теорії ймовірностей, імовірнісних процесів, вивчення ймовірнісно-статистичного матеріалу... комбінаторні методи, методи розрахунків характеристик дискретних та неперервних розподілів, законом великих чисел, центральною граничною теоремою... проводити стандартні статистичні розрахунки вручну та з використанням комп'ютерних програм: розрахунків середніх, дисперсій, моментів, коефіцієнтів кореляції."
+    },
+    {
+      "claim": "The explicit prerequisite is Higher Mathematics, and the postrequisite is Probabilistic Models and Statistical Estimation in Information Control Systems.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 2 (Prerequisites and Postrequisites)",
+      "evidence_text": "Пререквізити: Вища математика. Постреквізити: Ймовірністні моделі та статистичне оцінювання в інформаційно-управляючих системах."
+    },
+    {
+      "claim": "The course explicitly specifies Wolfram Alpha and Microsoft Excel as its software tools.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 5 (Tools and Software)",
+      "evidence_text": "ІНСТРУМЕНТИ, ОБЛАДНАННЯ ТА ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ, ВИКОРИСТАННЯ ЯКИХ ПЕРЕДБАЧАЄ НАВЧАЛЬНА ДИСЦИПЛІНА: ... 4. Програмне забезпечення: Wolfram Alpha, Microsoft Excel."
+    },
+    {
+      "claim": "Lectures 1-5 and Practicals 1-6 cover probability spaces, paradoxes, conditional probability, total probability, Bayes' theorem, naive Bayes, simple circuit reliability, repeated independent trials, and information entropy.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 5 (Lectures 1-5, Practicals 1-6)",
+      "evidence_text": "Лекції 01-05: класичне/геометричне/статистичне означення, парадокси, умовна ймовірність, формула повної ймовірності, формула Баєса, надійність простих електричних схем, наївний баєсівський класифікатор, Бернуллі, Муавра-Лапласа, Пуассона, поліноміальна схема, власна інформація, інформаційна ентропія."
+    },
+    {
+      "claim": "Lectures 6-11 and Practicals 8-10 cover univariate discrete and continuous random variables, numerical characteristics, standard distribution families, and functions of random variables.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 5 (Lectures 6-11, Practicals 8-10)",
+      "evidence_text": "Лекції 06-11: дискретні та неперервні ВВ, математичне сподівання, дисперсія, моменти, асиметрія, ексцес, квантиль; дискретні розподіли (біноміальний, Пуассона, геометричний, гіпергеометричний, Паскаля, уніформний); неперервні розподіли (рівномірний, нормальний, показниковий, логнормальний, Хі-квадрат, Стьюдента, Фішера-Снедекора, Парето, Ерланга, Релея, Гамма); функції випадкових аргументів."
+    },
+    {
+      "claim": "Lectures 12-14 and Practicals 11-12 cover bivariate random systems, correlation coefficients (Pearson, Spearman, Kendall, Fechner), Chaddock scale, Markov/Chebyshev inequalities, LLN, and CLT.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 5 (Lectures 12-14, Practicals 11-12)",
+      "evidence_text": "Лекції 12-14: система двох випадкових величин, умови незалежності, шкала Чеддока, коефіцієнти кореляції Пірсона, Спірмена, Кендалла, Фехнера; нерівності Маркова і Чебишева, теореми Чебишева, Бернуллі, Маркова, Центральна Гранична Теорема, теорема Ляпунова."
+    },
+    {
+      "claim": "Lectures 15-16 introduce Markov processes, queueing systems, and statistical sampling, while Section 3 also lists point/interval estimation and hypothesis testing.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Section 3 and Section 5 (Lectures 15-16)",
+      "evidence_text": "Лекція 15: Марківські процеси, система рівнянь Колмогорова, граничні стани, схема «загибелі та розмноження», матриця переходів, СМО. Лекція 16: статистична вибірка, варіативний ряд, емпірична функція розподілу, полігон, гістограма, кумулята, огіва. Розділ 3 також містить Теми 22-23: точкові та інтервальні оцінки, перевірка статистичних гіпотез."
+    },
+    {
+      "claim": "Practical assessment comprises 14 practical sessions, 11 Moodle tests/homeworks, a two-part modular control work, a 21-problem individual calculation-graphic assignment (ІРГЗ), and a credit control test.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf — Sections 5, 8, and 9",
+      "evidence_text": "Практичні заняття — 28 год (14 занять); Тести (11 тестів або домашніх завдань); МКР (1 та 2 частини); Індивідуальне розрахунково-графічне завдання (21 задача + захист); Залік / залікова контрольна робота (приклад із 12 задач включає двовимірні щільності, кореляцію, ЗВЧ)."
+    }
+  ],
+  "confidence": "high"
+}

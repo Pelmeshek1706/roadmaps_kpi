@@ -1,0 +1,446 @@
+{
+  "status": "ok",
+  "course_name": "Криміналістика в програмно-орієнтованих системах",
+  "course_profile": {
+    "one_sentence_summary": "A practical and methodological course focused on digital forensics and open-source intelligence (OSINT) techniques for cyber incident investigation and digital evidence handling.",
+    "short_summary": "The course covers the principles, methods, and practical toolkits used in computer forensics and open-source intelligence (OSINT). Students learn to collect and verify information from public internet sources, registries, social platforms, and multimedia metadata, as well as extract, analyze, and preserve digital evidence from operating systems (primarily Windows), computer networks, and mobile devices while maintaining the chain of custody.",
+    "discipline_positioning": [
+      "Cybersecurity",
+      "Digital Forensics and Incident Response",
+      "Open Source Intelligence (OSINT)"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "digital_forensics",
+      "domain_label": "Digital Forensics",
+      "score": 0.95
+    },
+    {
+      "domain_id": "osint",
+      "domain_label": "Open Source Intelligence",
+      "score": 0.9
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity & Incident Response",
+      "score": 0.85
+    },
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official syllabus covering course requisites, competencies, 16 curriculum themes spanning 18 lecture sessions, 7 laboratory assignments, literature sources, and evaluation policy."
+  },
+  "discipline_tags": [
+    "Digital Forensics",
+    "Open Source Intelligence",
+    "Cybersecurity",
+    "Computer Crime Investigation",
+    "Information Security",
+    "Network Security"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "digital evidence",
+      "chain of custody",
+      "computer crime investigation",
+      "metadata analysis",
+      "search operators",
+      "digital artifacts"
+    ],
+    "methods_models": [
+      "OSINT methodology",
+      "google dorking",
+      "reverse image analysis",
+      "video verification",
+      "forensic registry analysis",
+      "network traffic analysis"
+    ],
+    "data_modalities": [
+      "metadata",
+      "network traffic",
+      "images",
+      "video",
+      "email headers",
+      "operating system logs"
+    ],
+    "problem_types": [
+      "incident investigation",
+      "evidence acquisition",
+      "source verification",
+      "entity reconnaissance"
+    ],
+    "application_domains": [
+      "law enforcement",
+      "corporate cybersecurity",
+      "threat intelligence"
+    ],
+    "engineering_aspects": [
+      "evidence preservation",
+      "forensic protocol documentation",
+      "investigation workflow mapping"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "MindManager"
+    ],
+    "systems_platforms_explicit": [
+      "Windows"
+    ],
+    "technologies_inferred_strong": [
+      "Bellingcat Toolkit",
+      "IntelTechniques",
+      "Google Search Operators"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "NIST Computer Forensics Tools & Techniques Catalog"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "operating_systems_fundamentals",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основами знань з операційних систем"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти основами знань з операційних систем..."
+      ]
+    },
+    {
+      "skill_id": "computer_networking_basics",
+      "skill_label": "Computer Networking Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп’ютерних мереж"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти основами знань з операційних систем, комп’ютерних мереж..."
+      ]
+    },
+    {
+      "skill_id": "wireless_network_security",
+      "skill_label": "Wireless and Mobile Network Security",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "безпеки бездротових і мобільних мереж"
+      ],
+      "evidence": [
+        "...безпеки бездротових і мобільних мереж (не критично, можна одночасне вивчення)."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "osint_investigation",
+      "skill_label": "Open Source Intelligence (OSINT) Investigation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "техніки OSINT для збору інформації з публічних джерел",
+        "інструменти OSINT"
+      ],
+      "evidence": [
+        "На лабораторних заняттях студенти відпрацьовують техніки OSINT для збору інформації з публічних джерел"
+      ]
+    },
+    {
+      "skill_id": "search_query_optimization",
+      "skill_label": "Advanced Search Queries and Dorking",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мова пошукових запитів сучасних пошукових систем",
+        "Доркі та їх використання"
+      ],
+      "evidence": [
+        "Тема 4. Мова пошукових запитів сучасних пошукових систем... Доркі та їх використання для вирішення завдань криміналістики ПОС."
+      ]
+    },
+    {
+      "skill_id": "domain_network_reconnaissance",
+      "skill_label": "Domain and IP Address Reconnaissance",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "пошуку цифрових доказів по відомому доменному імені",
+        "пошуку інформації за доменним ім’ям та ІР-адресою"
+      ],
+      "evidence": [
+        "Лабораторна робота №3. Дослідження можливостей інструментів OSINT для пошуку інформації за доменним ім’ям та ІР-адресою..."
+      ]
+    },
+    {
+      "skill_id": "social_media_intelligence",
+      "skill_label": "Social Media Intelligence (SOCMINT)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналізу акаунтів соціальних мережах як технологій OSINT",
+        "ресурсів соціальної інженерії"
+      ],
+      "evidence": [
+        "Лабораторна робота №4. ...сервісів пошуку та аналізу акаунтів соціальних мережах як технологій OSINT"
+      ]
+    },
+    {
+      "skill_id": "multimedia_verification",
+      "skill_label": "Digital Photo and Video Verification",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз і верифікація цифрових доказів: фото",
+        "Аналіз і верифікація цифрових доказів: відео"
+      ],
+      "evidence": [
+        "Тема 10. Аналіз і верифікація цифрових доказів: фото. Тема 11. Аналіз і верифікація цифрових доказів: відео."
+      ]
+    },
+    {
+      "skill_id": "metadata_forensics",
+      "skill_label": "Digital Metadata Extraction and Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "збору цифрових доказів з використанням метаданих",
+        "вилучення та аналізу метаданих"
+      ],
+      "evidence": [
+        "Тема 9. Метаданні. Методика збору цифрових доказів з використанням метаданих... Інструменти щодо автоматизації вилучення та аналізу метаданих."
+      ]
+    },
+    {
+      "skill_id": "windows_artifact_analysis",
+      "skill_label": "Windows Forensic Artifact Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Збір та аналіз цифрових доказів в ОС Windows",
+        "інструменти аналізу реєстру"
+      ],
+      "evidence": [
+        "Лабораторна робота №7. Збір та аналіз цифрових доказів в ОС Windows. Основні питання – дослідження можливостей інструментів Digital Forensics для збору та аналізу цифрових доказів в ОС Windows"
+      ]
+    },
+    {
+      "skill_id": "chain_of_custody_documentation",
+      "skill_label": "Digital Evidence Preservation and Chain of Custody",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "документують результати розслідувань із збереженням ланцюга доказів"
+      ],
+      "evidence": [
+        "...документують результати розслідувань із збереженням ланцюга доказів."
+      ]
+    },
+    {
+      "skill_id": "network_forensics_analysis",
+      "skill_label": "Network Traffic Forensics",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Методи та інструменти Network Forensic"
+      ],
+      "evidence": [
+        "Тема 14. Методи та інструменти Network Forensic. Особливості використання Network Forensic для збору цифрових доказів."
+      ]
+    },
+    {
+      "skill_id": "mobile_forensics_analysis",
+      "skill_label": "Mobile Device Forensics",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Методи та інструменти Mobile device Forensic"
+      ],
+      "evidence": [
+        "Тема 15. Методи та інструменти Mobile device Forensic."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the legal and technical principles of computer forensics and information security incident response.",
+      "Understand the fundamentals of digital evidence integrity, verification, and chain of custody preservation.",
+      "Comprehend the distinctions and workflows across computer, network, mobile, hardware, and open-source intelligence forensics."
+    ],
+    "practical_implementation": [
+      "Construct advanced search engine queries (dorks) to discover exposed and sensitive forensic data.",
+      "Perform intelligence gathering on domain names, IP addresses, emails, and social media accounts using OSINT aggregators.",
+      "Extract and interpret metadata from files and multimedia assets.",
+      "Extract and analyze forensic artifacts from the Windows operating system."
+    ],
+    "analysis_validation": [
+      "Verify the authenticity and potential manipulation of photographic and video digital evidence.",
+      "Validate collected OSINT findings across multiple registries and public internet databases."
+    ],
+    "architecture_design": [
+      "Structure and map complex investigation findings using interactive mind-mapping tools (MindManager)."
+    ],
+    "research_and_prototyping": [
+      "Evaluate and select appropriate forensic and OSINT software tools based on specific investigation scenario constraints."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Guided software laboratory assignments with electronic reporting protocols"
+    ],
+    "expected_artifacts": [
+      "Mind maps of OSINT tool aggregators",
+      "Electronic investigation protocols with documented findings and evidence"
+    ],
+    "implementation_tasks": [
+      "Building interactive maps of OSINT tools using MindManager",
+      "Executing query syntax and dork-based searches across search engines",
+      "Performing OSINT lookup using domain names and IP addresses",
+      "Tracking identity and account footprints via email addresses and social platforms",
+      "Conducting photo and video verification workflows",
+      "Gathering and analyzing system artifacts and registry data in Windows"
+    ],
+    "engineering_practices": [
+      "Preserving digital chain of custody during artifact handling",
+      "Standardized documentation of technical evidence in lab protocols"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "operating_systems_fundamentals",
+      "to_id": "windows_artifact_analysis",
+      "from_label": "Operating Systems Fundamentals",
+      "to_label": "Windows Forensic Artifact Analysis",
+      "relation": "enables",
+      "reason": "Knowledge of OS structure is essential to inspect Windows registries, system files, and event logs."
+    },
+    {
+      "from_id": "computer_networking_basics",
+      "to_id": "domain_network_reconnaissance",
+      "from_label": "Computer Networking Basics",
+      "to_label": "Domain and IP Address Reconnaissance",
+      "relation": "enables",
+      "reason": "Understanding networking and addressing protocols is required to conduct domain and IP intelligence."
+    },
+    {
+      "from_id": "search_query_optimization",
+      "to_id": "osint_investigation",
+      "from_label": "Advanced Search Queries and Dorking",
+      "to_label": "Open Source Intelligence (OSINT) Investigation",
+      "relation": "supports",
+      "reason": "Dorking and search syntax are foundational techniques utilized across broader OSINT investigations."
+    },
+    {
+      "from_id": "metadata_forensics",
+      "to_id": "multimedia_verification",
+      "from_label": "Digital Metadata Extraction and Analysis",
+      "to_label": "Digital Photo and Video Verification",
+      "relation": "enables",
+      "reason": "Extracting EXIF and multimedia metadata is a key step in authenticating photo and video evidence."
+    },
+    {
+      "from_id": "osint_investigation",
+      "to_id": "chain_of_custody_documentation",
+      "from_label": "Open Source Intelligence (OSINT) Investigation",
+      "to_label": "Digital Evidence Preservation and Chain of Custody",
+      "relation": "culminates_in",
+      "reason": "Identified open-source traces must be verified and preserved following strict evidence handling rules."
+    },
+    {
+      "from_id": "windows_artifact_analysis",
+      "to_id": "chain_of_custody_documentation",
+      "from_label": "Windows Forensic Artifact Analysis",
+      "to_label": "Digital Evidence Preservation and Chain of Custody",
+      "relation": "culminates_in",
+      "reason": "Recovered host artifacts must be formally documented to be acceptable in incident reports or legal proceedings."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Core principles of digital forensics, technical investigation methodology, and evidentiary validity requirements.",
+      "The spectrum of OSINT capabilities across web, network, and social domains."
+    ],
+    "what_student_can_build": [
+      "Structured investigation charts and mind maps linking entities, domains, and identities.",
+      "Well-formed OSINT dorking queries and intelligence collection procedures."
+    ],
+    "what_student_can_apply": [
+      "Techniques to verify the provenance and integrity of photo and video files.",
+      "Methods to gather OSINT data on domains, IP addresses, emails, and social accounts.",
+      "Basic Windows artifact collection and evidence preservation protocols."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course covers OSINT and Digital Forensics methodologies and tools",
+      "source_type": "syllabus",
+      "source_title": "Криміналістика в програмно-орієнтованих системах (Силабус)",
+      "evidence_text": "Предметом навчальної дисципліни є методи, принципи та інструменти Forensics (комп’ютерної криміналістики), OSINT (пошук інформації по відкритим джерелам)."
+    },
+    {
+      "claim": "Prerequisites include OS and Computer Networks",
+      "source_type": "syllabus",
+      "source_title": "Криміналістика в програмно-орієнтованих системах (Силабус)",
+      "evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти основами знань з операційних систем, комп’ютерних мереж, безпеки бездротових і мобільних мереж"
+    },
+    {
+      "claim": "MindManager software is explicitly used in laboratory work",
+      "source_type": "syllabus",
+      "source_title": "Криміналістика в програмно-орієнтованих системах (Силабус)",
+      "evidence_text": "Лабораторна робота №1. Дослідження ПЗ MindManager та пошук інформації про сучасні технології OSINT... відображення результати пошуку у вигляді інтерактивної карти."
+    },
+    {
+      "claim": "Laboratory practice includes Windows forensic analysis and evidence gathering",
+      "source_type": "syllabus",
+      "source_title": "Криміналістика в програмно-орієнтованих системах (Силабус)",
+      "evidence_text": "Лабораторна робота №7. Збір та аналіз цифровиих доказів в ОС Windows. Основні питання – дослідження можливостей інструментів Digital Forensics для збору та аналізу цифрових доказів в ОС Windows"
+    }
+  ],
+  "confidence": "high"
+}

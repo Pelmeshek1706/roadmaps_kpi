@@ -1,0 +1,348 @@
+{
+  "status": "ok",
+  "course_name": "WEB-орієнтовані технології. Frontend розробка",
+  "course_profile": {
+    "one_sentence_summary": "Комплексний курс із клієнтської веб-розробки, що охоплює семантичний HTML5, CSS3, сучасний JavaScript та екосистему React.",
+    "short_summary": "Цей курс надає фундаментальні та практичні навички frontend-розробки. Студенти вчаться створювати адаптивні, інтерактивні та кросбраузерні веб-застосунки, використовуючи HTML5, сучасні методи CSS (Flexbox, медіа-запити), поглиблені концепції JavaScript (ES6+, маніпуляції з DOM, асинхронне програмування за допомогою Promises та Fetch API), а також бібліотеку React (Hooks, Context, Router) та інструменти управління станом (Redux Toolkit).",
+    "discipline_positioning": [
+      "Веб-розробка",
+      "Frontend розробка",
+      "Програмна інженерія"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "frontend_development",
+      "domain_label": "Frontend розробка",
+      "score": 0.95
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Веб-розробка",
+      "score": 0.90
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Програмна інженерія",
+      "score": 0.70
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Силабус містить детальну інформацію про всі лекції, лабораторні роботи та критерії оцінювання проєктів."
+  },
+  "discipline_tags": [
+    "Веб-розробка",
+    "Frontend розробка",
+    "Клієнтське програмування",
+    "Програмна інженерія"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Семантичний HTML",
+      "Блокова модель CSS",
+      "Маніпуляція DOM",
+      "Асинхронне програмування",
+      "Virtual DOM",
+      "Життєвий цикл компонентів",
+      "Управління станом"
+    ],
+    "methods_models": [
+      "Адаптивний дизайн",
+      "Mobile First",
+      "Flexbox Layout",
+      "Компонентний підхід",
+      "RESTful API інтеграція",
+      "CRUD операції"
+    ],
+    "data_modalities": [
+      "JSON",
+      "Web Storage",
+      "DOM-дерево"
+    ],
+    "problem_types": [
+      "Кросбраузерність",
+      "Маршрутизація (Routing)",
+      "Асинхронні запити",
+      "Оптимізація селекторів"
+    ],
+    "application_domains": [
+      "Веб-застосунки",
+      "Single Page Applications (SPA)",
+      "Інтерфейси користувача"
+    ],
+    "engineering_aspects": [
+      "Системи контролю версій",
+      "Модульність коду",
+      "Делегування подій",
+      "Управління залежностями (npm)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "React",
+      "Redux",
+      "Redux Toolkit",
+      "React Router",
+      "Node.js",
+      "npm",
+      "Webpack",
+      "Git",
+      "GitHub"
+    ],
+    "systems_platforms_explicit": [
+      "Web Browser"
+    ],
+    "technologies_inferred_strong": [
+      "JSX",
+      "Fetch API",
+      "ES6+"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Google Fonts",
+      "StyledComponents",
+      "Tailwind CSS",
+      "Axios"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_programming",
+      "skill_label": "Базове програмування",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові знання з програмування, теорія алгоритмів"
+      ],
+      "evidence": [
+        "У розділі пререквізитів вказано базові знання з програмування та теорію алгоритмів."
+      ]
+    },
+    {
+      "skill_id": "computer_networks",
+      "skill_label": "Комп'ютерні мережі",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп'ютерних мереж"
+      ],
+      "evidence": [
+        "У розділі пререквізитів вказано базові знання з комп'ютерних мереж."
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Основи баз даних",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "баз даних"
+      ],
+      "evidence": [
+        "У розділі пререквізитів вказано базові знання з баз даних."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "html_css_layout",
+      "skill_label": "Верстка HTML/CSS",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Верстка HTML-документу",
+        "Блокова верстка",
+        "Верстка засобами CSS та FLEXBOX",
+        "Адаптивна верстка"
+      ],
+      "evidence": [
+        "Студенти виконують лабораторну роботу №3, де верстають HTML-документ з використанням CSS, FLEXBOX та медіа-запитів для забезпечення адаптивності."
+      ]
+    },
+    {
+      "skill_id": "javascript_programming",
+      "skill_label": "Програмування на JavaScript",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи JavaScript",
+        "Об'єктна модель документа (DOM)",
+        "Асинхронність. Проміси. HTTP-запити. REST API. AJAX"
+      ],
+      "evidence": [
+        "Охоплює теми від базових конструкцій, роботи з масивами та об'єктами до асинхронного програмування, використання Fetch API та маніпуляцій з DOM."
+      ]
+    },
+    {
+      "skill_id": "react_component_development",
+      "skill_label": "Розробка React-компонентів",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення інтерфейсів WEB-застосувань з використанням React",
+        "React хуки",
+        "Вкладені маршрути"
+      ],
+      "evidence": [
+        "Студенти створюють індивідуальний заліковий проєкт з використанням компонентного підходу, хуків (useState, useEffect) та маршрутизації React Router."
+      ]
+    },
+    {
+      "skill_id": "state_management_redux",
+      "skill_label": "Управління станом (Redux)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бібліотека Redux",
+        "Redux Toolkit",
+        "Асинхронний Redux"
+      ],
+      "evidence": [
+        "Вивчається управління глобальним станом за допомогою Redux Toolkit, оптимізація селекторів та асинхронні операції (createAsyncThunk)."
+      ]
+    },
+    {
+      "skill_id": "version_control_git",
+      "skill_label": "Системи контролю версій (Git)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "GIT. GITHUB",
+        "Робота з репозиторіями"
+      ],
+      "evidence": [
+        "Перша лабораторна робота вимагає використання Git та GitHub, а також передбачається розміщення коду на цих платформах."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння принципів семантичної верстки, каскадності стилів та блокової моделі веб-документа.",
+      "Розуміння концепцій асинхронного програмування в JavaScript (Event Loop, Promises) та взаємодії з сервером через REST API.",
+      "Опанування архітектурних принципів побудови інтерфейсів на базі Virtual DOM та компонентного підходу (React)."
+    ],
+    "practical_implementation": [
+      "Розробка адаптивних та кросбраузерних макетів сторінок за допомогою CSS Flexbox та медіа-запитів.",
+      "Написання модульного, чистого коду на сучасному JavaScript (ES6+) для обробки подій, маніпуляції DOM-деревом та роботи з колекціями даних.",
+      "Створення повноцінних Single Page Applications (SPA) з маршрутизацією, використанням React-хуків та інтеграцією зі сторонніми API."
+    ],
+    "analysis_validation": [
+      "Тестування макетів на різних розмірах екранів (viewport, breakpoints) для забезпечення підходу MobileFirst.",
+      "Аналіз та оптимізація стану застосунку за допомогою інструментів розробника (React DevTools, Redux DevTools)."
+    ],
+    "architecture_design": [
+      "Проєктування структури клієнтського застосунку з розділенням на презентаційні та контейнерні компоненти.",
+      "Організація глобального стану додатку за допомогою Redux Toolkit."
+    ],
+    "research_and_prototyping": [
+      "Прототипування бізнес-логіки власного веб-застосунку з використанням інструментів збірки (Webpack) та менеджерів пакетів (npm)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Комп'ютерні практикуми",
+      "Розробка індивідуальних проєктів"
+    ],
+    "expected_artifacts": [
+      "Адаптивні HTML/CSS сторінки",
+      "Інтерактивні скрипти JavaScript",
+      "React застосунки (Single Page Applications)",
+      "Репозиторії GitHub"
+    ],
+    "implementation_tasks": [
+      "Створення семантичної розмітки з валідацією коду.",
+      "Використання методів Fetch/AJAX для отримання даних та реалізації CRUD операцій.",
+      "Реалізація управління станом (useState, useEffect, Redux) та маршрутизації (React Router) в SPA."
+    ],
+    "engineering_practices": [
+      "Використання системи контролю версій (Git)",
+      "Mobile-First підхід при проєктуванні інтерфейсів",
+      "Модульність коду та повторне використання компонентів",
+      "Дотримання правил форматування та чистоти коду"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "javascript_programming",
+      "to_id": "react_component_development",
+      "from_label": "Програмування на JavaScript",
+      "to_label": "Розробка React-компонентів",
+      "relation": "enables",
+      "reason": "Глибоке розуміння JavaScript (ES6+, колбеки, проміси) є необхідною умовою для розробки компонентів та хуків у React."
+    },
+    {
+      "from_id": "html_css_layout",
+      "to_id": "react_component_development",
+      "from_label": "Верстка HTML/CSS",
+      "to_label": "Розробка React-компонентів",
+      "relation": "supports",
+      "reason": "Знання HTML та CSS необхідні для написання JSX-розмітки та стилізації React-компонентів (включаючи CSS-модулі)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Принципи роботи сучасного вебу, архітектуру клієнтських застосунків та взаємодію клієнта з сервером через REST API.",
+      "Життєвий цикл React-компонентів, концепцію Virtual DOM та сучасні підходи до управління станом додатку."
+    ],
+    "what_student_can_build": [
+      "Адаптивні, респонсивні веб-сайти, оптимізовані для мобільних та десктопних пристроїв.",
+      "Складні інтерактивні Single Page Applications (SPA), що працюють з реальними даними."
+    ],
+    "what_student_can_apply": [
+      "Мови HTML, CSS та JavaScript (ES6+), екосистему інструментів React/Redux, а також Git для контролю версій та спільної роботи."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс охоплює технології HTML, CSS, JavaScript, React та Redux.",
+      "source_type": "syllabus",
+      "source_title": "WEB-орієнтовані технології. Frontend розробка",
+      "evidence_text": "Дисципліна спрямована на формування знань щодо технологій HTML, CSS, Flexbox, JavaScript та сучасних фреймворків... Огляд стеку технологій HTML-CSS-JS-React... Бібліотека Redux. Redux Toolkit."
+    },
+    {
+      "claim": "Курс має виражену практичну складову у вигляді індивідуальних проєктів та лабораторних робіт.",
+      "source_type": "syllabus",
+      "source_title": "WEB-орієнтовані технології. Frontend розробка",
+      "evidence_text": "Необхідною умовою отримання заліку є: виконання 9 лабораторних робіт... Виконання 2-х проєктів (Індивідуальний заліковий проєкт HTML+CSS+JS, Індивідуальний заліковий проєкт з використанням React)."
+    },
+    {
+      "claim": "Система контролю версій Git є обов'язковою для виконання робіт.",
+      "source_type": "syllabus",
+      "source_title": "WEB-орієнтовані технології. Frontend розробка",
+      "evidence_text": "Лабораторна робота №1... GIT. GITHUB. Робота з репозиторіями... після виконання лабораторних та самостійних робіт, студенти розміщують посилання на них на GitHub."
+    }
+  ],
+  "confidence": "high"
+}

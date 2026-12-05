@@ -1,0 +1,299 @@
+{
+"status": "ok",
+"course_name": "Мережеве управління та протоколи",
+"course_profile": {
+"one_sentence_summary": "Дисципліна спрямована на оволодіння технологіями мережного управління та мережних протоколів за допомогою теоретичних знань та ПЗ Cisco Packet Tracer.",
+"short_summary": "Студенти отримають фундаментальні знання про принципи побудови і функціонування систем мережного управління, дослідять протоколи моделі OSI, технології NGN, FGN, SDN та засвоять роботу з Cisco Packet Tracer для моделювання мереж.",
+"discipline_positioning": [
+"Комп'ютерні мережі",
+"Мережеве управління",
+"Інформаційні системи та технології"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "network_engineering",
+"domain_label": "Мережева інженерія",
+"score": 0.95
+},
+{
+"domain_id": "telecommunications",
+"domain_label": "Телекомунікації",
+"score": 0.85
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 9,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Мережеві технології",
+"Управління мережами",
+"Телекомунікації"
+],
+"topic_tags": {
+"core_concepts": [
+"Модель OSI",
+"Стек TCP/IP",
+"Мережі NGN та FGN",
+"Програмно-керовані мережі (SDN)",
+"Концепція TMN"
+],
+"methods_models": [
+"Управління трафіком та чергами",
+"Маршрутизація (Беллман-Форд, Дійкстра)",
+"Управління якістю обслуговування (QoS)"
+],
+"data_modalities": [
+"Мережевий трафік"
+],
+"problem_types": [
+"Пошук несправностей в мережах",
+"Оптимізація транспортних мереж"
+],
+"application_domains": [
+"Корпоративні мережі",
+"Телекомунікаційні системи (ТКС)"
+],
+"engineering_aspects": [
+"Моделювання в Cisco Packet Tracer",
+"Налаштування протоколів маршрутизації"
+]
+},
+"technology_tags": {
+"programming_languages": [],
+"libraries_frameworks_tools_explicit": [
+"Cisco Packet Tracer",
+"Windows"
+],
+"systems_platforms_explicit": [
+"Cisco"
+],
+"technologies_inferred_strong": [
+"TCP/IP",
+"IPX/SPX"
+],
+"technologies_mentioned_in_resources_only": []
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Основи програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"основ програмування"
+],
+"evidence": [
+"Базові знання з основ програмування."
+]
+},
+{
+"skill_id": "algorithms_data_structures",
+"skill_label": "Теорія алгоритмів",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"теорії алгоритмів"
+],
+"evidence": [
+"Базові знання з ... теорії алгоритмів."
+]
+},
+{
+"skill_id": "computer_networks_basics",
+"skill_label": "Комп'ютерні мережі",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"комп'ютерних мереж"
+],
+"evidence": [
+"Базові знання з ... комп'ютерних мереж."
+]
+},
+{
+"skill_id": "web_technologies",
+"skill_label": "Інтернет-технології",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інтернет-технологій"
+],
+"evidence": [
+"Базові знання з ... інтернет-технологій."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "network_management_systems",
+"skill_label": "Управління комп'ютерними мережами",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"систем мережного управління",
+"управління, адміністрування та супроводження інформаційних систем"
+],
+"evidence": [
+"Здатність вибору, проєктування, розгортання, інтегрування, управління, адміністрування та супроводження інформаційних систем."
+]
+},
+{
+"skill_id": "network_protocol_analysis",
+"skill_label": "Аналіз мережевих протоколів (OSI, TCP/IP)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"протоколів рівнів моделі взаємодії відкритих систем",
+"Стеки протоколів TCP/IP, IPX/SPX"
+],
+"evidence": [
+"Протоколи фізичного та канального рівнів моделі взаємодії відкритих систем."
+]
+},
+{
+"skill_id": "network_simulation",
+"skill_label": "Моделювання мереж (Cisco Packet Tracer)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"моделювання та аналізувати роботу мережі",
+"моделювання систем мережного управління в режимі реального часу"
+],
+"evidence": [
+"на основі спеціалізованого програмного забезпечення Cisco Packet Tracer, що дає змогу моделювати та аналізувати роботу мережі у режимі реального часу."
+]
+},
+{
+"skill_id": "network_troubleshooting",
+"skill_label": "Пошук несправностей в мережах",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Пошук несправностей в мережах"
+],
+"evidence": [
+"Лабораторна робота 3. Пошук несправностей в мережах на базі OS Windows."
+]
+},
+{
+"skill_id": "traffic_engineering",
+"skill_label": "Управління трафіком та маршрутизація",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Управління трафіком та чергами",
+"Маршрутизація: мета, основні задачі й протоколи"
+],
+"evidence": [
+"Управління інтенсивністю трафіка. Управління чергами на мережних вузлах."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння принципів побудови систем управління сучасних мереж та концепції TMN",
+"Знання стеків протоколів TCP/IP, IPX/SPX та семирівневої моделі OSI",
+"Розуміння архітектури мереж наступного та майбутнього поколінь (NGN, FGN, SDN)"
+],
+"practical_implementation": [
+"Побудова та реалізація мереж (VLAN) у Cisco Packet Tracer",
+"Налаштування протоколів маршрутизації та систем сигналізації",
+"Пошук несправностей та діагностика комп'ютерних мереж на базі Windows"
+],
+"analysis_validation": [
+"Аналіз архітектури мереж (однорангова, клієнт-сервер) та вибір оптимальних рішень",
+"Оцінка механізмів управління трафіком та чергами на мережевих вузлах"
+],
+"architecture_design": [
+"Проєктування системного та комунікаційного забезпечення інформаційних систем",
+"Застосування SDN-рішень для оптимізації транспортних мереж"
+],
+"research_and_prototyping": []
+},
+"practical_components": {
+"lab_formats": [
+"Робота зі спеціалізованим програмним забезпеченням (Cisco Packet Tracer)"
+],
+"expected_artifacts": [
+"Проєкти комп'ютерних мереж",
+"Звіти з лабораторних робіт"
+],
+"implementation_tasks": [
+"Опис процесу мережевого управління",
+"Пошук несправностей (команда ping, діалог з DHCP)",
+"Побудова VLAN та налаштування IP адрес",
+"Створення транспортної підсистеми на базі обладнання Cisco"
+],
+"engineering_practices": [
+"Системний аналіз ІТ-інфраструктури",
+"Моделювання мережевої взаємодії у режимі реального часу"
+]
+},
+"curricular_relations": [
+{
+"from_id": "computer_networks_basics",
+"to_id": "network_protocol_analysis",
+"from_label": "Комп'ютерні мережі",
+"to_label": "Аналіз мережевих протоколів (OSI, TCP/IP)",
+"relation": "supports",
+"reason": "Базові знання комп'ютерних мереж необхідні для глибокого розуміння протоколів OSI та TCP/IP."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Принципи функціонування систем мережевого управління та архітектуру сучасних телекомунікаційних мереж (NGN, SDN)"
+],
+"what_student_can_build": [
+"Моделі корпоративних мереж (VLAN, транспортні підсистеми) за допомогою Cisco Packet Tracer"
+],
+"what_student_can_apply": [
+"Методи маршрутизації, управління трафіком та діагностики несправностей у реальних мережевих інфраструктурах"
+]
+},
+"evidence": [
+{
+"claim": "Курс використовує Cisco Packet Tracer для практичних занять",
+"source_type": "syllabus",
+"source_title": "ІПІ_3курс_МУП_очна.pdf",
+"evidence_text": "Вивчення дисципліни спрямовано на оволодіння технологіями мережного управління... на основі спеціалізованого програмного забезпечення Cisco Packet Tracer."
+},
+{
+"claim": "Лабораторні роботи охоплюють пошук несправностей та побудову VLAN",
+"source_type": "lab",
+"source_title": "ІПІ_3курс_МУП_очна.pdf",
+"evidence_text": "Лабораторна робота 3. Пошук несправностей в мережах на базі OC Windows... Лабораторна робота 6. Побудова та реалізація мережі... Опис та основні структури мережі VLAN."
+}
+],
+"confidence": "high"
+}

@@ -1,0 +1,184 @@
+{
+  "status": "ok",
+  "course_name": "Практичний курс іноземної мови. Частина 1",
+  "course_profile": {
+    "one_sentence_summary": "Year-long general foreign language course (English, German or French) aimed at moving students from B1 towards B1+ in speaking, listening, reading and writing for everyday, academic and professional communication.",
+    "short_summary": "Taught over semesters 1-2 by the foreign language departments. The course develops communicative competence at B1+: participating in discussions and interviews, understanding lectures and instructions, extracting information from long authentic texts, writing coherent argumentative texts and summaries. Language material includes vocabulary and word formation, communication etiquette, business correspondence, paraphrasing for annotation and summarizing of academic texts, and core grammar (active and passive tenses, question types, modal verbs, conditionals, comparisons, articles, quantifiers). NOTE: generic university syllabus (issued for other programmes, valid for all specialties except Philology).",
+    "discipline_positioning": [
+      "General-education (ЗО) language component in the first year of the F2/121 programme",
+      "Followed by 'Practical Foreign Language Course. Part 2' and later the professional-purpose language course"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "foreign_language_communication", "domain_label": "Foreign Language Communication", "score": 0.95 },
+    { "domain_id": "academic_communication", "domain_label": "Academic Communication", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: generic syllabus of the foreign language departments (КАМТС №2 and German/French departments), header issued for other programmes but specialty 'for all except 035 Philology'. Only the course description, prerequisites and language material were analysed; thematic plan was not part of the extracted section."
+  },
+  "discipline_tags": [
+    "Foreign Language",
+    "English for Communication",
+    "Academic Reading and Writing",
+    "Business Correspondence"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "CEFR B1+ descriptors",
+      "communication etiquette",
+      "word formation",
+      "grammar tenses and voice",
+      "conditionals and modals"
+    ],
+    "methods_models": [
+      "paraphrasing",
+      "annotation and summarizing",
+      "argumentative writing"
+    ],
+    "data_modalities": [
+      "spoken language",
+      "written text"
+    ],
+    "problem_types": [
+      "discussions and interviews",
+      "listening comprehension of lectures and instructions",
+      "reading authentic long texts",
+      "writing argumentative essays and summaries"
+    ],
+    "application_domains": [
+      "everyday communication",
+      "academic communication",
+      "business correspondence"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "foreign_language_b1",
+      "skill_label": "Foreign language at CEFR B1 level from secondary school",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базовий рівень володіння іноземною мовою не нижче В1"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "english_communication_b1plus",
+      "skill_label": "Foreign language communication at B1+ (speaking, listening, reading, writing)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["перспективний перехід на рівень В1+"],
+      "evidence": ["Course description"]
+    },
+    {
+      "skill_id": "english_academic_reading",
+      "skill_label": "Extracting and summarizing information from long authentic and academic texts",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["отримувати інформацію з автентичного тексту великого обсягу", "Правила парафразу для анотування та реферування академічних текстів"],
+      "evidence": ["Reading descriptors", "Lexical material item 4"]
+    },
+    {
+      "skill_id": "english_argumentative_writing",
+      "skill_label": "Writing coherent argumentative texts and summaries from several sources",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["писати повідомлення або твір з розвиненою аргументацією"],
+      "evidence": ["Writing descriptors"]
+    },
+    {
+      "skill_id": "business_correspondence_foreign",
+      "skill_label": "Basic business correspondence in a foreign language",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Мовні особливості ділового листування"],
+      "evidence": ["Lexical material item 3"]
+    },
+    {
+      "skill_id": "english_grammar_intermediate",
+      "skill_label": "Intermediate grammar: tenses, passive voice, question types, modals, conditionals",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Часові форми дієслова активного та пасивного станів", "Умовні речення", "Модальні дієслова"],
+      "evidence": ["Grammar material list"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Know core intermediate grammar and vocabulary structures"
+    ],
+    "practical_implementation": [
+      "Take part in discussions and interviews on familiar topics",
+      "Write argumentative texts and summaries of academic texts",
+      "Write basic business letters"
+    ],
+    "analysis_validation": [
+      "Identify main ideas and details in lectures, instructions and long texts"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical language classes (72 h over two semesters)",
+      "Modular test in semester 1, credit test in semester 2"
+    ],
+    "expected_artifacts": [],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "english_grammar_intermediate", "to_id": "english_argumentative_writing", "from_label": "Intermediate grammar", "to_label": "Argumentative writing", "relation": "supports", "reason": "Accurate grammar is needed for coherent written texts" },
+    { "from_id": "english_academic_reading", "to_id": "english_argumentative_writing", "from_label": "Academic reading", "to_label": "Argumentative writing", "relation": "enables", "reason": "Writing summarizes arguments from several read sources" },
+    { "from_id": "english_communication_b1plus", "to_id": "business_correspondence_foreign", "from_label": "B1+ communication", "to_label": "Business correspondence", "relation": "extends", "reason": "Correspondence applies general communicative skills to a business genre" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Lectures, instructions and authentic texts in a foreign language at B1+"
+    ],
+    "what_student_can_build": [
+      "Argumentative essays, summaries and simple business letters"
+    ],
+    "what_student_can_apply": [
+      "Reading English technical documentation and communicating in international contexts"
+    ]
+  },
+  "evidence": [
+    { "claim": "Target level B1+", "source_type": "syllabus", "source_title": "Практичний курс іноземної мови. Частина 1 (загальний)", "evidence_text": "перспективний перехід на рівень В1+" },
+    { "claim": "Prerequisite B1", "source_type": "syllabus", "source_title": "Практичний курс іноземної мови. Частина 1 (загальний)", "evidence_text": "базовий рівень володіння іноземною мовою не нижче В1" },
+    { "claim": "Spans semesters 1-2", "source_type": "syllabus", "source_title": "Практичний курс іноземної мови. Частина 1 (загальний)", "evidence_text": "І курс (І, ІІ семестр)" }
+  ],
+  "confidence": "medium"
+}

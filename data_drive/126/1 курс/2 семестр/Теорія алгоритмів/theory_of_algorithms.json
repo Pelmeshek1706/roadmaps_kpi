@@ -1,0 +1,854 @@
+{
+  "status": "ok",
+  "course_name": "Theory of Algorithms",
+  "course_profile": {
+    "one_sentence_summary": "A course in algorithm design and analysis, data-structure implementation, searching, hashing, search trees, and sorting, with practical modeling, programming, testing, and timing-diagram simulation.",
+    "short_summary": "The course develops the ability to turn a problem into a mathematical model, select a data structure and solution method, describe and analyze an algorithm, and implement and test it. Lectures cover computational complexity, recursion, structured programming, greedy methods, backtracking, abstract data types, linked lists, stacks, queues, hashing, priority queues, search trees, and sorting. Twelve computer practicums address algorithm construction, data structures, searching, hashing, trees, and sorting; an individual modular assessment requires a complete model-to-program workflow. Students choose their programming language and environment. The explicit prerequisite is Programming (PO 02.1); the syllabus identifies Information Systems Design (PO 07) and Project Management (PO 09) as subsequent courses supported by this course.",
+    "discipline_positioning": [
+      "Algorithm Design and Analysis",
+      "Data Structures",
+      "Computational Complexity",
+      "Foundations of Software Development"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms_and_data_structures",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 1
+    },
+    {
+      "domain_id": "theoretical_computer_science",
+      "domain_label": "Theoretical Computer Science",
+      "score": 0.8
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.45
+    },
+    {
+      "domain_id": "mathematical_modeling",
+      "domain_label": "Mathematical Modeling",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 12,
+    "lectures_used_count": 38,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the supplied 23-page official syllabus, including the prerequisites, 38 numbered lecture-outline entries, 12 subject-specific computer practicum outlines, independent-study topics, assessment specifications, optional essay topics, and sample examination questions. Lecture count refers to outline entries, including an introductory orientation, not to verified teaching sessions; the assessment section separately refers to 24 assessed lectures. Practicum entries 13–14 concern the modular assessment and are not counted as additional subject-specific labs. No linked books, course pages, videos, visualizations, or separate lab manuals were accessed. Administrative totals and assessment labels are internally inconsistent, so they were not used to infer learning scope. Levels 3 describe explicitly required independent performance in the individual assessment; named techniques and data structures generally receive level 2 because detailed exercises are unavailable. The prerequisite Programming course is explicit, but its decomposition into atomic input skills is inferred. No required programming language or development tool is named. Java occurs only in a bibliography title; Moodle, PowerPoint, and Zoom serve course delivery rather than the technical implementation curriculum. Optional essay topics do not establish mandatory practical competencies."
+  },
+  "discipline_tags": [
+    "Algorithm Design",
+    "Algorithm Analysis",
+    "Data Structures",
+    "Computational Complexity",
+    "Structured Programming",
+    "Software Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Algorithm construction",
+      "Decidability and computability",
+      "Computational complexity classes",
+      "Execution-time estimation",
+      "Recursion",
+      "Top-down program design",
+      "Modular programming",
+      "Abstract data types",
+      "Data representation",
+      "Arrays and pointers",
+      "Lists",
+      "Stacks",
+      "Queues",
+      "Mappings and dictionaries",
+      "Set operations",
+      "Hash functions and collisions",
+      "Binary search trees",
+      "Balanced search trees",
+      "Priority queues",
+      "Graph representations"
+    ],
+    "methods_models": [
+      "Mathematical problem modeling",
+      "Intermediate-goal method",
+      "Greedy algorithms",
+      "Heuristics",
+      "Local search",
+      "Backtracking",
+      "Branch and bound",
+      "Alpha-beta pruning",
+      "Array-based and pointer-based data structures",
+      "Open and closed hashing",
+      "Hash collision resolution",
+      "Hash-table restructuring",
+      "Tree rotations",
+      "Randomized binary search trees",
+      "2-3 and 2-3-4 trees",
+      "Red-black trees",
+      "AVL trees",
+      "Selection sort",
+      "Insertion sort",
+      "Bubble sort",
+      "Shell sort",
+      "Counting-based sorting",
+      "Quicksort",
+      "Merge sort",
+      "Heapsort",
+      "MSD and LSD radix sorting",
+      "Batcher's odd-even merge sorting",
+      "Sorting networks",
+      "External sorting",
+      "Graph traversal",
+      "String searching",
+      "Timing-diagram simulation"
+    ],
+    "data_modalities": [
+      "Arrays",
+      "Linked data",
+      "Key-value mappings",
+      "Sets",
+      "Trees",
+      "Graphs",
+      "Character strings",
+      "Records with large keys"
+    ],
+    "problem_types": [
+      "Algorithm construction and evaluation",
+      "Data-structure selection",
+      "Searching",
+      "Dictionary lookup",
+      "Hash collision handling",
+      "Priority-based processing",
+      "Sorting small and large datasets",
+      "Sorting records with large keys",
+      "Program correctness checking"
+    ],
+    "application_domains": [
+      "Information systems",
+      "Information and control systems"
+    ],
+    "engineering_aspects": [
+      "Algorithm flowcharts",
+      "Program implementation and compilation",
+      "Complexity estimation",
+      "Basic testing",
+      "Code-quality assessment",
+      "Timing diagrams",
+      "Technical documentation",
+      "Team-based practical work",
+      "Individual algorithm implementation",
+      "Demonstration and defense of working programs"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Java"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "conditional_logic",
+      "skill_label": "Conditional logic implementation",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПО 02.1 «Програмування»",
+        "реалізувати алгоритм в обраній мові програмування"
+      ],
+      "evidence": [
+        "Page 3 explicitly requires the Programming course. Familiarity with conditional control flow is inferred from that prerequisite and the independent algorithm implementations required on page 11; no prerequisite language is specified."
+      ]
+    },
+    {
+      "skill_id": "loop_programming",
+      "skill_label": "Loop-based programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПО 02.1 «Програмування»",
+        "Алгоритми сортування"
+      ],
+      "evidence": [
+        "Page 3 names Programming as a prerequisite. Basic iteration is an inferred foundation for the searching and sorting implementations in the practicums on pages 10–11, not a separately stated prerequisite."
+      ]
+    },
+    {
+      "skill_id": "function_definition_and_calls",
+      "skill_label": "Function definition, parameter passing, and calls",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПО 02.1 «Програмування»",
+        "Модульне програмування",
+        "Рекурсія"
+      ],
+      "evidence": [
+        "Pages 3 and 7: the Programming prerequisite and subsequent modular and recursive programming topics support assuming basic familiarity with defining and calling functions. Recursion itself remains a course output."
+      ]
+    },
+    {
+      "skill_id": "array_processing",
+      "skill_label": "Basic array processing",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "ПО 02.1 «Програмування»",
+        "Реалізація за допомогою масиву та за допомогою покажчиків",
+        "Пошук у масиві"
+      ],
+      "evidence": [
+        "Pages 3, 7–8, and 10: basic array access and traversal are a conservative recommended foundation for array-backed structures and array-search tasks. Only elementary one-dimensional array operations are inferred as useful; matrix proficiency is not required."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "mathematical_problem_modeling",
+      "skill_label": "Mathematical problem modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "описати вибрану математичну модель",
+        "сформована мат модель"
+      ],
+      "evidence": [
+        "Page 11: each student receives an individual task requiring a selected mathematical model.",
+        "Pages 19–20: assessment criteria and an individual practical problem explicitly require modeling. Level 3 reflects this stated independent requirement, not measured student performance."
+      ]
+    },
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Basic algorithm design and representation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні етапи побудови алгоритму",
+        "Побудова і аналіз алгоритмів",
+        "синтез алгоритму",
+        "зображено блок-схему алгоритму"
+      ],
+      "evidence": [
+        "Pages 6–7 introduce algorithm construction and solution methods; practicum 1 on page 10 requires algorithm construction and analysis.",
+        "Pages 18–20 require flowcharts, algorithm synthesis, and a working program for an individual task."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи оцінки складності алгоритмів",
+        "Оцінка часу виконання рекурсивних програм",
+        "провести його оцінку складності"
+      ],
+      "evidence": [
+        "Page 7, lecture-outline entries 6–7: complexity classes, execution-time estimation, and recursive-program evaluation.",
+        "Pages 11 and 19: individual assessment requires an algorithm complexity estimate. No specific asymptotic notation or recurrence-solving theorem is named."
+      ]
+    },
+    {
+      "skill_id": "data_structure_selection",
+      "skill_label": "Data-structure selection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обґрунтувати обрану структуру даних",
+        "Реалізації словників та їх порівняння"
+      ],
+      "evidence": [
+        "Page 8: dictionary implementation alternatives and their comparison.",
+        "Pages 11 and 19: individual work explicitly requires justification of a selected data structure."
+      ]
+    },
+    {
+      "skill_id": "software_testing",
+      "skill_label": "Basic software testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування програмних продуктів",
+        "провести базові тести",
+        "перевіряють працездатність написаних програм"
+      ],
+      "evidence": [
+        "Page 6, lecture-outline entry 5: software testing.",
+        "Pages 11 and 18: basic tests are required for individual work, and students demonstrate the behavior of their programs. Automated testing frameworks and test-coverage requirements are not specified."
+      ]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured and modular program design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структурне програмування зверху-вниз і правильність програм",
+        "Низхідне проектування",
+        "Модульне програмування",
+        "Методи структурування програм"
+      ],
+      "evidence": [
+        "Page 6, entry 4 and page 7, entry 12: top-down design, structured programming, modular programming, and program structuring.",
+        "Page 12 repeats these topics in independent study; a separate software-architecture project is not specified."
+      ]
+    },
+    {
+      "skill_id": "recursive_programming",
+      "skill_label": "Recursive programming",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рекурсія",
+        "Оцінка часу виконання рекурсивних програм"
+      ],
+      "evidence": [
+        "Page 7, lecture-outline entries 7 and 11: recursion and recursive-program execution-time assessment. The syllabus does not supply a separate recursion assignment specification."
+      ]
+    },
+    {
+      "skill_id": "greedy_algorithms",
+      "skill_label": "Greedy algorithm application",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Метод проміжних цілей",
+        "Жадібні алгоритми",
+        "Евристики"
+      ],
+      "evidence": [
+        "Page 7, entry 9 explicitly teaches greedy algorithms and heuristics within the intermediate-goal method.",
+        "Pages 22–23 sample examination questions ask for a greedy-algorithm example and its advantages and disadvantages. The precise implementation tasks are not given."
+      ]
+    },
+    {
+      "skill_id": "backtracking",
+      "skill_label": "Backtracking algorithm application",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Метод пошуку з поверненням",
+        "Метод гілок та границь",
+        "Альфа-бета відсікання"
+      ],
+      "evidence": [
+        "Page 7, entry 10: backtracking is taught alongside local search, branch and bound, and alpha-beta pruning.",
+        "Page 12 assigns backtracking for independent study. The related methods are not treated as independently mastered implementation skills."
+      ]
+    },
+    {
+      "skill_id": "linked_list_implementation",
+      "skill_label": "Linked-list implementation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "АТД «Список»",
+        "АТД «Однозв'язний лінійний список»",
+        "АТД «Двозв'язний лінійний список»",
+        "Реалізація за допомогою масиву та за допомогою покажчиків"
+      ],
+      "evidence": [
+        "Pages 7–8, entries 14, 17, and 18: list representations, singly linked lists, and doubly linked lists.",
+        "Page 10, practicum 4 covers abstract data types; the exact required list operations are not specified."
+      ]
+    },
+    {
+      "skill_id": "stack_implementation",
+      "skill_label": "Stack implementation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "АТД «Стек»",
+        "Реалізація за допомогою масиву та за допомогою покажчиків"
+      ],
+      "evidence": [
+        "Page 8, entry 15: stack implementation using arrays and pointers. Practicum 4 is about abstract data types, but the syllabus does not identify a separate stack assignment."
+      ]
+    },
+    {
+      "skill_id": "queue_implementation",
+      "skill_label": "Queue implementation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "АТД «Черга»",
+        "Реалізація за допомогою масиву та за допомогою покажчиків"
+      ],
+      "evidence": [
+        "Page 8, entry 16: queue implementation using arrays and pointers. The abstract-data-type practicum provides general practical context, without an enumerated queue task."
+      ]
+    },
+    {
+      "skill_id": "hash_table_implementation",
+      "skill_label": "Hash-table implementation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Відкрита за закрита схеми хешування",
+        "Методики вирішення колізій при закритому хешуванні",
+        "Реструктуризація хеш-таблиць",
+        "Реалізація за допомогою хеш-таблиць"
+      ],
+      "evidence": [
+        "Page 8, entries 23–24: hashing schemes, collision handling, restructuring, and mappings implemented with hash tables.",
+        "Page 10, practicums 5–6 explicitly cover open and closed hashing. Specific collision-resolution algorithms are not named."
+      ]
+    },
+    {
+      "skill_id": "binary_search_tree_operations",
+      "skill_label": "Binary search tree operations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Двійкові дерева пошуку",
+        "BST-дерева",
+        "додаванні вузла в бінарне дерево пошуку",
+        "видаленні вузла з бінарного дерева пошуку"
+      ],
+      "evidence": [
+        "Pages 8–9 introduce binary trees and BST implementations; practicum 7 on page 10 addresses binary search trees.",
+        "Pages 22–23 sample practical questions require illustrating insertion, deletion, and minimum-element search."
+      ]
+    },
+    {
+      "skill_id": "balanced_search_trees",
+      "skill_label": "Balanced search tree operations",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Збалансовані дерева",
+        "Ротація",
+        "Низхідні та висхідні 2-3-4-дерева",
+        "Червоно-чорні дерева",
+        "AVL-дерева"
+      ],
+      "evidence": [
+        "Page 9, entries 26–31 cover balancing, rotations, 2-3-4 trees, red-black trees, and AVL trees.",
+        "Page 10, practicum 8 concerns main binary-tree types, but it does not specify which balanced-tree variants must be implemented. Level 2 is a bounded expectation, not mastery of all variants."
+      ]
+    },
+    {
+      "skill_id": "priority_queue_implementation",
+      "skill_label": "Priority-queue implementation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Черги з пріоритетами",
+        "Реалізації за допомогою списків, частково впорядкованих дерев та масивів"
+      ],
+      "evidence": [
+        "Pages 8–9, entry 25: priority-queue representations using lists, partially ordered trees, and arrays.",
+        "Page 12 includes priority queues in independent study; no dedicated priority-queue lab is identified."
+      ]
+    },
+    {
+      "skill_id": "array_sorting",
+      "skill_label": "Array sorting",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сортування вибором",
+        "Сортування вставками",
+        "Бульбашкове сортування",
+        "Сортування методом Шелла",
+        "Швидке сортування",
+        "Сортування злиттям",
+        "Пірамідальне сортування",
+        "MSD та LSD алгоритми порозрядного сортування"
+      ],
+      "evidence": [
+        "Pages 9–10, entries 32–37 present elementary, quick, merge, heap, and radix sorting, including resource requirements and selected improvements.",
+        "Pages 10–11, practicums 9–12 require sorting for simple cases, small datasets, large datasets, and large keys. The exact algorithms assigned in each practicum are not supplied."
+      ]
+    },
+    {
+      "skill_id": "algorithm_simulation",
+      "skill_label": "Algorithm behavior simulation with timing diagrams",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "побудувати часові діаграми",
+        "тестова симуляція методом часових діаграм",
+        "виконати симуляцію методом часових діаграм"
+      ],
+      "evidence": [
+        "Page 11: the individual modular assignment requires timing diagrams following implementation, basic tests, and code-quality assessment.",
+        "Pages 19–20 explicitly assess test simulation using timing diagrams and its agreement with the problem. This does not establish measured runtime benchmarking or a named simulation tool."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how a problem model, algorithm, data structure, and executable program relate to one another.",
+      "Explain methods of estimating algorithm complexity and execution time, including recursive programs.",
+      "Distinguish greedy and backtracking strategies and describe their intended use.",
+      "Explain abstract data types and the tradeoffs of array-based and pointer-based implementations.",
+      "Describe linked lists, stacks, queues, hash tables, priority queues, binary search trees, and balanced search trees.",
+      "Compare sorting approaches and explain why data volume, key representation, and resource requirements affect method selection."
+    ],
+    "practical_implementation": [
+      "Formulate a mathematical model for an assigned problem and justify a suitable data structure.",
+      "Construct an algorithm, represent it in a flowchart or other description, and implement it in a chosen programming language.",
+      "Apply method-based and recursive program structure to introductory algorithmic tasks.",
+      "Implement basic linked-list, stack, and queue operations using the representations taught in the course.",
+      "Implement hashing and binary-search-tree operations within the scope of the practicums.",
+      "Develop sorting programs for the data-size and key-characteristic categories specified in the practicum outlines."
+    ],
+    "analysis_validation": [
+      "Estimate the complexity of an algorithm and justify the selected approach.",
+      "Compare alternative data-structure implementations and their suitability for an assigned problem.",
+      "Compile and run programs, perform basic tests, and demonstrate correct behavior.",
+      "Represent and check program behavior through the timing-diagram simulations required by the assessment.",
+      "Record models, algorithms, implementation results, and validation evidence in technical reports."
+    ],
+    "architecture_design": [
+      "Decompose a small program through top-down and modular design.",
+      "Choose concrete representations for abstract data types and justify the choice against the problem requirements."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Twelve computer practicums covering algorithm construction, design methods, abstract data types, searching and hashing, binary trees, and sorting.",
+      "Team-based practical assignments prepared before class and demonstrated during practical sessions.",
+      "An individual modular assessment requiring a mathematical model, data-structure justification, complexity analysis, implementation, testing, and timing diagrams.",
+      "Individual practical assessment tasks requiring algorithm synthesis, a program in a chosen environment, and simulation."
+    ],
+    "expected_artifacts": [
+      "Mathematical problem models.",
+      "Justifications of selected data structures.",
+      "Algorithm descriptions and flowcharts.",
+      "Complexity estimates.",
+      "Compiled, working programs in a student-selected programming language.",
+      "Implementations of assigned data-structure, hashing, tree, and sorting tasks.",
+      "Basic test results and code-quality assessments.",
+      "Timing diagrams used for test simulation.",
+      "Technical reports prepared according to the course documentation requirements."
+    ],
+    "implementation_tasks": [
+      "Construct and analyze algorithms in practicum 1.",
+      "Apply algorithm-development methods in practicums 2 and 3; the syllabus does not specify the exact method-to-assignment mapping.",
+      "Implement abstract data types in practicum 4.",
+      "Work on array searching and open and closed hashing in practicums 5 and 6.",
+      "Implement binary-search-tree and other binary-tree tasks in practicums 7 and 8.",
+      "Implement simple sorting and sorting for small datasets, large datasets, and large keys in practicums 9–12.",
+      "Complete an individual problem from mathematical modeling through algorithm description, complexity analysis, code, basic tests, and timing-diagram simulation."
+    ],
+    "engineering_practices": [
+      "Justify algorithm and data-structure choices.",
+      "Use top-down and modular program design.",
+      "Describe algorithms with flowcharts.",
+      "Compile, execute, test, and demonstrate programs.",
+      "Assess code quality as required by the modular assignment; no specific metric or tool is named.",
+      "Check behavior through timing-diagram simulation; measured benchmarking is not explicitly specified.",
+      "Maintain technical documentation and defend practical results.",
+      "Collaborate on team practicums while completing individual assessment tasks independently."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "mathematical_problem_modeling",
+      "to_id": "algorithm_design",
+      "from_label": "Mathematical problem modeling",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "supports",
+      "reason": "The individual assignment on page 11 explicitly links a mathematical model with the description and implementation of an algorithm."
+    },
+    {
+      "from_id": "data_structure_selection",
+      "to_id": "algorithm_design",
+      "from_label": "Data-structure selection",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "supports",
+      "reason": "The modular assessment requires a justified data structure alongside the algorithm; representation choices constrain how the solution is implemented."
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "algorithm_design",
+      "from_label": "Algorithm complexity analysis",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "applies_to",
+      "reason": "Algorithm construction and complexity evaluation are jointly required in practicum 1 and the individual modular assessment."
+    },
+    {
+      "from_id": "structured_programming",
+      "to_id": "algorithm_design",
+      "from_label": "Structured and modular program design",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "supports",
+      "reason": "Pages 6–7 present top-down and modular construction as ways to structure algorithms and programs."
+    },
+    {
+      "from_id": "function_definition_and_calls",
+      "to_id": "recursive_programming",
+      "from_label": "Function definition, parameter passing, and calls",
+      "to_label": "Recursive programming",
+      "relation": "enables",
+      "reason": "Basic function definition and calls are an inferred foundation for the recursive programs explicitly introduced on page 7."
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "recursive_programming",
+      "from_label": "Algorithm complexity analysis",
+      "to_label": "Recursive programming",
+      "relation": "applies_to",
+      "reason": "Lecture-outline entry 7 explicitly requires execution-time assessment of recursive programs."
+    },
+    {
+      "from_id": "greedy_algorithms",
+      "to_id": "algorithm_design",
+      "from_label": "Greedy algorithm application",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "applies_to",
+      "reason": "The intermediate-goal and greedy-method lecture forms part of the course's review of algorithm-development methods."
+    },
+    {
+      "from_id": "backtracking",
+      "to_id": "algorithm_design",
+      "from_label": "Backtracking algorithm application",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "applies_to",
+      "reason": "Backtracking is explicitly included among the solution methods and assigned for independent study."
+    },
+    {
+      "from_id": "data_structure_selection",
+      "to_id": "linked_list_implementation",
+      "from_label": "Data-structure selection",
+      "to_label": "Linked-list implementation",
+      "relation": "applies_to",
+      "reason": "The lectures contrast array-based and pointer-based representations for lists, creating a concrete setting for representation choice."
+    },
+    {
+      "from_id": "data_structure_selection",
+      "to_id": "hash_table_implementation",
+      "from_label": "Data-structure selection",
+      "to_label": "Hash-table implementation",
+      "relation": "applies_to",
+      "reason": "Dictionary implementations are compared before hashing schemes and hash-table-based mappings are introduced on page 8."
+    },
+    {
+      "from_id": "balanced_search_trees",
+      "to_id": "binary_search_tree_operations",
+      "from_label": "Balanced search tree operations",
+      "to_label": "Binary search tree operations",
+      "relation": "extends",
+      "reason": "The lecture sequence develops basic BSTs into balanced structures and introduces rotations and specific balanced-tree families."
+    },
+    {
+      "from_id": "queue_implementation",
+      "to_id": "priority_queue_implementation",
+      "from_label": "Queue implementation",
+      "to_label": "Priority-queue implementation",
+      "relation": "supports",
+      "reason": "Ordinary queues and priority queues are both taught; their conceptual relationship is inferred, without assuming that one is implemented directly using the other."
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "array_sorting",
+      "from_label": "Algorithm complexity analysis",
+      "to_label": "Array sorting",
+      "relation": "applies_to",
+      "reason": "The quicksort and merge-sort lecture outlines explicitly address resource requirements and improvements."
+    },
+    {
+      "from_id": "software_testing",
+      "to_id": "algorithm_design",
+      "from_label": "Basic software testing",
+      "to_label": "Basic algorithm design and representation",
+      "relation": "applies_to",
+      "reason": "Students implement their algorithms and demonstrate working programs, while the individual assignment explicitly requires basic tests."
+    },
+    {
+      "from_id": "algorithm_simulation",
+      "to_id": "software_testing",
+      "from_label": "Algorithm behavior simulation with timing diagrams",
+      "to_label": "Basic software testing",
+      "relation": "supports",
+      "reason": "The assessment evaluates timing-diagram test simulation against the problem requirements as part of checking implemented behavior."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How to progress from a problem statement to a model, data structure, algorithm, and working program.",
+      "How algorithm complexity and data representation influence solution choices.",
+      "How linked structures, hashing, search trees, priority queues, and sorting methods work.",
+      "How recursive, greedy, and backtracking approaches contribute to algorithm design."
+    ],
+    "what_student_can_build": [
+      "Small algorithmic programs for assigned problems in a programming language of their choice.",
+      "Introductory implementations of list, stack, queue, hashing, and binary-tree operations.",
+      "Sorting programs addressing the data-size and key categories named in the practicums.",
+      "Documented solutions containing a model, flowchart, complexity estimate, executable implementation, test evidence, and timing diagrams."
+    ],
+    "what_student_can_apply": [
+      "Mathematical modeling and justified data-structure selection.",
+      "Algorithm construction, complexity estimation, and basic method selection.",
+      "Structured and recursive programming techniques.",
+      "Hashing, tree operations, and sorting techniques at the level supported by the practical outlines.",
+      "Basic testing, timing-diagram simulation, and technical reporting."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course concerns methods for investigating, designing, analyzing, and applying algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 2, course description",
+      "evidence_text": "Предметом вивчення дисципліни є методи та засоби дослідження та проектування алгоритмів. ... набуття практичних навичок використання методів і засобів проектування та дослідження алгоритмів."
+    },
+    {
+      "claim": "Programming is the explicit prerequisite; Information Systems Design and Project Management are named subsequent courses.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 3, prerequisites and subsequent courses",
+      "evidence_text": "Пререквізити ... ПО 02.1 «Програмування». ... ПО 07 «Проєктування інформаційних систем», ПО 09 «Управління проектами»."
+    },
+    {
+      "claim": "Complexity evaluation includes program execution time and recursive programs.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 7, lecture-outline entries 6–7",
+      "evidence_text": "Методи оцінки складності алгоритмів. Класифікація. Оцінка часу виконання програм. ... Рекурсія. Оцінка часу виконання рекурсивних програм."
+    },
+    {
+      "claim": "The algorithm-design method survey explicitly includes greedy methods, local search, backtracking, branch and bound, and alpha-beta pruning.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 7, lecture-outline entries 9–10",
+      "evidence_text": "Основна ідея методу проміжних цілей. Жадібні алгоритми. Евристики. ... Метод локального пошуку. Метод пошуку з поверненням. ... Метод гілок та границь. Альфа-бета відсікання."
+    },
+    {
+      "claim": "Top-down and modular programming are explicit course topics.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 7, lecture-outline entry 12",
+      "evidence_text": "Структурне програмування. Низхідне проектування. Модульне програмування. Методи структурування програм."
+    },
+    {
+      "claim": "Lists, stacks, and queues are taught through array-based and pointer-based implementations.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 7–8, lecture-outline entries 14–18",
+      "evidence_text": "АТД «Список». Реалізація за допомогою масиву та за допомогою покажчиків. ... АТД «Стек». ... АТД «Черга». ... АТД «Однозв'язний лінійний список». ... АТД «Двозв'язний лінійний список»."
+    },
+    {
+      "claim": "Hashing covers collision handling, table restructuring, and implementing mappings.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 8, lecture-outline entries 23–24",
+      "evidence_text": "Поняття хешування. Відкрита за закрита схеми хешування. Методики вирішення колізій при закритому хешуванні. Реструктуризація хеш-таблиць. ... Відображення. Реалізація за допомогою хеш-таблиць."
+    },
+    {
+      "claim": "Priority queues have several explicitly taught representations.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 8–9, lecture-outline entry 25",
+      "evidence_text": "Черги з пріоритетами. Реалізації за допомогою списків, частково впорядкованих дерев та масивів."
+    },
+    {
+      "claim": "Search-tree coverage extends from BSTs to balanced, randomized, 2-3-4, red-black, and AVL trees.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 9, lecture-outline entries 26–31",
+      "evidence_text": "BST-дерева. Способи реалізації. Область застосування. Збалансовані дерева. ... Ротація. ... Рандомізовані BST-дерева. ... Низхідні та висхідні 2-3-4-дерева. ... Червоно-чорні дерева. ... AVL-дерева."
+    },
+    {
+      "claim": "Sorting is a substantial course component covering several algorithm families and resource considerations.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 9–10, lecture-outline entries 32–38",
+      "evidence_text": "Сортування вибором. Сортування вставками. Бульбашкове сортування. Сортування методом Шелла. ... Швидке сортування. Базовий алгоритм. Характеристики ресурсоємності. ... Сортування злиттям. ... Пірамідальне сортування. ... MSD та LSD алгоритми порозрядного сортування. ... Сортуючі мережі. Зовнішнє сортування."
+    },
+    {
+      "claim": "The document identifies twelve subject-specific computer practicums; additional numbered entries concern assessment.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 10–11, computer practicum table",
+      "evidence_text": "Комп'ютерний практикум 1. Побудова і аналіз алгоритмів. ... Комп'ютерний практикум 4. Абстрактні типи даних. ... Комп'ютерний практикум 5. Пошук у масиві. Відкрите хешування. ... Комп'ютерний практикум 6. Пошук у масиві. Закрите хешування. ... Комп'ютерний практикум 7. Двійкові дерева пошуку. ... Комп'ютерний практикум 8. Основні типи двійкових дерев. ... Комп'ютерний практикум 12. Алгоритми сортування. Методи сортування даних з великими ключами. ... Комп'ютерний практикум 13-14. МКР."
+    },
+    {
+      "claim": "Individual work requires mathematical modeling, justified data structures, algorithm analysis, implementation, tests, code-quality assessment, and timing diagrams.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 11, modular assessment specification",
+      "evidence_text": "Кожен студент отримує індивідуальне завдання, відповідно до якого необхідно описати вибрану математичну модель, обґрунтувати обрану структуру даних, описати базовий алгоритм та провести його оцінку складності, реалізувати алгоритм в обраній мові програмування, провести базові тести, виконати оцінку якості коду за результатами яких побудувати часові діаграми."
+    },
+    {
+      "claim": "Practical work includes team implementation, documentation, flowcharts, demonstration, and defense.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 18, practical-work requirements",
+      "evidence_text": "На практичних роботах студенти перевіряють працездатність написаних програм ... необхідно мати «звіт», оформлений відповідно до норм оформлення технічної документації ... Практичні роботи виконуються бригадою. ... зображено блок-схему алгоритму, продемонстрована працездатність всіх програм (кодів)."
+    },
+    {
+      "claim": "Timing-diagram simulation is explicitly assessed against the assigned problem.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 19–20, practical assessment criteria",
+      "evidence_text": "сформована мат модель, обґрунтовано структуру даних, зображено алгоритм та оцінено його складність, складена програма, виконана тестова симуляція методом часових діаграм відповідає умові ... скласти алгоритм та програму у вибраному студентом середовищі програмування та виконати симуляцію методом часових діаграм."
+    },
+    {
+      "claim": "The development language and environment are student-selected; Java is only named in a supporting book title.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 5, bibliography; pages 11 and 20, assessment instructions",
+      "evidence_text": "Седжвік Р., Вейн К. Алгоритми на Java ... реалізувати алгоритм в обраній мові програмування ... скласти алгоритм та програму у вибраному студентом середовищі програмування."
+    },
+    {
+      "claim": "Sample questions assess concrete BST operations and explanation of greedy methods.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — pages 22–23, sample examination questions",
+      "evidence_text": "послідовність дій при знаходженні мінімального елемента в двійковому дереві ... послідовність дій при додаванні вузла в бінарне дерево пошуку ... послідовність дій при видаленні вузла з бінарного дерева пошуку ... Що таке «жадібний алгоритм»?"
+    },
+    {
+      "claim": "Graph traversal and string searching occur in independent-study topics, without named algorithms or detailed implementation tasks.",
+      "source_type": "syllabus",
+      "source_title": "Theory of Algorithms — page 12, independent-study table",
+      "evidence_text": "Нелінійні структури даних: граф. Алгоритми проходження графу та інші основні задачі на графах. ... Пошук по символьних рядках. Порівняння алгоритмів пошуку."
+    }
+  ],
+  "confidence": "medium"
+}

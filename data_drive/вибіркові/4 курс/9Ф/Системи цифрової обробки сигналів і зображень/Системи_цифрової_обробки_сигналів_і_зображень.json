@@ -1,0 +1,374 @@
+{
+  "status": "ok",
+  "course_name": "Системи цифрової обробки сигналів і зображень",
+  "course_profile": {
+    "one_sentence_summary": "This course introduces the fundamental concepts, algorithms, and practical implementation of digital signal and image processing using modern modeling tools like Scilab/Xcos[cite: 1].",
+    "short_summary": "The course covers the theory and practical application of digital signal and image processing (DSP/DIP)[cite: 1]. Topics include Z-transforms, FIR and IIR digital filters, Fast Fourier Transforms, signal compression, 2D image filtering, discrete orthogonal transforms, and pattern recognition basics[cite: 1]. Students gain hands-on experience designing and modeling these algorithms through laboratory work using the Scilab/Xcos open system environment[cite: 1].",
+    "discipline_positioning": [
+      "Software Engineering[cite: 1]",
+      "Computer Engineering[cite: 1]",
+      "Information Systems and Technologies[cite: 1]"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "digital_signal_processing",
+      "domain_label": "Digital Signal Processing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "image_processing",
+      "domain_label": "Image Processing",
+      "score": 0.85
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.50
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The analysis is based on a comprehensive syllabus document detailing lectures, laboratory works, prerequisites, and learning outcomes[cite: 1]."
+  },
+  "discipline_tags": [
+    "Digital Signal Processing",
+    "Computer Vision and Image Processing",
+    "Computer Engineering",
+    "Systems Modeling"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "z_transform",
+      "fourier_transform",
+      "discrete_signals",
+      "transfer_functions",
+      "orthogonal_transforms"
+    ],
+    "methods_models": [
+      "fir_filtering",
+      "iir_filtering",
+      "convolution",
+      "covariance",
+      "signal_compression",
+      "linear_filtering",
+      "pattern_recognition"
+    ],
+    "data_modalities": [
+      "1d_signals",
+      "2d_images",
+      "audio_signals"
+    ],
+    "problem_types": [
+      "signal_noise_reduction",
+      "image_filtering",
+      "data_compression",
+      "spectral_analysis"
+    ],
+    "application_domains": [
+      "telecommunications",
+      "embedded_systems",
+      "multimedia"
+    ],
+    "engineering_aspects": [
+      "algorithm_modeling",
+      "hardware_architecture_selection",
+      "software_implementation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Scilab[cite: 1]",
+      "Xcos[cite: 1]"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "VHDL[cite: 1]",
+      "Coursera[cite: 1]"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика[cite: 1]"
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite discipline: Дискретна математика[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних і алгоритми[cite: 1]"
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite discipline: Структури даних і алгоритми[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture",
+      "skill_label": "Computer Architecture",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп'ютерів[cite: 1]"
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite discipline: Архітектура комп'ютерів[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "probability_and_statistics",
+      "skill_label": "Probability and Statistics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Елементи теорії ймовірності та математичної статистики[cite: 1]"
+      ],
+      "evidence": [
+        "Topic 1 includes elements of probability theory and mathematical statistics in DSP, implying foundational knowledge is helpful[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування[cite: 1]"
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite discipline: Програмування[cite: 1]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "z_transform_analysis",
+      "skill_label": "Z-Transform Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дослідження властивостей Z-перетворення[cite: 1]"
+      ],
+      "evidence": [
+        "Laboratory work 1 focuses explicitly on researching the properties of Z-transforms[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "fir_filter_design",
+      "skill_label": "FIR Filter Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фільтри зі скінченною імпульсною характеристикою[cite: 1]"
+      ],
+      "evidence": [
+        "Covered in Lecture 5 and practically implemented and modeled in Laboratory work 2[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "iir_filter_design",
+      "skill_label": "IIR Filter Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фільтри з нескінченною імпульсною характеристикою[cite: 1]"
+      ],
+      "evidence": [
+        "Practically modeled and implemented in Laboratory work 3[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "fast_fourier_transform_application",
+      "skill_label": "Fast Fourier Transform Application",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Швидке перетворення Фур'є[cite: 1]"
+      ],
+      "evidence": [
+        "Covered theoretically in Lecture 7 and implemented in Laboratory work 5[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "image_filtering",
+      "skill_label": "Image Filtering",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фільтрація зображень[cite: 1]"
+      ],
+      "evidence": [
+        "Forms the basis of Topic 3 and is practically implemented in Laboratory work 6[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "dsp_algorithm_modeling",
+      "skill_label": "DSP Algorithm Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "моделюванні основних алгоритмів ЦОСІЗ[cite: 1]"
+      ],
+      "evidence": [
+        "The core of all laboratory works consists of programming DSP algorithms using the open Scilab/Xcos system[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "signal_compression",
+      "skill_label": "Signal Compression",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Основи компресії сигналів[cite: 1]",
+        "Алгоритми стиснення зображень[cite: 1]"
+      ],
+      "evidence": [
+        "Covered in lectures 11 and 15, focusing on foundations of signal and image compression[cite: 1]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the fundamental concepts and history of digital signal and image processing (DSP/DIP)[cite: 1].",
+      "Comprehend mathematical foundations including Z-transforms and Fourier transforms[cite: 1].",
+      "Understand processor architectures designed for image processing applications[cite: 1]."
+    ],
+    "practical_implementation": [
+      "Model and implement digital filters (FIR and IIR) using Scilab/Xcos software[cite: 1].",
+      "Implement Fast Fourier Transform (FFT) algorithms for signal analysis[cite: 1].",
+      "Apply linear and non-linear filtering algorithms to 2D images[cite: 1]."
+    ],
+    "analysis_validation": [
+      "Analyze spectral characteristics of signals[cite: 1].",
+      "Evaluate the properties of Z-transforms[cite: 1]."
+    ],
+    "architecture_design": [
+      "Select appropriate hardware architectures and computing environments for the implementation of DSP algorithms[cite: 1]."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "algorithm_modeling_in_scilab_xcos[cite: 1]",
+      "electronic_report_preparation[cite: 1]",
+      "in_lab_defense_and_testing[cite: 1]"
+    ],
+    "expected_artifacts": [
+      "electronic_lab_reports[cite: 1]",
+      "executable_simulation_models[cite: 1]"
+    ],
+    "implementation_tasks": [
+      "z_transform_simulation[cite: 1]",
+      "fir_filter_implementation[cite: 1]",
+      "iir_filter_implementation[cite: 1]",
+      "decimator_and_interpolator_modeling[cite: 1]",
+      "fft_implementation[cite: 1]",
+      "image_filtering_implementation[cite: 1]"
+    ],
+    "engineering_practices": [
+      "algorithm_description[cite: 1]",
+      "simulation_and_modeling[cite: 1]",
+      "hardware_architecture_selection[cite: 1]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "z_transform_analysis",
+      "from_label": "Discrete Mathematics",
+      "to_label": "Z-Transform Analysis",
+      "relation": "supports",
+      "reason": "Discrete mathematics provides foundational theories necessary for understanding discrete signals and Z-transforms."
+    },
+    {
+      "from_id": "programming_basics",
+      "to_id": "dsp_algorithm_modeling",
+      "from_label": "Programming Basics",
+      "to_label": "DSP Algorithm Modeling",
+      "relation": "enables",
+      "reason": "Basic programming skills are required to model and implement algorithms in the Scilab/Xcos environment."
+    },
+    {
+      "from_id": "fir_filter_design",
+      "to_id": "image_filtering",
+      "from_label": "FIR Filter Design",
+      "to_label": "Image Filtering",
+      "relation": "applies_to",
+      "reason": "Filter design concepts learned for 1D signals are extended and applied to 2D image filtering."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theory and mathematical models behind digital signal and 2D image processing[cite: 1].",
+      "The principles of transforming continuous signals into discrete models using Z-transforms and FFT[cite: 1]."
+    ],
+    "what_student_can_build": [
+      "Simulation models of complex digital filters (FIR, IIR) using Scilab/Xcos[cite: 1].",
+      "Basic applications for processing and filtering images[cite: 1]."
+    ],
+    "what_student_can_apply": [
+      "Digital signal processing algorithms to practical hardware architecture selections[cite: 1]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course extensively uses Scilab/Xcos for practical application modeling.",
+      "source_type": "syllabus",
+      "source_title": "Системи_цифрової_обробки_сигналів_і_зображень.pdf",
+      "evidence_text": "Основу лабораторних робіт становить програмування алгоритмів ЦОСІЗ з використанням відкритої системи Scilab/Xcos.[cite: 1]"
+    },
+    {
+      "claim": "Prerequisite knowledge spans a broad set of computer engineering and programming subjects.",
+      "source_type": "syllabus",
+      "source_title": "Системи_цифрової_обробки_сигналів_і_зображень.pdf",
+      "evidence_text": "Передумови, тобто дисципліни, вивчення яких має передувати вивченню цієї дисципліни: Дискретна математика. Програмування. Структури даних і алгоритми...[cite: 1]"
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,733 @@
+{
+  "status": "ok",
+  "course_name": "Computer Networks",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering OSI and TCP/IP layered architectures, physical and data-link technologies (Ethernet, Wi-Fi), IPv4/IPv6 addressing and subnetting, routing protocols (RIP, OSPF, BGP), transport and application protocols, hands-on Cisco Packet Tracer simulation and Linux remote network configuration, network security, and modern cloud, SDN/NFV, and IoT networking concepts.",
+    "short_summary": "This course builds theoretical knowledge and practical engineering skills for designing, configuring, analyzing, and securing computer networks within modern information systems. Across 18 lectures and 8 graded practical labs (plus an introductory session), students master the OSI and TCP/IP models, evaluate QoS and SLA metrics, examine transmission media, MAC addressing, Ethernet, and Wi-Fi, plan IPv4/IPv6 subnets, study static/dynamic routing (RIP, OSPF, BGP), auxiliary protocols (ARP, ICMP, NAT), transport reliability (TCP/UDP), and application protocols (HTTP/HTTPS, DNS, DHCP, FTP, SMTP), perform network topology modeling, switch configuration, ARP/unicast/broadcast and TCP/UDP traffic analysis in Cisco Packet Tracer, configure network parameters on a remote Linux server, and gain introductory coverage of cloud virtualization, SDN/NFV, IoT, quantum networks, and network security tools (TLS/SSL, IPsec, VPN, firewalls, IDS/IPS).",
+    "discipline_positioning": [
+      "Core undergraduate course for Bachelor's in Information Control Systems and Technologies (Specialty F6)",
+      "Foundational network architecture, protocol analysis, Cisco Packet Tracer simulation, and introductory network security",
+      "Preparatory platform for Network Security, Cloud Infrastructures, and High-Performance Distributed Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 0.98
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity",
+      "score": 0.45
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.4
+    },
+    {
+      "domain_id": "cloud_computing",
+      "domain_label": "Cloud Computing",
+      "score": 0.35
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 1,
+    "coverage_comment": "Extracted from a complete 11-page official course syllabus PDF containing objectives, competencies, program learning outcomes, explicit prerequisites, 6 thematic units, 18 detailed lecture outlines (32 hours), 8 graded practical tasks plus 1 introductory session (28 hours total), assessment policies (2 MKRs, individual reports, exam), and a list of 8 supplementary report topics. Standalone lecture slides, detailed Cisco Packet Tracer lab manuals, and exam question banks were not provided."
+  },
+  "discipline_tags": [
+    "Computer Networks",
+    "Network Architecture",
+    "Network Protocols",
+    "Routing and Switching",
+    "Network Security",
+    "Cloud Networking",
+    "Software-Defined Networking",
+    "Internet of Things",
+    "Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "OSI and TCP/IP reference models",
+      "LAN, WAN, WLAN, and VPN network types",
+      "Network quality metrics (bandwidth, latency, jitter, packet loss, QoS, SLA)",
+      "Transmission media (copper, fiber optics, wireless)",
+      "Framing, error detection/correction, and MAC addressing",
+      "IPv4 and IPv6 addressing and subnetting",
+      "Static and dynamic routing tables",
+      "Flow control, congestion control, and reliable transport",
+      "Client-server architecture",
+      "Control and data plane separation (SDN/NFV)",
+      "Network threats, attacks, and defense models"
+    ],
+    "methods_models": [
+      "Layered protocol encapsulation and OSI-to-TCP/IP mapping",
+      "Ethernet and Wi-Fi medium access methods",
+      "IP address space planning and subnetting",
+      "Routing algorithms and protocols (RIP, OSPF, BGP)",
+      "Auxiliary IP protocols (ARP, ICMP, NAT)",
+      "TCP and UDP transport operation",
+      "Application protocols (HTTP/HTTPS, DNS, DHCP, FTP, SMTP)",
+      "Cryptographic protection protocols (TLS/SSL, IPsec) and VPN",
+      "Network perimeter and intrusion defense (Firewalls, IDS/IPS)",
+      "Logical and physical network design"
+    ],
+    "data_modalities": [
+      "Network frames, IP packets, and TCP/UDP segments",
+      "Unicast and broadcast traffic flows",
+      "ARP and routing tables",
+      "Network topology simulation models"
+    ],
+    "problem_types": [
+      "Network topology construction and switch configuration",
+      "MAC, IPv4/IPv6, and ARP address resolution analysis",
+      "IP address space and subnet planning",
+      "Unicast, broadcast, and TCP/UDP traffic inspection",
+      "Routing protocol comparison and selection",
+      "Remote Linux server network parameter configuration",
+      "Corporate and cloud network security design"
+    ],
+    "application_domains": [
+      "Corporate enterprise networks",
+      "Client-server and distributed information systems",
+      "Cloud computing and data center infrastructures",
+      "Internet of Things (IoT) deployments"
+    ],
+    "engineering_aspects": [
+      "Network simulation and equipment configuration in Cisco Packet Tracer",
+      "Traffic capture and protocol behavior verification",
+      "Remote Linux server connectivity and network configuration",
+      "Requirements analysis, logical/physical network design, and monitoring basics",
+      "Network reliability, scalability, and security engineering"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Cisco Packet Tracer",
+      "Linux"
+    ],
+    "systems_platforms_explicit": [
+      "SDN",
+      "NFV",
+      "IoT",
+      "VPN",
+      "IDS/IPS",
+      "Cloud Networks"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "graph_theory_basics",
+      "skill_label": "Graph Theory Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Теорія графів»"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Graph Theory as a prerequisite discipline, directly supporting network topologies and routing algorithms."
+      ]
+    },
+    {
+      "skill_id": "probability_and_statistics_basics",
+      "skill_label": "Probability Theory and Mathematical Statistics Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "«Теорія ймовірностей та математична статистика»"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Probability Theory and Mathematical Statistics as a prerequisite discipline, supporting packet loss, jitter, and network reliability analysis."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_complexity_basics",
+      "skill_label": "Theory of Algorithms Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "«Теорія алгоритмів»",
+        "міждисциплінарний зв'язок із попередніми курсами з програмування, теорією алгоритмів, операційних систем"
+      ],
+      "evidence": [
+        "Sections 1 and 2 explicitly list Theory of Algorithms as a prerequisite, supporting shortest-path and distance-vector routing algorithms (RIP, OSPF, BGP)."
+      ]
+    },
+    {
+      "skill_id": "higher_mathematics_basics",
+      "skill_label": "Higher Mathematics Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "«Вища математика»"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Higher Mathematics as a prerequisite discipline."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "«Основи програмування»",
+        "міждисциплінарний зв'язок із попередніми курсами з програмування"
+      ],
+      "evidence": [
+        "Sections 1 and 2 explicitly list Programming Fundamentals as a prerequisite discipline."
+      ]
+    },
+    {
+      "skill_id": "operating_systems_fundamentals",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "«Операційні системи»",
+        "Підключення до віддаленого сервера LINUX і налаштування мережевих параметрів"
+      ],
+      "evidence": [
+        "Sections 1 and 2 explicitly list Operating Systems as a prerequisite, which also directly supports remote Linux server network configuration in Practical 8."
+      ]
+    },
+    {
+      "skill_id": "binary_and_hexadecimal_arithmetic",
+      "skill_label": "Binary and Hexadecimal Number Systems",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "IPv4 та IPv6",
+        "Підмережі",
+        "Визначення MAC- та IP-адрес"
+      ],
+      "evidence": [
+        "Inferred as a foundational requirement for working with IPv4 subnet masks, IPv6 notation, and hexadecimal MAC addresses in Lecture 7 and Practical 3."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "network_architectures_and_models",
+      "skill_label": "OSI and TCP/IP Network Models and Architectures",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модель OSI та її рівні. Модель TCP/IP. Відповідність і відмінності між моделями. Принципи багаторівневої архітектури мереж",
+        "Основні типи мереж (LAN, WAN, WLAN, VPN)",
+        "Практичне завдання №2. Вивчення моделей TCP/IP і OSI у дії"
+      ],
+      "evidence": [
+        "Lectures 1-2 and Practical 2 train mapping, comparing, and observing OSI and TCP/IP layered protocol stacks in action across LAN, WAN, WLAN, and VPN architectures."
+      ]
+    },
+    {
+      "skill_id": "network_qos_and_performance_metrics",
+      "skill_label": "Network Performance Metrics, QoS, and SLA Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пропускна здатність, затримка, джиттер, втрати пакетів. Поняття QoS і SLA. Вплив мережевих характеристик на роботу інформаційних систем"
+      ],
+      "evidence": [
+        "Lecture 3 covers throughput, latency, jitter, packet loss, QoS, SLA, and their impact on enterprise information systems."
+      ]
+    },
+    {
+      "skill_id": "physical_and_data_link_layer_networking",
+      "skill_label": "Physical Media, Data Link Layer, Ethernet, and Wi-Fi Networking",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мідні кабелі, оптоволоконні лінії, бездротові канали",
+        "Кадрування, виявлення та корекція помилок. MAC-адресація. Методи доступу до середовища передавання даних",
+        "Принципи роботи Ethernet. Основні стандарти Ethernet. Архітектура та режими роботи Wi-Fi",
+        "Практичне завдання №3. Побудова мережі. Визначення MAC- та IP-адрес",
+        "Практичне завдання №6. Мережеві стандарти і протоколи"
+      ],
+      "evidence": [
+        "Lectures 4-6 and Practicals 3 and 6 cover selecting physical media, framing, error detection/correction, MAC addressing, medium access control, and Ethernet/Wi-Fi standards."
+      ]
+    },
+    {
+      "skill_id": "network_topology_and_switch_configuration",
+      "skill_label": "Network Topology Modeling and Switch Configuration (Cisco Packet Tracer)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "моделювання мережевих топологій, конфігурації мережевого обладнання (комутаторів, маршрутизаторів, точок доступу) ... із застосуванням Cisco Packet Tracer",
+        "Практичне завдання №1. Знайомство з Cisco Packet Tracer. Конфігурація початкових налаштувань комутатора",
+        "Практичне завдання №3. Побудова мережі"
+      ],
+      "evidence": [
+        "Sections 1 and 5 and Practicals 1 and 3 require modeling topologies and configuring initial switch settings and network devices in Cisco Packet Tracer."
+      ]
+    },
+    {
+      "skill_id": "ip_addressing_and_subnetting",
+      "skill_label": "IPv4/IPv6 Addressing and Subnetting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "IPv4 та IPv6. Підмережі. Планування IP-адресного простору для інформаційних систем",
+        "Практичне завдання №3. Побудова мережі. Визначення MAC- та IP-адрес",
+        "Розділення мережі на підмережі (однакова кількість хостів та різна)"
+      ],
+      "evidence": [
+        "Lecture 7, Practical 3, and Section 9 cover IPv4 and IPv6 addressing, subnetting, and IP address space planning for information systems."
+      ]
+    },
+    {
+      "skill_id": "ip_routing_and_routing_protocols",
+      "skill_label": "IP Packet Routing and Routing Protocols (RIP, OSPF, BGP)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Принципи маршрутизації пакетів. Статична та динамічна маршрутизація. Таблиці маршрутизації",
+        "Огляд протоколів RIP, OSPF, BGP. Алгоритми маршрутизації. Порівняння підходів до маршрутизації в різних типах мереж"
+      ],
+      "evidence": [
+        "Lectures 8-9 cover packet routing principles, static vs. dynamic routing, routing tables, routing algorithms, and comparing RIP, OSPF, and BGP."
+      ]
+    },
+    {
+      "skill_id": "auxiliary_network_protocols",
+      "skill_label": "Auxiliary IP Protocols (ARP, ICMP, NAT)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лекція 10. Допоміжні мережеві протоколи: ARP, ICMP, NAT",
+        "Практичне завдання №4. Вивчення таблиці ARP"
+      ],
+      "evidence": [
+        "Lecture 10 and Practical 4 (4h) cover the roles and operational mechanics of ARP (including hands-on ARP table investigation), ICMP, and NAT in IP networks."
+      ]
+    },
+    {
+      "skill_id": "network_traffic_analysis",
+      "skill_label": "Network Traffic and Protocol Behavior Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналізу мережевого трафіку із застосуванням спеціалізованого програмного забезпечення (Cisco Packet Tracer)",
+        "Практичне завдання №5. Аналіз трафіку одноадресної та загальної розсилки",
+        "Практичне завдання №7. Транспортний рівень. Дослідження роботи протоколів TCP та UDP"
+      ],
+      "evidence": [
+        "Section 1 and Practicals 2, 5 (4h), and 7 (4h) require inspecting protocol behavior and analyzing unicast, broadcast, TCP, and UDP traffic in Cisco Packet Tracer."
+      ]
+    },
+    {
+      "skill_id": "transport_layer_protocols_tcp_udp",
+      "skill_label": "Transport Layer Protocols (TCP and UDP)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протоколи TCP та UDP. Керування потоком та перевантаженням. Надійність передавання даних",
+        "Практичне завдання №7. Транспортний рівень. Дослідження роботи протоколів TCP та UDP"
+      ],
+      "evidence": [
+        "Lecture 11 and Practical 7 (4h) cover TCP/UDP protocol operation, flow control, congestion control, and reliable data transfer."
+      ]
+    },
+    {
+      "skill_id": "application_layer_protocols",
+      "skill_label": "Application Layer Protocols and Client-Server Services",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "HTTP/HTTPS, DNS, DHCP, FTP, SMTP. Архітектура клієнт-сервер. Взаємодія прикладних сервісів у мережі"
+      ],
+      "evidence": [
+        "Theme 4 and Lecture 12 cover HTTP/HTTPS, DNS, DHCP, FTP, SMTP, and client-server application service interactions."
+      ]
+    },
+    {
+      "skill_id": "linux_network_configuration_basics",
+      "skill_label": "Remote Linux Server Network Configuration",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Практичне завдання №8. Підключення до віддаленого сервера LINUX і налаштування мережевих параметрів"
+      ],
+      "evidence": [
+        "Practical 8 explicitly requires connecting to a remote Linux server and configuring its network parameters."
+      ]
+    },
+    {
+      "skill_id": "cloud_and_virtualized_networking_concepts",
+      "skill_label": "Cloud Computing and Virtualized Networking Concepts",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лекція 13. Хмарні мережі та віртуалізація: Мережі в хмарних обчисленнях. Віртуальні мережі. Мережі дата-центрів"
+      ],
+      "evidence": [
+        "Theme 5 and Lecture 13 (1h) provide introductory conceptual coverage of cloud networks, virtual networks, and data center networking."
+      ]
+    },
+    {
+      "skill_id": "sdn_and_nfv_concepts",
+      "skill_label": "Software-Defined Networking (SDN) and NFV Concepts",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лекція 14. Програмно-конфігуровані мережі: Концепція SDN. Розділення площин керування і передавання. Основи NFV"
+      ],
+      "evidence": [
+        "Theme 5 and Lecture 14 (2h) introduce SDN architecture, control/data plane separation, benefits for information systems, and NFV basics."
+      ]
+    },
+    {
+      "skill_id": "iot_and_emerging_network_technologies",
+      "skill_label": "IoT, Distributed IS, and Quantum Networking Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лекція 15. Мережі IoT та розподілені інформаційні системи: Особливості мереж для IoT. Архітектури та протоколи. Квантові мережі"
+      ],
+      "evidence": [
+        "Theme 5 and Lecture 15 (2h) introduce networking specifics for IoT, distributed systems architectures/protocols, and quantum networks."
+      ]
+    },
+    {
+      "skill_id": "network_security_fundamentals",
+      "skill_label": "Network Security Fundamentals and Protection Mechanisms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Загрози та атаки в комп'ютерних мережах. Основні принципи мережевої безпеки",
+        "Криптографічні протоколи (TLS/SSL, IPsec). VPN. Брандмауери, IDS/IPS. Захист корпоративних і хмарних мереж"
+      ],
+      "evidence": [
+        "Theme 6 and Lectures 16-17 cover network threats and attacks, protection principles, cryptographic protocols (TLS/SSL, IPsec), VPNs, firewalls, and IDS/IPS for corporate and cloud networks."
+      ]
+    },
+    {
+      "skill_id": "network_design_and_administration_basics",
+      "skill_label": "Network Requirements Analysis, Design, and Administration Basics",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лекція 18. Узагальнення курсу: Аналіз вимог до мережі. Логічне та фізичне проєктування. Основи адміністрування та моніторингу"
+      ],
+      "evidence": [
+        "Lecture 18 and Sections 1-2 synthesize network requirements analysis, logical and physical network design, and basic network administration and monitoring."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the OSI and TCP/IP reference models, their layer mappings and differences, and core network classifications (LAN, WAN, WLAN, VPN).",
+      "Describe physical transmission media characteristics, data-link framing, error detection/correction, MAC access methods, and Ethernet/Wi-Fi standards.",
+      "Explain IPv4/IPv6 addressing, packet routing principles, static vs. dynamic routing algorithms (RIP, OSPF, BGP), auxiliary protocols (ARP, ICMP, NAT), TCP/UDP reliability and congestion control, and application protocols (HTTP/HTTPS, DNS, DHCP, FTP, SMTP).",
+      "Describe network threats and defense mechanisms (TLS/SSL, IPsec, VPN, firewalls, IDS/IPS) as well as introductory concepts of cloud networking, virtualization, SDN/NFV, IoT, and quantum networks."
+    ],
+    "practical_implementation": [
+      "Model network topologies and perform initial switch configuration using Cisco Packet Tracer.",
+      "Build simulated networks, determine MAC and IP addresses, inspect ARP tables, and verify OSI/TCP/IP encapsulation in operation.",
+      "Analyze unicast and broadcast traffic patterns as well as TCP and UDP transport protocol behavior in Cisco Packet Tracer.",
+      "Connect to a remote Linux server and configure its network interface parameters."
+    ],
+    "analysis_validation": [
+      "Evaluate network performance indicators including throughput, latency, jitter, packet loss, QoS, and SLA impacts on information systems.",
+      "Compare physical transmission media, Ethernet/Wi-Fi modes, and routing protocols (RIP, OSPF, BGP) against operational requirements.",
+      "Verify network connectivity, address resolution (ARP), and transport-layer behavior via structured packet and traffic analysis."
+    ],
+    "architecture_design": [
+      "Plan IPv4/IPv6 address spaces and subnet structures for enterprise information systems.",
+      "Analyze network requirements and design logical and physical network structures incorporating corporate and cloud security mechanisms."
+    ],
+    "research_and_prototyping": [
+      "Prototype and test multi-device network topologies in Cisco Packet Tracer prior to deployment.",
+      "Research and present contemporary networking topics such as SDN, Edge Computing, IPv4/IPv6 transition, 5G/WiFi 6E/LiFi, IoT/AI networking, or quantum networks."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "8 graded practical lab works plus 1 introductory session (28 classroom hours total) primarily using Cisco Packet Tracer and remote Linux access",
+      "Mandatory written lab reports paired with oral defense against strict mid-semester and end-semester deadlines",
+      "Two Modular Control Works (MKR 1 after Lecture 8 and MKR 2 after Lecture 14) evaluating both theory and practical skills",
+      "Optional student research reports/presentations on modern networking topics and in-lecture express quizzes",
+      "Mandatory written or combined final examination with theoretical and practical sections"
+    ],
+    "expected_artifacts": [
+      "Cisco Packet Tracer topology and initial switch configuration files (Practical 1)",
+      "OSI and TCP/IP protocol interaction observation reports (Practical 2)",
+      "Simulated network topology with documented MAC and IP address mappings (Practical 3)",
+      "ARP table analysis report (Practical 4)",
+      "Unicast and broadcast traffic analysis report (Practical 5)",
+      "Network standards and protocol investigation report (Practical 6)",
+      "TCP and UDP transport-layer behavior investigation report (Practical 7)",
+      "Remote Linux server network configuration report (Practical 8)",
+      "Optional student presentation/report on an approved modern networking topic"
+    ],
+    "implementation_tasks": [
+      "Configure initial switch parameters in Cisco Packet Tracer (Practical 1)",
+      "Inspect TCP/IP and OSI layer operations in simulated packet flows (Practical 2)",
+      "Construct a multi-node network and identify MAC and IP addresses (Practical 3)",
+      "Inspect and verify ARP table entries and resolution behavior (Practical 4)",
+      "Capture and contrast unicast and broadcast network traffic (Practical 5)",
+      "Explore and validate network standards and protocols (Practical 6)",
+      "Investigate TCP and UDP transport-layer mechanics in Cisco Packet Tracer (Practical 7)",
+      "Connect to a remote Linux server and configure network parameters (Practical 8)"
+    ],
+    "engineering_practices": [
+      "Network topology prototyping and device configuration in a simulated environment (Cisco Packet Tracer)",
+      "Packet-level traffic inspection and protocol verification",
+      "Structured IP addressing and subnet planning",
+      "Remote Linux system network administration",
+      "Technical lab reporting, oral defense, and deadline-driven milestone delivery"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "graph_theory_basics",
+      "to_id": "ip_routing_and_routing_protocols",
+      "from_label": "Graph Theory Basics",
+      "to_label": "IP Packet Routing and Routing Protocols (RIP, OSPF, BGP)",
+      "relation": "enables",
+      "reason": "Graph theory representations of nodes, edges, and paths directly underpin network topologies and shortest-path routing algorithms like OSPF."
+    },
+    {
+      "from_id": "algorithms_and_complexity_basics",
+      "to_id": "ip_routing_and_routing_protocols",
+      "from_label": "Theory of Algorithms Basics",
+      "to_label": "IP Packet Routing and Routing Protocols (RIP, OSPF, BGP)",
+      "relation": "supports",
+      "reason": "Algorithmic reasoning supports analyzing and comparing distance-vector, link-state, and path-vector routing algorithms (RIP, OSPF, BGP)."
+    },
+    {
+      "from_id": "probability_and_statistics_basics",
+      "to_id": "network_qos_and_performance_metrics",
+      "from_label": "Probability Theory and Mathematical Statistics Basics",
+      "to_label": "Network Performance Metrics, QoS, and SLA Analysis",
+      "relation": "supports",
+      "reason": "Probabilistic concepts support reasoning about packet loss, jitter, latency variability, and SLA reliability guarantees."
+    },
+    {
+      "from_id": "operating_systems_fundamentals",
+      "to_id": "linux_network_configuration_basics",
+      "from_label": "Operating Systems Fundamentals",
+      "to_label": "Remote Linux Server Network Configuration",
+      "relation": "enables",
+      "reason": "Foundational operating systems knowledge enables connecting to and configuring network parameters on a remote Linux server in Practical 8."
+    },
+    {
+      "from_id": "binary_and_hexadecimal_arithmetic",
+      "to_id": "ip_addressing_and_subnetting",
+      "from_label": "Binary and Hexadecimal Number Systems",
+      "to_label": "IPv4/IPv6 Addressing and Subnetting",
+      "relation": "enables",
+      "reason": "Binary subnet masking and hexadecimal notation are essential for IPv4 subnetting and IPv6 address planning."
+    },
+    {
+      "from_id": "network_architectures_and_models",
+      "to_id": "physical_and_data_link_layer_networking",
+      "from_label": "OSI and TCP/IP Network Models and Architectures",
+      "to_label": "Physical Media, Data Link Layer, Ethernet, and Wi-Fi Networking",
+      "relation": "enables",
+      "reason": "Understanding layered architectures frames the functions of Physical and Data Link layers, MAC addressing, Ethernet, and Wi-Fi."
+    },
+    {
+      "from_id": "physical_and_data_link_layer_networking",
+      "to_id": "network_topology_and_switch_configuration",
+      "from_label": "Physical Media, Data Link Layer, Ethernet, and Wi-Fi Networking",
+      "to_label": "Network Topology Modeling and Switch Configuration (Cisco Packet Tracer)",
+      "relation": "supports",
+      "reason": "Data-link switching, Ethernet standards, and MAC addressing directly support building networks and configuring switches in Cisco Packet Tracer."
+    },
+    {
+      "from_id": "ip_addressing_and_subnetting",
+      "to_id": "ip_routing_and_routing_protocols",
+      "from_label": "IPv4/IPv6 Addressing and Subnetting",
+      "to_label": "IP Packet Routing and Routing Protocols (RIP, OSPF, BGP)",
+      "relation": "enables",
+      "reason": "IP addressing and subnet boundaries are required to construct routing tables and forward packets across networks."
+    },
+    {
+      "from_id": "ip_addressing_and_subnetting",
+      "to_id": "auxiliary_network_protocols",
+      "from_label": "IPv4/IPv6 Addressing and Subnetting",
+      "to_label": "Auxiliary IP Protocols (ARP, ICMP, NAT)",
+      "relation": "enables",
+      "reason": "IP and MAC addressing concepts enable understanding ARP resolution, ICMP diagnostics, and NAT address translation."
+    },
+    {
+      "from_id": "auxiliary_network_protocols",
+      "to_id": "network_traffic_analysis",
+      "from_label": "Auxiliary IP Protocols (ARP, ICMP, NAT)",
+      "to_label": "Network Traffic and Protocol Behavior Analysis",
+      "relation": "supports",
+      "reason": "Understanding ARP and broadcast mechanisms supports analyzing unicast and broadcast traffic flows in Practicals 4 and 5."
+    },
+    {
+      "from_id": "network_architectures_and_models",
+      "to_id": "transport_layer_protocols_tcp_udp",
+      "from_label": "OSI and TCP/IP Network Models and Architectures",
+      "to_label": "Transport Layer Protocols (TCP and UDP)",
+      "relation": "enables",
+      "reason": "The TCP/IP layered model establishes the transport layer's end-to-end delivery role investigated in Lecture 11 and Practical 7."
+    },
+    {
+      "from_id": "transport_layer_protocols_tcp_udp",
+      "to_id": "application_layer_protocols",
+      "from_label": "Transport Layer Protocols (TCP and UDP)",
+      "to_label": "Application Layer Protocols and Client-Server Services",
+      "relation": "enables",
+      "reason": "TCP and UDP transport services underpin application-layer protocols such as HTTP/HTTPS, DNS, DHCP, FTP, and SMTP."
+    },
+    {
+      "from_id": "ip_routing_and_routing_protocols",
+      "to_id": "sdn_and_nfv_concepts",
+      "from_label": "IP Packet Routing and Routing Protocols (RIP, OSPF, BGP)",
+      "to_label": "Software-Defined Networking (SDN) and NFV Concepts",
+      "relation": "supports",
+      "reason": "Traditional distributed routing and forwarding concepts establish the context for SDN's separation of control and data planes."
+    },
+    {
+      "from_id": "application_layer_protocols",
+      "to_id": "network_security_fundamentals",
+      "from_label": "Application Layer Protocols and Client-Server Services",
+      "to_label": "Network Security Fundamentals and Protection Mechanisms",
+      "relation": "supports",
+      "reason": "Knowledge of IP, TCP, and HTTP client-server services supports understanding TLS/SSL, IPsec, VPNs, firewalls, and IDS/IPS defenses."
+    },
+    {
+      "from_id": "network_security_fundamentals",
+      "to_id": "network_design_and_administration_basics",
+      "from_label": "Network Security Fundamentals and Protection Mechanisms",
+      "to_label": "Network Requirements Analysis, Design, and Administration Basics",
+      "relation": "culminates_in",
+      "reason": "Layered protocol knowledge, addressing, routing, and security mechanisms culminate in logical/physical network design and administration basics in Lecture 18."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How the OSI and TCP/IP models organize data transmission across physical, data-link, network, transport, and application layers.",
+      "How IPv4/IPv6 addressing, subnetting, routing protocols (RIP, OSPF, BGP), auxiliary protocols (ARP, ICMP, NAT), and TCP/UDP reliability operate.",
+      "Core network quality metrics (throughput, latency, jitter, packet loss, QoS, SLA) and foundational security defenses (TLS/SSL, IPsec, VPN, firewalls, IDS/IPS).",
+      "High-level concepts of cloud/virtualized networking, SDN/NFV, IoT networking, and quantum networks."
+    ],
+    "what_student_can_build": [
+      "Simulated LAN topologies with configured switches and addressing schemes in Cisco Packet Tracer.",
+      "IPv4/IPv6 subnetting plans and logical/physical network designs tailored to information system requirements.",
+      "Basic network parameter configurations on a remote Linux server."
+    ],
+    "what_student_can_apply": [
+      "Traffic and protocol inspection techniques in Cisco Packet Tracer to verify OSI/TCP/IP encapsulation, ARP tables, unicast/broadcast flows, and TCP/UDP behavior.",
+      "Criteria for choosing transmission media, Ethernet/Wi-Fi modes, routing approaches, and security controls for corporate and cloud information systems."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers OSI and TCP/IP models, routing, reliability, security, modern software-defined/scalable technologies, and practical Cisco Packet Tracer topology modeling and traffic analysis.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 1 (Course Description and Subject)",
+      "evidence_text": "У межах курсу детально розглядаються концепції еталонної моделі OSI та мережевої моделі TCP/IP. Практична частина дисципліни орієнтована на закріплення теоретичних знань шляхом моделювання мережевих топологій, конфігурації мережевого обладнання (комутаторів, маршрутизаторів, точок доступу) та аналізу мережевого трафіку із застосуванням спеціалізованого програмного забезпечення (Cisco Packet Tracer)."
+    },
+    {
+      "claim": "Explicit prerequisites are Graph Theory, Probability Theory and Mathematical Statistics, Theory of Algorithms, Higher Mathematics, Programming Fundamentals, and Operating Systems.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 2 (Prerequisites)",
+      "evidence_text": "Пререквізити. Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Теорія графів», «Теорія ймовірностей та математична статистика», «Теорія алгоритмів», «Вища математика», «Основи програмування», «Операційні системи»."
+    },
+    {
+      "claim": "Lectures 1-6 cover network types, OSI/TCP/IP models, QoS/SLA performance metrics, physical media, data-link framing/error control/MAC addressing, and Ethernet/Wi-Fi technologies.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 5 (Lectures 1-6)",
+      "evidence_text": "Лекції 1-6: LAN, WAN, WLAN, VPN; Модель OSI та TCP/IP; Пропускна здатність, затримка, джиттер, втрати пакетів, QoS і SLA; мідні кабелі, оптоволоконні лінії, бездротові канали; кадрування, виявлення та корекція помилок, MAC-адресація; принципи і стандарти Ethernet та Wi-Fi."
+    },
+    {
+      "claim": "Lectures 7-12 cover IPv4/IPv6 addressing and subnetting, static/dynamic routing, RIP/OSPF/BGP protocols, ARP/ICMP/NAT, TCP/UDP flow and congestion control, and application protocols (HTTP/HTTPS, DNS, DHCP, FTP, SMTP).",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 5 (Lectures 7-12)",
+      "evidence_text": "Лекції 7-12: IPv4 та IPv6, підмережі, планування IP-адресного простору; статична та динамічна маршрутизація, таблиці маршрутизації; RIP, OSPF, BGP; ARP, ICMP, NAT; TCP та UDP, керування потоком та перевантаженням; HTTP/HTTPS, DNS, DHCP, FTP, SMTP, архітектура клієнт-сервер."
+    },
+    {
+      "claim": "Lectures 13-18 cover cloud/virtualized networking, SDN/NFV, IoT and quantum networks, network threats and defenses (TLS/SSL, IPsec, VPN, firewalls, IDS/IPS), and logical/physical network design and administration basics.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 5 (Lectures 13-18)",
+      "evidence_text": "Лекції 13-18: Хмарні мережі та віртуалізація; SDN, розділення площин керування і передавання, основи NFV; мережі IoT, квантові мережі; загрози та атаки, TLS/SSL, IPsec, VPN, брандмауери, IDS/IPS; аналіз вимог, логічне та фізичне проєктування, основи адміністрування та моніторингу."
+    },
+    {
+      "claim": "8 graded practical assignments (plus 1 intro session) cover Cisco Packet Tracer switch configuration, OSI/TCP/IP in action, MAC/IP addressing, ARP tables, unicast/broadcast traffic, network standards, TCP/UDP investigation, and remote Linux server network configuration.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Section 5 (Practical Tasks Table)",
+      "evidence_text": "Практичні завдання: №1 Знайомство з Cisco Packet Tracer, конфігурація комутатора; №2 Вивчення моделей TCP/IP і OSI у дії; №3 Побудова мережі, визначення MAC- та IP-адрес; №4 Вивчення таблиці ARP; №5 Аналіз трафіку одноадресної та загальної розсилки; №6 Мережеві стандарти і протоколи; №7 Дослідження роботи протоколів TCP та UDP; №8 Підключення до віддаленого сервера LINUX і налаштування мережевих параметрів."
+    },
+    {
+      "claim": "Assessment combines 8 practical works with mandatory report submission and oral defense, 2 modular control works, optional student research reports, and a final exam with theoretical and practical components.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf — Sections 7, 8, and 9",
+      "evidence_text": "Практичні роботи (8 завдань, 48 балів, звіт + усний захист); дві МКР (20 балів); індивідуальна робота / студентська доповідь або активність (12 балів; теми рефератів: SDN, Edge Computing, підмережі, IPv4/IPv6, 5G/WiFi 6E/LiFi, квантові мережі, IoT/AI); обов'язковий екзамен із теоретичної та практичної частин (20 балів)."
+    }
+  ],
+  "confidence": "high"
+}

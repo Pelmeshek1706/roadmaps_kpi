@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "course_name": "Бази даних",
+  "discipline_tags": [
+    "Relational Databases",
+    "Database Design",
+    "SQL Programming",
+    "Data Modeling",
+    "Database Normalization",
+    "Relational Algebra",
+    "Transaction Management",
+    "Database Management Systems"
+  ],
+  "technology_tags_explicit": [
+    "SQL",
+    "Transact-SQL",
+    "Microsoft SQL Server"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Discrete Mathematics",
+    "Algorithms and Data Structures",
+    "Programming Fundamentals"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers relational models, ER-modeling, normalization, and relational algebra.",
+    "Topics explicitly include Transact-SQL (T-SQL) programming, including DDL, DML, DCL, TCL, stored procedures, triggers, and cursors.",
+    "The syllabus explicitly requires Microsoft SQL Server Express for laboratory work.",
+    "Prerequisites are explicitly listed as Computer Discrete Mathematics, Algorithms and Data Structures, and Programming Fundamentals."
+  ]
+}

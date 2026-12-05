@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "course_name": "Комп'ютерна локіка. Частина 1",
+  "discipline_tags": [
+    "Computer Logic",
+    "Digital Circuit Design",
+    "Boolean Algebra",
+    "Automata Theory",
+    "Combinational Circuits",
+    "Sequential Logic",
+    "Minimization Methods"
+  ],
+  "technology_tags_explicit": [
+    "AFDK",
+    "FPGA",
+    "PLD"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [],
+  "confidence": "high",
+  "evidence": [
+    "The course covers boolean algebra, minimization of switching functions (Karnaugh maps, Quine-McCluskey), abstract digital automata (Mealy and Moore machines), and the design of combinational and sequential circuits.",
+    "The syllabus explicitly mentions programmable logic integrated circuits (ПЛІС - FPGA/PLD) and programmable logic arrays (ПЛМ).",
+    "The document explicitly states that the course is taught in the first semester of the first year and does not rely on previous university disciplines, implying only basic high school level knowledge is required."
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "status": "ok",
+  "course_name": "Паралельне програмування",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on designing, implementing, and synchronizing parallel programs for shared and distributed memory architectures using multiple languages and APIs.",
+    "short_summary": "This course covers the theoretical foundations and practical implementation of parallel algorithms. Students learn to manage threads, avoid deadlocks, and utilize synchronization primitives such as semaphores, mutexes, and monitors across languages like Java, C#, and Ada, as well as libraries like WinAPI, OpenMP, and MPI.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Software Engineering",
+      "Systems Programming"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "high_performance_computing",
+      "domain_label": "High Performance Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "concurrent_programming",
+      "domain_label": "Concurrent Programming",
+      "score": 0.95
+    },
+    {
+      "domain_id": "systems_programming",
+      "domain_label": "Systems Programming",
+      "score": 0.8
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.7
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "multi_source",
+    "single_document_used": false,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Successfully analyzed the official syllabus, comprehensive lab manual, and detailed lecture notes covering shared and distributed memory paradigms."
+  },
+  "discipline_tags": [
+    "Parallel Programming",
+    "High Performance Computing",
+    "Concurrent Programming",
+    "Distributed Systems",
+    "Systems Architecture"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "multithreading",
+      "shared memory",
+      "distributed memory",
+      "message passing",
+      "synchronization",
+      "mutual exclusion",
+      "deadlock prevention",
+      "Brent's lemma",
+      "Munro-Paterson theorem"
+    ],
+    "methods_models": [
+      "fork-join model",
+      "rendezvous",
+      "semaphores",
+      "mutexes",
+      "monitors",
+      "barriers",
+      "critical sections",
+      "atomic operations"
+    ],
+    "data_modalities": [
+      "vectors",
+      "matrices",
+      "arrays"
+    ],
+    "problem_types": [
+      "race conditions",
+      "deadlocks",
+      "thread starvation",
+      "linear algebra parallelization"
+    ],
+    "application_domains": [
+      "high performance computing",
+      "multicore processing",
+      "distributed applications"
+    ],
+    "engineering_aspects": [
+      "thread lifecycle management",
+      "performance tuning",
+      "CPU core profiling",
+      "concurrent debugging",
+      "process loading analysis"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java",
+      "C#",
+      "Ada"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "WinAPI",
+      "OpenMP",
+      "MPI",
+      "PVM"
+    ],
+    "systems_platforms_explicit": [
+      "Linux",
+      "Windows"
+    ],
+    "technologies_inferred_strong": [
+      "POSIX Threads"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "procedural_programming",
+      "skill_label": "Procedural Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: \"Програмування\""
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об'єктно-орієнтоване програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... \"Об'єктна орієнтоване програмування\""
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми",
+        "Алгоритми та методи обчислень"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... \"Структури даних та алгоритми\", \"Алгоритми та методи обчислень\""
+      ]
+    },
+    {
+      "skill_id": "linear_algebra_basics",
+      "skill_label": "Linear Algebra Basics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "операцій над векторами і матрицями",
+        "лінійної алгебри"
+      ],
+      "evidence": [
+        "Функції пов'язані з виконанням операцій над векторами і матрицями."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "thread_lifecycle_management",
+      "skill_label": "Thread Lifecycle Management",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття потоку",
+        "Стан потоку",
+        "Операції з потоками",
+        "програмування потоків"
+      ],
+      "evidence": [
+        "Цикл 1 «Програмування потоків» одна робота ЛРІ за вибором. Орієнована на опанування особливостей засобів програмування потоків."
+      ]
+    },
+    {
+      "skill_id": "thread_synchronization",
+      "skill_label": "Thread Synchronization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Семафори",
+        "мютекси",
+        "події",
+        "синхронізації"
+      ],
+      "evidence": [
+        "Засоби організації взаємодії процесів: семафори, мютекси, події, критичні секції, атомік змінні"
+      ]
+    },
+    {
+      "skill_id": "shared_memory_concurrency",
+      "skill_label": "Shared Memory Concurrency",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПКС зі спільною пам'яттю (ПКС СП)",
+        "критичні секції",
+        "Монітори"
+      ],
+      "evidence": [
+        "Лаб. роботи ЛР2-ЛР5 пов'язані с програмуванням для ПКС зі спільною пам'яттю (ПКС СП)."
+      ]
+    },
+    {
+      "skill_id": "message_passing_interface_mpi",
+      "skill_label": "Message Passing Interface (MPI)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "MPI",
+        "Повідомлення (MPI, Ada)"
+      ],
+      "evidence": [
+        "Цикл 3 «Програмування для комп'ютерних систем зі локальною пам'яттю»... Повідомлення (MPI, Ada)"
+      ]
+    },
+    {
+      "skill_id": "openmp_parallelization",
+      "skill_label": "OpenMP Parallelization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "OpenMP",
+        "Бібліотека ОpenMP"
+      ],
+      "evidence": [
+        "2.3 OpenMP (ЛР5) Бібліотека ОpenMP. Бар'єри, критичні секції"
+      ]
+    },
+    {
+      "skill_id": "parallel_algorithm_design",
+      "skill_label": "Parallel Algorithm Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз та побудова паралельних алгоритмів",
+        "Ярусно-паралельна форма",
+        "розробки паралельного математичного алгоритму"
+      ],
+      "evidence": [
+        "розробити паралельний алгоритм рішення математичної задачі;"
+      ]
+    },
+    {
+      "skill_id": "deadlock_prevention",
+      "skill_label": "Deadlock Prevention",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "тупик (deadlock)",
+        "боротьба з тупиками"
+      ],
+      "evidence": [
+        "Тупики одна з головних проблем, що виникають під час виконання паралельних програм. Боротьба з тупиками зводиться до таких дій..."
+      ]
+    },
+    {
+      "skill_id": "java_concurrency",
+      "skill_label": "Java Concurrency",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Java",
+        "Thread",
+        "Runnable",
+        "synchronized"
+      ],
+      "evidence": [
+        "Мета роботи: вивчення засобів мови Java для роботи с потоками."
+      ]
+    },
+    {
+      "skill_id": "c_sharp_concurrency",
+      "skill_label": "C# Concurrency",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "C#",
+        "Thread",
+        "Interlocked"
+      ],
+      "evidence": [
+        "Мета роботи: вивчення засобів мови С# для роботи з потоками."
+      ]
+    },
+    {
+      "skill_id": "ada_concurrent_programming",
+      "skill_label": "Ada Concurrent Programming",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ada",
+        "задачі",
+        "рандеву",
+        "захищені модулі"
+      ],
+      "evidence": [
+        "Мета роботи: вивчення засобів мови Ада для роботи с потоками (процесами)."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the structures of parallel computer systems including SMP, NUMA, and distributed multicore clusters.",
+      "Analyze parallel algorithm complexity, estimating execution time and speedup using Brent's lemma and the Munro-Paterson theorem.",
+      "Comprehend the state lifecycle of threads and the mathematical modeling of parallel processes using layered parallel forms.",
+      "Explain the causes of race conditions and deadlocks, and describe theoretical prevention and resolution strategies."
+    ],
+    "practical_implementation": [
+      "Implement multi-threaded applications using native thread APIs in Java, C#, and Ada.",
+      "Develop parallel implementations of linear algebra problems (vector/matrix multiplication, sorting) using raw threads or OpenMP.",
+      "Utilize distributed message passing capabilities using MPI across multiple distinct processing nodes.",
+      "Apply synchronization primitives natively provided by languages and OS libraries, including semaphores, mutexes, and events."
+    ],
+    "analysis_validation": [
+      "Measure and analyze CPU core loading during the execution of multithreaded applications using system task managers.",
+      "Test and validate parallel software to ensure race condition mitigation and adherence to synchronized state management."
+    ],
+    "architecture_design": [
+      "Design structural interaction schemes for concurrent threads depicting critical sections and synchronization points.",
+      "Architect software solutions mapping complex computational equations into distributed processing graphs."
+    ],
+    "research_and_prototyping": [
+      "Prototype optimal parallel decomposition techniques comparing dynamically vs. statically assigned workloads."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Algorithm design documentation",
+      "Code implementation and refactoring",
+      "Performance profiling and analysis",
+      "Oral defense and Q&A with instructor"
+    ],
+    "expected_artifacts": [
+      "Parallel source code with rigorous documentation headers",
+      "Lab reports detailing the parallel algorithms, task descriptions, and structural interaction schemes",
+      "Empirical CPU load analysis and execution logs for large input sizes (e.g., N=1000)"
+    ],
+    "implementation_tasks": [
+      "Implement parallel calculation of independent mathematical functions across distinct threads",
+      "Parallelize array processing, solving mutual exclusion and synchronization using mutexes, barriers, and atomic variables",
+      "Construct distributed MPI communicators that send/receive processing workloads across ranks"
+    ],
+    "engineering_practices": [
+      "Thread-safe state management leveraging fine-grained locks or monitors",
+      "Isolating synchronization overhead via atomic variables and critical sections",
+      "Profiling system resource saturation (multi-core utilization mapping)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "java_concurrency",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Java Concurrency",
+      "relation": "enables",
+      "reason": "OOP proficiency is necessary to instantiate and extend Thread and Runnable classes in Java."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "c_sharp_concurrency",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "C# Concurrency",
+      "relation": "enables",
+      "reason": "C# thread construction relies on instantiating objects and passing delegates within an OOP environment."
+    },
+    {
+      "from_id": "thread_lifecycle_management",
+      "to_id": "thread_synchronization",
+      "from_label": "Thread Lifecycle Management",
+      "to_label": "Thread Synchronization",
+      "relation": "requires",
+      "reason": "Understanding how threads execute, sleep, and yield is fundamental before safely synchronizing their execution."
+    },
+    {
+      "from_id": "thread_synchronization",
+      "to_id": "shared_memory_concurrency",
+      "from_label": "Thread Synchronization",
+      "to_label": "Shared Memory Concurrency",
+      "relation": "supports",
+      "reason": "Synchronization primitives form the core building blocks for safe shared memory programming."
+    },
+    {
+      "from_id": "parallel_algorithm_design",
+      "to_id": "openmp_parallelization",
+      "from_label": "Parallel Algorithm Design",
+      "to_label": "OpenMP Parallelization",
+      "relation": "applies_to",
+      "reason": "The theoretical decomposition of algorithms is practically applied using OpenMP compiler pragmas."
+    },
+    {
+      "from_id": "parallel_algorithm_design",
+      "to_id": "message_passing_interface_mpi",
+      "from_label": "Parallel Algorithm Design",
+      "to_label": "Message Passing Interface (MPI)",
+      "relation": "applies_to",
+      "reason": "Distributed parallel algorithms directly map to the sending, receiving, and reduction logic implemented via MPI."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How multiprocessor and distributed cluster architectures dictate software parallelization strategies.",
+      "The theoretical limitations of parallel scale-up (Amdahl's law) and workload distribution (Brent's lemma).",
+      "The mechanisms and hazards of concurrent execution, specifically deadlocks and race conditions."
+    ],
+    "what_student_can_build": [
+      "Robust multithreaded desktop applications utilizing threads in Java, C#, or Ada.",
+      "High-performance numerical algorithms using OpenMP fork-join implementations.",
+      "Message-passing-based distributed software utilizing MPI communicators."
+    ],
+    "what_student_can_apply": [
+      "Semaphores, mutexes, and events to successfully resolve common mutual exclusion problems.",
+      "Algorithm decomposition practices to split a sequential algorithm into an efficient parallel structure.",
+      "Task-manager profiling to verify parallel execution effectively utilizes hardware cores."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course necessitates foundational programming and data structures.",
+      "source_type": "syllabus",
+      "source_title": "paralelne_programuvannya.pdf",
+      "evidence_text": "Необхідні дисципліни: \"Програмування\", \"Об'єктна орієнтоване програмування\", \"Структури даних та алгоритми\", \"Інженерія програмного забезпечення\", \"Алгоритми та методи обчислень\""
+    },
+    {
+      "claim": "Students learn to create threads across multiple different languages.",
+      "source_type": "lab",
+      "source_title": "ПП Методичка до ЛР.pdf",
+      "evidence_text": "Слід розробити паралельну програму за допомогою обраної мови Java, Ada, C# бібліотеки паралельного програмування (WinAPI), яка забезпечує паралельне виконання трьох математичних функцій"
+    },
+    {
+      "claim": "The course strongly features OpenMP and MPI for advanced implementations.",
+      "source_type": "lab",
+      "source_title": "ПП Методичка до ЛР.pdf",
+      "evidence_text": "Цикл 2 «Програмування для комп'ютерних систем зі спільною пам'яттю»... OpenMP... Цикл 3 «Програмування для комп'ютерних систем зі локальною пам'яттю»... Повідомлення (MPI, Ada)"
+    },
+    {
+      "claim": "Students are required to map physical hardware usage during concurrent operations.",
+      "source_type": "lab",
+      "source_title": "ПП Методичка до ЛР.pdf",
+      "evidence_text": "за допомогою Диспетчеру задач Windows проконтролювати завантаження ядер процесору."
+    },
+    {
+      "claim": "The curriculum teaches Deadlock management theories.",
+      "source_type": "lecture",
+      "source_title": "Конспект лекций ПП 2025 хх.pdf",
+      "evidence_text": "Процес у тупиковому стані блокований і очікує на подію, яка ніколи не відбудеться... Боротьба з тупиками зводиться до таких дій: відвернення тупиків; запобігання тупикам;"
+    },
+    {
+      "claim": "Mathematical algorithms like linear algebra scale-up are foundational use cases taught.",
+      "source_type": "lecture",
+      "source_title": "Конспект лекций ПП 2025 хх.pdf",
+      "evidence_text": "Паралельні алгоритми для задач лінійної алгебри... Операція додавання векторів розміру N... Множення вектора на матрицю."
+    }
+  ],
+  "confidence": "high"
+}

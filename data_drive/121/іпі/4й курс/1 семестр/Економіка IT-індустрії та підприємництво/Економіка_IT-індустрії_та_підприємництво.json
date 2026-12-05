@@ -1,0 +1,254 @@
+{
+  "status": "ok",
+  "course_name": "Економіка ІТ-індустрії та підприємництво",
+  "course_profile": {
+    "one_sentence_summary": "The course focuses on the economics of software engineering, including methods for estimating software size and cost.",
+    "short_summary": "Students study software size metrics such as LOC, functional points, and COCOMO, covering algorithmic and non-algorithmic methods for cost estimation, as well as the economic state of the IT industry in Ukraine.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "IT Economics"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "it_management",
+      "domain_label": "IT Management",
+      "score": 0.80
+    },
+    {
+      "domain_id": "project_management",
+      "domain_label": "Project Management",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 9,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a complete syllabus detailing lecture topics, practical components, and evaluation methods."
+  },
+  "discipline_tags": [
+    "Software Economics",
+    "Project Management",
+    "Software Metrics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Software Engineering Economics",
+      "Microeconomics",
+      "Macroeconomics"
+    ],
+    "methods_models": [
+      "COCOMO",
+      "Function Points",
+      "Lines of Code (LOC)",
+      "Use-case Points",
+      "Object Points",
+      "Analogy Method"
+    ],
+    "data_modalities": [
+      "Software Metrics"
+    ],
+    "problem_types": [
+      "Software Cost Estimation",
+      "Software Size Estimation"
+    ],
+    "application_domains": [
+      "Ukrainian IT Industry",
+      "Software Development"
+    ],
+    "engineering_aspects": [
+      "Project Management",
+      "Economic Efficiency Calculation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "software_quality_assurance",
+      "skill_label": "Software Quality Assurance",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Компоненти програмної інженерії. Частина 4. Якість та тестування програмного забезпечення"
+      ],
+      "evidence": [
+        "Knowledge from parallel disciplines like 'Software Engineering Components. Part 4. Software Quality and Testing' is utilized."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_size_estimation",
+      "skill_label": "Software Size Estimation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначення розміру програмного забезпечення",
+        "розраховувати розмір програмного забезпечення за різними метриками"
+      ],
+      "evidence": [
+        "Ability to calculate software size using various metrics."
+      ]
+    },
+    {
+      "skill_id": "algorithmic_cost_estimation",
+      "skill_label": "Algorithmic Cost Estimation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмічні методи оцінки витрат на створення програмного забезпечення",
+        "Конструктивна модель вартості СОСОМО"
+      ],
+      "evidence": [
+        "Knowledge and application of algorithmic methods for software cost estimation."
+      ]
+    },
+    {
+      "skill_id": "non_algorithmic_cost_estimation",
+      "skill_label": "Non-algorithmic Cost Estimation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "не алгоритмічні методи оцінки витрат на створення програмного забезпечення",
+        "Оцінювання вартості і інших характеристик програмного забезпечення за методом аналогії"
+      ],
+      "evidence": [
+        "Knowledge and application of non-algorithmic methods for software cost estimation."
+      ]
+    },
+    {
+      "skill_id": "agile_metrics_analysis",
+      "skill_label": "Agile Metrics Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Оцінка розміру (економічних показників) в Agile методах (на прикладі Scrum)"
+      ],
+      "evidence": [
+        "Lab 7 focuses on estimating size and economic indicators in Agile methods like Scrum."
+      ]
+    },
+    {
+      "skill_id": "economic_efficiency_analysis",
+      "skill_label": "Economic Efficiency Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вміти проводити розрахунок економічної ефективності програмних систем"
+      ],
+      "evidence": [
+        "Students must be able to conduct economic efficiency calculations for software systems."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the economic state of the IT industry in Ukraine.",
+      "Comprehend the historical context of software size estimation metrics.",
+      "Understand the theoretical foundations of functional points, object points, and use-case points."
+    ],
+    "practical_implementation": [
+      "Calculate software size using Lines of Code (LOC) and Halstead metrics.",
+      "Perform Function Point Analysis to evaluate software volume."
+    ],
+    "analysis_validation": [
+      "Evaluate software cost and other characteristics using the analogy method.",
+      "Calculate the economic efficiency of software systems."
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Investigate and report on the economic state of the software engineering industry."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical assignments in provided educational environments."
+    ],
+    "expected_artifacts": [
+      "Reports detailing the completion of practical tasks."
+    ],
+    "implementation_tasks": [
+      "Estimate cost using the COCOMO constructive model.",
+      "Evaluate software size using Agile (Scrum) methods."
+    ],
+    "engineering_practices": [
+      "Applying SWEBOK standard practices.",
+      "Independent completion of assignments using economic modeling principles."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "software_quality_assurance",
+      "to_id": "software_size_estimation",
+      "from_label": "Software Quality Assurance",
+      "to_label": "Software Size Estimation",
+      "relation": "supports",
+      "reason": "Understanding software quality and components helps in accurately estimating functional points and software volume."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The macroeconomic and microeconomic principles governing the software engineering domain."
+    ],
+    "what_student_can_build": [
+      "Cost and size estimation models for new software projects."
+    ],
+    "what_student_can_apply": [
+      "Algorithmic (COCOMO) and non-algorithmic (analogy) cost estimation techniques to real-world IT projects."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course teaches COCOMO and Functional Point analysis.",
+      "source_type": "syllabus",
+      "source_title": "Економіка IT-індустрії та підприємництво.pdf",
+      "evidence_text": "Аналіз функціональних точок... Конструктивна модель вартості СОСОМО."
+    },
+    {
+      "claim": "The syllabus highlights the economic state of the IT industry in Ukraine.",
+      "source_type": "syllabus",
+      "source_title": "Економіка IT-індустрії та підприємництво.pdf",
+      "evidence_text": "Економічний стан індустрії програмного забезпечення України."
+    },
+    {
+      "claim": "Students are expected to learn algorithmic and non-algorithmic cost evaluation.",
+      "source_type": "syllabus",
+      "source_title": "Економіка IT-індустрії та підприємництво.pdf",
+      "evidence_text": "знати та вміти застосовувати: не алгоритмічні методи оцінки витрат на створення програмного забезпечення; алгоритмічні методи оцінки витрат на створення програмного забезпечення."
+    }
+  ],
+  "confidence": "high"
+}

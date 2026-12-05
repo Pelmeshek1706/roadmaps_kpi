@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "course_name": "Основи здорового способу життя",
+  "discipline_tags": [
+    "Healthy Lifestyle (HLS)",
+    "Physical Activity",
+    "Nutrition & Dietetics",
+    "Psychosomatic Health",
+    "Health Monitoring",
+    "Stress Management",
+    "Health Systems"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Physical Education",
+    "Basic Safety"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "Topics include general health, nutrition, physical activity, aging theories (biomarkers), and various health systems like Pilates, yoga, and interval fasting.",
+    "The course is a general education component for all specialties, implying foundational knowledge in biology and physical safety is required."
+  ]
+}

@@ -1,0 +1,345 @@
+{
+"status": "ok",
+"course_name": "Технологія блокчейн",
+"course_profile": {
+"one_sentence_summary": "Дисципліна присвячена вивченню теоретичних засад, методів та засобів побудови розподілених мереж блокчейн, а також концепцій суверенності особистості й децентралізованих сертифікатів.",
+"short_summary": "Курс охоплює програмування розподілених мереж із використанням Python та Java, вивчення алгоритмів консенсусу, механізмів криптографічного хешування та життєвого циклу транзакцій. Здобувачі отримають практичні навички проектування типових рішень, побудови хешчейнів, роботи з мемпулом та розгортання блокчейн-екосистем.",
+"discipline_positioning": [
+"Технології блокчейн",
+"Децентралізовані бази даних",
+"Інформаційні системи"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "high"
+}
+},
+"domain_scores": [
+{
+"domain_id": "blockchain_technologies",
+"domain_label": "Технології блокчейн",
+"score": 0.95
+},
+{
+"domain_id": "distributed_systems",
+"domain_label": "Розподілені системи",
+"score": 0.85
+},
+{
+"domain_id": "cryptography",
+"domain_label": "Криптографія",
+"score": 0.70
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 6,
+"lectures_used_count": 32,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Блокчейн",
+"Розподілені мережі",
+"Криптографія",
+"Децентралізовані бази даних"
+],
+"topic_tags": {
+"core_concepts": [
+"Лінійна структура блокчейну",
+"Мемпул транзакцій",
+"Алгоритми консенсусу (PoW, PoS)",
+"Смарт-контракти",
+"Токеноміка"
+],
+"methods_models": [
+"Криптографічне хешування",
+"Дерево Меркла",
+"Алгоритм ECDSA",
+"SegWit-алгоритм"
+],
+"data_modalities": [
+"Криптографічні транзакції",
+"Хешчейни"
+],
+"problem_types": [
+"Масштабування блокчейнів (Rollups)",
+"Вразливості блокчейнів (Атака 51%, Форки)",
+"Анонімізація"
+],
+"application_domains": [
+"Фінансова система",
+"Децентралізована суверенна ідентичність (SSI)",
+"Смарт-контракти"
+],
+"engineering_aspects": [
+"Програмування скелету блокчейну",
+"Реалізація емісії криптомонет"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Python",
+"Java",
+"Solidity"
+],
+"libraries_frameworks_tools_explicit": [
+"IPFS",
+"Lightning Network",
+"Postman"
+],
+"systems_platforms_explicit": [
+"Bitcoin",
+"Ethereum",
+"NEAR Protocol",
+"SOLANA",
+"COSMOS",
+"SUI"
+],
+"technologies_inferred_strong": [
+"EVM"
+],
+"technologies_mentioned_in_resources_only": [
+"Rust",
+"GOLang"
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"програмування"
+],
+"evidence": [
+"Пререквізити: математика, інформатика, програмування."
+]
+},
+{
+"skill_id": "cryptography_fundamentals",
+"skill_label": "Теоретичні основи криптографії",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"теоретичні основи криптографії"
+],
+"evidence": [
+"Пререквізити: ... теоретичні основи криптографії."
+]
+},
+{
+"skill_id": "databases_basics",
+"skill_label": "Основи баз даних",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"основи баз даних"
+],
+"evidence": [
+"Пререквізити: ... основи баз даних."
+]
+},
+{
+"skill_id": "os_administration",
+"skill_label": "Адміністрування операційних систем",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"адміністрування операційних систем"
+],
+"evidence": [
+"Пререквізити: ... адміністрування операційних систем."
+]
+},
+{
+"skill_id": "information_theory",
+"skill_label": "Теорія інформації та кодування",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"теорія інформації та кодування"
+],
+"evidence": [
+"Пререквізити: ... теорія інформації та кодування."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "blockchain_architecture_design",
+"skill_label": "Проектування блокчейн рішень",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"проектуванню типового рішення децентралізованої бази блокчейн",
+"проаналізувати відомі способи проектування блокчейну"
+],
+"evidence": [
+"Метою навчальної дисципліни є формування у здобувачів/слухачів здібностей: проектуванню типового рішення децентралізованої бази блокчейн."
+]
+},
+{
+"skill_id": "blockchain_core_development",
+"skill_label": "Програмування скелету блокчейну",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"програмуванню скелету блокчейну",
+"розробки методів додавання блоків у блокчейн"
+],
+"evidence": [
+"Метою навчальної дисципліни є формування у здобувачів/слухачів здібностей: ... програмуванню скелету блокчейну, розробки методів додавання блоків у блокчейн."
+]
+},
+{
+"skill_id": "consensus_algorithm_implementation",
+"skill_label": "Реалізація алгоритмів консенсусу",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"програмування алгоритму консенсусу"
+],
+"evidence": [
+"Метою навчальної дисципліни є формування у здобувачів/слухачів здібностей: ... програмування алгоритму консенсусу."
+]
+},
+{
+"skill_id": "cryptocurrency_transaction_management",
+"skill_label": "Управління транзакціями та емісією",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"формування і запис у блокчейн транзакцій",
+"Реалізація емісії криптомонет та балансів гаманців"
+],
+"evidence": [
+"Метою навчальної дисципліни є формування у здобувачів/слухачів здібностей: ... формування і запис у блокчейн транзакцій."
+]
+},
+{
+"skill_id": "smart_contract_understanding",
+"skill_label": "Розуміння смарт-контрактів",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Класифікація смарт-контрактів",
+"Сфери застосування та легітимність смарт-контрактів"
+],
+"evidence": [
+"Тема 19. Класифікація смарт-контрактів."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння ролі блокчейну при проектуванні інформаційних систем",
+"Знання механізмів консенсусу (PoW, PoS) та архітектури розподілених мереж (Bitcoin, Ethereum)",
+"Розуміння вразливостей блокчейнів, видів атак та методів анонімізації"
+],
+"practical_implementation": [
+"Створення лінійного списку блоків із хеш-посиланнями",
+"Реалізація методів майнінгу нових блоків (Proof of Work)",
+"Розробка механізмів емісії криптомонет та управління балансами гаманців",
+"Накопичення та вибір користувацьких транзакцій з мемпулу"
+],
+"analysis_validation": [
+"Аналіз способів проектування блокчейну відповідно до поставлених завдань та обмежень",
+"Використання Postman для тестування (GET- та POST-запити до прототипу блокчейну)"
+],
+"architecture_design": [
+"Проектування типового рішення децентралізованої бази блокчейн"
+],
+"research_and_prototyping": [
+"Побудова прототипу блокчейну та імітація роботи консенсусу Накамото"
+]
+},
+"practical_components": {
+"lab_formats": [
+"Програмування в середовищах Python та Java",
+"Виконання завдань з подальшим захистом та демонстрацією скріншотів"
+],
+"expected_artifacts": [
+"Прототип блокчейну",
+"Електронні звіти зі скріншотами розроблених методів та їх тестових викликів"
+],
+"implementation_tasks": [
+"Організація однонаправленого лінійного хешчейну",
+"Додавання Coinbase-транзакції",
+"Виклик транзакцій в тестовій мережі Bitcoin"
+],
+"engineering_practices": [
+"Використання сучасних інтегрованих середовищ програмування",
+"Тестування через АРІ запити (Postman)"
+]
+},
+"curricular_relations": [
+{
+"from_id": "programming_basics",
+"to_id": "blockchain_core_development",
+"from_label": "Програмування",
+"to_label": "Програмування скелету блокчейну",
+"relation": "enables",
+"reason": "Базові навички програмування є необхідними для створення прототипу блокчейну та алгоритмів консенсусу."
+},
+{
+"from_id": "cryptography_fundamentals",
+"to_id": "blockchain_architecture_design",
+"from_label": "Теоретичні основи криптографії",
+"to_label": "Проектування блокчейн рішень",
+"relation": "supports",
+"reason": "Знання криптографії необхідні для розуміння принципів хешування та створення цифрових підписів у блокчейн-мережах."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Принципи побудови блокчейн мереж, механізми консенсусу та криптографічного хешування"
+],
+"what_student_can_build": [
+"Прототипи блокчейнів з підтримкою транзакцій, мемпулу та майнінгу"
+],
+"what_student_can_apply": [
+"Мови програмування (Python, Java) для розробки децентралізованих систем та тестування в мережі Bitcoin"
+]
+},
+"evidence": [
+{
+"claim": "Курс фокусується на практичному програмуванні блокчейну.",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Технологія_блокчейн_Яланецький_25-26_денна.pdf",
+"evidence_text": "одержання навичок програмування блокчейну із використанням сучасних мов та середовищ програмування зокрема Python, Java."
+},
+{
+"claim": "Студенти будують власний прототип блокчейну.",
+"source_type": "lab",
+"source_title": "ІСТ_3курс_Технологія_блокчейн_Яланецький_25-26_денна.pdf",
+"evidence_text": "Необхідно реалізувати методи побудови лінійного списку, елементами якого є блоки що поєднуються хеш-посиланнями у ланцюг."
+}
+],
+"confidence": "high"
+}

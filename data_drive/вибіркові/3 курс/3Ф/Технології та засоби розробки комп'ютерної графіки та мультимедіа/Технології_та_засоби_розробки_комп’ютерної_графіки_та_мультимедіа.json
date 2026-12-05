@@ -1,0 +1,360 @@
+{
+"status": "ok",
+"course_name": "Технології та засоби розробки комп'ютерної графіки та мультимедіа",
+"course_profile": {
+"one_sentence_summary": "A comprehensive course on the theoretical foundations and practical applications of computer graphics, 2D/3D transformations, and multimedia development.",
+"short_summary": "This course covers core concepts in computer graphics, including color models, raster and vector graphics, and geometric transformations in 2D and 3D spaces. It features strong practical components where students use C# (System.Drawing), OpenGL, and multimedia tools like Adobe Photoshop and Pinnacle Studio to create, manipulate, and animate digital content.",
+"discipline_positioning": [
+"Computer Graphics",
+"Multimedia Processing",
+"Software Engineering"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "computer_graphics",
+"domain_label": "Computer Graphics",
+"score": 0.95
+},
+{
+"domain_id": "multimedia_technologies",
+"domain_label": "Multimedia Technologies",
+"score": 0.85
+},
+{
+"domain_id": "software_development",
+"domain_label": "Software Development",
+"score": 0.60
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 8,
+"lectures_used_count": 17,
+"extra_materials_used_count": 0,
+"coverage_comment": "The syllabus provides detailed information on lecture topics, laboratory assignments, and independent study tasks."
+},
+"discipline_tags": [
+"Computer Graphics",
+"Multimedia Systems",
+"Visual Computing",
+"Application Development"
+],
+"topic_tags": {
+"core_concepts": [
+"Color Models",
+"Raster Graphics",
+"Vector Graphics",
+"Fractal Graphics",
+"2D Transformations",
+"3D Transformations",
+"Animation Principles"
+],
+"methods_models": [
+"Matrix Transformations",
+"Bilinear Interpolation",
+"Bicubic Interpolation",
+"Bezier Curves",
+"Recursive Algorithms",
+"Homogeneous Coordinates",
+"Image Compression"
+],
+"data_modalities": [
+"Images",
+"Video",
+"Audio",
+"3D Models"
+],
+"problem_types": [
+"Image Processing",
+"Video Montage",
+"3D Rendering",
+"Format Conversion",
+"Animation Generation"
+],
+"application_domains": [
+"Web Design",
+"Video Production",
+"Virtual Reality",
+"Geographic Information Systems"
+],
+"engineering_aspects": [
+"Graphics API Integration",
+"Event-Driven Programming",
+"Batch Processing",
+"IDE Debugging"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"C#"
+],
+"libraries_frameworks_tools_explicit": [
+"System.Drawing",
+"OpenGL",
+"SharpGL",
+"OpenTK",
+"Tao Framework",
+"Adobe Photoshop",
+"GIMP",
+"Pinnacle Studio",
+"Microsoft Visual Studio"
+],
+"systems_platforms_explicit": [
+"Windows Forms",
+".NET"
+],
+"technologies_inferred_strong": [],
+"technologies_mentioned_in_resources_only": [
+"Blogger",
+"SVG",
+"Fbx",
+"COLLADA"
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "basic_programming",
+"skill_label": "Basic Programming",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"основ програмування",
+"Програмування 1. Основи програмування"
+],
+"evidence": [
+"мати знання основ програмування ",
+"базується на дисциплінах: ... Програмування 1. Основи програмування "
+]
+},
+{
+"skill_id": "data_structures_and_algorithms",
+"skill_label": "Data Structures and Algorithms",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"структур даних",
+"алгоритмів",
+"Програмування 2. Структури даних та алгоритми"
+],
+"evidence": [
+"мати знання ... структур даних, алгоритмів ",
+"базується на дисциплінах: ... Програмування 2. Структури даних та алгоритми "
+]
+},
+{
+"skill_id": "higher_mathematics",
+"skill_label": "Higher Mathematics",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"вищої математики",
+"Вища математика"
+],
+"evidence": [
+"мати знання ... вищої математики ",
+"базується на дисциплінах: Вища математика "
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "2d_graphics_programming",
+"skill_label": "2D Graphics Programming",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"створення об'єктів двовиміроної ... графіки та перетворення об'єктів на площині",
+"бібліотеку Graphics для роботи з графікою мовою С#"
+],
+"evidence": [
+"створювати та управляти графічними об'єктами використовуючи бібліотеку Graphics для роботи з графікою мовою С# в інтегрованому середовищі розробки Microsoft Visual Studio "
+]
+},
+{
+"skill_id": "3d_graphics_programming",
+"skill_label": "3D Graphics Programming",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"створення об'єктів ... тривимірної графіки та перетворення об'єктів ... просторі",
+"ОреnGL"
+],
+"evidence": [
+"створювати об'єкти та здійснювати їх перетворення за допомогою ОреnGL "
+]
+},
+{
+"skill_id": "raster_image_processing",
+"skill_label": "Raster Image Processing",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"опрацювання растрової графіки",
+"ретушування і корекції кольорів в Adobe Photoshop/Gimp"
+],
+"evidence": [
+"використовувати основні сучасні засоби растрової й векторної графіки ",
+"основних інструментів опрацювання растрової графіки і методи їх застосування на прикладі програм Adobe Photoshop/Gimp "
+]
+},
+{
+"skill_id": "animation_creation",
+"skill_label": "Animation Creation",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "medium",
+"raw_mentions": [
+"прийомів створення анімацій",
+"Анімація в Adobe PhotoShop"
+],
+"evidence": [
+"прийомів створення анімацій ",
+"Створити анімацію в PhotoShop "
+]
+},
+{
+"skill_id": "video_editing",
+"skill_label": "Video Editing",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Монтаж відео в Pinnacle Studio"
+],
+"evidence": [
+"Створити відеоролік з відеофайлів та медіафайлів, використовуючи Pinnacle Studio "
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Understand the principles of digital image representation, including color models (RGB, CMYK, HSB) and graphic file formats.",
+"Comprehend the mathematical foundations of 2D and 3D geometric transformations, including scaling, rotation, translation, and homogeneous coordinates.",
+"Understand the fundamental differences and applications of raster, vector, and fractal graphics."
+],
+"practical_implementation": [
+"Develop C# Windows Forms applications that render, animate, and manipulate 2D shapes using the System.Drawing namespace.",
+"Implement 3D scenes, including Platonic solids, and apply spatial transformations using OpenGL and its wrappers (SharpGL).",
+"Perform image editing, color correction, and batch processing tasks using Adobe Photoshop and GIMP.",
+"Edit and sequence video files to produce multimedia clips using Pinnacle Studio."
+],
+"analysis_validation": [
+"Evaluate and select appropriate graphics formats and compression algorithms based on the application requirements."
+],
+"architecture_design": [
+"Design graphical user interfaces capable of responding to keyboard and mouse input for object manipulation."
+],
+"research_and_prototyping": [
+"Prototype visual algorithms such as recursive generation of fractals (Koch snowflake, Sierpinski triangle)."
+]
+},
+"practical_components": {
+"lab_formats": [
+"Software Development Practicums",
+"Image Editing Exercises",
+"Video Montage Assignments"
+],
+"expected_artifacts": [
+"C# WinForms Graphical Applications",
+"Rendered and Transformed 3D Objects",
+"Photo Collages",
+"Animated Sequences",
+"Edited Video Clips"
+],
+"implementation_tasks": [
+"Drawing complex graphical primitives and patterns.",
+"Implementing continuous movement and boundary collision for graphical objects.",
+"Applying transformation matrices to geometric figures.",
+"Processing image sets using batch mechanisms (Actions)."
+],
+"engineering_practices": [
+"IDE Debugging (Visual Studio)",
+"Event-Driven Interface Programming",
+"Batch Task Automation"
+]
+},
+"curricular_relations": [
+{
+"from_id": "basic_programming",
+"to_id": "2d_graphics_programming",
+"from_label": "Basic Programming",
+"to_label": "2D Graphics Programming",
+"relation": "enables",
+"reason": "General programming knowledge in C# is necessary to utilize the Graphics library effectively."
+},
+{
+"from_id": "higher_mathematics",
+"to_id": "3d_graphics_programming",
+"from_label": "Higher Mathematics",
+"to_label": "3D Graphics Programming",
+"relation": "supports",
+"reason": "Higher mathematics (specifically linear algebra) provides the foundation for matrix operations used in spatial 3D transformations."
+},
+{
+"from_id": "data_structures_and_algorithms",
+"to_id": "2d_graphics_programming",
+"from_label": "Data Structures and Algorithms",
+"to_label": "2D Graphics Programming",
+"relation": "supports",
+"reason": "Knowledge of algorithms is required to implement recursive fractal generation (e.g., Sierpinski triangle)."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"The core principles of computer graphics, multimedia representation, and the underlying mathematics of geometric transformations."
+],
+"what_student_can_build": [
+"Interactive desktop applications with custom 2D/3D graphics and animations.",
+"Multimedia assets including photo collages and edited video sequences.",
+"Algorithmic visual generators, such as applications that draw fractals."
+],
+"what_student_can_apply": [
+"Graphics programming APIs like GDI+ (System.Drawing) and OpenGL.",
+"Professional multimedia software tools including Adobe Photoshop, GIMP, and Pinnacle Studio."
+]
+},
+"evidence": [
+{
+"claim": "The course extensively covers 2D and 3D graphics programming using C# and OpenGL.",
+"source_type": "syllabus",
+"source_title": "Технології та засоби розробки комп'ютерної графіки та мультимедіа",
+"evidence_text": "створювати та управляти графічними об'єктами використовуючи бібліотеку Graphics для роботи з графікою мовою С#... створювати об'єкти та здійснювати їх перетворення за допомогою ОреnGL "
+},
+{
+"claim": "Practical components include raster image processing and video editing.",
+"source_type": "lab",
+"source_title": "Лабораторні заняття",
+"evidence_text": "Створити колаж в PhotoShop... Створити анімацію в PhotoShop... Монтаж відео в Pinnacle Studio "
+},
+{
+"claim": "Students learn to implement mathematical transformations and recursive structures like fractals.",
+"source_type": "lab",
+"source_title": "Лабораторні заняття",
+"evidence_text": "Побудувати трикутник Серпінського... Побудувати геометричну фігуру та матрицю перетворень... здійснити її переміщення, обертання, відображення "
+}
+],
+"confidence": "high"
+}

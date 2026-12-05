@@ -1,0 +1,223 @@
+{
+  "status": "ok",
+  "course_name": "Лінійна алгебра та аналітична геометрія",
+  "course_profile": {
+    "one_sentence_summary": "First-semester course on matrices, determinants, systems of linear equations, vector algebra, analytic geometry of lines, planes and second-order curves, and introductory linear operators, eigenvalues and quadratic forms.",
+    "short_summary": "Taught by the Department of Mathematical Analysis and Probability Theory for the F2 programmes of ФІОТ (including 'Інженерія програмного забезпечення комп'ютерних систем'). Topics: matrix operations, determinants, inverse matrices, matrix equations and rank, Kronecker-Capelli theorem, Cramer/matrix/Gauss methods, homogeneous systems; vectors, linear dependence, bases, scalar, vector and triple products; lines on the plane, second-order curves, planes and lines in space, second-order surfaces (self-study); linear operators, eigenvalues and eigenvectors, quadratic forms. Assessed with a modular test, a typical calculation assignment, Moodle tests and a credit test.",
+    "discipline_positioning": [
+      "Mathematical foundation course in the first semester of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Precedes 'Mathematical Analysis. Part 2' and 'Artificial Intelligence Technologies'; on the ОТ structural scheme it also feeds 'Mathematical Foundations and Programming of Computer Graphics and VR'"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "linear_algebra", "domain_label": "Linear Algebra", "score": 0.9 },
+    { "domain_id": "analytic_geometry", "domain_label": "Analytic Geometry", "score": 0.75 },
+    { "domain_id": "applied_mathematics", "domain_label": "Applied Mathematics", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "2025 syllabus of the Department of Mathematical Analysis and Probability Theory; the file was downloaded as the ІП-stream version, but its header lists three F2 programmes including 'Інженерія програмного забезпечення комп'ютерних систем', so it applies to the ІМ stream. Contains 14 lecture topics and 15 practicals."
+  },
+  "discipline_tags": [
+    "Linear Algebra",
+    "Analytic Geometry",
+    "Vector Algebra",
+    "Matrices",
+    "Systems of Linear Equations"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "matrix operations",
+      "determinants",
+      "inverse matrix",
+      "matrix rank",
+      "Kronecker-Capelli theorem",
+      "fundamental system of solutions",
+      "linear dependence and basis",
+      "scalar, vector and triple products",
+      "line and plane equations",
+      "second-order curves and surfaces",
+      "linear operators",
+      "eigenvalues and eigenvectors",
+      "quadratic forms"
+    ],
+    "methods_models": [
+      "Gaussian elimination",
+      "Cramer's rule",
+      "matrix method",
+      "cofactor expansion",
+      "reduction of quadratic forms to canonical form"
+    ],
+    "data_modalities": [
+      "matrices",
+      "vectors"
+    ],
+    "problem_types": [
+      "solving systems of linear equations",
+      "geometric problems on lines and planes",
+      "classification of second-order curves",
+      "eigenvalue computation"
+    ],
+    "application_domains": [
+      "engineering calculations",
+      "physics and mechanics problems"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Moodle (tests)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_mathematics",
+      "skill_label": "School-level algebra and geometry",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "matrix_algebra",
+      "skill_label": "Matrix operations, determinants, inverse matrices, matrix equations and rank",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Матриці та дії над ними", "Визначники та їх властивості", "Обернені матриці. Матричні рівняння. Ранг матриці"],
+      "evidence": ["Lectures 1-3", "Practicals 1-3"]
+    },
+    {
+      "skill_id": "linear_systems_solving",
+      "skill_label": "Solving systems of linear equations (Cramer, matrix method, Gaussian elimination, homogeneous systems)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Теорема Кронекера-Капеллі", "Метод Гаусса", "Фундаментальна система розв’язків"],
+      "evidence": ["Lectures 4-5", "Practicals 4-5"]
+    },
+    {
+      "skill_id": "vector_algebra",
+      "skill_label": "Vector algebra: linear operations, basis, scalar, vector and triple products",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Лінійна залежність та незалежність системи векторів", "Скалярний добуток", "Векторний та мішаний добутки"],
+      "evidence": ["Lectures 6-9", "Practicals 6-9"]
+    },
+    {
+      "skill_id": "analytic_geometry",
+      "skill_label": "Analytic geometry: lines on the plane and in space, planes, second-order curves and surfaces",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Пряма на площині", "Площина в просторі", "еліпс, гіпербола, парабола", "Поверхні другого порядку"],
+      "evidence": ["Lectures 10-13", "Practicals 10-13"]
+    },
+    {
+      "skill_id": "eigenvalues_eigenvectors",
+      "skill_label": "Linear operators, their matrices, eigenvalues and eigenvectors",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Лінійні оператори та їх матриці", "Власні числа та власні вектори лінійного оператора"],
+      "evidence": ["Lecture 14", "Practical 14"]
+    },
+    {
+      "skill_id": "quadratic_forms",
+      "skill_label": "Quadratic forms: canonical form and definiteness",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Зведення квадратичної форми до канонічного вигляду", "Знаковизначені квадратичні форми"],
+      "evidence": ["Lecture 14", "Practical 15"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain properties of determinants, matrix rank and solvability conditions of linear systems",
+      "Explain linear dependence, bases and geometric meaning of vector products",
+      "Describe linear operators, eigenvalues and quadratic forms"
+    ],
+    "practical_implementation": [
+      "Perform matrix operations and compute determinants and inverse matrices",
+      "Solve systems of linear equations by Gauss, Cramer and matrix methods",
+      "Compute scalar, vector and triple products and apply them to geometric and physics problems",
+      "Write equations of lines and planes and solve problems on their mutual position",
+      "Find eigenvalues and eigenvectors and reduce quadratic forms to canonical form"
+    ],
+    "analysis_validation": [
+      "Investigate second-order curves and surfaces by their equations"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Problem-solving practical sessions",
+      "Modular test",
+      "Moodle tests with embedded answers",
+      "Credit test"
+    ],
+    "expected_artifacts": [
+      "Typical calculation assignment"
+    ],
+    "implementation_tasks": [
+      "Matrix and determinant computations",
+      "Solving linear systems",
+      "Vector and analytic geometry problems",
+      "Eigenvalue and quadratic form problems"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "matrix_algebra", "to_id": "linear_systems_solving", "from_label": "Matrix algebra", "to_label": "Solving linear systems", "relation": "enables", "reason": "Cramer, matrix and Gauss methods use determinants, inverses and rank" },
+    { "from_id": "vector_algebra", "to_id": "analytic_geometry", "from_label": "Vector algebra", "to_label": "Analytic geometry", "relation": "enables", "reason": "Equations of lines and planes are built with vectors and their products" },
+    { "from_id": "matrix_algebra", "to_id": "eigenvalues_eigenvectors", "from_label": "Matrix algebra", "to_label": "Eigenvalues and eigenvectors", "relation": "enables", "reason": "Linear operators are represented by matrices" },
+    { "from_id": "eigenvalues_eigenvectors", "to_id": "quadratic_forms", "from_label": "Eigenvalues and eigenvectors", "to_label": "Quadratic forms", "relation": "enables", "reason": "Quadratic forms are reduced to canonical form via eigenvalues" },
+    { "from_id": "quadratic_forms", "to_id": "analytic_geometry", "from_label": "Quadratic forms", "to_label": "Analytic geometry", "relation": "applies_to", "reason": "Second-order curves and surfaces are classified via quadratic forms" },
+    { "from_id": "linear_systems_solving", "to_id": "eigenvalues_eigenvectors", "from_label": "Solving linear systems", "to_label": "Eigenvalues and eigenvectors", "relation": "supports", "reason": "Eigenvectors are found by solving homogeneous systems" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Matrices, linear systems, vectors and geometric objects as one algebraic framework",
+      "Basic linear operators, eigenvalues and quadratic forms"
+    ],
+    "what_student_can_build": [
+      "Analytical solutions of linear systems and geometric problems with lines, planes and curves"
+    ],
+    "what_student_can_apply": [
+      "Matrix and vector methods in computer graphics, AI and engineering courses"
+    ]
+  },
+  "evidence": [
+    { "claim": "Syllabus applies to the ІПЗКС programme", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "«Інженерія програмного забезпечення комп'ютерних систем»" },
+    { "claim": "Prerequisite is school algebra and geometry", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)" },
+    { "claim": "Course precedes AI technologies", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "Передує вивченню дисципліни «Технологія штучного інтелекту»" },
+    { "claim": "Eigenvalues and quadratic forms are covered", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "Власні числа та власні вектори лінійного оператора. ... Зведення квадратичної форми до канонічного вигляду" }
+  ],
+  "confidence": "high"
+}

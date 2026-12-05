@@ -1,0 +1,220 @@
+{
+  "status": "ok",
+  "course_name": "Бази даних. Курсова робота",
+  "course_profile": {
+    "one_sentence_summary": "Coursework accompanying the Databases course in which the student carries one domain through the full relational design cycle and implements the resulting database with SQL scripts.",
+    "short_summary": "Based on the outcomes stated in the source, the student analyses a project domain, builds a conceptual ER model, transforms it into a normalized logical model with formalized relationships, implements the physical schema as SQL DDL scripts on a relational DBMS (Oracle Database XE), adds integrity constraints and indexes, and checks it with SQL queries. The source page does not describe the coursework assignment itself, so the profile is derived from the course outcomes.",
+    "discipline_positioning": [
+      "Coursework of the Databases course, 2nd year autumn, OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Applies Databases course skills in an individual project"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "databases", "domain_label": "Databases and DBMS", "score": 0.95 },
+    { "domain_id": "data_modeling", "domain_label": "Data Modeling", "score": 0.6 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: syllabus page of department ІСТ titled 'Бази даних-3. Курсова робота' (lists OP 'Інженерія програмного забезпечення комп'ютерних систем', 2nd year autumn). Its content describes the lecture course, not the coursework assignment; this JSON keeps only project-level skills derived from the stated outcomes. Same source as 'Бази даних'."
+  },
+  "discipline_tags": [
+    "Databases",
+    "Database Design",
+    "SQL",
+    "Data Modeling",
+    "Coursework Project"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "conceptual, logical and physical data models",
+      "normal forms",
+      "integrity constraints"
+    ],
+    "methods_models": [
+      "domain analysis",
+      "ER diagrams",
+      "normalization",
+      "SQL DDL and DML"
+    ],
+    "data_modalities": [
+      "relational tables"
+    ],
+    "problem_types": [
+      "designing and implementing a relational database for a chosen domain"
+    ],
+    "application_domains": [
+      "information systems"
+    ],
+    "engineering_aspects": [
+      "SQL schema scripts",
+      "project documentation and defence"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["SQL"],
+    "libraries_frameworks_tools_explicit": ["Oracle Database 11g XE", "Oracle Database 18c"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "er_data_modeling",
+      "skill_label": "ER modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Conceptual model of the domain is the first project stage"]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Normalization",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Logical model must be normalized"]
+    },
+    {
+      "skill_id": "sql_ddl",
+      "skill_label": "SQL DDL",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Physical schema is implemented as SQL scripts"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "Use-case modeling of the application",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["вміти будувати Use-Case моделі"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Designing a relational database for a real domain end to end",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["виконувати аналіз предметної області, будувати інфологічну або концептуальну модель", "трансформувати концептуальну модель у фізичну модель бази даних"],
+      "evidence": ["Postrequisites/outcomes paragraph"]
+    },
+    {
+      "skill_id": "er_data_modeling",
+      "skill_label": "ER modeling of a project domain",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["будувати концептуальну модель даних по результатам аналізу предметної області"],
+      "evidence": ["Learning outcomes"]
+    },
+    {
+      "skill_id": "sql_ddl",
+      "skill_label": "Implementing a physical schema with SQL DDL scripts",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Писати скрипти (розділ DDL мови SQL) для фізичної моделі даних"],
+      "evidence": ["Outcomes paragraph"]
+    },
+    {
+      "skill_id": "sql_queries",
+      "skill_label": "Querying the created database",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Виконувати прості SQL запити до створеної бази даних"],
+      "evidence": ["Outcomes paragraph"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Documenting and defending a database project",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Coursework format implies an explanatory note and defence"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Implement a designed database schema with SQL scripts on a relational DBMS",
+      "Write queries to check the implemented database"
+    ],
+    "analysis_validation": [
+      "Analyse a domain within the scope of a project",
+      "Check the logical model against normal forms"
+    ],
+    "architecture_design": [
+      "Design conceptual, logical and physical models of one database"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual coursework project"
+    ],
+    "expected_artifacts": [
+      "ER diagram, normalized logical model and SQL scripts of a relational database",
+      "Coursework explanatory note"
+    ],
+    "implementation_tasks": [
+      "Domain analysis",
+      "Conceptual and logical design",
+      "Physical implementation in SQL"
+    ],
+    "engineering_practices": [
+      "Script-based schema creation"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "er_data_modeling", "to_id": "relational_database_design", "from_label": "ER modeling", "to_label": "Relational database design", "relation": "enables", "reason": "Project starts from the conceptual model" },
+    { "from_id": "database_normalization", "to_id": "relational_database_design", "from_label": "Normalization", "to_label": "Relational database design", "relation": "supports", "reason": "Logical model is normalized" },
+    { "from_id": "relational_database_design", "to_id": "sql_ddl", "from_label": "Relational database design", "to_label": "SQL DDL", "relation": "culminates_in", "reason": "Design ends in a physical schema script" },
+    { "from_id": "sql_ddl", "to_id": "sql_queries", "from_label": "SQL DDL", "to_label": "SQL queries", "relation": "enables", "reason": "Queries check the created schema" },
+    { "from_id": "relational_database_design", "to_id": "technical_documentation", "from_label": "Relational database design", "to_label": "Technical documentation", "relation": "supports", "reason": "Design decisions are described in the note" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How design stages connect from domain analysis to a working schema"
+    ],
+    "what_student_can_build": [
+      "A complete relational database for a chosen domain"
+    ],
+    "what_student_can_apply": [
+      "The full database design cycle in later projects"
+    ]
+  },
+  "evidence": [
+    { "claim": "Students reproduce the full design cycle", "source_type": "syllabus", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник)", "evidence_text": "зможуть відтворити базові етапи створення реляційних баз даних" },
+    { "claim": "Physical schema written as DDL scripts", "source_type": "syllabus", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник)", "evidence_text": "Писати скрипти (розділ DDL мови SQL) для фізичної моделі даних" }
+  ],
+  "confidence": "low"
+}

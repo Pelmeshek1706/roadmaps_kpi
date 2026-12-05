@@ -1,0 +1,457 @@
+{
+  "status": "ok",
+  "course_name": "Agile Software Development Methodology",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course covering Agile principles, framework selection (Scrum, Kanban, Waterfall), requirements engineering, risk management, and software refactoring with an emphasis on backend system development.",
+    "short_summary": "This course prepares undergraduate software engineering and computer engineering students to plan, design, and manage software projects using Agile approaches. It covers requirements gathering and verification, architectural system schemas, trade-off and risk analysis, process selection between Waterfall, Scrum, and Kanban, and maintenance practices such as refactoring, reengineering, and optimization.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Project Management",
+      "Systems Analysis"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "project_management",
+      "domain_label": "Project Management",
+      "score": 0.85
+    },
+    {
+      "domain_id": "systems_architecture",
+      "domain_label": "Systems Architecture",
+      "score": 0.55
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 4,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the official course syllabus (робоча програма), including 18 lecture topics, 4 structured laboratory assignments, learning outcomes, competencies, and evaluation policies."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Agile Software Development",
+    "Project Management",
+    "Requirements Engineering",
+    "Systems Analysis"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Agile Principles",
+      "Scrum Framework",
+      "Kanban Method",
+      "Waterfall Lifecycle",
+      "Software Maintenance",
+      "Refactoring",
+      "Reengineering"
+    ],
+    "methods_models": [
+      "Trade-off Analysis",
+      "Risk Analysis",
+      "Requirements Elicitation",
+      "Requirements Verification",
+      "System Description Diagrams"
+    ],
+    "data_modalities": [
+      "Textual Requirements",
+      "System Diagrams",
+      "Source Code"
+    ],
+    "problem_types": [
+      "Methodology Selection",
+      "Requirements Management",
+      "Risk Mitigation",
+      "Technical Debt Reduction"
+    ],
+    "application_domains": [
+      "Backend Systems",
+      "Enterprise Software",
+      "Embedded Systems",
+      "Robotic Systems"
+    ],
+    "engineering_aspects": [
+      "Code Repository Management",
+      "Architectural Diagramming",
+      "Environment Deployment",
+      "Sprint Workflow"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "git"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... програмування"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмів та методів обчислень",
+        "структур даних"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з алгоритмів та методів обчислень, структур даних"
+      ]
+    },
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software Engineering Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інженерії програмного забезпечення"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... інженерії програмного забезпечення"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретної математики"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... дискретної математики"
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus and Higher Mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вищої математики"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з ... вищої математики"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "agile_methodology_selection",
+      "skill_label": "Agile Methodology Selection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обирати методологію організації роботи команд розробників",
+        "визначати оптимальну методологію в залежності від проєкту",
+        "Вибір методології організації проєкту"
+      ],
+      "evidence": [
+        "обирати методологію організації роботи команд розробників; орієнтуватися у виборі конкретних agile методологій при розробці ПЗ; визначати оптимальну методологію в залежності від проєкту",
+        "Лабораторна робота 3: Вибір методології організації проєкту"
+      ]
+    },
+    {
+      "skill_id": "scrum_framework",
+      "skill_label": "Scrum Framework Application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "SCRUM",
+        "Основні характеристики та переваги методології SCRUM"
+      ],
+      "evidence": [
+        "Тема 4.2. SCRUM. Лекції 11-12. Основні характеристики та переваги методології SCRUM"
+      ]
+    },
+    {
+      "skill_id": "kanban_method",
+      "skill_label": "Kanban Method Application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "CANBAN",
+        "Основні характеристики та переваги методології CANBAN"
+      ],
+      "evidence": [
+        "Тема 4.3. CANBAN. Лекція 13. Основні характеристики та переваги методології CANBAN"
+      ]
+    },
+    {
+      "skill_id": "requirements_elicitation",
+      "skill_label": "Software Requirements Elicitation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи отримання вимог",
+        "первинні вимоги до нього"
+      ],
+      "evidence": [
+        "Тема 3.2. Методи отримання вимог",
+        "Лабораторна робота 1: Вибір теми проєкту і первинні вимоги до нього"
+      ]
+    },
+    {
+      "skill_id": "requirements_verification",
+      "skill_label": "Software Requirements Verification",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи верифікації вимог"
+      ],
+      "evidence": [
+        "Тема 3.3. Методи верифікації вимог. Лекція 8. Огляд методів верифікації вимог"
+      ]
+    },
+    {
+      "skill_id": "software_risk_management",
+      "skill_label": "Software Project Risk Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати принципи роботи з ризиками",
+        "Аналіз ризиків",
+        "Ризик менеджмент проєкту"
+      ],
+      "evidence": [
+        "застосовувати принципи роботи з ризиками",
+        "Лабораторна робота 4: Ризик менеджмент проєкту"
+      ]
+    },
+    {
+      "skill_id": "system_architectural_modeling",
+      "skill_label": "System Architectural Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Схеми опису системи і їх типи",
+        "Основні схеми і діаграми проєкту"
+      ],
+      "evidence": [
+        "Тема 2.1. Схеми опису системи і їх типи",
+        "Лабораторна робота 2: Основні схеми і діаграми проєкту"
+      ]
+    },
+    {
+      "skill_id": "tradeoff_analysis",
+      "skill_label": "Trade-off Analysis in Software Design",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Trade-of аналіз",
+        "Поняття Trade-of аналізу"
+      ],
+      "evidence": [
+        "Тема 2.2. Аналіз ризиків та Trade-of аналіз. Лекція 5. Аналіз ризиків. Поняття Trade-of аналізу"
+      ]
+    },
+    {
+      "skill_id": "software_refactoring",
+      "skill_label": "Software Refactoring and Reengineering",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Рефакторінг\\реінженірінг\\оптимізація"
+      ],
+      "evidence": [
+        "Тема 5.2. Рефакторінг\\реінженірінг\\оптимізація і технології потрібні для них"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain core principles, values, and terminology of the Agile methodology and contrast them with the Waterfall model",
+      "Understand the mechanics, roles, and event lifecycles in Scrum and Kanban workflows",
+      "Recognize requirement types and criteria for preventing software projects from entering structural or delivery deadlocks"
+    ],
+    "practical_implementation": [
+      "Elicit and document primary software requirements for a chosen project scope",
+      "Configure project organization workflows applying Scrum or Kanban techniques",
+      "Manage project materials and deliverables within a student code repository"
+    ],
+    "analysis_validation": [
+      "Perform risk identification and risk analysis for software development projects",
+      "Execute trade-off analysis during software architecture and methodology selection",
+      "Verify functional and non-functional requirements against stakeholder specifications"
+    ],
+    "architecture_design": [
+      "Construct descriptive system schemes and architectural diagrams representing system design"
+    ],
+    "research_and_prototyping": [
+      "Evaluate reengineering and refactoring approaches to optimize existing software components"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Four structured individual laboratory works requiring software project specification, diagram creation, process planning, and risk management with oral defence"
+    ],
+    "expected_artifacts": [
+      "Initial requirements specification document",
+      "System architecture diagrams and structural schemes",
+      "Project methodology plan and operational framework",
+      "Project risk assessment matrix",
+      "Student source code and materials repository"
+    ],
+    "implementation_tasks": [
+      "Select a project topic and formulate initial requirements",
+      "Develop system schemes and architectural diagrams",
+      "Select and justify an organizational Agile methodology for the project",
+      "Conduct project risk analysis and formulate risk mitigation actions"
+    ],
+    "engineering_practices": [
+      "Version control hosting (individual repository inspection)",
+      "Technical report preparation and protocol defense",
+      "Iterative requirements engineering"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "requirements_elicitation",
+      "to_id": "requirements_verification",
+      "from_label": "Software Requirements Elicitation",
+      "to_label": "Software Requirements Verification",
+      "relation": "enables",
+      "reason": "Elicited initial requirements serve as the direct input to requirements analysis and verification methods."
+    },
+    {
+      "from_id": "requirements_elicitation",
+      "to_id": "system_architectural_modeling",
+      "from_label": "Software Requirements Elicitation",
+      "to_label": "System Architectural Modeling",
+      "relation": "supports",
+      "reason": "System description schemas and architectural diagrams are synthesized directly based on formulated project requirements."
+    },
+    {
+      "from_id": "scrum_framework",
+      "to_id": "agile_methodology_selection",
+      "from_label": "Scrum Framework Application",
+      "to_label": "Agile Methodology Selection",
+      "relation": "culminates_in",
+      "reason": "Understanding Scrum and Kanban properties allows justified selection of optimal team methodologies based on project context."
+    },
+    {
+      "from_id": "kanban_method",
+      "to_id": "agile_methodology_selection",
+      "from_label": "Kanban Method Application",
+      "to_label": "Agile Methodology Selection",
+      "relation": "culminates_in",
+      "reason": "Evaluating Kanban workflows informs the broader methodology selection decision for software development."
+    },
+    {
+      "from_id": "software_risk_management",
+      "to_id": "tradeoff_analysis",
+      "from_label": "Software Project Risk Management",
+      "to_label": "Trade-off Analysis in Software Design",
+      "relation": "supports",
+      "reason": "Risk analysis findings are leveraged to evaluate architectural and methodological trade-offs to avoid dead ends."
+    },
+    {
+      "from_id": "agile_methodology_selection",
+      "to_id": "software_risk_management",
+      "from_label": "Agile Methodology Selection",
+      "to_label": "Software Project Risk Management",
+      "relation": "enables",
+      "reason": "Selecting an organizational methodology provides the framework within which project risks are monitored and managed."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The differences between traditional (Waterfall) and modern Agile software lifecycle models",
+      "The principles governing Scrum, Kanban, and team collaboration",
+      "How to evaluate risks, project constraints, and architectural trade-offs to avoid project deadlocks"
+    ],
+    "what_student_can_build": [
+      "A structured requirements package for a software project",
+      "System architectural diagrams and descriptive schemes",
+      "A project management framework plan tailored to specific team and technical constraints",
+      "A project risk management registry and mitigation plan"
+    ],
+    "what_student_can_apply": [
+      "Agile process tailoring to startup, hackathon, or capstone software projects",
+      "Requirements elicitation and verification techniques in software development",
+      "Refactoring and optimization concepts to maintain backend codebases"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course focuses on software design and development, especially backend systems, using Agile methodologies.",
+      "source_type": "syllabus",
+      "source_title": "Agile Software Development Methodology Syllabus (KPI)",
+      "evidence_text": "Метою викладання дисципліни є отримання знань, вмінь та навичок, необхідних фахівцю, який спеціалізується в області розробки та проектуванню сучасного програмного забезпечення особливо бекенду."
+    },
+    {
+      "claim": "Prerequisites include basic knowledge of algorithms, programming, software engineering, and mathematics.",
+      "source_type": "syllabus",
+      "source_title": "Agile Software Development Methodology Syllabus (KPI)",
+      "evidence_text": "Пререквізити: базові знання з алгоритмів та методів обчислень, структур даних, програмування, інженерії програмного забезпечення, дискретної математики, вищої математики."
+    },
+    {
+      "claim": "Laboratory works require establishing project requirements, architectural diagrams, methodology selection, and risk management supported by a code repository.",
+      "source_type": "syllabus",
+      "source_title": "Agile Software Development Methodology Syllabus (KPI)",
+      "evidence_text": "Лабораторні роботи: 1. Вибір теми проєкту і первинні вимоги до нього; 2. Основні схеми і діаграми проєкту; 3. Вибір методології організації проєкту; 4. Ризик менеджмент проєкту... студент показує власний репозиторій з усіма матеріалами лабораторної роботи."
+    },
+    {
+      "claim": "Course curriculum covers Scrum, Kanban, Waterfall, requirements engineering, risk and trade-off analysis, and refactoring.",
+      "source_type": "syllabus",
+      "source_title": "Agile Software Development Methodology Syllabus (KPI)",
+      "evidence_text": "Розділ 2. Методи аналізу системи... Тема 2.2. Аналіз ризиків та Trade-of аналіз... Розділ 3. Робота з вимогами... Розділ 4. Огляд найпопулярніших AGILE. Тема 4.1. Waterfall. Тема 4.2. SCRUM. Тема 4.3. CANBAN... Тема 5.2. Рефакторінг\\реінженірінг\\оптимізація."
+    }
+  ],
+  "confidence": "high"
+}

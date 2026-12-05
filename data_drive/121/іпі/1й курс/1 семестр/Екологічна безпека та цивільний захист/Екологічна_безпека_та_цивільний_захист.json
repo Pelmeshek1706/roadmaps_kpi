@@ -1,0 +1,586 @@
+{
+  "status": "ok",
+  "course_name": "Екологічна безпека та цивільний захист",
+  "course_profile": {
+    "one_sentence_summary": "A mandatory 2-credit first-semester course covering ecological safety legislation, environmental risk assessment, civil protection systems, emergency response for natural/technogenic/military emergencies, first aid principles, evacuation procedures, and individual/collective protection measures with special attention to wartime conditions.",
+    "short_summary": "This general-preparation course for first-year Software Engineering students develops competencies in ecological safety and civil protection. It covers national security frameworks, ecological safety principles and criteria, environmental management (ISO 14001), environmental monitoring systems, quantitative risk assessment, civil protection legal foundations and organizational structure (ЄСЦЗ), and comprehensive treatment of natural emergencies (earthquakes, floods, fires), technogenic emergencies (explosions, chemical/radiation accidents, hydrodynamic failures), and socio-political/military emergencies (terrorism, martial law, combat zone behavior). Practical work includes personality-based decision speed assessment, first aid algorithms, fire safety categorization, explosion/chemical/radiation scenario calculations, evacuation modeling, and shelter reliability evaluation. Assessment is 80 points for 8 practical works + 20 points for 2 Moodle tests, with залік at 60+.",
+    "discipline_positioning": [
+      "General preparation cycle (non-specialized)",
+      "Interdisciplinary: uses fundamentals of mathematics, physics, and applied sciences",
+      "Mandatory for all IT specializations"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "civil_protection",
+      "domain_label": "Civil Protection & Emergency Management",
+      "score": 0.85
+    },
+    {
+      "domain_id": "ecological_safety",
+      "domain_label": "Ecological Safety & Environmental Management",
+      "score": 0.75
+    },
+    {
+      "domain_id": "occupational_safety",
+      "domain_label": "Occupational Safety & Health",
+      "score": 0.4
+    },
+    {
+      "domain_id": "risk_assessment",
+      "domain_label": "Risk Assessment",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (21 pages) with detailed lecture plan (9 lectures), practical session plan (9 works + залік), 118 залік questions, extensive legislation references, assessment structure, and grading criteria. Very thorough coverage of topics and intended outcomes. The 118 залік questions provide excellent insight into the expected depth of knowledge."
+  },
+  "discipline_tags": [
+    "Ecological Safety",
+    "Civil Protection",
+    "Emergency Management",
+    "Environmental Risk Assessment",
+    "First Aid",
+    "National Security",
+    "Environmental Legislation",
+    "Wartime Civil Protection"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "National security levels and directions",
+      "Ecological safety principles and criteria",
+      "Environmental pollution classification",
+      "Environmental management systems (ISO 14001)",
+      "Environmental monitoring system of Ukraine",
+      "Risk as quantitative hazard assessment",
+      "Civil protection legal and organizational foundations",
+      "Unified State Civil Protection System (ЄСЦЗ)",
+      "Emergency situation classification and levels",
+      "Individual and collective protection means",
+      "Evacuation procedures and types",
+      "Martial law rights and obligations",
+      "Rescue and emergency response operations"
+    ],
+    "methods_models": [
+      "Ecological risk assessment methods",
+      "Chemical contamination zone parameter calculation",
+      "Radiation contamination zone parameter calculation",
+      "Fire/explosion hazard category determination",
+      "Evacuation flow modeling",
+      "Shelter reliability evaluation",
+      "First aid algorithms for various trauma types"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Hazard identification and classification",
+      "Risk assessment and risk management strategy development",
+      "Emergency scenario prognosis and response planning",
+      "Chemical/radiation zone parameter computation",
+      "Fire safety categorization of premises",
+      "Evacuation planning and crowd movement modeling",
+      "Shelter adequacy evaluation"
+    ],
+    "application_domains": [
+      "IT workplace safety",
+      "Enterprise environmental management",
+      "Urban civil protection",
+      "Wartime civilian behavior and survival"
+    ],
+    "engineering_aspects": [
+      "ISO 14001 environmental management system implementation",
+      "Protective structure classification (shelters, radiation protection)",
+      "Decontamination methods (deactivation, degasation, disinfection)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Moodle (testing platform)"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "ISO 14001:2015 Environmental Management Systems",
+      "ДСТУ ISO/IEC 27033-6:2018 (network security standard, mentioned in resources)"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_computer_skills",
+      "skill_label": "Basic computer literacy",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "базових навичок роботи з комп'ютером"
+      ],
+      "evidence": [
+        "Syllabus section 2 lists basic computer skills as desirable."
+      ]
+    },
+    {
+      "skill_id": "secondary_school_mathematics",
+      "skill_label": "Secondary-school mathematics (sufficient for mathematical apparatus of individual topics)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "фундаментальних розділів математики в обсязі, необхідному для володіння математичним апаратом окремих тем дисципліни"
+      ],
+      "evidence": [
+        "Syllabus section 2 lists mathematics as desirable for quantitative risk and zone calculations."
+      ]
+    },
+    {
+      "skill_id": "basic_physics_knowledge",
+      "skill_label": "Fundamental laws of physics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "фундаментальних законів фізики"
+      ],
+      "evidence": [
+        "Syllabus section 2 lists physics as desirable, relevant for radiation, explosion, and chemical topics."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "ecological_safety_legislation",
+      "skill_label": "Understanding and applying Ukrainian ecological safety and civil protection legislation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати положення законодавчих актів і нормативно-правових документів з екологічної безпеки та цивільного захисту",
+        "знання законодавчих, нормативно-правових та санітарно-гігієнічних основ"
+      ],
+      "evidence": [
+        "Lectures 1-2, extensive legislation list (40+ legal documents), залік questions 1-15, 27-35."
+      ]
+    },
+    {
+      "skill_id": "hazard_identification_classification",
+      "skill_label": "Identifying and classifying environmental hazards and emergency situations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ідентифікувати та класифікувати небезпеки оточуючого середовища",
+        "Класифікація надзвичайних ситуацій"
+      ],
+      "evidence": [
+        "Lectures 6-8, залік questions 36-44, practical work 2."
+      ]
+    },
+    {
+      "skill_id": "ecological_risk_assessment",
+      "skill_label": "Assessing ecological and technogenic safety risks (quantitative and qualitative methods)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "здійснювати оцінку ризиків екологічної і техногенної безпеки",
+        "Ризик, як кількісна оцінка небезпек",
+        "Методи аналізу екологічного ризику"
+      ],
+      "evidence": [
+        "Lecture 4, залік questions 16-26."
+      ]
+    },
+    {
+      "skill_id": "natural_emergency_response",
+      "skill_label": "Knowing response algorithms for natural emergencies (earthquakes, floods, fires, storms)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Загальна характеристика НС природного характеру",
+        "Способи і методи захисту"
+      ],
+      "evidence": [
+        "Lecture 6, залік questions 45-61."
+      ]
+    },
+    {
+      "skill_id": "technogenic_emergency_response",
+      "skill_label": "Responding to technogenic emergencies (explosions, chemical/radiation accidents, hydrodynamic failures)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "НС техногенного характеру",
+        "Аварії з викидом небезпечних хімічних речовин",
+        "Радіаційні катастрофи"
+      ],
+      "evidence": [
+        "Lecture 7, Practical works 4-7 (fire, explosion, chemical, radiation scenarios), залік questions 62-81."
+      ]
+    },
+    {
+      "skill_id": "chemical_zone_assessment",
+      "skill_label": "Calculating chemical contamination zone parameters and evaluating chemical situation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначення параметрів зони забруднення небезпечними хімічними речовинами",
+        "опанувати методику виконання розрахунків та оцінки хімічної обстановки"
+      ],
+      "evidence": [
+        "Practical work 6 is dedicated to chemical accident scenario calculations."
+      ]
+    },
+    {
+      "skill_id": "radiation_zone_assessment",
+      "skill_label": "Calculating radiation contamination zone parameters and evaluating radiation situation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначення параметрів зони забруднення радіоактивними речовинами",
+        "опанувати методику виконання розрахунків та оцінки радіаційної обстановки"
+      ],
+      "evidence": [
+        "Practical work 7 is dedicated to radiation scenario calculations."
+      ]
+    },
+    {
+      "skill_id": "wartime_civilian_behavior",
+      "skill_label": "Knowing civilian behavior algorithms during martial law and combat situations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дії цивільного населення в зоні бойових дій",
+        "Дії населення під час оголошення повітряної тривоги",
+        "Права та обов'язки населення при введенні воєнного та особливого стану",
+        "Рекомендації щодо наповнення «тривожної валізи»"
+      ],
+      "evidence": [
+        "Lecture 8, залік questions 87-89, 107-118. Wartime content is heavily emphasized with multiple resource references."
+      ]
+    },
+    {
+      "skill_id": "first_aid_basics",
+      "skill_label": "Providing first pre-medical aid (trauma classification, resuscitation, common errors)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Принципи надання першої долікарської допомоги",
+        "Класифікація травм",
+        "Реанімаційні заходи при небезпечних для життя станах",
+        "Типові помилки під час надання першої долікарської допомоги"
+      ],
+      "evidence": [
+        "Lecture 3, Practical work 3 with individual first aid algorithm development."
+      ]
+    },
+    {
+      "skill_id": "protection_means_usage",
+      "skill_label": "Selecting and using individual and collective protection means (shelters, PPE)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обирати і використовувати засоби колективного та особистого захисту",
+        "Засоби індивідуального та колективного захисту",
+        "Класифікація захисних споруд ЦЗ"
+      ],
+      "evidence": [
+        "Lecture 5, Practical work 9 (shelter reliability evaluation), залік questions 90-94."
+      ]
+    },
+    {
+      "skill_id": "evacuation_planning",
+      "skill_label": "Understanding and executing evacuation procedures (types, planning, crowd behavior)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "знати алгоритм дій при проведенні евакуаційних заходів",
+        "Евакуаційні заходи. Види евакуації",
+        "навчитися розраховувати аналітичну модель руху потоку людей під час евакуації"
+      ],
+      "evidence": [
+        "Lecture 5, Practical work 8 (evacuation modeling), залік questions 95-97."
+      ]
+    },
+    {
+      "skill_id": "fire_safety_categorization",
+      "skill_label": "Determining fire/explosion hazard categories of premises and applying fire safety measures",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "опанувати методику визначення категорії та класу зони приміщень за вибухопожежною небезпекою",
+        "Визначення категорій споруд за вибухо- та пожежною небезпекою"
+      ],
+      "evidence": [
+        "Practical work 4 is dedicated to fire safety categorization."
+      ]
+    },
+    {
+      "skill_id": "rescue_operations_awareness",
+      "skill_label": "Understanding principles of rescue and emergency response operations (decontamination, localization)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні принципи проведення рятувальних та невідкладних робіт",
+        "Способи проведення дезактивації, дегазації та дезінфекції"
+      ],
+      "evidence": [
+        "Lecture 9, залік questions 99-106."
+      ]
+    },
+    {
+      "skill_id": "environmental_management_awareness",
+      "skill_label": "Awareness of environmental management systems (ISO 14001, PDCA cycle)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Екологічне управління: поняття та цілі",
+        "Основні аспекти стандарту ISO 14001:2015"
+      ],
+      "evidence": [
+        "Lecture 3 covers ISO 14001 basics. No dedicated practical work on this topic."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand national security structure and ecological safety as its component",
+      "Know Ukrainian ecological and civil protection legislation",
+      "Understand emergency situation classification by origin, level, and characteristics",
+      "Know the structure and functions of the Unified State Civil Protection System (ЄСЦЗ)",
+      "Understand ecological risk concepts, types, and assessment methods",
+      "Know civilian rights and obligations during martial law and emergency states"
+    ],
+    "practical_implementation": [
+      "Calculate chemical and radiation contamination zone parameters",
+      "Determine fire/explosion hazard categories for premises",
+      "Develop first aid algorithms for complex trauma situations",
+      "Model evacuation flow in multi-story buildings",
+      "Evaluate shelter reliability for worker protection during emergencies"
+    ],
+    "analysis_validation": [
+      "Identify and classify environmental hazards",
+      "Assess ecological and technogenic risk levels",
+      "Evaluate the impact of harmful factors on health and the environment",
+      "Analyze emergency scenarios and propose protection/minimization measures"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 practical works (1 introductory + 8 graded at 10 points each = 80 points)",
+      "2 Moodle tests (8 + 12 questions = 20 points)",
+      "Залік (automatic at 60+, or interview/test for 30-60 range)"
+    ],
+    "expected_artifacts": [
+      "Personality type and decision speed assessment report",
+      "Referative presentation on harmful factor impact",
+      "First aid algorithm for complex trauma (individual variant)",
+      "Fire safety categorization calculations",
+      "Explosion scenario prognosis calculations",
+      "Chemical accident assessment with protection measures",
+      "Radiation contamination assessment with protection measures",
+      "Evacuation plan with crowd flow analytical model",
+      "Shelter reliability evaluation report"
+    ],
+    "implementation_tasks": [
+      "PW1: Personality type assessment and decision speed prediction",
+      "PW2: Harmful factor impact analysis (referative-presentation form)",
+      "PW3: First aid algorithm development for complex trauma",
+      "PW4: Fire/explosion hazard category determination for premises",
+      "PW5: Explosion scenario prognosis and damage mitigation",
+      "PW6: Chemical accident zone calculation and response algorithm",
+      "PW7: Radiation contamination zone calculation and protection measures",
+      "PW8: Evacuation modeling and crowd behavior analysis",
+      "PW9: Shelter reliability evaluation using engineering parameters"
+    ],
+    "engineering_practices": [
+      "Variant-based individual assignments with formal conclusions",
+      "Scenario-based risk assessment and response planning",
+      "Quantitative calculations for contamination zones"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "ecological_safety_legislation",
+      "to_id": "hazard_identification_classification",
+      "from_label": "Ecological safety legislation",
+      "to_label": "Hazard identification and classification",
+      "relation": "enables",
+      "reason": "Legislative framework defines hazard categories and emergency classification criteria."
+    },
+    {
+      "from_id": "hazard_identification_classification",
+      "to_id": "ecological_risk_assessment",
+      "from_label": "Hazard identification",
+      "to_label": "Ecological risk assessment",
+      "relation": "enables",
+      "reason": "Identifying hazards is prerequisite for quantifying their risk levels."
+    },
+    {
+      "from_id": "ecological_risk_assessment",
+      "to_id": "natural_emergency_response",
+      "from_label": "Risk assessment",
+      "to_label": "Natural emergency response",
+      "relation": "supports",
+      "reason": "Risk assessment methods apply to evaluating natural emergency scenarios."
+    },
+    {
+      "from_id": "ecological_risk_assessment",
+      "to_id": "technogenic_emergency_response",
+      "from_label": "Risk assessment",
+      "to_label": "Technogenic emergency response",
+      "relation": "supports",
+      "reason": "Risk assessment methods apply to evaluating technogenic accident scenarios."
+    },
+    {
+      "from_id": "technogenic_emergency_response",
+      "to_id": "chemical_zone_assessment",
+      "from_label": "Technogenic emergency response",
+      "to_label": "Chemical zone assessment",
+      "relation": "enables",
+      "reason": "Understanding chemical accidents enables parameter calculation for contamination zones."
+    },
+    {
+      "from_id": "technogenic_emergency_response",
+      "to_id": "radiation_zone_assessment",
+      "from_label": "Technogenic emergency response",
+      "to_label": "Radiation zone assessment",
+      "relation": "enables",
+      "reason": "Understanding radiation accidents enables parameter calculation for contamination zones."
+    },
+    {
+      "from_id": "technogenic_emergency_response",
+      "to_id": "fire_safety_categorization",
+      "from_label": "Technogenic emergency response",
+      "to_label": "Fire safety categorization",
+      "relation": "enables",
+      "reason": "Fire/explosion emergency knowledge feeds into premises categorization methodology."
+    },
+    {
+      "from_id": "protection_means_usage",
+      "to_id": "evacuation_planning",
+      "from_label": "Protection means usage",
+      "to_label": "Evacuation planning",
+      "relation": "supports",
+      "reason": "Knowledge of shelters and PPE supports effective evacuation planning."
+    },
+    {
+      "from_id": "hazard_identification_classification",
+      "to_id": "wartime_civilian_behavior",
+      "from_label": "Hazard identification",
+      "to_label": "Wartime civilian behavior",
+      "relation": "supports",
+      "reason": "General hazard identification framework applies to military threat assessment."
+    },
+    {
+      "from_id": "first_aid_basics",
+      "to_id": "rescue_operations_awareness",
+      "from_label": "First aid basics",
+      "to_label": "Rescue operations awareness",
+      "relation": "supports",
+      "reason": "First aid skills are a component of broader rescue and emergency response operations."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Ukrainian ecological safety and civil protection legislative framework",
+      "Emergency situation classification system (natural, technogenic, socio-political, military)",
+      "Ecological risk types, assessment methods, and management principles",
+      "Civil protection system structure (ЄСЦЗ) and its functioning modes",
+      "Civilian rights, obligations, and behavioral algorithms during emergencies and martial law"
+    ],
+    "what_student_can_build": [
+      "Chemical and radiation contamination zone parameter calculations with response algorithms",
+      "Fire/explosion hazard categorization assessments for premises",
+      "First aid action plans for various trauma scenarios",
+      "Evacuation flow models for multi-story buildings",
+      "Shelter reliability evaluations for emergency protection"
+    ],
+    "what_student_can_apply": [
+      "Hazard identification and risk assessment in professional IT workplace context",
+      "Emergency response algorithms for natural, technogenic, and military emergencies",
+      "Individual and collective protection selection during emergencies",
+      "Wartime survival behavior (air raids, shelling, chemical attacks, evacuation)",
+      "First pre-medical aid techniques"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 2 credits (60 hours: 18 lec + 18 prac + 24 SRS), first year first semester, for 121 Software Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність 121 Інженерія програмного забезпечення; Статус дисципліни Нормативна (обов'язкова). Цикл загальної підготовки; ECTS 2 кр. / 60 годин. Лекції: 18 год., Практичні заняття: 18 год, СРС: 24 год.; 1 курс, 1 семестр"
+    },
+    {
+      "claim": "Prerequisites are basic computer skills, secondary-school math, and fundamental physics laws — all listed as desirable, not strictly required.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "Для успішного засвоєння дисципліни студентам бажано володіти знаннями: базових навичок роботи з комп'ютером; фундаментальних розділів математики; фундаментальних законів фізики."
+    },
+    {
+      "claim": "Wartime content is heavily emphasized with dedicated lecture, practical work, and numerous залік questions.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Лекція 8, ПР 8, залікові питання",
+      "evidence_text": "Тема 10. Надзвичайні ситуації соціально-політичного і воєнного характеру. Стан війни. Дії цивільного населення в зоні бойових дій. Залікові питання 87-89, 107-118 cover wartime scenarios."
+    },
+    {
+      "claim": "Assessment: 80 points for 8 graded practical works (10 pts each), 20 points for 2 Moodle tests. Залік at 60+.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 РСО",
+      "evidence_text": "Rп = rп × nп = 10 × 8 + 0 = 80. Сумарний максимальний бал за обидва опитування складає 20 балів. RD≥60 — ЗАЛІК (автомат)."
+    },
+    {
+      "claim": "The залік includes 118 questions covering all topics from national security to wartime behavior algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Додаток 1",
+      "evidence_text": "Перелік питань, які виносяться на семестровий контроль — 118 питань від 'Надати визначення поняттю «національна безпека»' до 'Навести алгоритм поведінки для цивільного населення в зоні бойових дій'."
+    },
+    {
+      "claim": "Extensive legislation base: 40+ Ukrainian laws, codes, and regulatory documents referenced.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 4 Навчальні матеріали",
+      "evidence_text": "Resources 19-58 list Ukrainian laws including Конституція, Кодекс цивільного захисту, laws on national security, environmental protection, nuclear energy, martial law, and numerous Cabinet of Ministers resolutions."
+    }
+  ],
+  "confidence": "high"
+}

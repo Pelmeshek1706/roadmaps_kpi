@@ -1,0 +1,586 @@
+{
+  "status": "ok",
+  "course_name": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
+  "course_profile": {
+    "one_sentence_summary": "A 5-credit second-semester course continuing mathematical analysis with indefinite and definite integrals (applications to area, volume, arc length, surface area), differential and integral calculus of multivariable functions (partial derivatives, extrema, double and triple integrals), and series theory (numerical, power, Taylor/Maclaurin, Fourier).",
+    "short_summary": "This mandatory course for first-year Software Engineering students (spring semester) continues the Mathematical Analysis sequence. Section 1 covers indefinite integrals (integration methods, rational/trigonometric/irrational functions) and definite integrals with geometric applications (areas in Cartesian and polar coordinates, volumes of revolution, arc lengths, surface areas). Section 2 introduces multivariable functions (limits, continuity, partial derivatives, total differential, Taylor formula for several variables, local and conditional extrema) and multiple integrals (double integrals in Cartesian and polar coordinates, triple integrals in Cartesian, cylindrical, and spherical coordinates). Section 3 covers numerical series (convergence tests for positive and alternating series), power series (radius of convergence), and Taylor/Maclaurin series with applications to approximate computations. Self-study includes improper integrals and Fourier series. Assessment: MKR 20 + RR 20 + Moodle tests 10 = 50 semester points + 50 exam points.",
+    "discipline_positioning": [
+      "Part 2 of the Mathematical Analysis sequence (ЗО2)",
+      "Direct continuation of MA Part 1 (Differential Calculus)",
+      "Prerequisite for Probability Theory, Probabilistic Models, Optimization Methods"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematical_analysis",
+      "domain_label": "Mathematical Analysis / Calculus",
+      "score": 0.95
+    },
+    {
+      "domain_id": "pure_mathematics",
+      "domain_label": "Pure Mathematics (Foundations)",
+      "score": 0.5
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (11 pages) with detailed hour breakdown per topic, full lecture plan (15 lectures), practical session plan (15 sessions), self-study topics (improper integrals, Fourier series), assessment structure with weights, prerequisite/postrequisite chains, AI usage policy, and grading criteria. Coverage is strong."
+  },
+  "discipline_tags": [
+    "Mathematical Analysis",
+    "Integral Calculus",
+    "Multivariable Calculus",
+    "Multiple Integrals",
+    "Series Theory",
+    "Power Series"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Indefinite integral and antiderivative",
+      "Integration methods (substitution, by parts, partial fractions, trig substitutions)",
+      "Definite integral as limit of integral sums",
+      "Newton-Leibniz formula",
+      "Geometric applications of definite integrals (area, volume, arc length, surface area)",
+      "Functions of several variables (limits, continuity)",
+      "Partial derivatives and total differential",
+      "Taylor formula for multivariable functions",
+      "Local and conditional extrema of multivariable functions",
+      "Double integrals (Cartesian and polar coordinates)",
+      "Triple integrals (Cartesian, cylindrical, spherical coordinates)",
+      "Numerical series and convergence criteria",
+      "Power series and radius of convergence",
+      "Taylor and Maclaurin series"
+    ],
+    "methods_models": [
+      "Integration by substitution and by parts",
+      "Partial fraction decomposition",
+      "Universal trigonometric substitutions",
+      "Newton-Leibniz formula for definite integrals",
+      "Coordinate transformations for multiple integrals (polar, cylindrical, spherical)",
+      "Convergence tests (comparison, ratio, root, Leibniz)",
+      "Taylor/Maclaurin expansion for approximate computation",
+      "Lagrange multiplier method (conditional extremum)"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Indefinite integral evaluation by multiple methods",
+      "Definite integral computation",
+      "Area, volume, arc length, and surface area calculation",
+      "Partial derivative computation and total differential application",
+      "Multivariable function extremum finding (local, conditional, global on domain)",
+      "Double and triple integral evaluation with coordinate transformations",
+      "Series convergence determination",
+      "Power series radius of convergence computation",
+      "Function expansion into Taylor/Maclaurin series"
+    ],
+    "application_domains": [
+      "Mathematical modeling foundations for software engineering",
+      "Geometric and physical applications of integration"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Moodle (testing platform)"
+    ],
+    "systems_platforms_explicit": [
+      "Електронний кампус (eCampus KPI)",
+      "Zoom (distance learning)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "derivative_computation",
+      "skill_label": "Computing derivatives using all standard differentiation rules (from MA Part 1)",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на знаннях, отриманих при вивченні кредитного модуля «Математичний аналіз. Частина 1»"
+      ],
+      "evidence": [
+        "All integration, multivariable differentiation, and series topics build directly on Part 1 differentiation skills."
+      ]
+    },
+    {
+      "skill_id": "indefinite_integral_basic",
+      "skill_label": "Computing indefinite integrals (basic methods from MA Part 1 overlap)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на знаннях, отриманих при вивченні кредитного модуля «Математичний аналіз. Частина 1»"
+      ],
+      "evidence": [
+        "MA Part 1 introduced indefinite integrals (Section 3). Part 2 continues and deepens this topic in Section 1."
+      ]
+    },
+    {
+      "skill_id": "function_investigation",
+      "skill_label": "Full function investigation for single-variable functions (from MA Part 1)",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Multivariable extremum analysis extends single-variable investigation techniques."
+      ]
+    },
+    {
+      "skill_id": "taylor_expansion",
+      "skill_label": "Taylor/Maclaurin expansion for single-variable functions (from MA Part 1)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Multivariable Taylor formula (Lecture 7) and Taylor series (Lecture 15) directly extend single-variable Taylor theory."
+      ]
+    },
+    {
+      "skill_id": "limit_computation",
+      "skill_label": "Computing limits of sequences and functions (from MA Part 1)",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Series convergence and multivariable limits require strong single-variable limit skills."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "indefinite_integral_advanced",
+      "skill_label": "Evaluating indefinite integrals of rational, trigonometric, and irrational functions using advanced techniques",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтегрування раціональних функцій",
+        "Універсальні тригонометричні підстановки",
+        "Інтегрування деяких ірраціональних виразів",
+        "Диференціальний біном"
+      ],
+      "evidence": [
+        "Lectures 1-3, Practical sessions 1-3, MKR-1 scope. 24 total hours on indefinite integrals."
+      ]
+    },
+    {
+      "skill_id": "definite_integral_computation",
+      "skill_label": "Computing definite integrals (Newton-Leibniz, substitution, by parts)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначений інтеграл як границя інтегральних сум",
+        "Формула Ньютона-Лейбніца",
+        "Заміна змінної у визначеному інтегралі",
+        "Формула інтегрування частинами"
+      ],
+      "evidence": [
+        "Lecture 4, Practical session 4, MKR-1."
+      ]
+    },
+    {
+      "skill_id": "definite_integral_applications",
+      "skill_label": "Applying definite integrals to compute areas, volumes, arc lengths, and surface areas",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обчислення площ плоских фігур та об'ємів тіл",
+        "обчислення довжини дуги кривої та площ поверхні тіл обертання",
+        "в прямокутних і полярних координатах",
+        "Об'єми тіл обертання"
+      ],
+      "evidence": [
+        "Lecture 5, Practical session 5. Major applied topic with varied coordinate systems."
+      ]
+    },
+    {
+      "skill_id": "multivariable_differentiation",
+      "skill_label": "Computing partial derivatives, total differential, and differentiating composite/implicit multivariable functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Частинні похідні функції багатьох змінних",
+        "Диференціювання складеної і неявної функції",
+        "Повний диференціал функції та його застосування до обчислення функцій і похибок",
+        "Дотична площина і нормаль до поверхні"
+      ],
+      "evidence": [
+        "Lectures 6-7, Practical sessions 7-8, MKR-2. 24 total hours on multivariable differential calculus."
+      ]
+    },
+    {
+      "skill_id": "multivariable_taylor",
+      "skill_label": "Constructing Taylor formula for functions of several variables",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Диференціали вищих порядків. Формула Тейлора для функції багатьох змінних"
+      ],
+      "evidence": [
+        "Lecture 7."
+      ]
+    },
+    {
+      "skill_id": "multivariable_extrema",
+      "skill_label": "Finding local, global, and conditional extrema of functions of two variables",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Локальні екстремуми функції двох змінних",
+        "Найбільше та найменше значення функції в області",
+        "Умовний екстремум"
+      ],
+      "evidence": [
+        "Lecture 8, Practical session 9."
+      ]
+    },
+    {
+      "skill_id": "double_integral",
+      "skill_label": "Computing double integrals in Cartesian and polar coordinates with applications",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Означення, умови існування, властивості подвійного інтеграла",
+        "Обчислення подвійного інтеграла в декартовій системі координат",
+        "перехід до полярної системи координат",
+        "Застосування подвійних інтегралів"
+      ],
+      "evidence": [
+        "Lectures 9-10, Practical session 10, MKR-2."
+      ]
+    },
+    {
+      "skill_id": "triple_integral",
+      "skill_label": "Computing triple integrals in Cartesian, cylindrical, and spherical coordinates",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Означення, умови існування, властивості потрійного інтеграла",
+        "Обчислення потрійного інтеграла в декартовій системі координат",
+        "перехід до циліндричної та сферичної систем координат"
+      ],
+      "evidence": [
+        "Lecture 11, Practical session 11, MKR-2."
+      ]
+    },
+    {
+      "skill_id": "numerical_series_convergence",
+      "skill_label": "Determining convergence of numerical series (positive, alternating, absolute/conditional)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Означення числового ряду і його збіжності",
+        "Необхідна ознака збіжності",
+        "достатні ознаки збіжності",
+        "Абсолютно і умовно збіжні ряди"
+      ],
+      "evidence": [
+        "Lectures 12-14, Practical sessions 13-14."
+      ]
+    },
+    {
+      "skill_id": "power_series_analysis",
+      "skill_label": "Finding radius/interval of convergence for power series and applying their properties",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Степеневі ряди",
+        "Радіус збіжності степеневого ряду",
+        "Властивості степеневих рядів"
+      ],
+      "evidence": [
+        "Lecture 14, Practical session 14."
+      ]
+    },
+    {
+      "skill_id": "taylor_maclaurin_series",
+      "skill_label": "Expanding functions into Taylor/Maclaurin series and applying to approximate computations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Необхідна і достатні умови розвинення функції у ряд Тейлора",
+        "Ряди Маклорена для деяких елементарних функцій",
+        "Застосування степеневих рядів до наближених обчислень"
+      ],
+      "evidence": [
+        "Lecture 15, Practical session 15."
+      ]
+    },
+    {
+      "skill_id": "improper_integrals",
+      "skill_label": "Understanding improper integrals of types I and II",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Невласні інтеграли І та ІІ роду"
+      ],
+      "evidence": [
+        "Self-study topic 1. No dedicated lecture or practical — theoretical awareness level."
+      ]
+    },
+    {
+      "skill_id": "fourier_series_awareness",
+      "skill_label": "Awareness of Fourier series (trigonometric, Dirichlet theorem, even/odd functions, arbitrary period)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Ряди Фур'є. Тригонометричний ряд Фур'є для 2π-періодичної функції",
+        "Теорема Діріхле",
+        "Ряди Фур'є для парних та непарних функцій"
+      ],
+      "evidence": [
+        "Self-study topic 2. No dedicated lecture or practical — self-study awareness level."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the definite integral as a limit of integral sums and its properties",
+      "Know geometric and physical interpretations of double and triple integrals",
+      "Understand multivariable function limits, continuity, and differentiability",
+      "Know necessary and sufficient conditions for multivariable extrema (local, conditional)",
+      "Understand numerical series convergence theory (necessary condition, comparison, ratio, root, Leibniz tests)",
+      "Know power series convergence structure and Taylor series expansion conditions"
+    ],
+    "practical_implementation": [
+      "Evaluate indefinite integrals using all standard methods (substitution, by parts, partial fractions, trig/irrational substitutions)",
+      "Compute definite integrals and apply them to area, volume, arc length, and surface area problems",
+      "Compute partial derivatives, total differentials, and apply error estimation formulas",
+      "Find local, global, and conditional extrema of two-variable functions",
+      "Evaluate double integrals with Cartesian-to-polar coordinate transformations",
+      "Evaluate triple integrals with cylindrical and spherical coordinate transformations",
+      "Determine series convergence using appropriate tests",
+      "Expand functions into Taylor/Maclaurin series and use them for approximations"
+    ],
+    "analysis_validation": [
+      "Classify series as absolutely or conditionally convergent",
+      "Determine radius and interval of convergence for power series",
+      "Verify extremum conditions for multivariable functions"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "15 weekly practical sessions with problem-solving",
+      "2 modular control papers (MKR-1 and MKR-2, 10 points each = 20 total)",
+      "Calculation assignment (РР) submitted in parts before each MKR (20 points)",
+      "10 Moodle tests (1 point each = 10 points)",
+      "Written exam (1 theoretical + 4 practical = 50 points)"
+    ],
+    "expected_artifacts": [
+      "Solutions to homework problem sets",
+      "Calculation assignment (РР) covering integrals, multivariable calculus, and series",
+      "MKR written solutions"
+    ],
+    "implementation_tasks": [
+      "Indefinite integral evaluation by multiple methods",
+      "Rational, trigonometric, and irrational function integration",
+      "Definite integral computation",
+      "Geometric applications (area, volume, arc length, surface area)",
+      "Multivariable function analysis and partial differentiation",
+      "Multivariable extremum problems",
+      "Double and triple integral evaluation with coordinate transformations",
+      "Series convergence analysis",
+      "Power series and Taylor/Maclaurin expansion"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "indefinite_integral_advanced",
+      "to_id": "definite_integral_computation",
+      "from_label": "Advanced indefinite integrals",
+      "to_label": "Definite integral computation",
+      "relation": "enables",
+      "reason": "Definite integral computation via Newton-Leibniz requires finding antiderivatives first."
+    },
+    {
+      "from_id": "definite_integral_computation",
+      "to_id": "definite_integral_applications",
+      "from_label": "Definite integral computation",
+      "to_label": "Geometric applications",
+      "relation": "enables",
+      "reason": "Area, volume, and arc length formulas require evaluating definite integrals."
+    },
+    {
+      "from_id": "multivariable_differentiation",
+      "to_id": "multivariable_taylor",
+      "from_label": "Multivariable differentiation",
+      "to_label": "Multivariable Taylor formula",
+      "relation": "enables",
+      "reason": "Taylor formula for several variables uses higher-order partial derivatives."
+    },
+    {
+      "from_id": "multivariable_differentiation",
+      "to_id": "multivariable_extrema",
+      "from_label": "Multivariable differentiation",
+      "to_label": "Multivariable extrema",
+      "relation": "enables",
+      "reason": "Extremum analysis requires computing and analyzing first and second partial derivatives."
+    },
+    {
+      "from_id": "definite_integral_computation",
+      "to_id": "double_integral",
+      "from_label": "Definite integral computation",
+      "to_label": "Double integrals",
+      "relation": "enables",
+      "reason": "Double integrals reduce to iterated single-variable definite integrals."
+    },
+    {
+      "from_id": "double_integral",
+      "to_id": "triple_integral",
+      "from_label": "Double integrals",
+      "to_label": "Triple integrals",
+      "relation": "enables",
+      "reason": "Triple integrals extend double integral techniques to three dimensions."
+    },
+    {
+      "from_id": "numerical_series_convergence",
+      "to_id": "power_series_analysis",
+      "from_label": "Numerical series convergence",
+      "to_label": "Power series analysis",
+      "relation": "enables",
+      "reason": "Power series convergence analysis uses numerical series convergence tests."
+    },
+    {
+      "from_id": "power_series_analysis",
+      "to_id": "taylor_maclaurin_series",
+      "from_label": "Power series analysis",
+      "to_label": "Taylor/Maclaurin series",
+      "relation": "enables",
+      "reason": "Taylor series are a special case of power series; convergence radius theory applies."
+    },
+    {
+      "from_id": "definite_integral_applications",
+      "to_id": "double_integral",
+      "from_label": "Geometric applications of definite integrals",
+      "to_label": "Double integrals",
+      "relation": "supports",
+      "reason": "Area computation via single integrals generalizes to double integrals for arbitrary regions."
+    },
+    {
+      "from_id": "taylor_maclaurin_series",
+      "to_id": "fourier_series_awareness",
+      "from_label": "Taylor/Maclaurin series",
+      "to_label": "Fourier series awareness",
+      "relation": "supports",
+      "reason": "Taylor series experience prepares for understanding other function expansions (Fourier)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The definite integral as a limit of Riemann sums with geometric/physical meaning",
+      "Multivariable function calculus: limits, continuity, partial derivatives, differentiability",
+      "Extremum theory for functions of two variables (local, conditional, global)",
+      "Multiple integral structure and coordinate transformation principles",
+      "Series convergence theory: necessary condition, sufficient tests, absolute vs conditional convergence",
+      "Power series convergence structure and Taylor expansion conditions"
+    ],
+    "what_student_can_build": [
+      "Solutions to complex integration problems (rational, trigonometric, irrational integrands)",
+      "Geometric calculations: areas (Cartesian/polar), volumes of revolution, arc lengths, surface areas",
+      "Multivariable extremum analyses (local, conditional via Lagrange, global on closed domains)",
+      "Double and triple integral evaluations with appropriate coordinate transformations",
+      "Taylor/Maclaurin series expansions for approximate computation"
+    ],
+    "what_student_can_apply": [
+      "All indefinite and definite integration techniques to geometric and physical problems",
+      "Partial derivatives and total differential to error estimation and tangent plane construction",
+      "Multiple integrals with coordinate transformations (polar, cylindrical, spherical)",
+      "Series convergence tests to determine convergence behavior",
+      "Power series and Taylor expansions for function approximation"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 5 credits (150 hours: 30 lec + 30 prac + 90 SRS), first year spring semester, for F2 Software Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність F2 Інженерія програмного забезпечення; Статус дисципліни Нормативна; Обсяг дисципліни 150 годин (30 годин – Лекції, 30 години – Практичні, 90 годин – СРС); 1 курс, весняний семестр"
+    },
+    {
+      "claim": "Direct prerequisite is MA Part 1 (Differential Calculus).",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "базується на знаннях, отриманих при вивченні кредитного модуля «Математичний аналіз. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної»"
+    },
+    {
+      "claim": "Postrequisites: Probability Theory, Probabilistic Models, Optimization Methods.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Постреквізити",
+      "evidence_text": "передує вивченню дисциплін «Теорія ймовірності» (ЗО 04), «Ймовірнісні моделі та статистичне оцінювання в інформаційних системах» (ПО 17), «Методи оптимізації та прийняття рішень» (ПО 20)"
+    },
+    {
+      "claim": "Assessment: MKR 20 (10+10), RR 20, Moodle tests 10 = 50 semester + 50 exam = 100.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 РСО",
+      "evidence_text": "МКР: Ваговий бал кожної частини 10. Максимальний бал 10×2=20. РР: Максимальний бал 20. Тести: Максимальний бал 10. RС = 50 балів. RЕ = 50 бали."
+    },
+    {
+      "claim": "Self-study includes improper integrals and Fourier series (not covered in lectures).",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Теми для самостійного опанування",
+      "evidence_text": "1. Невласні інтеграли І та ІІ роду. 2. Ряди Фур'є. Тригонометричний ряд Фур'є для 2π-періодичної функції. Теорема Діріхле."
+    },
+    {
+      "claim": "AI usage is explicitly prohibited during MKR, RR, and exams.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Політика використання ШІ",
+      "evidence_text": "використання інструментів штучного інтелекту під час виконання робіт поточного та підсумкового контролю (МКР, РР, екзаменаційні роботи) заборонене та розглядається як порушення принципів академічної доброчесності."
+    }
+  ],
+  "confidence": "high"
+}

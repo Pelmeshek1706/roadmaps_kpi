@@ -1,0 +1,739 @@
+{
+  "status": "ok",
+  "course_name": "Internet of Things Technologies",
+  "course_profile": {
+    "one_sentence_summary": "This course covers the reference architectures, sensor systems, short- and long-range wireless protocols, application-layer messaging, and practical prototyping tools required to design, simulate, and monitor Internet of Things (IoT) systems.",
+    "short_summary": "An undergraduate elective course examining the architectural principles, communication stacks, hardware components, and software platforms used to build IoT systems. Students study four-layer IoT architecture, international reference models (ITU-T, IoT World Forum, NIST SP 800-183, IIoT Reference Architecture), IoT platforms and commercial gateways, active/passive and smart sensors, barcode identification, application-layer protocols (HTTP/REST, MQTT, CoAP, AMQP), short-range (ZigBee, Z-Wave, BLE, NFC, RFID, Wi-Fi HaLow) and long-range LPWAN (LoRaWAN, SigFox, NB-IoT, Weightless-P) wireless technologies, wireless sensor network routing, Industry 4.0, Smart Home, Smart City, Smart Grid, and Big Data clustering. Through eight hands-on laboratory works, students study RS232 interfaces, simulate Smart Home and Smart Room networks with Home Gateways in Cisco Packet Tracer, program microcontrollers visually and in code, compare IoT protocol stacks (CoAP/MQTT/AMQP over UDP/IPv6/LoRa), and build Node-RED dashboards integrated with Modbus, email, and JavaScript objects.",
+    "discipline_positioning": [
+      "Internet of Things (IoT) and Cyber-Physical Systems",
+      "Computer Networks and Wireless Communications",
+      "Embedded Systems and Sensor Networks",
+      "Industrial IoT (IIoT) and Smart Infrastructure"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "internet_of_things",
+      "domain_label": "Internet of Things (IoT)",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks and Wireless Protocols",
+      "score": 0.85
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded and Sensor-Computer Systems",
+      "score": 0.7
+    },
+    {
+      "domain_id": "cyber_physical_systems",
+      "domain_label": "Cyber-Physical and Smart Infrastructure Systems",
+      "score": 0.65
+    },
+    {
+      "domain_id": "data_engineering",
+      "domain_label": "IoT Data Processing and Big Data",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a single 12-page official university syllabus containing course competencies, learning outcomes, prerequisites, 18 lecture outlines, 8 laboratory work descriptions, self-study breakdown, assessment policy, bibliography, and 58 exam questions. External materials in Google Classroom and the referenced laboratory manual were not accessible; consequently, the specific microcontroller hardware board and programming language used in Lab 4 are not explicitly verified beyond visual/code-based microcontroller programming."
+  },
+  "discipline_tags": [
+    "Internet of Things (IoT)",
+    "Wireless Sensor Networks",
+    "Computer Networks",
+    "Embedded Systems",
+    "Industrial IoT (IIoT)",
+    "Cyber-Physical Systems",
+    "Smart Home and Smart City",
+    "Communication Protocols",
+    "Big Data Analytics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "IoT ecosystem and 4-layer architecture (sensor, network, data processing, application)",
+      "IoT reference models (ITU-T, IoT World Forum, NIST SP 800-183, IIoT RA)",
+      "IoT interoperability standards and information security",
+      "Active, passive, and smart sensor-computer systems",
+      "IoT protocol stack vs. traditional Internet stack",
+      "MQTT publish-subscribe architecture, QoS levels, topics, and wildcards",
+      "Short-range vs. long-range LPWAN wireless communication trade-offs",
+      "Wireless Sensor Network (WSN) classification, topology, and routing",
+      "Industry 4.0, Smart Manufacturing, Smart Factory, and Digital Factory",
+      "Smart Home, Smart City, and Smart Grid architectures",
+      "1D and 2D barcode encoding standards",
+      "Big Data heterogeneous processing and clustering"
+    ],
+    "methods_models": [
+      "HTTP methods, Web API, and RESTful URI mapping",
+      "MQTT messaging, CoAP, and AMQP application protocols",
+      "RS232 serial communication and Modbus industrial protocol",
+      "Short-range wireless protocols (Z-Wave, ZigBee, NFC, RFID, BLE, Wi-Fi HaLow)",
+      "Long-range LPWAN protocols (LoRaWAN, SigFox, NB-IoT, Weightless-P)",
+      "WSN routing methods and enterprise monitoring architecture",
+      "Visual and code-based microcontroller programming",
+      "Flow-based IoT orchestration and dashboarding (Node-RED)",
+      "Smart Home/Room network modeling and Home Gateway monitoring (Cisco Packet Tracer)",
+      "Big Data clustering algorithms"
+    ],
+    "data_modalities": [
+      "Sensor telemetry and physical measurement streams",
+      "MQTT/CoAP/AMQP and HTTP/REST messages",
+      "Serial (RS232) and industrial bus (Modbus) frames",
+      "JavaScript (JSON/JS) data objects and system metrics",
+      "1D/2D barcode and RFID/NFC identification codes",
+      "Heterogeneous industrial Big Data streams"
+    ],
+    "problem_types": [
+      "IoT system architecture and gateway selection",
+      "Wired and wireless device integration into Smart Home networks",
+      "IoT network simulation and device monitoring via Home Gateway",
+      "Application-layer protocol selection (REST, MQTT, CoAP, AMQP)",
+      "Routing and energy/hardware constraints in Wireless Sensor Networks",
+      "Microcontroller-based IoT prototyping and Node-RED dashboard automation",
+      "Industrial IoT monitoring and heterogeneous Big Data analysis"
+    ],
+    "application_domains": [
+      "Smart Home and residential security automation",
+      "Smart City infrastructure",
+      "Smart Grid energy management (apartment, building, national levels)",
+      "Industry 4.0, Smart Manufacturing, and Smart Factory",
+      "Enterprise monitoring and industrial AR/VR integration"
+    ],
+    "engineering_aspects": [
+      "IoT network modeling in Cisco Packet Tracer",
+      "Node-RED dashboard creation and JavaScript object processing",
+      "Microcontroller visual and code-based programming",
+      "Hardware gateway comparison across commercial vendors",
+      "End-to-end sensor-to-cloud-to-UI data transmission pipelines"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Cisco Packet Tracer",
+      "Node-RED",
+      "node-red-dashboard",
+      "MQTT",
+      "CoAP",
+      "AMQP",
+      "HTTP",
+      "REST",
+      "Modbus",
+      "RS232",
+      "IPv6",
+      "UDP",
+      "LoRaWAN",
+      "SigFox",
+      "NB-IoT",
+      "Weightless-P",
+      "Z-Wave",
+      "ZigBee",
+      "NFC",
+      "RFID",
+      "Bluetooth Low Energy (BLE)",
+      "Wi-Fi HaLow"
+    ],
+    "systems_platforms_explicit": [
+      "Linux Foundation IoT Platform",
+      "AggreGate",
+      "Everyware Cloud",
+      "Dell Edge Gateway",
+      "Smart Home Systems",
+      "Smart City Platforms",
+      "Smart Grid"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "MajorDoMo"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_networking_basics",
+      "skill_label": "Computer Networking Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп'ютерні мережі",
+        "технології безпечної роботи в комп'ютерних мережах"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Цей курс базується на дисциплінах комп'ютерні мережі, операційні системи, операційні системи мобільних роботів та безпека інформаційних систем.'"
+      ]
+    },
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційні системи"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Цей курс базується на дисциплінах комп'ютерні мережі, операційні системи, операційні системи мобільних роботів та безпека інформаційних систем.'"
+      ]
+    },
+    {
+      "skill_id": "mobile_robot_operating_systems",
+      "skill_label": "Mobile Robot Operating Systems",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційні системи мобільних роботів"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Цей курс базується на дисциплінах комп'ютерні мережі, операційні системи, операційні системи мобільних роботів та безпека інформаційних систем.'"
+      ]
+    },
+    {
+      "skill_id": "information_security_basics",
+      "skill_label": "Information Systems Security Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "безпека інформаційних систем",
+        "технології безпечної роботи в комп'ютерних мережах"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'технології безпечної роботи в комп'ютерних мережах'; 'базується на дисциплінах ... безпека інформаційних систем.'"
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "High-Level Programming and Algorithms Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "навички програмування",
+        "технології розроблення алгоритмів і комп'ютерних програм мовами високого рівня"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'навички програмування, ... техноогії розроблення алгоритмів і комп'ютерних програм мовами високого рівня із застосуванням об'єктно-орієнтованого програмування'"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "із застосуванням об'єктно-орієнтованого програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'техноогії розроблення алгоритмів і комп'ютерних програм мовами високого рівня із застосуванням об'єктно-орієнтованого програмування'"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "методи створення баз даних"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'методи створення баз даних та інтернет-ресурсів'"
+      ]
+    },
+    {
+      "skill_id": "web_development_basics",
+      "skill_label": "Web Resources Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "методи створення ... інтернет-ресурсів"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'методи створення баз даних та інтернет-ресурсів'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "iot_architecture_and_reference_models",
+      "skill_label": "IoT Architecture and Reference Models",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура Інтернету Речей (Рівень датчиків, Мережевий рівень, Рівень обробки даних, Рівень додатків)",
+        "Еталонна модель ІоТ від МСЕ-Т",
+        "Еталонна модель від Всесвітнього форуму ІоТ",
+        "Модель NIST Special Publication 800-183",
+        "Модель Industrial Internet of Things Reference Architecture"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 1–2): 'Архітектура Інтернету Речей (Рівень датчиків, Мережевий рівень, Рівень обробки даних, Рівень додатків).'; 'Стандарти сумістності ІоТ. Еталонна модель ІоТ від МСЕ-Т. Еталонна модель від Всесвітнього форуму ІоТ. Модель NIST Special Publication 800-183. Модель Industrial Internet of Things Reference Architecture.'"
+      ]
+    },
+    {
+      "skill_id": "iot_platforms_and_gateways",
+      "skill_label": "IoT Platforms and Edge Gateways Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Платформа Linux Foundation. Платформа AggreGate. Платформа Everyware Cloud",
+        "Моделі ІоТ шлюзів",
+        "шлюзи Edge Gateway компанії Dell"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 3–4): 'Платформа Linux Foundation. Пплатформа AggreGate. Платформа Everyware Cloud.'; 'Шлюзи компанії Eurotech, шлюзи компанії Intel, шлюзи компанії Huawei, шлюзи компанії Cisco, шлюзи компанії NEXCOM, шлюзи Edge Gateway компанії Dell, шлюзи компанії Hewlett Packard.'"
+      ]
+    },
+    {
+      "skill_id": "sensors_and_sensor_systems",
+      "skill_label": "Sensors, Actuators, and Sensor-Computer Systems",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сенсори. Сенсорно-комп'ютерні системи",
+        "Інтелектуальні сенсори",
+        "Засоби вимірювання. Засоби обробки даних. Виконуючі пристрої"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 5): 'Уточнення поняття \"сенсор\". Прості сенсори. Активні та пасивні сенсори. Інтелектуальні сенсори. Класифікація інтелектуальних сенсорів. Пасивні сенсорно-комп'ютерної системи. Структура \"активних\" сенсорно-комп'ютерних систем.'"
+      ]
+    },
+    {
+      "skill_id": "serial_and_industrial_interfaces",
+      "skill_label": "Serial and Industrial IoT Interfaces (RS232 and Modbus)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтерфейси обміну даними між ІоТ пристроями. RS232",
+        "розглянути роботу з Modbus"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 1): 'Лабораторна робота 1. Інтерфейси обміну даними між ІоТ пристроями. RS232. Мета заняття: Розглянути інтерефейси обміну даними між ІоТ. Інтерфейс RS232.'",
+        "Розділ 5 (ЛР 6): 'розглянути роботу з Modbus'"
+      ]
+    },
+    {
+      "skill_id": "microcontroller_iot_programming",
+      "skill_label": "Microcontroller Programming and IoT Project Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "демонструвати знання мікроконтролерів, платформ налаштування, програмування кінцевих пристроїв",
+        "навчитися візуальному програмуванню мікроконтролера, реалізація ІоТ-проекту програмуванням"
+      ],
+      "evidence": [
+        "Розділ 1 (Програмні результати навчання): 'демонструвати знання мікроконтролерів, платформ налаштування, програмування кінцевих пристроїв, створювати вбудоване та серверне програмне забезпечення.'",
+        "Розділ 5 (ЛР 4): 'Мета заняття: навчитися реалізовувати ІоТ пректів, навчитися візуальному програмуванню мікроконтролера, реалізація ІоТ-проекту програмуванням.'"
+      ]
+    },
+    {
+      "skill_id": "iot_application_protocols",
+      "skill_label": "IoT Application-Layer Protocols (HTTP/REST, MQTT, CoAP, AMQP)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи HTTP. WEB API. Основи REST",
+        "Основні принципи взаємодії MQTT. Деталі архітектури MQTT. Рівні якості обслуговування MQTT",
+        "Протоколи ІоТ. Протокол CoAP",
+        "Розглянути протоколи різних рівнів (Lora, IPv6, UDP, MQTT/COAP/AMQP)"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 8): 'Основи HTTP. WEB API. Основи REST. Явне використання HTTP-методів. ... Історія MQTT. Основні принципи взаємодії MQTT. Деталі архітектури MQTT. Рівні якості обслуговування MQTT. Обмін повідомленнями в MQTT. Теми повідомлень та використання шаблонів MQTT.'",
+        "Розділ 5 (ЛР 5): 'розглянути відмінності ІоТ стеку від Інтернет стеку. Розглянути протоколи різних рівнів (Lora, IPv6, UDP, MQTT/COAP/AMQP).'"
+      ]
+    },
+    {
+      "skill_id": "short_range_wireless_iot",
+      "skill_label": "Short-Range Wireless IoT Technologies (ZigBee, Z-Wave, BLE, NFC, RFID, Wi-Fi HaLow)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології та протоколи передачі даних на короткі відстані в ІоТ мережах: Z-Wave, ZigBee, NFC, RFID, Bluetooth Low Energy, Wi-Fi HaLow"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 10–11): 'Технології та протоколи передачі даних на короткі відстані в ІоТ мережах: Z-Wave, ZigBee, NFC, RFID, Bluetooth Low Energy, Wi-Fi HaLow.'"
+      ]
+    },
+    {
+      "skill_id": "lpwan_long_range_iot",
+      "skill_label": "Long-Range Wireless LPWAN Technologies (LoRaWAN, SigFox, NB-IoT, Weightless-P)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології та протоколи передачі даних на довгі відстані в ІоТ мережах: LoRaWAN, SigFox, NB-IoT, Weightless-P"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 12): 'Технології та протоколи передачі даних на довгі відстані в ІоТ мережах: LoRaWAN, SigFox, NB-IoT, Weightless-P.'"
+      ]
+    },
+    {
+      "skill_id": "wireless_sensor_networks_routing",
+      "skill_label": "Wireless Sensor Networks (WSN) Architecture and Routing",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сенсорні мережі. Класифікація. Типова архітектура",
+        "Сенсорні мережі. Особливості маршрутизації",
+        "Завдання маршрутизації в БСМ"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 13–14): 'Класифікація сенсорних мереж. Базовий стандарт для безпроводових сенсорних мереж. Типова архітектура системи моніторингу підприємства з використанням технології БСМ.'; 'Завдання маршрутизації в БСМ. Проблеми та обмеження БСМ. Функціональні особливості БСМ. Програмне забезпечення БСМ. Апаратні рішення БСМ'"
+      ]
+    },
+    {
+      "skill_id": "iot_network_simulation_packet_tracer",
+      "skill_label": "IoT Network Modeling and Smart Home Simulation in Cisco Packet Tracer",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вивчення концепції Internet of Things (IoT) із використанням Cisco Packet Tracer",
+        "Побудова моделі «розумної» кімнати за допомогою Cisco Packet Tracer",
+        "Додавання проводових та безпроводових пристроїв ІоТ до мережі розумного будинку",
+        "виконати моніторінг роботи усіх пристроїв через домашній шлюз"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 2, 3, 7, 8): 'розглянути концепцію Internet of Things (IoT) із використанням Cisco Packet Tracer'; 'Провести моделювання «розумної кімнати», яка включає такі елементи: домашній шлюз (Home Gateway), вентилятор, вікно.'; 'Додавання проводових та безпроводових пристроїв ІоТ до мережі розумного будинку.'; 'навчитися в існуючу домашню мережу додавати домашній шлюз та декілька пристроїв, а потім виконати моніторінг роботи усіх пристроїв через домашній шлюз'"
+      ]
+    },
+    {
+      "skill_id": "node_red_flow_programming",
+      "skill_label": "Flow-Based IoT Integration and Dashboards with Node-RED",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи роботи з Node-RED",
+        "підключення та ознайомлення з модулем node-red-dashboard, робота з поштою, розглянути роботу з Modbus, роботу з JS об'єктами та обробку системної інформації"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 6): 'Лабораторна робота 6. Основи роботи з Node-RED. Мета заняття: Розглянути підключення та ознайомлення з модулем node-red-dashboard, робота з поштою, розглянути роботу з Modbus, роботу з JS об'єктами та обробку системної інформації.'"
+      ]
+    },
+    {
+      "skill_id": "smart_domain_iot_systems",
+      "skill_label": "Smart Home, Smart City, Smart Grid, and Industry 4.0 IoT Systems",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Індустрія 4.0. Smart Manufacturing. Smart Factory",
+        "Smart Home",
+        "Smart City. Платформи Smart City",
+        "Смарт грід на рівні квартири або будинку"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 6, 15–17): 'Основні компоненти Індустрії 4.0. ... Структура «розумного» підприємства. ... Smart Factory - розумне виробництво.'; 'Системи управління розумним будинком. Автоматизатори.'; 'Платформи Smart City. Інтелектуальна мережа.'; 'Смарт грід на рівні квартири або будинку. Системи на базі технологічної платформи Смарт грід. Смарт грід на рівні держави.'"
+      ]
+    },
+    {
+      "skill_id": "iot_big_data_processing",
+      "skill_label": "IoT Big Data Processing and Clustering Concepts",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології обробки великих даних (Big Data)",
+        "Алгоритми кластеризації Big Data",
+        "Проблеми опрацювання різнотипної інформації"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 18): 'Принципи роботи з великими даними. Технології і тенденції роботи з Big Data. Обробка і методи аналізу Big Data. Великі дані у промисловості. Алгоритми кластеризації Big Data. Проблеми опрацювання різнотипної інформації.'"
+      ]
+    },
+    {
+      "skill_id": "barcode_identification_systems",
+      "skill_label": "Barcode Encoding and Automatic Identification Systems",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Штрихове кодування інформації",
+        "Лінійні штрихові коди. ... Двовимірні штрихові коди. Пристрої обробки штрихкодів"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 9): 'Державні стандарти України по штриховому кодуванню. Класифікація штрихових кодів. Лінійні штрихові коди. Особливості штрихових кодів. Двовимірні штрихові коди. Пристрої обробки штрихкодів.'"
+      ]
+    },
+    {
+      "skill_id": "iot_security_principles",
+      "skill_label": "IoT Information Security Principles",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Інформаційна безпека",
+        "Інформаційна безпека в ІоТ"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 10–12): 'Стандарти технологій Інтернет Речей. Інформаційна безпека.'",
+        "Розділ 10 (питання 37): 'Інформаційна безпека в Іот.'"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the four-layer IoT architecture (sensor, network, data processing, application) and compare standard reference models including ITU-T, IoT World Forum, NIST SP 800-183, and Industrial IoT Reference Architecture.",
+      "Classify active, passive, and smart sensors, commercial IoT platforms (Linux Foundation, AggreGate, Everyware Cloud), vendor edge gateways, and 1D/2D barcode identification standards.",
+      "Compare IoT communication stacks against the standard Internet stack across physical/link, network/transport (LoRa, IPv6, UDP), and application layers (HTTP/REST, MQTT with QoS/topics, CoAP, AMQP).",
+      "Differentiate short-range wireless technologies (Z-Wave, ZigBee, NFC, RFID, BLE, Wi-Fi HaLow), long-range LPWAN technologies (LoRaWAN, SigFox, NB-IoT, Weightless-P), wireless sensor network routing constraints, and domain architectures for Industry 4.0, Smart Home, Smart City, Smart Grid, and industrial Big Data."
+    ],
+    "practical_implementation": [
+      "Configure and simulate Smart Room and Smart Home networks in Cisco Packet Tracer by connecting wired and wireless IoT devices (fans, windows, sensors) to a Home Gateway and monitoring device status.",
+      "Build microcontroller-based IoT prototypes using both visual and code-based programming approaches.",
+      "Build Node-RED automation flows integrating node-red-dashboard UI components, email notifications, Modbus communication, JavaScript object manipulation, and system telemetry processing."
+    ],
+    "analysis_validation": [
+      "Analyze serial (RS232) and multi-layer IoT protocol behaviors (LoRa, IPv6, UDP, MQTT, CoAP, AMQP) to justify appropriate protocol choices for constrained devices.",
+      "Evaluate architectural requirements, hardware gateways, and communication trade-offs for enterprise WSN monitoring, Smart Home, Smart City, and Smart Grid deployments."
+    ],
+    "architecture_design": [
+      "Design end-to-end IoT topologies linking sensors, actuators, Home/Edge Gateways, cloud/server platforms, and human-machine dashboard interfaces."
+    ],
+    "research_and_prototyping": [
+      "Prototype and verify simulated and microcontroller-driven IoT automation scenarios combining sensing, gateway communication, and visual monitoring dashboards."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Eight structured hands-on laboratory works covering hardware interfaces, network simulation, microcontroller programming, IoT protocols, and Node-RED integration (18 classroom hours plus 18 self-study hours)",
+      "Two-stage laboratory defense consisting of an admission task followed by oral defense with a required electronic report",
+      "Two-part modular control work covering Sections 1 and 2"
+    ],
+    "expected_artifacts": [
+      "Cisco Packet Tracer simulation models of IoT networks, Smart Room, and Smart Home environments with Home Gateways",
+      "Visual and code-based microcontroller IoT project implementation (Lab 4)",
+      "Node-RED flows with interactive dashboards (node-red-dashboard), Modbus integration, email workflows, and JavaScript object processing (Lab 6)",
+      "Electronic laboratory reports covering RS232, protocol stack comparisons (CoAP/MQTT/AMQP), and device monitoring results"
+    ],
+    "implementation_tasks": [
+      "Examine IoT device data exchange interfaces focusing on RS232 (Lab 1)",
+      "Explore core IoT concepts using Cisco Packet Tracer (Lab 2)",
+      "Model a Smart Room in Cisco Packet Tracer integrating a Home Gateway, fan, and window (Lab 3)",
+      "Implement an IoT project using visual microcontroller programming and code-based programming (Lab 4)",
+      "Analyze IoT stack vs. Internet stack and inspect LoRa, IPv6, UDP, MQTT, CoAP, and AMQP protocols with focus on CoAP (Lab 5)",
+      "Build Node-RED workflows using node-red-dashboard, email integration, Modbus, JavaScript objects, and system info processing (Lab 6)",
+      "Inspect an existing Smart Home network and add wired and wireless IoT devices (Lab 7)",
+      "Add a Home Gateway and multiple IoT devices to a home network in Packet Tracer and monitor all connected devices through the gateway (Lab 8)"
+    ],
+    "engineering_practices": [
+      "Pre-deployment IoT network simulation and gateway-based device monitoring",
+      "Flow-based visual integration and dashboard UI construction",
+      "Protocol stack layering analysis for constrained devices",
+      "Combining wired, wireless, and industrial bus (RS232, Modbus) interfaces"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_networking_basics",
+      "to_id": "iot_application_protocols",
+      "from_label": "Computer Networking Fundamentals",
+      "to_label": "IoT Application-Layer Protocols (HTTP/REST, MQTT, CoAP, AMQP)",
+      "relation": "enables",
+      "reason": "Core networking concepts (IP, UDP, TCP, layered stacks) enable analyzing how IoT protocols like MQTT, CoAP, and AMQP differ from standard Internet protocols."
+    },
+    {
+      "from_id": "web_development_basics",
+      "to_id": "iot_application_protocols",
+      "from_label": "Web Resources Fundamentals",
+      "to_label": "IoT Application-Layer Protocols (HTTP/REST, MQTT, CoAP, AMQP)",
+      "relation": "supports",
+      "reason": "Web fundamentals support understanding HTTP methods, URI mapping, Web APIs, and REST principles in IoT."
+    },
+    {
+      "from_id": "computer_networking_basics",
+      "to_id": "iot_network_simulation_packet_tracer",
+      "from_label": "Computer Networking Fundamentals",
+      "to_label": "IoT Network Modeling and Smart Home Simulation in Cisco Packet Tracer",
+      "relation": "enables",
+      "reason": "Networking fundamentals enable configuring wired/wireless Smart Home networks and Home Gateways in Cisco Packet Tracer."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "microcontroller_iot_programming",
+      "from_label": "High-Level Programming and Algorithms Fundamentals",
+      "to_label": "Microcontroller Programming and IoT Project Implementation",
+      "relation": "enables",
+      "reason": "Algorithmic and high-level programming skills enable writing embedded microcontroller programs for IoT prototypes in Lab 4."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "node_red_flow_programming",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Flow-Based IoT Integration and Dashboards with Node-RED",
+      "relation": "supports",
+      "reason": "Object modeling experience supports manipulating JavaScript objects and structured system payloads inside Node-RED flows."
+    },
+    {
+      "from_id": "information_security_basics",
+      "to_id": "iot_security_principles",
+      "from_label": "Information Systems Security Fundamentals",
+      "to_label": "IoT Information Security Principles",
+      "relation": "extends",
+      "reason": "General information systems security principles extend to securing short- and long-range IoT wireless networks and connected devices."
+    },
+    {
+      "from_id": "iot_architecture_and_reference_models",
+      "to_id": "iot_platforms_and_gateways",
+      "from_label": "IoT Architecture and Reference Models",
+      "to_label": "IoT Platforms and Edge Gateways Analysis",
+      "relation": "supports",
+      "reason": "Reference models define the architectural layers mapped onto commercial IoT platforms and edge gateways."
+    },
+    {
+      "from_id": "sensors_and_sensor_systems",
+      "to_id": "wireless_sensor_networks_routing",
+      "from_label": "Sensors, Actuators, and Sensor-Computer Systems",
+      "to_label": "Wireless Sensor Networks (WSN) Architecture and Routing",
+      "relation": "enables",
+      "reason": "Understanding individual sensor-computer nodes enables designing multi-node wireless sensor networks and routing strategies."
+    },
+    {
+      "from_id": "short_range_wireless_iot",
+      "to_id": "wireless_sensor_networks_routing",
+      "from_label": "Short-Range Wireless IoT Technologies (ZigBee, Z-Wave, BLE, NFC, RFID, Wi-Fi HaLow)",
+      "to_label": "Wireless Sensor Networks (WSN) Architecture and Routing",
+      "relation": "supports",
+      "reason": "Low-power short-range radio standards provide the physical/link layer foundation for wireless sensor network topologies."
+    },
+    {
+      "from_id": "serial_and_industrial_interfaces",
+      "to_id": "node_red_flow_programming",
+      "from_label": "Serial and Industrial IoT Interfaces (RS232 and Modbus)",
+      "to_label": "Flow-Based IoT Integration and Dashboards with Node-RED",
+      "relation": "applies_to",
+      "reason": "Industrial Modbus communication is directly integrated into Node-RED dashboard workflows in Lab 6."
+    },
+    {
+      "from_id": "iot_network_simulation_packet_tracer",
+      "to_id": "smart_domain_iot_systems",
+      "from_label": "IoT Network Modeling and Smart Home Simulation in Cisco Packet Tracer",
+      "to_label": "Smart Home, Smart City, Smart Grid, and Industry 4.0 IoT Systems",
+      "relation": "applies_to",
+      "reason": "Smart Room and Smart Home Packet Tracer labs directly apply network simulation and Home Gateway monitoring to residential smart systems."
+    },
+    {
+      "from_id": "lpwan_long_range_iot",
+      "to_id": "smart_domain_iot_systems",
+      "from_label": "Long-Range Wireless LPWAN Technologies (LoRaWAN, SigFox, NB-IoT, Weightless-P)",
+      "to_label": "Smart Home, Smart City, Smart Grid, and Industry 4.0 IoT Systems",
+      "relation": "enables",
+      "reason": "Wide-area LPWAN technologies enable city-scale Smart City and distributed Smart Grid telemetry networks."
+    },
+    {
+      "from_id": "smart_domain_iot_systems",
+      "to_id": "iot_big_data_processing",
+      "from_label": "Smart Home, Smart City, Smart Grid, and Industry 4.0 IoT Systems",
+      "to_label": "IoT Big Data Processing and Clustering Concepts",
+      "relation": "culminates_in",
+      "reason": "Large-scale industrial and smart infrastructure deployments generate heterogeneous telemetry streams requiring Big Data analysis and clustering."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How end-to-end IoT ecosystems are structured across sensor, network, data-processing, and application layers using ITU-T, IoT World Forum, NIST 800-183, and IIoT reference models.",
+      "How to select among short-range wireless protocols (ZigBee, Z-Wave, BLE, NFC, RFID, Wi-Fi HaLow), LPWAN technologies (LoRaWAN, SigFox, NB-IoT, Weightless-P), and application protocols (HTTP/REST, MQTT, CoAP, AMQP).",
+      "How wireless sensor network routing, commercial gateways, and Big Data analytics support Industry 4.0, Smart Home, Smart City, and Smart Grid systems."
+    ],
+    "what_student_can_build": [
+      "Simulated Smart Room and Smart Home networks in Cisco Packet Tracer integrating wired/wireless IoT devices with Home Gateway monitoring.",
+      "Visual and code-based microcontroller IoT prototypes as well as Node-RED automation dashboards interacting with Modbus, email, and JavaScript data objects."
+    ],
+    "what_student_can_apply": [
+      "Protocol layering analysis (RS232, Modbus, UDP/IPv6, CoAP/MQTT/AMQP, REST) when connecting constrained IoT devices to gateways and cloud/server backends.",
+      "Architectural and hardware selection criteria for choosing sensors, edge gateways, and wireless standards in smart home and industrial monitoring projects."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course targets designing and building IoT systems, microcontrollers, device programming, embedded/server software, and human-machine interfaces.",
+      "source_type": "syllabus",
+      "source_title": "Технології інтернет речей — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1 (Предмет та Програмні результати навчання): 'принципи побудови систем інтернету речей, технології, які використовуються при їх технічній реалізації.'; 'Розуміти знання технології, принципів організації та функціонування ІоТ, вміти проектувати ІоТ-системи, демонструвати знання мікроконтролерів, платформ налаштування, програмування кінцевих пристроїв, створювати вбудоване та серверне програмне забезпечення. ... Вміти розробляти людино-машинний інтерфейс'"
+    },
+    {
+      "claim": "Explicit prerequisites include computer networks, operating systems, mobile robot operating systems, information systems security, high-level OOP programming, databases, and web resources.",
+      "source_type": "syllabus",
+      "source_title": "Технології інтернет речей — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Пререквізити): 'навички програмування, технології безпечної роботи в комп'ютерних мережах, методи створення баз даних та інтернет-ресурсів, техноогії розроблення алгоритмів і комп'ютерних програм мовами високого рівня із застосуванням об'єктно-орієнтованого програмування... Цей курс базується на дисциплінах комп'ютерні мережі, операційні системи, операційні системи мобільних роботів та безпека інформаційних систем.'"
+    },
+    {
+      "claim": "Section 1 lectures cover 4-layer IoT architecture, standard reference models (ITU-T, IoT World Forum, NIST SP 800-183, IIoT RA), IoT platforms, vendor gateways, smart sensors, Industry 4.0, HTTP/REST/MQTT, and barcodes.",
+      "source_type": "syllabus",
+      "source_title": "Технології інтернет речей — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 1–9): 'Архітектура Інтернету Речей (Рівень датчиків, Мережевий рівень, Рівень обробки даних, Рівень додатків).'; 'Еталонна модель ІоТ від МСЕ-Т. Еталонна модель від Всесвітнього форуму ІоТ. Модель NIST Special Publication 800-183. Модель Industrial Internet of Things Reference Architecture.'; 'Платформа Linux Foundation. Пплатформа AggreGate. Платформа Everyware Cloud.'; 'Основи HTTP. WEB API. Основи REST. ... Деталі архітектури MQTT. Рівні якості обслуговування MQTT.'; 'Лінійні штрихові коди. ... Двовимірні штрихові коди.'"
+    },
+    {
+      "claim": "Section 2 lectures cover short-range and long-range wireless IoT protocols, Wireless Sensor Networks routing, Smart Home, Smart City, Smart Grid, and Big Data clustering.",
+      "source_type": "syllabus",
+      "source_title": "Технології інтернет речей — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 10–18): 'Z-Wave, ZigBee, NFC, RFID, Bluetooth Low Energy, Wi-Fi HaLow.'; 'LoRaWAN, SigFox, NB-IoT, Weightless-P.'; 'Завдання маршрутизації в БСМ.'; 'Системи управління розумним будинком.'; 'Платформи Smart City.'; 'Смарт грід на рівні квартири або будинку.'; 'Обробка і методи аналізу Big Data. ... Алгоритми кластеризації Big Data.'"
+    },
+    {
+      "claim": "Eight laboratories provide practical work with RS232, Cisco Packet Tracer Smart Room/Smart Home modeling and Home Gateway monitoring, microcontroller programming, CoAP/MQTT/AMQP protocol stacks, and Node-RED with dashboard, Modbus, and JavaScript objects.",
+      "source_type": "syllabus",
+      "source_title": "Технології інтернет речей — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лабораторні роботи 1–8): 'Лабораторна робота 1. Інтерфейси обміну даними між ІоТ пристроями. RS232.'; 'Лабораторна робота 3. Побудова моделі «розумної» кімнати за допомогою Cisco Packet Tracer'; 'Лабораторна робота 4. ... навчитися візуальному програмуванню мікроконтролера, реалізація ІоТ-проекту програмуванням.'; 'Лабораторна робота 5. Протоколи ІоТ. Протокол CoAP ... Розглянути протоколи різних рівнів (Lora, IPv6, UDP, MQTT/COAP/AMQP).'; 'Лабораторна робота 6. Основи роботи з Node-RED. ... node-red-dashboard, робота з поштою, розглянути роботу з Modbus, роботу з JS об'єктами та обробку системної інформації.'; 'Лабораторна робота 8. ... виконати моніторінг роботи усіх пристроїв через домашній шлюз'"
+    },
+    {
+      "claim": "MajorDoMo Smart Home platform appears only in an additional bibliography resource.",
+      "source_type": "resource",
+      "source_title": "Додаткова література — п. 8",
+      "evidence_text": "Розділ 4 (Додаткова література, п. 8): 'Smart Home System Major Do Mo, 2021.'"
+    }
+  ],
+  "confidence": "medium"
+}

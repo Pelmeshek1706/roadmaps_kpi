@@ -1,0 +1,386 @@
+{
+"status": "ok",
+"course_name": "Інформаційне забезпечення промислових роботів",
+"course_profile": {
+"one_sentence_summary": "This course prepares specialists to understand, program, and integrate industrial robots within cyber-physical systems using mathematical modeling, computer vision, and machine learning methodologies. ",
+"short_summary": "The course covers the fundamentals of industrial robotics, including kinematics, dynamics, and sensor systems. Students gain practical experience in programming robot trajectories, implementing machine vision with OpenCV, and applying reinforcement learning for robot control using Gymnasium and CoppeliaSim. ",
+"discipline_positioning": [
+"Robotics ",
+"Industrial Automation ",
+"Information Systems "
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "robotics",
+"domain_label": "Robotics",
+"score": 0.9
+},
+{
+"domain_id": "industrial_automation",
+"domain_label": "Industrial Automation",
+"score": 0.8
+},
+{
+"domain_id": "computer_vision",
+"domain_label": "Computer Vision",
+"score": 0.6
+},
+{
+"domain_id": "machine_learning",
+"domain_label": "Machine Learning",
+"score": 0.5
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 8,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Analyzed the official syllabus document, extracting comprehensive details from 18 lecture topics and 8 practical laboratory assignments. "
+},
+"discipline_tags": [
+"Robotics ",
+"Industrial Automation ",
+"Cyber-Physical Systems ",
+"Mechatronics ",
+"Computer Vision ",
+"Reinforcement Learning "
+],
+"topic_tags": {
+"core_concepts": [
+"robot kinematics ",
+"cyber-physical systems ",
+"industrial internet of things ",
+"reinforcement learning "
+],
+"methods_models": [
+"Denavit-Hartenberg method ",
+"forward and inverse kinematics ",
+"Q-function ",
+"computer vision algorithms "
+],
+"data_modalities": [
+"sensor data ",
+"video streams ",
+"spatial coordinates "
+],
+"problem_types": [
+"trajectory planning ",
+"object recognition ",
+"robot navigation ",
+"predictive maintenance "
+],
+"application_domains": [
+"manufacturing ",
+"smart agriculture ",
+"automotive industry ",
+"electronics "
+],
+"engineering_aspects": [
+"sensor integration ",
+"robot control programming ",
+"hardware-software interfacing "
+]
+},
+"technology_tags": {
+"programming_languages": [
+"RAPID ",
+"KRL ",
+"URScript "
+],
+"libraries_frameworks_tools_explicit": [
+"OpenCV ",
+"Gymnasium ",
+"CoppeliaSim ",
+"MATLAB ",
+"Simulink ",
+"RoboDK ",
+"ROS "
+],
+"systems_platforms_explicit": [
+"Linux ",
+"SCADA ",
+"Gazebo "
+],
+"technologies_inferred_strong": [
+"Python "
+],
+"technologies_mentioned_in_resources_only": []
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Basic Programming",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Базові знання з програмування "
+],
+"evidence": [
+"Базові знання з програмування "
+]
+},
+{
+"skill_id": "discrete_mathematics",
+"skill_label": "Discrete Mathematics",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"дискретної математики "
+],
+"evidence": [
+"базові знання з теорії алгоритмів та дискретної математики "
+]
+},
+{
+"skill_id": "computer_networks",
+"skill_label": "Computer Networks",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"комп'ютерних мереж "
+],
+"evidence": [
+"базові знання з моделювання, програмування, комп'ютерних мереж "
+]
+},
+{
+"skill_id": "os_administration",
+"skill_label": "Operating System Administration",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"вміти користуватися комп'ютером на рівні адміністратора "
+],
+"evidence": [
+"вміти користуватися комп'ютером на рівні адміністратора "
+]
+},
+{
+"skill_id": "algorithm_theory",
+"skill_label": "Algorithm Theory",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"теорії алгоритмів "
+],
+"evidence": [
+"базові знання з теорії алгоритмів "
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "robot_trajectory_programming",
+"skill_label": "Robot Trajectory Programming",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Програмування траєкторій руху робота-маніпулятора "
+],
+"evidence": [
+"отримати практичні навички моделювання та програмування траєкторій руху робота в спеціалізованому імітаційному програмному середовищі CoppeliaSim. "
+]
+},
+{
+"skill_id": "kinematics_modeling",
+"skill_label": "Kinematics Modeling",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"розрахунку прямої та оберненої кінематики "
+],
+"evidence": [
+"Вивчити основні принципи кінематики роботів-маніпуляторів, методи розрахунку прямої та оберненої кінематики "
+]
+},
+{
+"skill_id": "sensor_integration",
+"skill_label": "Sensor Integration",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інтеграції, налаштування та програмного керування рухом мобільного (колісного) робота "
+],
+"evidence": [
+"Отримати практичні навички їх інтеграції, налаштування та програмного керування рухом мобільного (колісного) робота. "
+]
+},
+{
+"skill_id": "machine_vision_implementation",
+"skill_label": "Machine Vision Implementation",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Основи машинного зору з використанням бібліотеки OpenCV "
+],
+"evidence": [
+"отримати навички обробки зображень, розпізнавання об'єктів та їхнього положення. "
+]
+},
+{
+"skill_id": "reinforcement_learning_application",
+"skill_label": "Reinforcement Learning Application",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Реалізація алгоритмів навчання з підкріпленням для керування роботом "
+],
+"evidence": [
+"Реалізувати алгоритм навчання з підкріпленням для вирішення конкретного завдання. "
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Understand the varieties and components of industrial robots. ",
+"Comprehend mathematical models of robotic movement, including forward and inverse kinematics. ",
+"Understand the principles of reinforcement learning including state, value function, and Q-function. "
+],
+"practical_implementation": [
+"Program robotic manipulators for technological operations on conveyor lines. ",
+"Integrate sensors and actuators for mobile robot control. ",
+"Implement computer vision algorithms using OpenCV for object recognition and positioning. "
+],
+"analysis_validation": [
+"Analyze sensor data for industrial monitoring and control. "
+],
+"architecture_design": [
+"Design robotic production complexes with adaptive control elements utilizing machine vision. "
+],
+"research_and_prototyping": [
+"Develop and simulate autonomous agents using reinforcement learning in the Gymnasium-Robotics environment. "
+]
+},
+"practical_components": {
+"lab_formats": [
+"Simulation-based modeling ",
+"Scripted robot programming ",
+"Systems integration exercises "
+],
+"expected_artifacts": [
+"Simulation models in CoppeliaSim ",
+"Computer vision scripts utilizing OpenCV ",
+"Trained reinforcement learning agents via Gymnasium ",
+"Electronic lab reports "
+],
+"implementation_tasks": [
+"Calculate direct and inverse kinematics trajectories ",
+"Process images and recognize objects via video stream ",
+"Synchronize robotic manipulators with a moving conveyor line ",
+"Configure virtual environments and agents for ML tasks "
+],
+"engineering_practices": [
+"Adaptive control system design ",
+"Sensor signal filtering ",
+"Software-hardware synchronization "
+]
+},
+"curricular_relations": [
+{
+"from_id": "kinematics_modeling",
+"to_id": "robot_trajectory_programming",
+"from_label": "Kinematics Modeling",
+"to_label": "Robot Trajectory Programming",
+"relation": "enables",
+"reason": "Calculations of forward and inverse kinematics are required to properly model and program robot movement paths in simulation. "
+},
+{
+"from_id": "machine_vision_implementation",
+"to_id": "robot_trajectory_programming",
+"from_label": "Machine Vision Implementation",
+"to_label": "Robot Trajectory Programming",
+"relation": "extends",
+"reason": "Machine vision allows the robot to recognize objects in the video stream and perform manipulations based on visual feedback. "
+},
+{
+"from_id": "programming_basics",
+"to_id": "machine_vision_implementation",
+"from_label": "Basic Programming",
+"to_label": "Machine Vision Implementation",
+"relation": "enables",
+"reason": "Programming capabilities are fundamental to writing scripts utilizing the OpenCV library for object recognition. "
+},
+{
+"from_id": "algorithm_theory",
+"to_id": "reinforcement_learning_application",
+"from_label": "Algorithm Theory",
+"to_label": "Reinforcement Learning Application",
+"relation": "supports",
+"reason": "Knowledge of algorithms is required to implement reinforcement learning solutions within the Gymnasium environment. "
+},
+{
+"from_id": "sensor_integration",
+"to_id": "machine_vision_implementation",
+"from_label": "Sensor Integration",
+"to_label": "Machine Vision Implementation",
+"relation": "applies_to",
+"reason": "Camera feeds act as complex sensor arrays whose signals must be integrated to enable visual processing and subsequent machine vision implementation. "
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"The architecture and kinematics of industrial robots and their integration into modern automation processes. ",
+"The underlying mathematical principles of robotic motion, including Denavit-Hartenberg models. "
+],
+"what_student_can_build": [
+"Computer vision pipelines for object recognition and positional tracking using OpenCV. ",
+"Simulated robotic workspaces implementing trajectory planning and control with CoppeliaSim. ",
+"Basic reinforcement learning agents for environmental interaction using Gymnasium. "
+],
+"what_student_can_apply": [
+"Sensors and actuators for data gathering and mobile robot navigation. ",
+"Visual and script-based programming methods for automating industrial tasks on conveyor systems. "
+]
+},
+"evidence": [
+{
+"claim": "The course encompasses a significant practical component using specific software libraries and simulation environments.",
+"source_type": "syllabus",
+"source_title": "Силабус",
+"evidence_text": "Отримати практичні навички моделювання та програмування траєкторій руху робота в спеціалізованому імітаційному програмному середовищі CoppeliaSim. "
+},
+{
+"claim": "Machine vision and reinforcement learning are explicitly taught through lab assignments.",
+"source_type": "lab",
+"source_title": "Перелік лабораторних робіт",
+"evidence_text": "Вивчити принципи інтеграції бібліотеки OpenCV з імітаційним середовищем CoppeliaSim. Ознайомитись з основними принципами навчання з підкріпленням ... за допомогою бібліотеки Gymnasium-Robotics. "
+},
+{
+"claim": "Prerequisite knowledge includes administration, discrete math, and computer networks.",
+"source_type": "syllabus",
+"source_title": "Пререквізити",
+"evidence_text": "вміти користуватися комп'ютером на рівні адміністратора, базові знання з теорії алгоритмів та дискретної математики, базові знання з моделювання, програмування, комп'ютерних мереж... "
+}
+],
+"confidence": "high"
+}

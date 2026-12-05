@@ -1,0 +1,610 @@
+{
+  "status": "ok",
+  "course_name": "Development of VR/AR Applications",
+  "course_profile": {
+    "one_sentence_summary": "This course teaches the design and implementation of virtual, augmented, and mixed reality applications for Meta Quest using Unity and C#, covering 3D scenes, spatial interaction, mixed reality safety, external API integration, and real-time multiplayer architecture.",
+    "short_summary": "An undergraduate elective course focused on component-based software engineering and interactive development for VR, AR, and Mixed Reality (MR) devices, with primary specialization on Meta Quest and the Unity engine. Students study VR/AR hardware and optics, C#/.NET scripting in Unity, 3D scene and physics fundamentals, Unity XR architecture (OpenXR, XR Interaction Toolkit, Meta XR All-in-One SDK), motion and gaze tracking, spatial UI design, mixed reality safety guidelines (passthrough, physical boundaries, occlusion, Depth API, shared spatial anchors, accessibility), and multiplayer networking with Photon Fusion. Across seven progressive laboratory works, students analyze existing VR prototypes, construct animated 3D scenes with Blender assets and physics, deploy interactive Meta Quest VR scenes with grabbing and UI, add surface-based AR mode, and integrate external APIs.",
+    "discipline_positioning": [
+      "Virtual, Augmented, and Mixed Reality (XR) Development",
+      "Game Engine and Interactive 3D Application Development",
+      "Spatial Human-Computer Interaction (HCI)",
+      "Component-Based Software Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "xr_vr_ar_development",
+      "domain_label": "VR/AR and Mixed Reality Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "game_engine_development",
+      "domain_label": "Game Engine and 3D Interactive Development",
+      "score": 0.85
+    },
+    {
+      "domain_id": "human_computer_interaction",
+      "domain_label": "Spatial UI/UX and Human-Computer Interaction",
+      "score": 0.7
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Component-Based Software Engineering",
+      "score": 0.55
+    },
+    {
+      "domain_id": "multiplayer_networking",
+      "domain_label": "Real-Time Multiplayer Networking",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a single 13-page official university syllabus containing course description, knowledge and skill objectives, prerequisites, 18 lecture outlines with self-study topics, 7 laboratory work descriptions, assessment structure, bibliography, and Appendix 1 with 59 theoretical exam questions. External materials on Google Classroom were not accessible. Note a minor internal discrepancy in the syllabus: Section 3 lists Lab 7 as implementing multiplayer in a shared VR space, whereas Section 5's detailed lab schedule lists Lab 6 as AR mode implementation and Lab 7 as external API integration."
+  },
+  "discipline_tags": [
+    "Virtual Reality (VR)",
+    "Augmented Reality (AR)",
+    "Mixed Reality (MR)",
+    "Game Engine Development",
+    "3D Interactive Systems",
+    "Human-Computer Interaction (HCI)",
+    "Spatial Computing",
+    "Component-Based Software Engineering",
+    "Real-Time Multiplayer Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "VR, AR, and MR taxonomy",
+      "6DOF motion tracking and headset classification",
+      "VR optics and display parameters (FoV, IPD, SweetSpot, God rays, foveated rendering)",
+      "Component-based architecture and MonoBehaviour lifecycle",
+      "Game Loop, physics, gravity, and collision detection",
+      "OpenXR standardization and XR Plug-in Management",
+      "Passthrough mode and natural vision trade-offs",
+      "Physical boundaries (Guardian) and VR/MR Scene",
+      "Occlusion and Depth API",
+      "Shared spatial anchors",
+      "VR/AR accessibility and inclusive design",
+      "Real-time multiplayer modes (Hosted, Server, Shared)"
+    ],
+    "methods_models": [
+      "C# scripting in Unity and .NET memory management",
+      "3D scene modeling, lighting, materials, and animation scripting",
+      "First-person character movement and camera controls",
+      "Grab, poke, gaze, and gesture spatial interactions (XRGrabInteractable)",
+      "Head, hand, body, face, eye, and voice input handling",
+      "Surface-based AR 3D object placement and interactive state changes",
+      "External service integration via API",
+      "Multiplayer synchronization with Photon Fusion (compared with PUN and Bolt)"
+    ],
+    "data_modalities": [
+      "3D models, materials, and scene assets",
+      "6DOF spatial tracking streams (head, hands, body, face, eye gaze)",
+      "Real-world physical surface and depth data (Passthrough / Depth API)",
+      "Voice and text user input",
+      "External service API responses",
+      "Real-time multiplayer state and shared spatial anchor data"
+    ],
+    "problem_types": [
+      "Standalone VR application design and deployment for Meta Quest",
+      "Interactive 3D scene construction and physics simulation",
+      "Spatial UI/UX and multimodal VR interaction design",
+      "Safe user movement and virtual-physical occlusion in mixed reality",
+      "Surface-anchored AR visualization and interaction",
+      "Co-located and remote multi-user VR synchronization",
+      "External data retrieval via APIs inside VR interfaces"
+    ],
+    "application_domains": [
+      "Enterprise training and business AR/VR",
+      "Consumer and everyday VR applications",
+      "Education (immersive virtual reality)",
+      "Medical rehabilitation"
+    ],
+    "engineering_aspects": [
+      "Unity Hub project setup and Meta Quest build pipeline",
+      "3D asset import (Blender, Unity Asset Store) and material assignment",
+      "Component coupling analysis and MonoBehaviour callback design",
+      "Mixed reality safety guideline compliance",
+      "Multiplayer latency minimization and scalability",
+      "VR application testing in Unity"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Unity",
+      ".NET",
+      "Unity Hub",
+      "Unity Asset Store",
+      "Unity XR",
+      "OpenXR",
+      "Unity XR Interaction Toolkit",
+      "Meta XR All-in-One SDK",
+      "Depth API",
+      "Photon Fusion",
+      "Photon PUN",
+      "Photon Bolt",
+      "Blender",
+      "Unreal Engine"
+    ],
+    "systems_platforms_explicit": [
+      "Meta Quest",
+      "Horizon OS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання принципів роботи операційних систем"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Для успішного засвоєння дисципліни студент повинен мати базові знання принципів роботи операційних систем, основ програмування, об'єктно-орієнтованого програмування, а також знання та навички роботи з базами даних.'"
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'студент повинен мати базові знання принципів роботи операційних систем, основ програмування, об'єктно-орієнтованого програмування'"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "об'єктно-орієнтованого програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'основ програмування, об'єктно-орієнтованого програмування, а також знання та навички роботи з базами даних.'"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "знання та навички роботи з базами даних"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'а також знання та навички роботи з базами даних.'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "vr_ar_mr_hardware_and_concepts",
+      "skill_label": "VR/AR/MR Concepts and Headset Hardware Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Принципів роботи пристроїв віртуальної та доповненої реальності",
+        "Основні характеристики VR шоломів та технології які застосовуються в VR пристроях"
+      ],
+      "evidence": [
+        "Розділ 1 (Знання): 'Принципів роботи пристроїв віртуальної та доповненої реальності'",
+        "Розділ 5 (Лекції 3–4): 'Сучасні пристрої для VR та AR. Технологічні відмінності.'; 'Як влаштований та працює VR-шолом. Основні характеристики VR шоломів та технології які застосовуються в VR пристроях.'",
+        "Розділ 5 (ЛР 1): 'По вибраній темі зібрати прототипи існуючих застосунків. Проаналізувати технології які використані в застосунку.'"
+      ]
+    },
+    {
+      "skill_id": "csharp_scripting_for_unity",
+      "skill_label": "C# Scripting for Unity (.NET and MonoBehaviour)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мова програмування C# для Unity",
+        "C#-scripts в Unity проекті",
+        "Робота зі скриптами в Unity. Об'єкт MonoBehaviours. Використання Callbacks",
+        "Написання скрипта для анімації об'єкта"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 5–6, 8): 'Що є C#. Unity і .Net. Архітектура .Net, синтаксис, типи даних по значенню та по посиланню, оператори, цикли, виділеня пам'яті, сборщик мусору.'; 'C#-scripts в Unity проекті. Клас GameManager. Player Scripts'; 'Робота зі скриптами в Unity. Об'єкт MonoBehaviours. Використання Callbacks'",
+        "Розділ 5 (ЛР 2): 'Написання скрипта для анімації об'єкта.'"
+      ]
+    },
+    {
+      "skill_id": "unity_3d_scene_development",
+      "skill_label": "Unity 3D Scene Composition, Assets, and Physics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використовувати 3D-моделі при побудові VR застосунків",
+        "Проектувати застосунки для реалізації на ігрових рушіях, наприклад, Unity",
+        "Визначення зіткнень, гравітація, границі тіл",
+        "Реалізація простої 3D сцени в Unity",
+        "Керування гравцем"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 8–9): 'Сцена. Game Object та робота з ним. Робота з компонентами. Assets Manging. Збірка Unity проекту.'; 'Game loops в Unity. Player input. Визначення зіткнень, гравітація, границі тіл. ... Рушій підтримки фізики об'єктів.'",
+        "Розділ 5 (ЛР 2–3): 'Створити просту сцену з 3D-об'єктами та світлом.'; 'Імпортувати об'єкти з Blender або з безкоштовних наборів 3D об'єктів та структур. Додати до нього матеріали (метал, скло, тканина, т.д.). Додати персонажа, який може пересуватися по світу. Добавити камеру від першої особи персонаж може «оглядатися»'"
+      ]
+    },
+    {
+      "skill_id": "unity_xr_meta_quest_setup",
+      "skill_label": "Unity XR Architecture and Meta Quest VR Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура XR Plug-in Management: Provider Plug-ins, XRLoader. XR Subsystems",
+        "Розробка VR для Meta Quest",
+        "Огляд Open XR. Огляд Unity XR Interaction Toolkit. Огляд Meta XR All-in-One SDK",
+        "Створити новий проект для запуску на MetaQuest"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 10–11): 'Архітектура XR Plug-in Management: Provider Plug-ins, XRLoader. XR Subsystems: Display Subsystem, Input Subsystem, Mesh/Plane Subsystems'; 'Особливості розробки для Meta Quest VR. Короткий огляд Open XR. Огляд Unity XR Interaction Toolkit. Огляд Meta XR All-in-One SDK.'",
+        "Розділ 5 (ЛР 4): 'Створити новий проект для запуску на MetaQuest. В проекті реалізувати сцену 3D як у попередній лабораторній. Додати можливість оглядатися в цій сцені в шоломі.'"
+      ]
+    },
+    {
+      "skill_id": "vr_motion_tracking_and_interaction",
+      "skill_label": "VR Motion Tracking and Spatial Object Interaction",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використовувати всі доступні можливості системи трекінгу рухів (голови, рук та тіла) для організації взаємодії користувача з застосунком",
+        "Використання модуля XRGrabInteractable. Взаємодія торканням (Poke interaction), Взаємодія поглядом (Gaze interaction)",
+        "Додати можливість брати об'єкти в руки та кидати їх",
+        "Додати жести та взаємодію з об'єктами"
+      ],
+      "evidence": [
+        "Розділ 1 (Уміння): 'Використовувати всі доступні можливості системи трекінгу рухів (голови, рук та тіла) для організації взаємодії користувача з застосунком.'",
+        "Розділ 5 (Лекція 12): 'Взаємодія з об'єктами VR світу. Використання модуля XRGrabInteractable. Взаємодія торканням (Poke interaction), Взаємодія поглядом (Gaze interaction).'",
+        "Розділ 5 (ЛР 4–5): 'Додати можливість брати об'єкти в руки та кидати їх.'; 'Додати жести та взаємодію з об'єктами. При наведені погляду на об'єкт має показуватися інформаційне вікно.'"
+      ]
+    },
+    {
+      "skill_id": "vr_user_interface_design",
+      "skill_label": "Virtual Reality User Interface (UI) Design and Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проектувати користувацький інтерфейс для застосунків віртуальної реальності",
+        "Користувацький інтерфейс для VR",
+        "добавити меню та UI у VR"
+      ],
+      "evidence": [
+        "Розділ 1 (Уміння): 'Проектувати користувацький інтерфейс для застосунків віртуальної реальності.'",
+        "Розділ 5 (Лекція 12): 'Реалізація форму у VR/AR. ... Взаємодія з UI елементам. проблеми'",
+        "Розділ 5 (ЛР 5): 'До проекта виконаного у попередній лабораторній роботі добавити меню та UI у VR. ... При наведені погляду на об'єкт має показуватися інформаційне вікно.'"
+      ]
+    },
+    {
+      "skill_id": "mixed_reality_passthrough_and_safety",
+      "skill_label": "Mixed Reality Passthrough, Occlusion, and Spatial Safety Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Режим прозорості та безпека руху користувача при використанні VR/AR застосунку",
+        "Глибина та підходи до організації перетину віртуальних об'єктів з реальними (оклюзія)",
+        "Границі фізичної зони у VR. VR сцена",
+        "Оклюзія, Scene та Depth API"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 13–14): 'Режим прозорості в порівнянні з природним баченням. Обмеження поля зору. Переміщення користувачів по реальній кімнаті з режимом прозорості... Глибина та підходи до організації перетину віртуальних об'єктів з реальними (оклюзія).'; 'Поняття границі (Boundary) реальної області для переміщення. ... Використання сцени та врахування границь при розробці VR/AR застосунку'",
+        "Додаток 1 (питання 51): 'Safety guidelines. Оклюзія, Scene та Depth API'"
+      ]
+    },
+    {
+      "skill_id": "ar_surface_placement_and_interaction",
+      "skill_label": "Augmented Reality Surface Placement and Object Interaction",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація AR",
+        "переключення у режим AR, коли 3D-об'єкти відображаються на реальних поверхнях"
+      ],
+      "evidence": [
+        "Розділ 5 (ЛР 6): 'До існуючого проекту добавити переключення у режим AR, коли 3D-об'єкти відображаються на реальних поверхнях, наприклад при наведенні камери на підлогу або стіл відображається 3D об'єкт. Додати можливість взаємодіяти з цим об'єктом в результаті чого він змінює колір або форму, або запускається анімація.'"
+      ]
+    },
+    {
+      "skill_id": "vr_accessibility_design",
+      "skill_label": "Accessibility Design for VR/AR Applications",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Доступність (забезпечення можливості роботи користувачам з вадами)",
+        "Основні принципи при організації віртуального досвіду доступного для всіх"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 16): 'Групи обмеження. Основні принципи при організації віртуального досвіду доступного для всіх. Фізичні дії. Візуальні та сенсорні елементи. Взаємодія людей з цільовими віртуальними об'єктами. Субтитри. Загальні вимоги для забезпечення доступності.'"
+      ]
+    },
+    {
+      "skill_id": "vr_external_api_integration",
+      "skill_label": "External Service and API Integration in VR Applications",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтегрувати VR застосунки з зовнішніми сервісами",
+        "Інтеграція з зовнішніми сервісами",
+        "підтягування та відображення інформації в інформаційному повідомленні із зовнішнього сервісу API"
+      ],
+      "evidence": [
+        "Розділ 1 (Опис та Уміння): 'реалізують простий VR застосунок для Meta Quest який буде також взаємодіяти з зовнішніми сервісами через API.'; 'Інтегрувати VR застосунки з зовнішніми сервісами.'",
+        "Розділ 5 (ЛР 7): 'До проекта реалізованого у попередніх лабораторних добавити підтягування та відображення інформації в інформаційному повідомленні із зовнішнього сервісу API.'"
+      ]
+    },
+    {
+      "skill_id": "multiplayer_vr_networking_photon",
+      "skill_label": "Multiplayer VR/AR Networking and Shared Spatial Anchors (Photon Fusion)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Спільні просторові якорі при роботі кількох користувачів у одному VR просторі",
+        "Багатокористувацький режим",
+        "Використання Photon Fusion для забезпечення взаємодії користувачів"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 15, 17–18): 'Багатокористувацький режим з повністю віддаленим, локальним або змішаним типом користувачів. Спільні опорні точки.'; 'Real-Time Multiplayer Architecture. Масштабованість та мінімізація затримки у багатокористувацькому режимі.'; 'Огляд бібліотеки Fusion. Використання Hosted та Server режимів. Shared Mode в багатокористувацьому режимі у VR/AR. Порівняння PUN, Bolt & Fusion. Основи використання Fusion.'"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Differentiate VR, AR, and MR technologies, headset architectures (mobile, standalone, tethered), tracking degrees of freedom (6DOF), optical and display parameters (FoV, IPD, lenses, refresh rate, foveated rendering), and game engine licensing trade-offs (Unity vs. Unreal Engine).",
+      "Explain Unity's component-based architecture, C#/.NET runtime concepts (value vs. reference types, memory allocation, garbage collection), MonoBehaviour lifecycle callbacks, and the Unity XR Plug-in Management and OpenXR subsystem stack.",
+      "Articulate mixed reality safety and accessibility principles, including passthrough limitations, physical boundaries (Guardian), Scene and Depth API occlusion, shared spatial anchors, and sensory/physical accommodations.",
+      "Compare real-time multiplayer architectures for VR/AR (Hosted, Server, Shared Mode) and networking frameworks (Photon Fusion vs. PUN and Bolt)."
+    ],
+    "practical_implementation": [
+      "Create and configure Unity 3D projects, import 3D models from Blender or asset libraries, apply materials and lighting, write C# animation and game-loop scripts, and implement first-person movement with physics and collisions.",
+      "Configure and deploy standalone VR projects for Meta Quest using Unity XR, OpenXR, Unity XR Interaction Toolkit, and Meta XR All-in-One SDK.",
+      "Implement spatial user interactions and VR interfaces including object grabbing/throwing (XRGrabInteractable), poke/gaze/gesture interactions, VR menus, and gaze-triggered informational windows.",
+      "Add an AR passthrough mode that renders interactive 3D objects on real-world surfaces (changing color, shape, or animation on interaction) and fetch external service data via API into VR informational displays."
+    ],
+    "analysis_validation": [
+      "Analyze existing VR/AR application prototypes to identify underlying technologies, interaction patterns, and accessibility gaps.",
+      "Evaluate mixed reality safety risks—such as restricted FoV, occlusion mismatches, unbounded spaces, and co-located multi-user collisions—and select appropriate mitigations.",
+      "Test VR applications in Unity to verify interaction responsiveness, boundary behavior, and external API data display."
+    ],
+    "architecture_design": [
+      "Design component-based VR/AR client modules in Unity with structured C# classes (e.g., GameManager, Player Scripts) and low component coupling.",
+      "Architect VR/AR applications integrating local tracking, spatial UI, real-world scene geometry, external APIs, and multi-user spatial anchors."
+    ],
+    "research_and_prototyping": [
+      "Collect and benchmark domain-specific VR application prototypes before building a progressive multi-stage Unity VR/AR prototype for Meta Quest."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Seven progressive hands-on laboratory works building an end-to-end Unity VR/AR project for Meta Quest (18 classroom hours plus 50 self-study hours)",
+      "Two-stage laboratory defense consisting of an admission task followed by defense with a mandatory electronic laboratory report",
+      "Modular control work conducted after Sections 1-2 and Labs 1-4"
+    ],
+    "expected_artifacts": [
+      "Analytical review of existing VR application prototypes and their technology stacks (Lab 1)",
+      "Configured Unity 3D scene project with lighting, imported Blender/3D assets, materials, C# animation scripts, and first-person character controller (Labs 2-3)",
+      "Standalone Meta Quest VR Unity project supporting headset look-around, grabbing/throwing physics, VR menus/UI, gestures, and gaze-triggered info windows (Labs 4-5)",
+      "AR mode extension rendering interactive 3D objects on real surfaces with color/shape/animation feedback (Lab 6)",
+      "External API integration displaying live remote data inside VR info UI (Lab 7)",
+      "Electronic laboratory reports submitted for defense"
+    ],
+    "implementation_tasks": [
+      "Gather and analyze existing VR application prototypes and their underlying technologies on a chosen topic (Lab 1)",
+      "Install Unity Hub, create a 3D scene with objects and lighting, and write a C# object animation script (Lab 2)",
+      "Import 3D assets from Blender or free packs, apply materials (metal, glass, fabric), and implement a movable first-person character with look-around camera and collisions (Lab 3)",
+      "Create a Meta Quest VR project replicating the 3D scene with headset look-around and grabbing/throwing object interaction (Lab 4)",
+      "Add VR menus and UI, gesture-based object interaction, and gaze-activated informational windows to the VR project (Lab 5)",
+      "Add switching into AR mode to place 3D objects on real surfaces (floor, table) with interactive color, shape, or animation triggers (Lab 6)",
+      "Integrate external API calls to fetch and render remote information inside the VR informational UI (Lab 7)"
+    ],
+    "engineering_practices": [
+      "Iterative feature layering onto a single evolving Unity VR/AR codebase across Labs 2-7",
+      "3D asset pipeline integration from Blender and asset stores into Unity",
+      "Component-based C# scripting and MonoBehaviour lifecycle management",
+      "Target-device deployment and interactive testing for Meta Quest",
+      "Applying VR/MR safety, boundary, and accessibility guidelines"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "csharp_scripting_for_unity",
+      "from_label": "Programming Fundamentals",
+      "to_label": "C# Scripting for Unity (.NET and MonoBehaviour)",
+      "relation": "enables",
+      "reason": "Core programming syntax, loops, operators, and data types enable writing C# scripts in Unity."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "csharp_scripting_for_unity",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "C# Scripting for Unity (.NET and MonoBehaviour)",
+      "relation": "enables",
+      "reason": "OOP principles underpin C#/.NET classes, MonoBehaviour inheritance, GameManager structures, and component-based Unity architecture."
+    },
+    {
+      "from_id": "csharp_scripting_for_unity",
+      "to_id": "unity_3d_scene_development",
+      "from_label": "C# Scripting for Unity (.NET and MonoBehaviour)",
+      "to_label": "Unity 3D Scene Composition, Assets, and Physics",
+      "relation": "supports",
+      "reason": "C# scripts drive object animation, player input handling, game loops, and physics-based interactions inside Unity 3D scenes."
+    },
+    {
+      "from_id": "operating_systems_basics",
+      "to_id": "unity_xr_meta_quest_setup",
+      "from_label": "Operating Systems Fundamentals",
+      "to_label": "Unity XR Architecture and Meta Quest VR Configuration",
+      "relation": "supports",
+      "reason": "Operating system fundamentals support understanding Horizon OS, developer mode, and platform-specific Unity builds for Meta Quest."
+    },
+    {
+      "from_id": "vr_ar_mr_hardware_and_concepts",
+      "to_id": "unity_xr_meta_quest_setup",
+      "from_label": "VR/AR/MR Concepts and Headset Hardware Analysis",
+      "to_label": "Unity XR Architecture and Meta Quest VR Configuration",
+      "relation": "supports",
+      "reason": "Understanding 6DOF tracking, headset types, and display/input hardware informs XR Plug-in Management and Meta XR SDK configuration."
+    },
+    {
+      "from_id": "unity_3d_scene_development",
+      "to_id": "unity_xr_meta_quest_setup",
+      "from_label": "Unity 3D Scene Composition, Assets, and Physics",
+      "to_label": "Unity XR Architecture and Meta Quest VR Configuration",
+      "relation": "enables",
+      "reason": "3D scenes, materials, and physics built in Labs 2-3 are ported into a standalone Meta Quest XR project in Lab 4."
+    },
+    {
+      "from_id": "unity_xr_meta_quest_setup",
+      "to_id": "vr_motion_tracking_and_interaction",
+      "from_label": "Unity XR Architecture and Meta Quest VR Configuration",
+      "to_label": "VR Motion Tracking and Spatial Object Interaction",
+      "relation": "enables",
+      "reason": "OpenXR, XR Interaction Toolkit, and Meta XR SDK provide the input subsystems and XRGrabInteractable components needed for hand, gaze, and gesture interaction."
+    },
+    {
+      "from_id": "vr_motion_tracking_and_interaction",
+      "to_id": "vr_user_interface_design",
+      "from_label": "VR Motion Tracking and Spatial Object Interaction",
+      "to_label": "Virtual Reality User Interface (UI) Design and Implementation",
+      "relation": "enables",
+      "reason": "Poke, gaze, and gesture tracking mechanisms enable interacting with VR menus, forms, and gaze-triggered informational windows."
+    },
+    {
+      "from_id": "mixed_reality_passthrough_and_safety",
+      "to_id": "ar_surface_placement_and_interaction",
+      "from_label": "Mixed Reality Passthrough, Occlusion, and Spatial Safety Design",
+      "to_label": "Augmented Reality Surface Placement and Object Interaction",
+      "relation": "supports",
+      "reason": "Passthrough, Scene understanding, and Depth/occlusion principles support rendering and interacting with 3D objects on real physical surfaces in Lab 6."
+    },
+    {
+      "from_id": "vr_user_interface_design",
+      "to_id": "vr_accessibility_design",
+      "from_label": "Virtual Reality User Interface (UI) Design and Implementation",
+      "to_label": "Accessibility Design for VR/AR Applications",
+      "relation": "extends",
+      "reason": "Accessibility guidelines extend VR UI and interaction design with subtitles and visual, sensory, and physical accommodations."
+    },
+    {
+      "from_id": "vr_user_interface_design",
+      "to_id": "vr_external_api_integration",
+      "from_label": "Virtual Reality User Interface (UI) Design and Implementation",
+      "to_label": "External Service and API Integration in VR Applications",
+      "relation": "supports",
+      "reason": "VR informational UI windows built in Lab 5 are used in Lab 7 to display data retrieved from external API services."
+    },
+    {
+      "from_id": "mixed_reality_passthrough_and_safety",
+      "to_id": "multiplayer_vr_networking_photon",
+      "from_label": "Mixed Reality Passthrough, Occlusion, and Spatial Safety Design",
+      "to_label": "Multiplayer VR/AR Networking and Shared Spatial Anchors (Photon Fusion)",
+      "relation": "supports",
+      "reason": "Spatial safety guidelines and shared spatial anchors underpin safe co-located and mixed multi-user collaboration implemented with Photon Fusion."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How VR, AR, and MR headsets work (6DOF tracking, displays, lenses, FoV, passthrough) and how Unity XR, OpenXR, XR Interaction Toolkit, and Meta XR SDK structure XR apps.",
+      "How to design safe and accessible mixed reality experiences accounting for physical boundaries, occlusion, Depth API, and user limitations.",
+      "How real-time multiplayer VR/AR architectures operate using shared spatial anchors and Photon Fusion (Hosted, Server, and Shared modes)."
+    ],
+    "what_student_can_build": [
+      "Interactive 3D scenes in Unity with imported Blender assets, materials, lighting, physics collisions, first-person movement, and C# animation scripts.",
+      "A standalone Meta Quest VR/AR application featuring object grabbing/throwing, gesture and gaze interactions, VR menus and info panels, surface-anchored AR mode, and external API data integration."
+    ],
+    "what_student_can_apply": [
+      "Component-based C#/.NET scripting and MonoBehaviour callbacks to architect interactive Unity VR/AR client modules.",
+      "XR interaction toolkits, mixed reality safety guidelines, and external API integration patterns when building client-side VR/AR components within larger software systems."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on designing and developing VR/AR applications for Meta Quest using Unity, including component-based architecture and external API integration.",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1 (Опис та предмет дисципліни): 'При проходженні даної дисципліни студенти познайомляться з підходами в проектуванні та розробці VR/AR застосунків зі спеціалізацією для MetaQuest з використанням Unity. На лабораторних заняттях студенти виконають проектування програмної системи та реалізують простий VR застосунок для Meta Quest який буде також взаємодіяти з зовнішніми сервісами через API. ... Основні поняття розробки VR/AR застосунків, розробки та підтримки компонентно-базованих систем.'"
+    },
+    {
+      "claim": "Explicit prerequisites are operating systems, programming fundamentals, object-oriented programming, and databases.",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Пререквізити): 'Для успішного засвоєння дисципліни студент повинен мати базові знання принципів роботи операційних систем, основ програмування, об'єктно-орієнтованого програмування, а також знання та навички роботи з базами даних.'"
+    },
+    {
+      "claim": "Lectures cover C#/.NET for Unity, Unity vs. Unreal Engine, MonoBehaviour and Unity physics, Unity XR/OpenXR, XR Interaction Toolkit, Meta XR All-in-One SDK, and VR UI interactions (grab, poke, gaze).",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 5–12): 'Що є C#. Unity і .Net.'; 'Знайомство з Unity та Unreal.'; 'Робота зі скриптами в Unity. Об'єкт MonoBehaviours. Використання Callbacks'; 'Визначення зіткнень, гравітація, границі тіл. ... Рушій підтримки фізики об'єктів.'; 'Архітектура XR Plug-in Management: Provider Plug-ins, XRLoader. XR Subsystems'; 'Особливості розробки для Meta Quest VR. Короткий огляд Open XR. Огляд Unity XR Interaction Toolkit. Огляд Meta XR All-in-One SDK.'; 'Використання модуля XRGrabInteractable. Взаємодія торканням (Poke interaction), Взаємодія поглядом (Gaze interaction).'"
+    },
+    {
+      "claim": "Mixed reality safety, passthrough, occlusion, physical boundaries, shared spatial anchors, accessibility, and Photon Fusion multiplayer are core lecture topics.",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 13–18): 'Режим прозорості та безпека руху користувача при використанні VR/AR застосунку ... Глибина та підходи до організації перетину віртуальних об'єктів з реальними (оклюзія).'; 'Поняття границі (Boundary) реальної області для переміщення.'; 'Спільні просторові якорі при роботі кількох користувачів у одному VR просторі'; 'Доступність (забезпечення можливості роботи користувачам з вадами)'; 'Real-Time Multiplayer Architecture.'; 'Огляд бібліотеки Fusion. Використання Hosted та Server режимів. Shared Mode в багатокористувацьому режимі у VR/AR. Порівняння PUN, Bolt & Fusion.'"
+    },
+    {
+      "claim": "Seven progressive laboratories build from prototype analysis and 3D Unity scenes (with Blender assets) to Meta Quest VR interaction, VR UI, AR surface mode, and external API integration.",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лабораторні заняття 1–7): 'Лабораторна робота 2. ... Установка Unity Hub та створення проекту. Створити просту сцену з 3D-об'єктами та світлом. Написання скрипта для анімації об'єкта.'; 'Лабораторна робота 3. ... Імпортувати об'єкти з Blender ... Додати персонажа, який може пересуватися по світу.'; 'Лабораторна робота 4. ... Створити новий проект для запуску на MetaQuest. ... Додати можливість брати об'єкти в руки та кидати їх.'; 'Лабораторна робота 5. ... добавити меню та UI у VR. Додати жести та взаємодію з об'єктами.'; 'Лабораторна робота 6. Реалізація AR. До існуючого проекту добавити переключення у режим AR, коли 3D-об'єкти відображаються на реальних поверхнях'; 'Лабораторна робота 7. Інтеграція з зовнішніми сервісами. ... підтягування та відображення інформації в інформаційному повідомленні із зовнішнього сервісу API.'"
+    },
+    {
+      "claim": "Appendix 1 confirms coverage of VR/AR hardware parameters (6DOF, FoV, IPD, foveated rendering), Horizon OS, Meta XR Rig, Depth API, body/face/voice input, and safety guidelines.",
+      "source_type": "syllabus",
+      "source_title": "Розроблення VR/AR застосунків — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Додаток 1 (питання 13, 20, 23, 28, 34, 41, 43, 45, 51): 'Що таке 6DOF? (6 ступеней свободи) у VR-пристроях'; 'Відстань між зіницями.'; 'Що таке FOV?'; 'Відслідковування руху очей. ... Що таке «Ямковий рендеринг»'; 'Horizon OS. Що це?'; 'Meta XR Rig'; 'User Input. Як отримати дані відслідковування положення тіла та face tracking?'; 'User Input. Голосовий ввод даних.'; 'Safety guidelines. Оклюзія, Scene та Depth API'"
+    }
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,439 @@
+{
+"status": "ok",
+"course_name": "МОВА ПРОГРАМУВАННЯ JAVA",
+"course_profile": {
+"one_sentence_summary": "This course aims to teach the Java programming language from basic syntax to advanced topics like OOP, multi-threading, and database integration, suitable for beginners and those improving their skills.",
+"short_summary": "The course covers Java fundamentals, Object-Oriented Programming principles, architecture patterns like MVC, Collections Framework, IO streams, lambda expressions, multithreading, and testing. Students will develop practical skills through laboratory works involving real-world application design and database interactions.",
+"discipline_positioning": [
+"Software Engineering ",
+"Information Systems "
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "high"
+}
+},
+"domain_scores": [
+{
+"domain_id": "software_development",
+"domain_label": "Software Development",
+"score": 0.9
+},
+{
+"domain_id": "object_oriented_programming",
+"domain_label": "Object-Oriented Programming",
+"score": 0.85
+},
+{
+"domain_id": "backend_development",
+"domain_label": "Backend Development",
+"score": 0.75
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 10,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Analyzed the official syllabus document including 18 lectures and 10 laboratory works."
+},
+"discipline_tags": [
+"Programming Languages ",
+"Software Development ",
+"Object-Oriented Programming ",
+"Application Architecture "
+],
+"topic_tags": {
+"core_concepts": [
+"JVM structure ",
+"Object-oriented principles ",
+"Generics ",
+"Multithreading ",
+"Reflection "
+],
+"methods_models": [
+"MVC pattern ",
+"SOLID principles ",
+"GRASP patterns ",
+"Stream API processing "
+],
+"data_modalities": [
+"Primitive types ",
+"Arrays ",
+"Strings ",
+"Regular expressions "
+],
+"problem_types": [
+"Concurrency organization ",
+"Exception handling ",
+"Data persistence ",
+"Localization "
+],
+"application_domains": [
+"Backend systems ",
+"Database integration "
+],
+"engineering_aspects": [
+"Version control ",
+"Unit testing ",
+"Logging ",
+"Application deployment "
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Java ",
+"SQL "
+],
+"libraries_frameworks_tools_explicit": [
+"JVM ",
+"JUnit ",
+"Log4j ",
+"JDBC ",
+"Git ",
+"Java Collections Framework "
+],
+"systems_platforms_explicit": [
+"NoSQL "
+],
+"technologies_inferred_strong": [
+"IDE"
+],
+"technologies_mentioned_in_resources_only": [
+"Jakarta EE ",
+"Spring Framework "
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "higher_mathematics",
+"skill_label": "Higher Mathematics",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Вища математика "
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Вища математика»."
+]
+},
+{
+"skill_id": "discrete_mathematics",
+"skill_label": "Discrete Mathematics",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Дискретна математика "
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Дискретна математика»."
+]
+},
+{
+"skill_id": "programming_basics",
+"skill_label": "Programming Basics",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Основи програмування "
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Основи програмування»."
+]
+},
+{
+"skill_id": "data_structures_algorithms",
+"skill_label": "Data Structures and Algorithms",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Структури даних та алгоритми "
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Структури даних та алгоритми»."
+]
+},
+{
+"skill_id": "database_basics",
+"skill_label": "Database Basics",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Бази даних "
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Бази даних»."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "java_programming",
+"skill_label": "Java Programming",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"оволодіння студентами базових засобів мови програмування Јаѵа ",
+"розробки програмного забезпечення "
+],
+"evidence": [
+"Метою навчальної дисципліни є оволодіння студентами базових засобів мови програмування Јаѵа для проектування, розробки та супроводу прикладних додатків."
+]
+},
+{
+"skill_id": "object_oriented_design",
+"skill_label": "Object-Oriented Design",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Принципи ООП ",
+"Архітектурний шаблон МѴС ",
+"Принципи та шаблони проектування ПЗ "
+],
+"evidence": [
+"Студенти закріплюють на практиці знання з принципів об'єктно орієнтованого програмування: абстракція, інкапсуляція, поліморфізм та наслідування; створення додатку з використанням архітектурного шаблону model-view-controller."
+]
+},
+{
+"skill_id": "data_collections_management",
+"skill_label": "Data Collections Management",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Використання колекцій ",
+"Java Collections Framework "
+],
+"evidence": [
+"Практичне освоєння роботи з фреймворком колекцій в Јаѵа, доцільність вибору конкретних реалізацій та особливості їх роботи."
+]
+},
+{
+"skill_id": "concurrent_programming",
+"skill_label": "Concurrent Programming",
+"result_level": 2,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Багато поточність ",
+"Взаємодія потоків ",
+"Синхронізація "
+],
+"evidence": [
+"Ознайомлення з поняттям розпаралелювання та потоків виконання, практичне освоєння алгоритму запуску потоку виконання, синхронізації, блокування та спілкування між ними."
+]
+},
+{
+"skill_id": "database_integration",
+"skill_label": "Database Integration",
+"result_level": 2,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Робота з базами даних у Java ",
+"JDBC "
+],
+"evidence": [
+"Реляційні бази даних, мова SQL, NoSQL бази даних, створення запитів, робота з БД в Java, JDBC, транзакції."
+]
+},
+{
+"skill_id": "software_testing",
+"skill_label": "Software Testing",
+"result_level": 2,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Модульне тестування ",
+"фреймворки JUunit "
+],
+"evidence": [
+"Знайомство з модульним тестуванням за допомогою фреймворку JUnit."
+]
+},
+{
+"skill_id": "version_control",
+"skill_label": "Version Control",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Системи керування версій ",
+"Git "
+],
+"evidence": [
+"Проблеми контрою версій, системи їх контролю: покальні, централізовані, розподілені, Git."
+]
+},
+{
+"skill_id": "functional_programming_basics",
+"skill_label": "Functional Programming Basics",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Лямбда вирази в Java ",
+"Потокова обробка даних "
+],
+"evidence": [
+"Набуття навиків у роботі з лямбда виразами та функціональними інтерфейсами, використання потокової обробки даних (Stream API)."
+]
+},
+{
+"skill_id": "system_io_handling",
+"skill_label": "System I/O Handling",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Організація потоків ",
+"Робота з файлами "
+],
+"evidence": [
+"Створення додатків для роботи з файлами з використанням потоків вводу/виводу, опанування користувацької серіалізації."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Understand the architecture and operation of the Java Virtual Machine (JVM).",
+"Explain Object-Oriented Programming principles and software architecture patterns like MVC.",
+"Describe multithreading concepts, synchronization, and the Fork/Join framework."
+],
+"practical_implementation": [
+"Write, compile, and run Java applications using IDEs and the JDK.",
+"Implement complex data manipulation using the Java Collections Framework and Stream API.",
+"Create applications that interact with files and databases using JDBC."
+],
+"analysis_validation": [
+"Write and execute unit tests using the JUnit framework.",
+"Analyze and handle exceptions during program execution."
+],
+"architecture_design": [
+"Apply SOLID principles and GRASP patterns in software design.",
+"Design applications using the Model-View-Controller (MVC) architectural pattern."
+],
+"research_and_prototyping": [
+"Use reflection API for class analysis at runtime."
+]
+},
+"practical_components": {
+"lab_formats": [
+"Programming exercises ",
+"Application development tasks ",
+"Code defense and protocol submission "
+],
+"expected_artifacts": [
+"Java source code ",
+"Laboratory protocols (reports) ",
+"Unit tests "
+],
+"implementation_tasks": [
+"Developing applications with loops, arrays, and strings ",
+"Creating classes and applying OOP principles ",
+"Implementing MVC architecture ",
+"Working with files and serialization ",
+"Implementing multithreading and synchronization ",
+"Connecting and querying SQL and NoSQL databases "
+],
+"engineering_practices": [
+"Version control usage (Git) ",
+"Unit testing (JUnit) ",
+"Application logging (Log4j) ",
+"Application localization "
+]
+},
+"curricular_relations": [
+{
+"from_id": "programming_basics",
+"to_id": "java_programming",
+"from_label": "Programming Basics",
+"to_label": "Java Programming",
+"relation": "enables",
+"reason": "Basic programming knowledge enables the learning of Java syntax and structures."
+},
+{
+"from_id": "object_oriented_design",
+"to_id": "database_integration",
+"from_label": "Object-Oriented Design",
+"to_label": "Database Integration",
+"relation": "supports",
+"reason": "Object-oriented models support the mapping of application data to database entities."
+},
+{
+"from_id": "java_programming",
+"to_id": "functional_programming_basics",
+"from_label": "Java Programming",
+"to_label": "Functional Programming Basics",
+"relation": "enables",
+"reason": "Core Java programming enables the adoption of lambda expressions and Stream API."
+},
+{
+"from_id": "java_programming",
+"to_id": "concurrent_programming",
+"from_label": "Java Programming",
+"to_label": "Concurrent Programming",
+"relation": "extends",
+"reason": "Multithreading extends basic Java capabilities for parallel execution."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"The core principles of Object-Oriented Programming and software architecture in Java.",
+"How the Java Virtual Machine works and manages memory."
+],
+"what_student_can_build": [
+"Multithreaded Java applications with database connectivity.",
+"Well-structured applications using the MVC pattern and Collections framework."
+],
+"what_student_can_apply": [
+"Unit testing with JUnit, version control with Git, and logging with Log4j."
+]
+},
+"evidence": [
+{
+"claim": "The course aims to build foundational Java programming and application design skills.",
+"source_type": "syllabus",
+"source_title": "Опис навчальної дисципліни, її мета, предмет вивчання та результати навчання",
+"evidence_text": "Метою навчальної дисципліни є оволодіння студентами базових засобів мови програмування Јаѵа для проектування, розробки та супроводу прикладних додатків при вирішенні прикладних задач."
+},
+{
+"claim": "Prerequisite knowledge includes higher mathematics, discrete mathematics, programming basics, data structures, and databases.",
+"source_type": "syllabus",
+"source_title": "Пререквізити та постреквізити дисципліни",
+"evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Вища математика», «Дискретна математика», «Основи програмування», «Структури даних та алгоритми», «Бази даних»."
+},
+{
+"claim": "The course encompasses a significant practical component involving MVC, Generics, Collections, Streams, and Multithreading.",
+"source_type": "lab",
+"source_title": "Перелік лабораторних робіт",
+"evidence_text": "Лабораторна робота 3. Використання ООП та шаблону МѴC... Лабораторна робота 4. Використання узагальненого програмування... Лабораторна робота 6. Java Collections Framework... Лабораторна робота 8. Multithreading."
+}
+],
+"confidence": "high"
+}

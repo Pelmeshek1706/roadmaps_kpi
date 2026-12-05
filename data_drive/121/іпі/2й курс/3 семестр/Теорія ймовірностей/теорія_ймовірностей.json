@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "course_name": "Теорія ймовірностей",
+  "discipline_tags": [
+    "Probability Theory",
+    "Random Variables",
+    "Statistical Distributions",
+    "Limit Theorems",
+    "Combinatorics",
+    "Information Theory"
+  ],
+  "technology_tags_explicit": [
+    "Wolfram Alpha",
+    "Microsoft Excel"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Linear Algebra",
+    "Analytic Geometry",
+    "Calculus"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers basic concepts of probability theory, 1D and multidimensional random variables, limit theorems, and elements of information theory.",
+    "Wolfram Alpha and Microsoft Excel are explicitly listed as software used in the course under section 5.",
+    "Prerequisites explicitly list Linear Algebra and Analytic Geometry, and Mathematical Analysis (Calculus)."
+  ]
+}

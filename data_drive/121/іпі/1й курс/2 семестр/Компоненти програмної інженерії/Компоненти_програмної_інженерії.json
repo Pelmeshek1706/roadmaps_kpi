@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії 1. Вступ до програмної інженерії",
+  "discipline_tags": [
+    "Software Engineering",
+    "Software Lifecycle",
+    "Requirements Engineering",
+    "Software Metrics",
+    "Software Economics",
+    "Software Process Maturity",
+    "Reverse Engineering",
+    "Software Ecosystems"
+  ],
+  "technology_tags_explicit": [
+    "UML"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Object-Oriented Programming"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers software engineering fundamentals: lifecycle modeling (processes, products, resources), forward/reverse/empirical engineering, software metrics, maturity models (CMM, CMMI, P-CMM), and software economics (COCOMO, COCOMO II, SLIM).",
+    "Lab work includes lifecycle modeling, reverse engineering of software components, empirical metrics analysis, cost estimation, and ecosystem modeling using i* framework.",
+    "Prerequisites explicitly listed: 'Об'єктно-орієнтоване програмування'.",
+    "References include SWEBOK Guide V3.0, ISO/IEC 19501:2005 (UML), NATO 1968 conference report, and Lehman's laws of software evolution.",
+    "The course covers software ecosystem modeling as a distinct topic with dedicated lectures and lab work."
+  ]
+}

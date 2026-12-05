@@ -1,0 +1,379 @@
+{
+  "status": "ok",
+  "course_name": "Fundamentals of Back-end Technologies",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on designing and developing server-side web applications and APIs using PHP, Node.js, and integrating with both relational (MySQL) and document-oriented (MongoDB) databases.",
+    "short_summary": "This course introduces third-year students to back-end web development utilizing two distinct technology stacks: PHP with MySQL and Node.js with MongoDB. Students learn core language constructs, object-oriented programming in PHP, asynchronous event-driven programming in Node.js, web server creation with Express, secure database integration via PDO, and modern data query languages like GraphQL.",
+    "discipline_positioning": [
+      "Web Development",
+      "Software Engineering",
+      "Information Systems"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "database_management",
+      "domain_label": "Database Management",
+      "score": 0.80
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the official syllabus (Робоча програма навчальної дисципліни) containing complete prerequisites, thematic plans, laboratory works, and grading policies."
+  },
+  "discipline_tags": [
+    "Back-end Development",
+    "Web Engineering",
+    "Server-side Programming",
+    "Database Integration"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "server-side scripting",
+      "request-response cycle",
+      "routing",
+      "asynchronous programming",
+      "streams and pipes",
+      "object-oriented programming"
+    ],
+    "methods_models": [
+      "object-relational mapping",
+      "middleware pattern",
+      "RESTful principles",
+      "template engines"
+    ],
+    "data_modalities": [
+      "relational data",
+      "document-oriented data",
+      "JSON",
+      "HTML forms"
+    ],
+    "problem_types": [
+      "database connection management",
+      "data filtering and validation",
+      "dynamic content generation",
+      "API data querying"
+    ],
+    "application_domains": [
+      "server-side web applications",
+      "web APIs and services"
+    ],
+    "engineering_aspects": [
+      "package management",
+      "middleware configuration",
+      "dependency management",
+      "environment setup"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "PHP",
+      "JavaScript",
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Node.js",
+      "Express",
+      "MySQL",
+      "MongoDB",
+      "GraphQL",
+      "XAMPP",
+      "Denver",
+      "Apache",
+      "Handlebars",
+      "PDO",
+      "mysqli",
+      "npm"
+    ],
+    "systems_platforms_explicit": [
+      "Windows"
+    ],
+    "technologies_inferred_strong": [
+      "HTML",
+      "JSON"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовими знаннями з програмування"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування"
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "структур даних та алгоритмів"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з... структур даних та алгоритмів"
+      ]
+    },
+    {
+      "skill_id": "database_basics",
+      "skill_label": "Database Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "баз даних"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з... баз даних"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "php_programming",
+      "skill_label": "PHP Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "проєктувати та реалізовувати серверні web-застосунки мовою РНР",
+        "Об'єкти та класи РНР"
+      ],
+      "evidence": [
+        "вміння проєктувати та реалізовувати серверні web-застосунки мовою РНР"
+      ]
+    },
+    {
+      "skill_id": "nodejs_development",
+      "skill_label": "Node.js Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "проєктувати та реалізовувати серверні web-застосунки мовою NodeJS",
+        "Створення сервера в NodeJS"
+      ],
+      "evidence": [
+        "вміння проєктувати та реалізовувати серверні web-застосунки мовою NodeJS"
+      ]
+    },
+    {
+      "skill_id": "expressjs_routing",
+      "skill_label": "Express.js Routing and Middleware",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з Express",
+        "Конвеєр обробки запиту"
+      ],
+      "evidence": [
+        "Тема 2.5. Робота з Express. Конвеєр обробки запиту та middleware."
+      ]
+    },
+    {
+      "skill_id": "relational_database_integration",
+      "skill_label": "Relational Database Integration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтегрувати реляційні бази даних (SQL DB)",
+        "Взаємодія з MySQL через mysqli",
+        "Робота з БД за допомогою PDO"
+      ],
+      "evidence": [
+        "вміння проєктувати та інтегрувати реляційні бази даних (SQL DB) та виконувати запити до БД мовою РНР"
+      ]
+    },
+    {
+      "skill_id": "nosql_database_integration",
+      "skill_label": "NoSQL Database Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтегрувати документоорієнтовані бази даних (NoSQL DB)",
+        "Робота з БД Mongo DB в NodeJS"
+      ],
+      "evidence": [
+        "вміння проєктувати та інтегрувати документоорієнтовані бази даних (NoSQL DB) та виконувати запити до БД мовою NodeJS"
+      ]
+    },
+    {
+      "skill_id": "graphql_api_development",
+      "skill_label": "GraphQL API Development",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи роботи з GraphQL",
+        "Schema GraphQL",
+        "Query та Mutation"
+      ],
+      "evidence": [
+        "Лабораторна робота №6. GraphQLСтворення . Schema GraphQL та Resolvers. Створення Query та Mutation."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the request-response lifecycle in web servers.",
+      "Understand the differences between procedural and object-oriented programming in PHP.",
+      "Comprehend the asynchronous, event-driven architecture of Node.js using streams and pipes."
+    ],
+    "practical_implementation": [
+      "Develop functional server-side logic using PHP and Node.js.",
+      "Set up local development environments using XAMPP/Apache and configure web servers.",
+      "Manage Node.js project dependencies using NPM and package.json.",
+      "Perform Create, Read, Update, and Delete (CRUD) operations on both MySQL and MongoDB databases."
+    ],
+    "analysis_validation": [
+      "Validate and securely filter data received from client-side HTML forms before database insertion using PDO parametrization."
+    ],
+    "architecture_design": [
+      "Design routing systems and middleware pipelines using the Express.js framework.",
+      "Implement view rendering using template engines like Handlebars."
+    ],
+    "research_and_prototyping": [
+      "Build functional prototypes of web services using both RESTful conventions and GraphQL schemas/resolvers."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Hands-on coding assignments",
+      "In-class code defense and demonstration",
+      "Individual technical protocols"
+    ],
+    "expected_artifacts": [
+      "PHP scripts with embedded HTML",
+      "Node.js and Express server applications",
+      "Configured MySQL and MongoDB databases",
+      "Laboratory protocols"
+    ],
+    "implementation_tasks": [
+      "Installing and configuring XAMPP/Denver and Apache",
+      "Processing data submitted via HTML forms in PHP",
+      "Building a site statistics page and search functionality",
+      "Creating an Express.js server and setting up routing",
+      "Connecting a Node.js app to MongoDB for CRUD operations",
+      "Defining a GraphQL schema and resolving queries and mutations"
+    ],
+    "engineering_practices": [
+      "Using package managers (NPM)",
+      "Applying object-oriented patterns in PHP",
+      "Securing database queries via parameterized inputs (PDO)",
+      "Configuring middleware pipelines in Express"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "php_programming",
+      "from_label": "Programming Basics",
+      "to_label": "PHP Programming",
+      "relation": "enables",
+      "reason": "General programming knowledge is required to learn PHP syntax, control structures, and object-oriented paradigms."
+    },
+    {
+      "from_id": "database_basics",
+      "to_id": "relational_database_integration",
+      "from_label": "Database Basics",
+      "to_label": "Relational Database Integration",
+      "relation": "supports",
+      "reason": "Understanding fundamental database concepts is necessary to design schemas and write queries executed via PHP PDO or mysqli."
+    },
+    {
+      "from_id": "nodejs_development",
+      "to_id": "expressjs_routing",
+      "from_label": "Node.js Development",
+      "to_label": "Express.js Routing and Middleware",
+      "relation": "applies_to",
+      "reason": "Core Node.js concepts like the HTTP module and event loops are directly applied to build and scale web servers using the Express framework."
+    },
+    {
+      "from_id": "expressjs_routing",
+      "to_id": "graphql_api_development",
+      "from_label": "Express.js Routing and Middleware",
+      "to_label": "GraphQL API Development",
+      "relation": "extends",
+      "reason": "Standard API routing in Express is extended by integrating a GraphQL endpoint to handle complex data fetching."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How back-end systems process client requests, interact with databases, and return dynamic content.",
+      "The differences between relational (MySQL) and document-based (MongoDB) data storage models."
+    ],
+    "what_student_can_build": [
+      "Complete server-side web applications and APIs using either a PHP/MySQL or a Node.js/MongoDB tech stack."
+    ],
+    "what_student_can_apply": [
+      "Modern back-end architectures, secure database querying techniques, and modern API standards like GraphQL in real-world web projects."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers back-end development using both PHP and Node.js.",
+      "source_type": "syllabus",
+      "source_title": "Програмні результати навчання",
+      "evidence_text": "вміння проєктувати та реалізовувати серверні web-застосунки мовою РНР; ... вміння проєктувати та реалізовувати серверні web-застосунки мовою NodeJS"
+    },
+    {
+      "claim": "Database integration includes both MySQL (relational) and MongoDB (NoSQL).",
+      "source_type": "lecture",
+      "source_title": "Зміст навчальної дисципліни",
+      "evidence_text": "Тема 1.6. Взаємодія з MySQL через mysqli. ... Тема 2.7. Робота з БД Mongo DB в NodeJS."
+    },
+    {
+      "claim": "Students learn GraphQL as part of API development.",
+      "source_type": "lab",
+      "source_title": "Перелік лабораторних робіт",
+      "evidence_text": "Лабораторна робота №6. GraphQLСтворення . Schema GraphQL та Resolvers. Створення Query та Mutation."
+    },
+    {
+      "claim": "Express.js is utilized alongside Node.js for server creation.",
+      "source_type": "lecture",
+      "source_title": "Тема 2.5",
+      "evidence_text": "Тема 2.5. Робота з Express. Конвеєр обробки запиту та middleware."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,545 @@
+{
+  "status": "ok",
+  "course_name": "Methods of Optimization and Decision Making",
+  "course_profile": {
+    "one_sentence_summary": "A 3rd-year professional discipline for software engineering students covering numerical optimization methods (gradient, golden section, steepest descent), multi-criteria decision making (Pareto, scalarization, AHP), game theory (Nash equilibrium, LP duality), and decision psychology, with five computational lab works.",
+    "short_summary": "The course (5 ECTS, 36h lectures + 36h labs) is structured in four sections: (1) introduction to optimization and decision making concepts including Pareto and Slater sets; (2) numerical optimization methods covering gradient computation, Hessian matrices, one-dimensional search (golden section, dichotomy), uncertainty interval algorithms, and first-derivative methods (steepest descent, coordinate descent); (3) decision-making methods under certainty, uncertainty, and risk, including collective decision making and scalarization; (4) Analytic Hierarchy Process with sensitivity analysis, game theory with Nash equilibrium, and LP duality connections. Five lab works require computational implementation and defense. The course emphasizes problem formalization, method selection, and real-time solving for engineering and management tasks in domains like robotics, smart homes, and autonomous vehicles.",
+    "discipline_positioning": [
+      "Professional training cycle, specialty 121 Software Engineering",
+      "Educational program: Software Engineering of Information Systems",
+      "3rd year, autumn semester, 5 ECTS, exam-based"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "optimization",
+      "domain_label": "Mathematical Optimization",
+      "score": 0.85
+    },
+    {
+      "domain_id": "decision_making",
+      "domain_label": "Decision Making and Operations Research",
+      "score": 0.75
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.50
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on the full official syllabus (6 pages) including course description, competency mappings, detailed lecture-by-lecture plan (18 lectures), 5 lab work descriptions with schedules, assessment criteria, and literature list. The syllabus provides good detail on lecture topics and lab structure but limited detail on individual lab task requirements."
+  },
+  "discipline_tags": [
+    "Mathematical Optimization",
+    "Decision Making",
+    "Operations Research",
+    "Numerical Methods",
+    "Game Theory",
+    "Multi-criteria Analysis",
+    "Linear Programming",
+    "Applied Mathematics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "optimization problem formalization",
+      "objective function",
+      "Pareto optimality",
+      "Slater set",
+      "gradient and Hessian matrix",
+      "iterative methods",
+      "method order (zero, first, higher)",
+      "uncertainty interval",
+      "decision making under certainty, uncertainty, and risk",
+      "scalarization (convolutions)",
+      "Nash equilibrium",
+      "LP duality"
+    ],
+    "methods_models": [
+      "golden section method",
+      "dichotomy method",
+      "steepest descent method",
+      "coordinate descent method",
+      "numerical gradient computation",
+      "level curve analysis",
+      "Analytic Hierarchy Process (AHP)",
+      "sensitivity analysis",
+      "matrix games",
+      "collective decision making"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "one-dimensional optimization",
+      "multi-dimensional unconstrained optimization",
+      "multi-criteria decision making",
+      "decision making under uncertainty and risk",
+      "game-theoretic problem solving"
+    ],
+    "application_domains": [
+      "robotics",
+      "smart home systems",
+      "autonomous vehicles",
+      "ecological risk monitoring",
+      "traffic monitoring",
+      "information systems",
+      "management decision support"
+    ],
+    "engineering_aspects": [
+      "computational implementation of optimization algorithms",
+      "real-time optimization constraints",
+      "experiment design and result analysis"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "MS Excel (Solver)"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "MS Excel"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus (Mathematical Analysis)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Математичний аналіз"
+      ],
+      "evidence": [
+        "Explicitly listed as a prerequisite course. Gradient computation, Hessian matrices, and derivative-based methods all require calculus."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra and Analytic Geometry",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійна алгебра та аналітична геометрія"
+      ],
+      "evidence": [
+        "Explicitly listed as a prerequisite. Matrix operations (Hessian, game theory matrices), LP duality, and multi-dimensional optimization require linear algebra."
+      ]
+    },
+    {
+      "skill_id": "probability_theory",
+      "skill_label": "Probability Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірностей"
+      ],
+      "evidence": [
+        "Explicitly listed as a prerequisite. Decision making under uncertainty and risk requires probabilistic reasoning."
+      ]
+    },
+    {
+      "skill_id": "probabilistic_models_statistical_estimation",
+      "skill_label": "Probabilistic Models and Statistical Estimation in Information Systems",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ймовірністні моделі та статистичне оцінювання в інформаційних системах"
+      ],
+      "evidence": [
+        "Explicitly listed as a prerequisite course, providing applied statistical context for decision-making methods."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals (for Computational Implementation)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "особливості проведення розрахунків на ЕОМ",
+        "виконання на ЕОМ"
+      ],
+      "evidence": [
+        "Lab works are designed for computer implementation. Students must implement numerical algorithms computationally. Being a 3rd-year SE course, programming proficiency is assumed."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "pareto_slater_optimality",
+      "skill_label": "Determination of Pareto and Slater Optimal Alternatives",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Критерії, альтернативи, множини Парето та Слейтера",
+        "Визначення оптимальних альтернатив за Парето та Слейтером"
+      ],
+      "evidence": [
+        "Lecture 2 covers Pareto and Slater sets. Lab work 1 requires computational determination of Pareto and Slater optimal alternatives."
+      ]
+    },
+    {
+      "skill_id": "gradient_hessian_computation",
+      "skill_label": "Numerical Gradient and Hessian Matrix Computation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Градієнт. Матриця Гессе. Чисельне визначення градієнту",
+        "Чисельне визначення градієнту та матриці Гессе цільової функції"
+      ],
+      "evidence": [
+        "Lectures 3-4 cover gradient, Hessian, and graphical interpretation. Lab work 2 requires numerical computation of gradient and Hessian for objective functions."
+      ]
+    },
+    {
+      "skill_id": "one_dimensional_search_methods",
+      "skill_label": "One-dimensional Search Methods (Golden Section, Dichotomy)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод «золотого перетину». Метод дихотомії",
+        "Дослідження методів одномірного пошуку"
+      ],
+      "evidence": [
+        "Lectures 6-7 cover golden section, dichotomy, and uncertainty interval algorithms. Lab work 3 investigates one-dimensional search methods. Lab work 4 implements uncertainty interval algorithms."
+      ]
+    },
+    {
+      "skill_id": "gradient_descent_methods",
+      "skill_label": "First-derivative Optimization Methods (Steepest Descent, Coordinate Descent)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод найшвидшого спуску. Метод координатного спуску"
+      ],
+      "evidence": [
+        "Lecture 8 covers steepest and coordinate descent methods. No dedicated lab, but these are part of MKR content and exam material."
+      ]
+    },
+    {
+      "skill_id": "optimization_problem_formalization",
+      "skill_label": "Formalization of Practical Tasks as Optimization Problems",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "формалізації практичних задач",
+        "вибору методів рішення",
+        "обирати модель для розв'язання конкретних оптимізаційних задач"
+      ],
+      "evidence": [
+        "Stated as the main distinguishing feature of the course. Learning outcome ПРН30 explicitly requires choosing models for specific optimization tasks and justifying method selection."
+      ]
+    },
+    {
+      "skill_id": "decision_making_under_uncertainty",
+      "skill_label": "Decision Making Methods under Certainty, Uncertainty, and Risk",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи прийняття рішень в умовах визначеності",
+        "Методи прийняття рішень в умовах невизначеності та ризику",
+        "Колективне прийняття рішень",
+        "Принципи прийняття рішень. Згортки"
+      ],
+      "evidence": [
+        "Lectures 10-13 form a dedicated section on decision-making principles, scalarization, decision under certainty/uncertainty/risk, and collective decision making."
+      ]
+    },
+    {
+      "skill_id": "analytic_hierarchy_process",
+      "skill_label": "Analytic Hierarchy Process (AHP) with Sensitivity Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод аналізу ієрархій (МАІ)",
+        "Аналіз чутливості. Використання думок декількох експертів",
+        "Метод аналізу ієрархій та аналіз чутливості"
+      ],
+      "evidence": [
+        "Lectures 14-15 cover AHP and sensitivity analysis. Lab work 5 requires implementation of AHP with sensitivity analysis."
+      ]
+    },
+    {
+      "skill_id": "game_theory_fundamentals",
+      "skill_label": "Game Theory Fundamentals (Matrix Games, Nash Equilibrium)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ігор. Матричні ігри. Рівновага по Нешу",
+        "Двоїстість задач лінійного програмування. Зв'язок із теорію ігор"
+      ],
+      "evidence": [
+        "Lectures 17-18 cover matrix games, Nash equilibrium, LP duality, and connections between LP and game theory."
+      ]
+    },
+    {
+      "skill_id": "objective_function_analysis",
+      "skill_label": "Objective Function Analysis via Level Curves and Surfaces",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Дослідження цільової функції за допомогою ліній однакового рівня, за допомогою поверхонь"
+      ],
+      "evidence": [
+        "Lecture 5 covers objective function analysis using level curves and surfaces for graphical interpretation of optimization landscape."
+      ]
+    },
+    {
+      "skill_id": "decision_psychology_awareness",
+      "skill_label": "Awareness of Decision-making Psychology",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Психологія прийняття рішень"
+      ],
+      "evidence": [
+        "Lecture 16 covers psychology of decision making. Single lecture with no lab or exam emphasis suggests awareness-level coverage."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the classification of optimization methods (zero, first, and higher order)",
+      "Know the theoretical foundations of Pareto and Slater optimality, gradient-based methods, and iterative optimization formulas",
+      "Understand decision-making principles under certainty, uncertainty, and risk, including scalarization approaches",
+      "Comprehend the connection between linear programming duality and game theory"
+    ],
+    "practical_implementation": [
+      "Implement numerical gradient and Hessian computation algorithms",
+      "Implement and investigate one-dimensional search methods (golden section, dichotomy) and uncertainty interval algorithms",
+      "Implement the Analytic Hierarchy Process with sensitivity analysis using multiple expert opinions",
+      "Compute Pareto and Slater optimal alternatives from given data sets"
+    ],
+    "analysis_validation": [
+      "Choose and justify the selection of an appropriate optimization method for a specific engineering or management problem",
+      "Analyze sensitivity of AHP results to changes in input parameters",
+      "Evaluate and compare results of different optimization approaches"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Design and conduct computational experiments with optimization algorithms, analyze results, and formulate conclusions"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 lab works across the semester, each graded on execution (4 pts) and defense (4 pts) = 8 pts each",
+      "Lab defense includes report verification and oral theoretical Q&A with instructor",
+      "Labs designed for computer (EOM) implementation",
+      "1 modular control work (MKR) in week 9",
+      "Final exam (40% of total grade)"
+    ],
+    "expected_artifacts": [
+      "Lab work reports with results, graphical elements, and conclusions",
+      "Computational implementations of optimization algorithms",
+      "MKR written solutions",
+      "Exam written solutions"
+    ],
+    "implementation_tasks": [
+      "LR1: Determine Pareto and Slater optimal alternatives (weeks 1-4)",
+      "LR2: Numerical gradient and Hessian computation for objective functions (weeks 5-7)",
+      "LR3: Investigation of one-dimensional search methods (weeks 8-10)",
+      "LR4: Uncertainty interval algorithms (weeks 11-13)",
+      "LR5: AHP and sensitivity analysis (weeks 14-17)"
+    ],
+    "engineering_practices": [
+      "Algorithm implementation and computational experimentation",
+      "Lab report writing with results analysis and conclusions",
+      "Oral defense of theoretical understanding and experimental methodology"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "calculus",
+      "to_id": "gradient_hessian_computation",
+      "from_label": "Calculus",
+      "to_label": "Gradient and Hessian Computation",
+      "relation": "requires",
+      "reason": "Gradient and Hessian computation directly requires knowledge of partial derivatives and multivariate calculus."
+    },
+    {
+      "from_id": "calculus",
+      "to_id": "gradient_descent_methods",
+      "from_label": "Calculus",
+      "to_label": "Gradient Descent Methods",
+      "relation": "requires",
+      "reason": "Steepest descent and coordinate descent methods are built on gradient concepts from calculus."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "game_theory_fundamentals",
+      "from_label": "Linear Algebra",
+      "to_label": "Game Theory Fundamentals",
+      "relation": "requires",
+      "reason": "Matrix games and LP duality require matrix operations and linear algebra foundations."
+    },
+    {
+      "from_id": "probability_theory",
+      "to_id": "decision_making_under_uncertainty",
+      "from_label": "Probability Theory",
+      "to_label": "Decision Making under Uncertainty and Risk",
+      "relation": "requires",
+      "reason": "Decision making under uncertainty and risk inherently requires probabilistic reasoning."
+    },
+    {
+      "from_id": "gradient_hessian_computation",
+      "to_id": "gradient_descent_methods",
+      "from_label": "Gradient and Hessian Computation",
+      "to_label": "Gradient Descent Methods",
+      "relation": "enables",
+      "reason": "Ability to compute gradients numerically is a prerequisite for implementing steepest descent and coordinate descent."
+    },
+    {
+      "from_id": "one_dimensional_search_methods",
+      "to_id": "gradient_descent_methods",
+      "from_label": "One-dimensional Search Methods",
+      "to_label": "Gradient Descent Methods",
+      "relation": "supports",
+      "reason": "Line search methods (golden section) are used as subroutines within multi-dimensional gradient-based optimization."
+    },
+    {
+      "from_id": "pareto_slater_optimality",
+      "to_id": "decision_making_under_uncertainty",
+      "from_label": "Pareto and Slater Optimality",
+      "to_label": "Decision Making Methods",
+      "relation": "supports",
+      "reason": "Multi-criteria optimality concepts provide foundation for more complex decision-making methods."
+    },
+    {
+      "from_id": "decision_making_under_uncertainty",
+      "to_id": "analytic_hierarchy_process",
+      "from_label": "Decision Making Methods",
+      "to_label": "Analytic Hierarchy Process",
+      "relation": "enables",
+      "reason": "General decision-making principles and scalarization concepts enable understanding and application of AHP."
+    },
+    {
+      "from_id": "optimization_problem_formalization",
+      "to_id": "one_dimensional_search_methods",
+      "from_label": "Optimization Problem Formalization",
+      "to_label": "One-dimensional Search Methods",
+      "relation": "supports",
+      "reason": "Ability to formalize problems as optimization tasks supports selection and application of appropriate search methods."
+    },
+    {
+      "from_id": "analytic_hierarchy_process",
+      "to_id": "decision_psychology_awareness",
+      "from_label": "Analytic Hierarchy Process",
+      "to_label": "Decision Psychology Awareness",
+      "relation": "extends",
+      "reason": "Understanding AHP's structured approach to decisions is extended by awareness of psychological biases in decision making."
+    },
+    {
+      "from_id": "game_theory_fundamentals",
+      "to_id": "decision_making_under_uncertainty",
+      "from_label": "Game Theory",
+      "to_label": "Decision Making under Uncertainty",
+      "relation": "extends",
+      "reason": "Game theory extends decision-making frameworks to strategic, adversarial settings."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Classification and properties of numerical optimization methods (zero, first, higher order)",
+      "Theoretical foundations of multi-criteria decision making (Pareto, scalarization, AHP)",
+      "Connections between linear programming duality and game theory",
+      "Role of psychological factors in real-world decision making"
+    ],
+    "what_student_can_build": [
+      "Computational implementations of gradient computation, golden section, dichotomy, and uncertainty interval algorithms",
+      "AHP models with sensitivity analysis for multi-criteria decision problems",
+      "Pareto and Slater optimal alternative computations"
+    ],
+    "what_student_can_apply": [
+      "Choose and justify appropriate optimization methods for specific engineering and management problems",
+      "Apply decision-making methods under certainty, uncertainty, and risk conditions",
+      "Formalize practical tasks from domains like robotics, autonomous vehicles, and information systems as optimization problems",
+      "Use mathematical optimization methods in software development contexts"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course is a 5 ECTS professional discipline for 3rd-year SE students, autumn semester, with exam.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "Спеціальність: 121 Інженерія програмного забезпечення. Статус дисципліни: Професійної підготовки. Кількість кредитів: 5. Рік підготовки, семестр: 3 курс, осінній семестр. Семестровий контроль: Екзамен."
+    },
+    {
+      "claim": "Four explicit prerequisite courses: calculus, linear algebra, probability theory, and probabilistic models.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "Дисципліна базується на знаннях, отриманих студентами у процесі вивчення курсів «Математичний аналіз», «Лінійна алгебра та аналітична геометрія», «Теорія ймовірностей», «Ймовірністні моделі та статистичне оцінювання в інформаційних системах»."
+    },
+    {
+      "claim": "Five lab works with computational implementation and oral defense, 8 points each.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "RС = 20 (МКР) + 40 (5 ЛР * 8) = 60 балів. Лабораторна робота: Виконання 4, Захист 4, Загальний бал 8."
+    },
+    {
+      "claim": "Course covers four main sections: introduction, numerical optimization, decision making, and AHP + game theory.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "Розділ 1. Вступ до методів оптимізації та прийняття рішень. Розділ 2. Чисельні методи оптимізації. Розділ 3. Методи прийняття рішень. Розділ 4. Метод аналізу ієрархій. Теорія Ігор."
+    },
+    {
+      "claim": "Learning outcomes include choosing optimization models, applying mathematical methods in SE, and building decision support systems.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "ПРН30. Вміти обирати модель для розв'язання конкретних оптимізаційних задач. ПРН28. Вміти використовувати існуючі засоби для побудови ІС та технологій підтримки управлінських рішень. ФК18. Здатність застосовувати математичні методи оптимізації для розв'язання професійних завдань при розробці ПЗ."
+    },
+    {
+      "claim": "Course emphasizes real-world application domains: robotics, smart homes, autonomous vehicles, ecological monitoring.",
+      "source_type": "syllabus",
+      "source_title": "Силабус МОПР",
+      "evidence_text": "Військова справа та робототехніка, відстеження екологічних ризиків, моніторинг поточної ситуації на автошляхах. Такі тенденції, як «розумний» будинок, автоматичне керування транспортними засобами."
+    }
+  ],
+  "confidence": "high"
+}

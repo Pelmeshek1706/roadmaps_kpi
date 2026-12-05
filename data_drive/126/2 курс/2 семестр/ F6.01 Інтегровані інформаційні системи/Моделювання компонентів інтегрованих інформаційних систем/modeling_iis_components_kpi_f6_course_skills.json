@@ -1,0 +1,694 @@
+{
+  "status": "ok",
+  "course_name": "Modeling of Integrated Information Systems Components",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering mathematical and numerical modeling of physical and technological control objects, functional automation diagramming, discrete regulator and PID/SFC control synthesis in CoDeSys using ST, LD, FBD, and SFC languages, and introductory AutomationML/XML, MODBUS, IoT, and fuzzy controller modeling.",
+    "short_summary": "This course equips bachelor's students with mathematical modeling theory and hands-on simulation skills for low-level components of integrated information and automatic control systems. Across 16 lectures, 6 practical labs in CoDeSys, and independent study modules, students derive component and topological equations across mechanical, electrical, hydraulic, and thermal domains, implement discrete numerical differentiation and integration in Structured Text (ST), draw structural and functional automation diagrams, model hydrodynamic and thermodynamic apparatuses (pipelines, tanks, heat exchangers, gas reactors), implement single-cycle logical control in Ladder Diagram (LD) and relay regulators in Function Block Diagram (FBD), study P/PI/PD/PID controllers and SFC discrete-automaton control systems (traffic lights and freight elevators), and gain introductory awareness of AutomationML/XML batch process modeling, MODBUS, IoT devices, and fuzzy controllers.",
+    "discipline_positioning": [
+      "Core undergraduate course for Bachelor's in Integrated Information Systems (Specialty F6)",
+      "Applied systems modeling, control component synthesis, and IEC 61131-3 simulation in CoDeSys",
+      "Direct prerequisite for Information Systems Engineering (IT Infrastructure and Intelligent Information Systems) and capstone thesis design"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "control_systems_and_automation",
+      "domain_label": "Control Systems and Industrial Automation",
+      "score": 0.96
+    },
+    {
+      "domain_id": "modeling_and_simulation",
+      "domain_label": "Systems Modeling and Simulation",
+      "score": 0.94
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.55
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded and Industrial Control Systems",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 1,
+    "coverage_comment": "Extracted from a complete 9-page official course syllabus PDF containing competencies, program learning outcomes, explicit prerequisites and postrequisites, 16 detailed lecture descriptions (32 hours), 6 practical lab specifications (14 hours), 10 self-study items (74 hours), assessment policies (6 practicals, 40-question MKR test, credit/ZKR), and Appendix 1 (41 MKR/ZKR review questions). Standalone lecture presentations and step-by-step CoDeSys lab manuals were not provided."
+  },
+  "discipline_tags": [
+    "Systems Modeling",
+    "Control Systems",
+    "Industrial Automation",
+    "Computer Simulation",
+    "Process Modeling",
+    "PLC Programming",
+    "Discrete Event Control",
+    "Integrated Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Mathematical and simulation modeling theory",
+      "Numerical differentiation and integration (finite sums / digrators)",
+      "Modeling errors and model adequacy",
+      "Component and topological equations across physical domains",
+      "Control objects, control systems, feedback, and error signals",
+      "Functional automation diagrams and element numbering standards",
+      "Sensors, actuators, and software setpoint generators",
+      "Single-cycle Boolean logical control",
+      "Continuous vs. discrete regulators (Relay, P, PI, PD, PID)",
+      "PID static error accumulation and reset",
+      "Finite state automata for multi-stage control",
+      "Batch production recipes, AutomationML/XML, and MODBUS"
+    ],
+    "methods_models": [
+      "Analytical and numerical modeling of dynamic systems",
+      "Direct programming method vs. transfer functions",
+      "Mechanical, electrical, hydraulic, and thermal component-topological modeling",
+      "Hydrodynamic and thermodynamic apparatus models (pipeline, liquid vessel, pressure tank, heat exchangers, gas reactor)",
+      "Tabular software setpoint generator modeling",
+      "Boolean arithmetic for single-cycle control",
+      "Two-position discrete relay regulator and multi-parameter PID modeling",
+      "Discrete finite automaton modeling in SFC (traffic lights, freight elevator)",
+      "Pseudorandom noise modeling for measurement fluctuations",
+      "Fuzzy controller modeling (self-study)"
+    ],
+    "data_modalities": [
+      "Continuous and discretized time-series process variables (flow, pressure, temperature)",
+      "Binary discrete control signals and relay states",
+      "Tabular setpoint profiles and pseudorandom measurement noise",
+      "XML / AutomationML structured process descriptions and MODBUS data frames"
+    ],
+    "problem_types": [
+      "Discrete numerical differentiation and integration of mathematical functions",
+      "Control algorithm design and functional automation diagramming",
+      "Dynamic simulation of hydrodynamic and thermodynamic technological objects",
+      "Combinational logical control synthesis in Ladder Diagram (LD)",
+      "Discrete relay and PID feedback regulator modeling and tuning",
+      "State-based sequential control modeling for traffic light and elevator systems"
+    ],
+    "application_domains": [
+      "Industrial technological process automation",
+      "Integrated enterprise information and control systems (low-level layer)",
+      "Traffic intersection control and freight elevator automation",
+      "Batch manufacturing processes and IoT devices"
+    ],
+    "engineering_aspects": [
+      "CoDeSys IDE deployment, project structuring, and multi-language programming (ST, LD, FBD, SFC)",
+      "Simulation execution and demonstration plot generation",
+      "Primary and secondary digital signal conversion",
+      "Standardized naming, numbering, and schematic representation of automation elements",
+      "Two-stage lab verification (electronic report and live defense)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Structured Text (ST)",
+      "Ladder Diagram (LD)",
+      "Function Block Diagram (FBD)",
+      "Sequential Function Chart (SFC)"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "CoDeSys",
+      "AutomationML",
+      "XML"
+    ],
+    "systems_platforms_explicit": [
+      "Automatic Control Systems",
+      "MODBUS",
+      "IoT"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "differential_and_integral_calculus",
+      "skill_label": "Differential and Integral Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: математика",
+        "Чисельне диференціювання. Чисельне інтегрування",
+        "Програмування похідної та інтегралу"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Mathematics as a prerequisite, directly required for numerical differentiation/integration (Lecture 2, Lab 1), differential models of apparatuses, and PID control."
+      ]
+    },
+    {
+      "skill_id": "physics_mechanics_hydraulics_thermodynamics",
+      "skill_label": "Physics Fundamentals (Mechanics, Hydraulics, and Thermodynamics)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: ... фізика",
+        "Компонентні та топологічні рівняння: механічної, електричної, гідравлічної та теплової систем",
+        "Моделювання гідродинамічних об'єктів",
+        "Моделювання термодинамічних об'єктів"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Physics as a prerequisite, directly underpinning mechanical, hydraulic, and thermal component-topological equations in Lecture 4 and hydrodynamic/thermodynamic simulations in Labs 3-4."
+      ]
+    },
+    {
+      "skill_id": "electrical_engineering_and_electronics_basics",
+      "skill_label": "Electrical Engineering and Electronics Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теоретичні основи електротехніки, загальна електротехніка і електроніка"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Theoretical Electrical Engineering and General Electrical Engineering and Electronics as prerequisites, supporting electrical topological equations, relays, sensors, and actuators."
+      ]
+    },
+    {
+      "skill_id": "metrology_and_measurement_basics",
+      "skill_label": "Metrology and Measurement Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "метрологія",
+        "Задавач, давач",
+        "Первинне та вторинне перетворення цифрового сигналу"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Metrology as a prerequisite, supporting modeling of sensors, signal conversion, measurement errors, and noise."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Informatics and Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інформатика, програмування"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Informatics and Programming as prerequisites, required for programming process and controller models in CoDeSys (ST, LD, FBD, SFC)."
+      ]
+    },
+    {
+      "skill_id": "algorithms_basics",
+      "skill_label": "Theory of Algorithms Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія алгоритмів",
+        "Сформувати алгоритм роботи керування"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Theory of Algorithms as a prerequisite, supporting control algorithm formulation in Lab 2 and sequential automaton design."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics_and_boolean_logic",
+      "skill_label": "Discrete Mathematics and Boolean Logic",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретна математика",
+        "Правила булевої арифметики",
+        "Модель дискретного автомату"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Discrete Mathematics as a prerequisite, directly supporting Boolean logical control (Lecture 10, Lab 5) and discrete finite automata (Lectures 13-14)."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "systems_modeling_theory_and_methodology",
+      "skill_label": "Mathematical Modeling Theory and Error Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сутність моделювання. Моделювання систем як метод наукового пізнання світу",
+        "Способи отримання математичних моделей технічних об'єктів. Погрішності моделювання",
+        "Класифікація математичних моделей. Аналітичний метод моделювання систем"
+      ],
+      "evidence": [
+        "Lectures 1-3 and Appendix 1 (items 1-6, 10-11) establish mathematical model classifications, derivation methods, modeling errors, and adequacy criteria."
+      ]
+    },
+    {
+      "skill_id": "numerical_differentiation_and_integration",
+      "skill_label": "Numerical Differentiation and Integration in Control Simulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Чисельне диференціювання. Чисельне інтегрування. Заміна інтеграторів діграторами (кінцевими сумами)",
+        "Тема 01. Програмування похідної та інтегралу в CoDeSys мовою ST"
+      ],
+      "evidence": [
+        "Lecture 2, Lab 1 (3h), and Appendix 1 (items 7, 9) require implementing and simulating discrete numerical differentiation and integration of mathematical functions in CoDeSys using Structured Text."
+      ]
+    },
+    {
+      "skill_id": "physical_component_and_topological_modeling",
+      "skill_label": "Multi-Domain Component and Topological Equations Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Компонентні та топологічні рівняння: механічної, електричної, гідравлічної та теплової систем",
+        "Метод безпосереднього програмування та передатні функції"
+      ],
+      "evidence": [
+        "Lecture 4 and Appendix 1 (item 25) teach deriving component and topological equations across mechanical, electrical, hydraulic, and thermal physical domains alongside transfer function and direct programming methods."
+      ]
+    },
+    {
+      "skill_id": "control_system_structural_and_functional_diagramming",
+      "skill_label": "Control System Structural and Functional Automation Diagramming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Загальна структура й модель системи автоматичного керування. Види систем керування",
+        "Функціональна схема автоматизації як графічна модель інтегрованої інформаційної системи. Компоненти, принцип зображення, іменування, нумерування елементів",
+        "Тема 02. Побудова функціональної схеми об'єкту автоматизації"
+      ],
+      "evidence": [
+        "Lectures 5-6, Lab 2 (2h), and Appendix 1 (items 8, 12-14) require analyzing a control system, formulating its control algorithm, and drafting standardized structural and functional automation diagrams."
+      ]
+    },
+    {
+      "skill_id": "hydrodynamic_and_thermodynamic_process_modeling",
+      "skill_label": "Hydrodynamic and Thermodynamic Technological Apparatus Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Математична модель трубопроводу, апарата з рідиною, резервуара під тиском, теплообмінника змішування, кожухотрубного теплообмінника, газового реактора",
+        "Тема 03. Моделювання гідродинамічних об'єктів",
+        "Тема 04. Моделювання термодинамічних об'єктів"
+      ],
+      "evidence": [
+        "Lectures 7-8 and Labs 3-4 require specifying variable/parameter tables, drawing schematics, and programming and simulating hydrodynamic and thermodynamic technological object models in ST."
+      ]
+    },
+    {
+      "skill_id": "sensor_actuator_and_setpoint_modeling",
+      "skill_label": "Sensors, Actuators, and Software Setpoint Generator Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання актуаторів, давачів та задавачів. Модель програмного задавача. Таблична форма представлення. Приклад реалізації та налаштування в CoDeSys",
+        "Первинне та вторинне перетворення цифрового сигналу. Псевдовипадкові числа в задачах моделювання коливань вимірів"
+      ],
+      "evidence": [
+        "Lecture 9 and Appendix 1 (items 26-31) cover modeling sensors, actuators, tabular software setpoint generators in CoDeSys, digital signal conversion, and pseudorandom measurement noise."
+      ]
+    },
+    {
+      "skill_id": "single_cycle_logical_control_modeling",
+      "skill_label": "Single-Cycle Logical Control Systems Modeling (LD)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Однотактні системи логічного керування. Правила булевої арифметики",
+        "Тема 05. Моделювання однотактних систем керування мовою LD"
+      ],
+      "evidence": [
+        "Lecture 10, Lab 5 (2h), and Appendix 1 (items 34, 40) require building, simulating, and plotting a single-cycle Boolean logical control system in Ladder Diagram (LD)."
+      ]
+    },
+    {
+      "skill_id": "relay_and_discrete_regulator_modeling",
+      "skill_label": "Discrete Relay Regulator Modeling (FBD)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна модель регулятора типу РЕЛЕ. Модель двопозиційного релейного регулятора",
+        "Тема 06. Моделювання релейного регулятора мовою FBD"
+      ],
+      "evidence": [
+        "Lecture 11, Lab 6 (3h), and Appendix 1 (items 15-17, 23, 41) require implementing and simulating a discrete relay-link controller in Function Block Diagram (FBD) with demonstration plots."
+      ]
+    },
+    {
+      "skill_id": "pid_controller_modeling",
+      "skill_label": "P, PI, PD, and PID Controller Modeling in CoDeSys",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модель типового ПІД-регулятора розробленого засобами CoDeSys. Модель багатопараметричного ПІД-регулятора. Проблема накопичення та скидання статичної помилки ПІД-регулятора",
+        "Модель пропорційного, пропорційно-інтегрального, пропорційно-диференціального, класичного ПІД-регулятора"
+      ],
+      "evidence": [
+        "Lecture 12 and Appendix 1 (items 18-23) cover modeling proportional, PI, PD, classical PID, and multi-parameter PID controllers in CoDeSys, including integral/static error accumulation and reset."
+      ]
+    },
+    {
+      "skill_id": "sfc_discrete_automaton_control_modeling",
+      "skill_label": "Discrete Finite Automaton Control Modeling (SFC)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модель дискретного автомату мовою SFC реалізації системи керування світлофорами на перехресті",
+        "Приклад реалізації моделі дискретного автомату системи керування вантажним ліфтом мовою SFC"
+      ],
+      "evidence": [
+        "Lectures 13-14 and Appendix 1 (items 35-36) teach modeling integrated multi-language discrete-automaton control systems (intersection traffic lights and freight/passenger elevators) using SFC in CoDeSys."
+      ]
+    },
+    {
+      "skill_id": "codesys_iec61131_simulation",
+      "skill_label": "CoDeSys Environment Setup and Multi-Language Simulation (ST, LD, FBD, SFC)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "одержання навичок програмування моделей із використанням сучасних мов та середовищ програмування зокрема CoDeSys",
+        "Необхідно розгорнути та налаштувати середовище CoDeSys",
+        "Підготовка та встановлення інструментального середовища CoDeSys; Ознайомлення із базовими можливостями інтерфейсу; Вивчення структури проєкту в CoDeSys"
+      ],
+      "evidence": [
+        "Sections 1, 5, and 6 (Labs 1, 3-6; SRS 6-8) and Appendix 1 (items 32-33, 38-41) require deploying CoDeSys, organizing projects, programming models in ST, LD, and FBD (with lecture coverage of SFC), and analyzing simulation plots."
+      ]
+    },
+    {
+      "skill_id": "automationml_xml_and_modbus_modeling",
+      "skill_label": "AutomationML/XML Batch Process and MODBUS Protocol Modeling",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання компонентів на AutomationML. Сутність стандарту XML в ракурсі моделювання. Технологічні процеси та партії виробництва. Загальні рецепти виробничого процесу. Моделювання інформаційного протоколу MODBUS"
+      ],
+      "evidence": [
+        "Lecture 15 and Appendix 1 (item 37) provide conceptual coverage of XML/AutomationML physical production models, batch process recipes, and MODBUS protocol modeling."
+      ]
+    },
+    {
+      "skill_id": "iot_device_modeling_awareness",
+      "skill_label": "IoT Device Modeling Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Моделювання приладів інтернету речей (6 год)"
+      ],
+      "evidence": [
+        "Section 6 (Self-Study item 9) allocates 6 hours to independent study of IoT device modeling without a dedicated lecture or graded lab."
+      ]
+    },
+    {
+      "skill_id": "fuzzy_controller_modeling_awareness",
+      "skill_label": "Fuzzy Controller Modeling Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Моделювання нечітких регуляторів (7 год)"
+      ],
+      "evidence": [
+        "Section 6 (Self-Study item 10) allocates 7 hours to independent study of fuzzy controller modeling without a dedicated lecture or graded lab."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain mathematical modeling theory, model classifications, analytical vs. numerical modeling approaches, modeling errors, and direct programming vs. transfer function methods.",
+      "Formulate component and topological equations across mechanical, electrical, hydraulic, and thermal domains as well as mathematical models of pipelines, liquid vessels, pressurized tanks, heat exchangers, and gas reactors.",
+      "Explain automatic control system structures, feedback and error dynamics, sensors, actuators, setpoint generators, and continuous/discrete regulator principles (Relay, P, PI, PD, PID, and static error reset).",
+      "Describe IEC 61131-3 modeling languages in CoDeSys (ST, LD, FBD, SFC) alongside conceptual foundations of AutomationML/XML batch production recipes, MODBUS, IoT device modeling, and fuzzy controllers."
+    ],
+    "practical_implementation": [
+      "Install, configure, and structure control simulation projects inside the CoDeSys environment.",
+      "Program discrete numerical differentiation, numerical integration, hydrodynamic object models, and thermodynamic object models in Structured Text (ST) and execute simulations.",
+      "Implement and simulate a single-cycle Boolean logical control system in Ladder Diagram (LD) and a discrete relay regulator in Function Block Diagram (FBD), generating demonstration plots."
+    ],
+    "analysis_validation": [
+      "Analyze target control objects to specify process variables, parameters, control algorithms, and potential modeling errors.",
+      "Compare computational simulation trajectories and plots against expected physical and control behavior to verify model adequacy."
+    ],
+    "architecture_design": [
+      "Design standardized structural control diagrams and functional automation diagrams with proper component naming, numbering, and interconnections.",
+      "Structure multi-language discrete-automaton control architectures (e.g., intersection traffic light and freight elevator controllers) combining SFC with ST/LD/FBD."
+    ],
+    "research_and_prototyping": [
+      "Prototype virtual control plants and discrete regulators in CoDeSys to test feedback loops, setpoint profiles, and switching logic prior to hardware deployment."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 practical lab works (14 classroom hours total) combining functional automation diagramming and CoDeSys simulation across ST, LD, and FBD",
+      "Two-stage lab defense requiring emailed electronic report submission followed by scheduled live or virtual oral defense",
+      "1 comprehensive 40-question Modular Control Work test covering lectures, labs, and self-study",
+      "Credit assessment (automatic credit for RD >= 60 with all labs/MKR completed, 20-point test ZKR for RD < 60, or optional 100-point comprehensive electronic ZKR for grade upgrade)"
+    ],
+    "expected_artifacts": [
+      "Configured CoDeSys project implementing discrete derivative and integral simulations in ST (Lab 1)",
+      "Control algorithm specification, structural diagram, and standardized functional automation diagram with named/numbered elements (Lab 2)",
+      "Process variable/parameter tables, schematic drawings, and ST simulation models for hydrodynamic and thermodynamic objects (Labs 3-4)",
+      "Ladder Diagram (LD) single-cycle logical control model and simulation demonstration plots (Lab 5)",
+      "Function Block Diagram (FBD) discrete relay regulator model and simulation demonstration plots (Lab 6)",
+      "Structured electronic lab reports submitted for all 6 practical works"
+    ],
+    "implementation_tasks": [
+      "Deploy CoDeSys and program discrete differentiation and integration of a mathematical function in ST (Lab 1)",
+      "Analyze an automation object, formulate its control algorithm, and build structural and functional automation diagrams (Lab 2)",
+      "Tabulate process variables/parameters, sketch schematics, and implement hydrodynamic and thermodynamic plant models in ST (Labs 3-4)",
+      "Implement and simulate a single-cycle logical control system in LD with output plots (Lab 5)",
+      "Implement and simulate a discrete relay-link regulator in FBD with output plots (Lab 6)"
+    ],
+    "engineering_practices": [
+      "Deployment and project organization in an industrial PLC simulation IDE (CoDeSys)",
+      "Multi-language IEC 61131-3 control software modeling (ST, LD, FBD, SFC)",
+      "Standardized automation schematic documentation (naming and numbering of elements)",
+      "Simulation plot verification and formal two-stage electronic report defense"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "differential_and_integral_calculus",
+      "to_id": "numerical_differentiation_and_integration",
+      "from_label": "Differential and Integral Calculus",
+      "to_label": "Numerical Differentiation and Integration in Control Simulation",
+      "relation": "enables",
+      "reason": "Continuous calculus definitions directly enable implementing discrete finite-difference derivatives and finite-sum digrator integrals in CoDeSys ST."
+    },
+    {
+      "from_id": "physics_mechanics_hydraulics_thermodynamics",
+      "to_id": "physical_component_and_topological_modeling",
+      "from_label": "Physics Fundamentals (Mechanics, Hydraulics, and Thermodynamics)",
+      "to_label": "Multi-Domain Component and Topological Equations Modeling",
+      "relation": "enables",
+      "reason": "Physical conservation laws underpin deriving component and topological equations for mechanical, hydraulic, and thermal systems."
+    },
+    {
+      "from_id": "electrical_engineering_and_electronics_basics",
+      "to_id": "physical_component_and_topological_modeling",
+      "from_label": "Electrical Engineering and Electronics Fundamentals",
+      "to_label": "Multi-Domain Component and Topological Equations Modeling",
+      "relation": "supports",
+      "reason": "Circuit laws support electrical component/topological equations and analogies across physical domains."
+    },
+    {
+      "from_id": "metrology_and_measurement_basics",
+      "to_id": "sensor_actuator_and_setpoint_modeling",
+      "from_label": "Metrology and Measurement Fundamentals",
+      "to_label": "Sensors, Actuators, and Software Setpoint Generator Modeling",
+      "relation": "supports",
+      "reason": "Metrology concepts support modeling sensors, primary/secondary digital signal conversion, and pseudorandom measurement fluctuations."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "codesys_iec61131_simulation",
+      "from_label": "Informatics and Programming Fundamentals",
+      "to_label": "CoDeSys Environment Setup and Multi-Language Simulation (ST, LD, FBD, SFC)",
+      "relation": "enables",
+      "reason": "Foundational programming skills enable learning Structured Text (ST) and graphical IEC 61131-3 languages inside CoDeSys."
+    },
+    {
+      "from_id": "algorithms_basics",
+      "to_id": "control_system_structural_and_functional_diagramming",
+      "from_label": "Theory of Algorithms Basics",
+      "to_label": "Control System Structural and Functional Automation Diagramming",
+      "relation": "supports",
+      "reason": "Algorithmic specification supports defining the control workflow before drafting structural and functional automation diagrams in Lab 2."
+    },
+    {
+      "from_id": "discrete_mathematics_and_boolean_logic",
+      "to_id": "single_cycle_logical_control_modeling",
+      "from_label": "Discrete Mathematics and Boolean Logic",
+      "to_label": "Single-Cycle Logical Control Systems Modeling (LD)",
+      "relation": "enables",
+      "reason": "Boolean algebra rules directly enable synthesizing and implementing single-cycle logical control models in Ladder Diagram (LD)."
+    },
+    {
+      "from_id": "systems_modeling_theory_and_methodology",
+      "to_id": "hydrodynamic_and_thermodynamic_process_modeling",
+      "from_label": "Mathematical Modeling Theory and Error Analysis",
+      "to_label": "Hydrodynamic and Thermodynamic Technological Apparatus Modeling",
+      "relation": "enables",
+      "reason": "General model derivation and adequacy principles guide building mathematical models of pipelines, tanks, heat exchangers, and gas reactors."
+    },
+    {
+      "from_id": "numerical_differentiation_and_integration",
+      "to_id": "hydrodynamic_and_thermodynamic_process_modeling",
+      "from_label": "Numerical Differentiation and Integration in Control Simulation",
+      "to_label": "Hydrodynamic and Thermodynamic Technological Apparatus Modeling",
+      "relation": "enables",
+      "reason": "Discrete integration and differentiation routines developed in Lab 1 are used to simulate dynamic hydrodynamic and thermodynamic plants in Labs 3-4."
+    },
+    {
+      "from_id": "physical_component_and_topological_modeling",
+      "to_id": "hydrodynamic_and_thermodynamic_process_modeling",
+      "from_label": "Multi-Domain Component and Topological Equations Modeling",
+      "to_label": "Hydrodynamic and Thermodynamic Technological Apparatus Modeling",
+      "relation": "applies_to",
+      "reason": "Hydraulic and thermal component-topological equations are applied directly to model industrial hydrodynamic and thermodynamic apparatuses."
+    },
+    {
+      "from_id": "numerical_differentiation_and_integration",
+      "to_id": "pid_controller_modeling",
+      "from_label": "Numerical Differentiation and Integration in Control Simulation",
+      "to_label": "P, PI, PD, and PID Controller Modeling in CoDeSys",
+      "relation": "enables",
+      "reason": "Discrete integral and derivative approximations form the core computational blocks of discrete PI, PD, and PID controllers."
+    },
+    {
+      "from_id": "pid_controller_modeling",
+      "to_id": "relay_and_discrete_regulator_modeling",
+      "from_label": "P, PI, PD, and PID Controller Modeling in CoDeSys",
+      "to_label": "Discrete Relay Regulator Modeling (FBD)",
+      "relation": "extends",
+      "reason": "Continuous-action P, PI, PD, and multi-parameter PID controllers extend simple two-position discrete relay regulation."
+    },
+    {
+      "from_id": "single_cycle_logical_control_modeling",
+      "to_id": "sfc_discrete_automaton_control_modeling",
+      "from_label": "Single-Cycle Logical Control Systems Modeling (LD)",
+      "to_label": "Discrete Finite Automaton Control Modeling (SFC)",
+      "relation": "enables",
+      "reason": "Single-cycle combinational logical control provides the transition-condition basis for multi-state SFC discrete automata (traffic lights and elevators)."
+    },
+    {
+      "from_id": "control_system_structural_and_functional_diagramming",
+      "to_id": "automationml_xml_and_modbus_modeling",
+      "from_label": "Control System Structural and Functional Automation Diagramming",
+      "to_label": "AutomationML/XML Batch Process and MODBUS Protocol Modeling",
+      "relation": "supports",
+      "reason": "Standardized graphical representations of physical automation components support XML/AutomationML production models and MODBUS communication modeling."
+    },
+    {
+      "from_id": "codesys_iec61131_simulation",
+      "to_id": "sfc_discrete_automaton_control_modeling",
+      "from_label": "CoDeSys Environment Setup and Multi-Language Simulation (ST, LD, FBD, SFC)",
+      "to_label": "Discrete Finite Automaton Control Modeling (SFC)",
+      "relation": "culminates_in",
+      "reason": "Multi-language CoDeSys modeling culminates in integrated discrete-automaton systems for intersection traffic lights and freight elevators."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Mathematical and numerical modeling principles, modeling errors, and component-topological equations across mechanical, electrical, hydraulic, and thermal domains.",
+      "Mathematical models of typical technological apparatuses (pipelines, vessels, pressure tanks, heat exchangers, gas reactors) and automatic control components (sensors, actuators, setpoint generators).",
+      "Principles of single-cycle logical control, discrete relay and P/PI/PD/PID regulators (including static error reset), SFC finite automata, and introductory AutomationML/XML, MODBUS, IoT, and fuzzy controller concepts."
+    ],
+    "what_student_can_build": [
+      "Standardized structural control diagrams and functional automation diagrams for industrial control objects.",
+      "CoDeSys simulation models in Structured Text (ST) for discrete numerical differentiation/integration and hydrodynamic/thermodynamic technological objects.",
+      "Simulated single-cycle logical controllers in Ladder Diagram (LD) and discrete relay regulators in Function Block Diagram (FBD) with demonstration plots."
+    ],
+    "what_student_can_apply": [
+      "Discrete numerical approximation techniques to program and simulate continuous dynamic systems and controllers in CoDeSys.",
+      "Multi-language IEC 61131-3 workflows (ST, LD, FBD, SFC) to model, verify, and document low-level components of integrated information systems."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course teaches modeling typical technological processes in control objects and programming models using modern environments, specifically CoDeSys.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 1 (Subject, Competencies, Outcomes)",
+      "evidence_text": "Предметом навчальної дисципліни є вивчення здобувачами/слухачами методів та засобів моделювання типових технологічних процесів, що протікають в реальних об'єктах керування, одержання навичок програмування моделей із використанням сучасних мов та середовищ програмування зокрема CoDeSys. ФК15: виконувати синтез контролерів, регуляторів, давачів, виконавчих пристроїв, будувати адекватні моделі нижнього рівня ієрархії інформаційних систем."
+    },
+    {
+      "claim": "Explicit prerequisites are Mathematics, Physics, Metrology, Theoretical Electrical Engineering, General Electrical Engineering and Electronics, Informatics, Programming, Theory of Algorithms, and Discrete Mathematics.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 2 (Prerequisites and Postrequisites)",
+      "evidence_text": "Пререквізити: математика, фізика, метрологія, теоретичні основи електротехніки, загальна електротехніка і електроніка, інформатика, програмування, теорія алгоритмів, дискретна математика."
+    },
+    {
+      "claim": "Lectures 1-8 cover CoDeSys basics, numerical differentiation/integration, mathematical model derivation and errors, multi-domain component/topological equations, functional automation diagrams, and models of technological apparatuses.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 5.1 (Lectures 1-8)",
+      "evidence_text": "Лекції 1-8: Базові відомості про CoDeSys; чисельне диференціювання та інтегрування (дігратори); способи отримання мат. моделей, погрішності; компонентні та топологічні рівняння механічної, електричної, гідравлічної та теплової систем; функціональна схема автоматизації; моделі трубопроводу, апарата з рідиною, резервуара під тиском, теплообмінників, газового реактора."
+    },
+    {
+      "claim": "Lectures 9-15 cover software setpoint generators in CoDeSys, single-cycle logical control, relay and PID regulators, SFC discrete-automaton models for traffic lights and freight elevators, AutomationML/XML batch modeling, and MODBUS.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 5.1 (Lectures 9-15)",
+      "evidence_text": "Лекції 9-15: модель програмного задавача в CoDeSys; однотактні системи логічного керування; модель релейного регулятора; модель типового та багатопараметричного ПІД-регулятора в CoDeSys; моделі дискретних автоматів світлофорів та вантажного ліфта мовою SFC; моделювання на AutomationML, стандарт XML, загальні рецепти, протокол MODBUS."
+    },
+    {
+      "claim": "6 practical works (14 hours) require deploying CoDeSys and implementing discrete calculus, hydrodynamic/thermodynamic models in ST, functional automation diagrams, single-cycle logic in LD, and a relay regulator in FBD.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 5.2 (Practical Works)",
+      "evidence_text": "ПР 1: Програмування похідної та інтегралу в CoDeSys мовою ST (3 год); ПР 2: Побудова функціональної схеми об'єкту автоматизації (2 год); ПР 3: Моделювання гідродинамічних об'єктів мовою ST (2 год); ПР 4: Моделювання термодинамічних об'єктів мовою ST (2 год); ПР 5: Моделювання однотактних систем керування мовою LD (2 год); ПР 6: Моделювання релейного регулятора мовою FBD (3 год)."
+    },
+    {
+      "claim": "Self-study includes CoDeSys installation and project structure as well as independent study of IoT device modeling (6h) and fuzzy controller modeling (7h).",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Section 6 (Self-Study)",
+      "evidence_text": "Самостійна робота: 6-8. Підготовка та встановлення CoDeSys, інтерфейс, структура проєкту (18 год); 9. Моделювання приладів інтернету речей (6 год); 10. Моделювання нечітких регуляторів (7 год)."
+    },
+    {
+      "claim": "Assessment combines 6 two-stage defended practical works (60 points), one 40-question MKR test (40 points), and credit/ZKR evaluation aligned with Appendix 1's 41 review questions.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf — Sections 7, 8, and Appendix 1",
+      "evidence_text": "Семестровий рейтинг: 6 ПР по 10 балів (електронний звіт + захист) та 1 комплексна МКР у формі тесту на 40 запитань (40 балів); АвтоЗалік від 60 балів або ЗКР; Додаток 1 містить 41 питання (включно з P, PI, PD, PID, передатними функціями, псевдовипадковими числами, ST, LD, FBD, XML)."
+    }
+  ],
+  "confidence": "high"
+}

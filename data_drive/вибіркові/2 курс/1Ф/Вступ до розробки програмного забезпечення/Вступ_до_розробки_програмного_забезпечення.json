@@ -1,0 +1,371 @@
+{
+  "status": "ok",
+  "course_name": "Вступ до розробки програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "The course forms theoretical knowledge of basic software engineering definitions, methods, and processes, along with practical skills in domain research, lifecycle modeling, and requirements engineering[cite: 446].",
+    "short_summary": "This foundational course covers essential software engineering concepts, including software lifecycles, technical documentation, requirements elicitation, use case modeling, process and data flow modeling, and software quality attributes[cite: 469, 470, 471, 472, 473, 474, 475, 476].",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Systems Analysis",
+      "Computer Science"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "systems_analysis",
+      "domain_label": "Systems Analysis",
+      "score": 0.8
+    },
+    {
+      "domain_id": "requirements_engineering",
+      "domain_label": "Requirements Engineering",
+      "score": 0.9
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 10,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The analysis is based on the official syllabus detailing course objectives, 18 lecture topics, 10 laboratory works, and independent study tasks[cite: 416, 495, 533, 540]."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Systems Analysis",
+    "Requirements Engineering",
+    "Software Modeling"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Software Lifecycle Models",
+      "Software Quality Attributes",
+      "Technical Documentation"
+    ],
+    "methods_models": [
+      "IDEF0 Methodology",
+      "IDEF3 Methodology",
+      "Data Flow Diagrams (DFD)",
+      "Use Case Diagrams",
+      "Class Diagrams"
+    ],
+    "data_modalities": [
+      "Textual Requirements",
+      "Process Models"
+    ],
+    "problem_types": [
+      "Requirements Elicitation",
+      "Domain Analysis",
+      "Software Specification"
+    ],
+    "application_domains": [
+      "Software Development",
+      "Information Systems"
+    ],
+    "engineering_aspects": [
+      "Requirements Engineering",
+      "Functional Modeling",
+      "Process Optimization"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "UML Modeling Tools",
+      "IDEF Modeling Tools"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Docker",
+      "Angular 6"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування. Частина 1",
+        "Програмування. Частина 2"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Програмування. Частина 1», «Програмування. Частина 2»[cite: 465]."
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... «Бази даних»[cite: 465]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "domain_analysis",
+      "skill_label": "Domain Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дослідження предметної області",
+        "Аналіз предметної області"
+      ],
+      "evidence": [
+        "отримання практичних навичок дослідження предметної області[cite: 446].",
+        "Лабораторна робота 2. Аналіз предметної області[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "requirements_engineering",
+      "skill_label": "Requirements Engineering",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "збору та систематизації потреб та вимог",
+        "Специфікація вимог до програмного забезпечення"
+      ],
+      "evidence": [
+        "отримання практичних навичок... збору та систематизації потреб та вимог[cite: 446].",
+        "Лабораторна робота 3. Специфікація вимог до програмного забезпечення[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "use_case_modeling",
+      "skill_label": "Use Case Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "визначення головних акторів, їх використання",
+        "Діаграма варіантів використання"
+      ],
+      "evidence": [
+        "отримання практичних навичок... визначення головних акторів, їх використання[cite: 446].",
+        "Лабораторна робота 4. Діаграма варіантів використання[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "functional_modeling_idef",
+      "skill_label": "Functional Modeling (IDEF)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Функціональне моделювання і графічний опис процесів",
+        "Методологія IDEF0",
+        "Методологія IDEF3"
+      ],
+      "evidence": [
+        "Лабораторна робота 5. Функціональне моделювання і графічний опис процесів. Методологія IDEF0[cite: 533].",
+        "Лабораторна робота 6. Функціональне моделювання і графічний опис процесів. Методологія IDEF3[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "data_flow_modeling",
+      "skill_label": "Data Flow Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Діаграми в нотації DFD",
+        "моделюванням процесів та потоків даних"
+      ],
+      "evidence": [
+        "Лабораторна робота 7. Функціональне моделювання графічний опис процесів. Діаграми в нотації DFD[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "class_diagram_modeling",
+      "skill_label": "Class Diagram Modeling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Діаграми класів",
+        "моделюванням ... класів"
+      ],
+      "evidence": [
+        "Лабораторна робота 8. Специфікування предметної галузі. Діаграми класів[cite: 533]."
+      ]
+    },
+    {
+      "skill_id": "software_quality_analysis",
+      "skill_label": "Software Quality Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "нефункціональних вимог",
+        "Атрибути якості"
+      ],
+      "evidence": [
+        "Лабораторна робота 9. Аналіз і специфікація нефункціональних вимог[cite: 533].",
+        "Тема 8. Атрибути якості[cite: 476]."
+      ]
+    },
+    {
+      "skill_id": "software_lifecycle_selection",
+      "skill_label": "Software Lifecycle Selection",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "визначення моделі життєвого циклу",
+        "Моделі життєвого циклу"
+      ],
+      "evidence": [
+        "отримання практичних навичок... визначення моделі життєвого циклу[cite: 446]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand software engineering principles, lifecycle stages, and development process types[cite: 446, 510, 513].",
+      "Comprehend the role of software quality attributes and basic technical documentation structures[cite: 476, 518]."
+    ],
+    "practical_implementation": [
+      "Create use case diagrams to represent system actors and their interactions with the software[cite: 533].",
+      "Develop functional models and graphical process descriptions utilizing IDEF0 and IDEF3 methodologies[cite: 533].",
+      "Construct data flow diagrams (DFD) and UML class diagrams to specify software system architectures[cite: 533]."
+    ],
+    "analysis_validation": [
+      "Analyze domain-specific environments to elicit and systematically define software functional requirements[cite: 533].",
+      "Specify and analyze non-functional software requirements and quality attributes[cite: 533]."
+    ],
+    "architecture_design": [
+      "Establish project vision and define the system's operational scope[cite: 533]."
+    ],
+    "research_and_prototyping": [
+      "Conduct independent domain analysis to map business processes into structured technical specifications[cite: 533]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums involving individual execution of modeling tasks[cite: 533, 569].",
+      "Preparation and defense of structured electronic lab reports[cite: 601]."
+    ],
+    "expected_artifacts": [
+      "Software requirements specifications[cite: 533].",
+      "Graphical process models (IDEF0, IDEF3)[cite: 533].",
+      "UML use case diagrams and class diagrams[cite: 533].",
+      "Data Flow Diagrams (DFD)[cite: 533]."
+    ],
+    "implementation_tasks": [
+      "Establishing project vision and analyzing the target problem domain[cite: 533].",
+      "Eliciting and documenting functional and non-functional requirements[cite: 533].",
+      "Creating formal graphical models for system processes and data architectures[cite: 533]."
+    ],
+    "engineering_practices": [
+      "Requirements engineering and systematic documentation[cite: 533].",
+      "Visual modeling of system architectures using standard industry notations[cite: 533]."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "class_diagram_modeling",
+      "from_label": "Programming Basics",
+      "to_label": "Class Diagram Modeling",
+      "relation": "supports",
+      "reason": "Understanding fundamental programming concepts supports the abstraction required to model system entities using class diagrams[cite: 465, 533]."
+    },
+    {
+      "from_id": "database_fundamentals",
+      "to_id": "data_flow_modeling",
+      "from_label": "Database Fundamentals",
+      "to_label": "Data Flow Modeling",
+      "relation": "supports",
+      "reason": "Knowledge of relational databases provides a foundation for tracing information effectively within Data Flow Diagrams (DFD)[cite: 465, 533]."
+    },
+    {
+      "from_id": "domain_analysis",
+      "to_id": "requirements_engineering",
+      "from_label": "Domain Analysis",
+      "to_label": "Requirements Engineering",
+      "relation": "enables",
+      "reason": "Thorough analysis of the business domain is a necessary precursor to accurately eliciting and formalizing software requirements[cite: 533]."
+    },
+    {
+      "from_id": "requirements_engineering",
+      "to_id": "use_case_modeling",
+      "from_label": "Requirements Engineering",
+      "to_label": "Use Case Modeling",
+      "relation": "extends",
+      "reason": "Elicited requirements are mapped and visually extended into use case diagrams to define actor interactions[cite: 533]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The stages of the software development lifecycle and appropriate process models[cite: 470, 513].",
+      "The distinction between functional needs and non-functional quality attributes[cite: 533]."
+    ],
+    "what_student_can_build": [
+      "Formal technical documentation and software requirement specifications[cite: 472, 533].",
+      "Visual structural models using IDEF, DFD, and UML notations[cite: 533]."
+    ],
+    "what_student_can_apply": [
+      "Systematic strategies for identifying software needs, constraints, and operational domains[cite: 446, 523]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course primarily teaches software engineering lifecycles and requirements analysis.",
+      "source_type": "syllabus",
+      "source_title": "Вступ до розробки програмного забезпечення",
+      "evidence_text": "Мета курсу формування теоретичних знань базових визначень інженерії програмного забезпечення... отримання практичних навичок дослідження предметної області, визначення моделі життєвого циклу, збору та систематизації потреб та вимог[cite: 446]."
+    },
+    {
+      "claim": "Programming basics and databases are mandatory prerequisites.",
+      "source_type": "syllabus",
+      "source_title": "Вступ до розробки програмного забезпечення",
+      "evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Програмування. Частина 1», «Програмування. Частина 2», «Бази даних»[cite: 465]."
+    },
+    {
+      "claim": "The practical component relies heavily on modeling tasks.",
+      "source_type": "syllabus",
+      "source_title": "Вступ до розробки програмного забезпечення",
+      "evidence_text": "Лабораторна робота 5. Функціональне моделювання і графічний опис процесів. Методологія IDEF0... Лабораторна робота 7. Функціональне моделювання графічний опис процесів. Діаграми в нотації DFD[cite: 533]."
+    },
+    {
+      "claim": "Students must actively defend their laboratory reports.",
+      "source_type": "syllabus",
+      "source_title": "Вступ до розробки програмного забезпечення",
+      "evidence_text": "Відпрацювання кожної лабораторної роботи... складається з двох частин: оформлення звіту і захист роботи[cite: 601]."
+    }
+  ],
+  "confidence": "high"
+}

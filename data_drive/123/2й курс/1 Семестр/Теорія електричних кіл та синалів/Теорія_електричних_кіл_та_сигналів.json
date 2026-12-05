@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "course_name": "Теорія електричних кіл та сигналів ",
+  "discipline_tags": [
+    "Circuit Theory",
+    "Signal Processing",
+    "Linear Circuits Analysis",
+    "Transient Analysis",
+    "AC/DC Circuits",
+    "Semiconductor Devices",
+    "Digital Circuits"
+  ],
+  "technology_tags_explicit": [
+    "Computer Algebra Systems (CAS)"
+  ],
+  "technology_tags_inferred": [
+    "Mathcad",
+    "ModelSim"
+  ],
+  "prerequisite_tags": [
+    "Higher Mathematics",
+    "Linear Algebra",
+    "Differential Equations",
+    "Complex Analysis",
+    "Physics (Electricity and Magnetism)"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers the theory of electric and magnetic circuits, linear circuits (DC, AC, non-sinusoidal), transient processes, semiconductor elements, and digital circuits.",
+    "The document explicitly mentions the use of 'computer algebra systems' and modern software packages for modeling and calculating electrical circuits.",
+    "Prerequisites are explicitly listed as Higher Mathematics (including matrix algebra, differential equations, complex variables, and Fourier/Laplace transforms) and Physics (electricity and magnetism)."
+  ]
+}

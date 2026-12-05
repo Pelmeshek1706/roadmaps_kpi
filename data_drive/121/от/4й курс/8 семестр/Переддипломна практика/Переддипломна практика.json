@@ -1,0 +1,265 @@
+{
+  "status": "ok",
+  "course_name": "Переддипломна практика",
+  "course_profile": {
+    "one_sentence_summary": "Pre-diploma practice in which the student refines the diploma topic, studies analogues and literature, collects data, prepares conference theses, completes an individual task and writes a report whose sections become part of the diploma project.",
+    "short_summary": "The practice (6 ECTS) aims at mastering modern technologies for developing complex software systems, CASE tools and statistical data packages, and teamwork. Stages: an individual schedule, review of domestic and foreign analogues, bibliography and normative documents, collection and processing of practical and statistical data; preparation of theses for a scientific and technical conference; completing the individual task, refining the diploma topic, writing and defending the report. The report includes the domain description, activity process, functional model, review of analogues, goals and tasks of the development, input and output data and database structure.",
+    "discipline_positioning": [
+      "Normative 4th-year spring practice of OP 'Software Engineering of Computer Systems' (F2/121), prepared by the professional disciplines and the foreign language course",
+      "Direct prerequisite of the Diploma Project"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "medium",
+      "research_orientation": "high",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_engineering_process", "domain_label": "Pre-project Analysis and Requirements", "score": 0.7 },
+    { "domain_id": "research_methodology", "domain_label": "Applied Research and Literature Review", "score": 0.6 },
+    { "domain_id": "technical_writing", "domain_label": "Technical Reports and Theses", "score": 0.5 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: the ОТ syllabus (comsys.kpi.ua/upload/) could not be downloaded. Used the 2024-25 syllabus of department ІПІ for OP 'Інженерія програмного забезпечення інформаційних систем', 4th year spring, read via web page text extraction (summarised by the fetch tool). Medium detail: goal, tasks, stages and report contents; the individual task is not specified. The file is not on disk."
+  },
+  "discipline_tags": [
+    "Pre-diploma Practice",
+    "Requirements Analysis",
+    "Applied Research",
+    "Technical Documentation",
+    "Software Engineering"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "domain description",
+      "functional model",
+      "goals and tasks of development",
+      "input and output data",
+      "database structure"
+    ],
+    "methods_models": [
+      "review of analogues",
+      "bibliography and normative document review",
+      "statistical data processing",
+      "business process design",
+      "CASE tools"
+    ],
+    "data_modalities": [
+      "practical and statistical data",
+      "literature"
+    ],
+    "problem_types": [
+      "pre-project survey for the diploma topic",
+      "preparing conference theses"
+    ],
+    "application_domains": [
+      "information systems",
+      "Internet-based software products"
+    ],
+    "engineering_aspects": [
+      "practice diary and report",
+      "report review and defence",
+      "teamwork"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Requirements analysis and specification",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["компоненти програмної інженерії"],
+      "evidence": ["Prerequisites section; functional model and development goals"]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Database design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["бази даних"],
+      "evidence": ["Prerequisites section; report includes database structure"]
+    },
+    {
+      "skill_id": "bpmn_process_modeling",
+      "skill_label": "Business process modeling",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["навичок проектування бізнес-процесів"],
+      "evidence": ["Tasks section"]
+    },
+    {
+      "skill_id": "statistical_estimation",
+      "skill_label": "Statistical data processing",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["теорія ймовірностей і математична статистика", "пакетами статистичної обробки даних"],
+      "evidence": ["Prerequisites and tasks"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Technical documentation",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["закріпити навички створення та використання програмної документації"],
+      "evidence": ["Tasks section"]
+    },
+    {
+      "skill_id": "english_academic_reading",
+      "skill_label": "Reading foreign literature",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Review of foreign analogues; foreign language course feeds the practice in the scheme"]
+    },
+    {
+      "skill_id": "scientific_research_methodology",
+      "skill_label": "Research methodology",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Bibliography and conference theses"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "pre_project_analysis",
+      "skill_label": "Pre-project survey: domain and process description, functional model, input/output data and goals of development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["опис предметного середовища", "опис функціональної моделі", "визначення цілей і задач розробки", "визначення вхідних і вихідних даних"],
+      "evidence": ["Report requirements"]
+    },
+    {
+      "skill_id": "analogues_and_literature_review",
+      "skill_label": "Reviewing analogues, literature and normative documents for a topic",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ознайомлення з вітчизняними та іноземними аналогами", "формування бібліографії", "огляд нормативної документації"],
+      "evidence": ["Stage 1"]
+    },
+    {
+      "skill_id": "scientific_writing_theses",
+      "skill_label": "Preparing theses for a scientific and technical conference",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Підготовка тез для виступу на науково-технічній конференції"],
+      "evidence": ["Stage 2"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Writing and defending a practice report that becomes part of the diploma",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["оформлення звіту та його захист", "розділи, які становитимуть частину дипломного проєкту"],
+      "evidence": ["Stage 3", "Report requirements"]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Designing the database structure of the diploma system",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["опис структури бази даних"],
+      "evidence": ["Report requirements"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Complete an individual task agreed with supervisors"
+    ],
+    "analysis_validation": [
+      "Analyse the domain and existing analogues for the diploma topic"
+    ],
+    "architecture_design": [
+      "Define functional model, data and database structure of the future system"
+    ],
+    "research_and_prototyping": [
+      "Collect and process practical and statistical data",
+      "Prepare conference theses"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practice at the department or company with an individual schedule",
+      "Report defence (graded test)"
+    ],
+    "expected_artifacts": [
+      "Practice diary",
+      "Practice report with diploma-ready sections",
+      "Conference theses"
+    ],
+    "implementation_tasks": [
+      "Analogue and literature review",
+      "Data collection",
+      "Individual task",
+      "Refining the diploma topic"
+    ],
+    "engineering_practices": [
+      "Technical reporting",
+      "Teamwork"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "requirements_specification", "to_id": "pre_project_analysis", "from_label": "Requirements specification", "to_label": "Pre-project analysis", "relation": "enables", "reason": "The survey defines goals and requirements of the diploma system" },
+    { "from_id": "bpmn_process_modeling", "to_id": "pre_project_analysis", "from_label": "BPMN", "to_label": "Pre-project analysis", "relation": "supports", "reason": "Activity processes are described" },
+    { "from_id": "english_academic_reading", "to_id": "analogues_and_literature_review", "from_label": "Academic reading", "to_label": "Literature review", "relation": "supports", "reason": "Foreign analogues and sources are reviewed" },
+    { "from_id": "scientific_research_methodology", "to_id": "scientific_writing_theses", "from_label": "Research methodology", "to_label": "Conference theses", "relation": "supports", "reason": "Theses present research results" },
+    { "from_id": "pre_project_analysis", "to_id": "technical_documentation", "from_label": "Pre-project analysis", "to_label": "Practice report", "relation": "culminates_in", "reason": "Analysis results form the report" },
+    { "from_id": "statistical_estimation", "to_id": "pre_project_analysis", "from_label": "Statistical processing", "to_label": "Pre-project analysis", "relation": "supports", "reason": "Collected data are processed statistically" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "What is needed to start a diploma-level software project"
+    ],
+    "what_student_can_build": [
+      "A pre-project analysis report and conference theses"
+    ],
+    "what_student_can_apply": [
+      "Domain analysis, analogue review and data structure design in the diploma"
+    ]
+  },
+  "evidence": [
+    { "claim": "Practice goal", "source_type": "syllabus", "source_title": "Переддипломна практика, силабус ІПІ 2024-25 (замінник)", "evidence_text": "опанувати сучасні інформаційні технології розробки складних програмних систем" },
+    { "claim": "Conference theses stage", "source_type": "syllabus", "source_title": "Переддипломна практика, силабус ІПІ 2024-25 (замінник)", "evidence_text": "Підготовка тез для виступу на науково-технічній конференції" },
+    { "claim": "Postrequisite", "source_type": "syllabus", "source_title": "Переддипломна практика, силабус ІПІ 2024-25 (замінник)", "evidence_text": "дипломне проектування (ПО 11)" }
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,301 @@
+{
+  "status": "ok",
+  "course_name": "Інфраструктура інформаційних систем",
+  "course_profile": {
+    "one_sentence_summary": "Курс присвячений проєктуванню, розгортанню та управлінню сучасною ІТ-інфраструктурою на базі віртуалізації, хмарних обчислень (AWS, Azure) та рішень VMware.",
+    "short_summary": "Дисципліна охоплює архітектуру центрів оброблення даних, платформи віртуалізації, програмно-визначені мережі та сховища, підходи DevOps, IaC (Infrastructure as Code) та забезпечення безперервності бізнесу. Практична частина базується на розгортанні інфраструктури в хмарах Microsoft Azure, AWS та гіперконвергентних середовищах VMware.",
+    "discipline_positioning": [
+      "Інженерія програмного забезпечення",
+      "Хмарні обчислення",
+      "Системне адміністрування",
+      "DevOps"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "cloud_computing",
+      "domain_label": "Cloud Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "it_infrastructure",
+      "domain_label": "IT Infrastructure",
+      "score": 0.95
+    },
+    {
+      "domain_id": "virtualization",
+      "domain_label": "Virtualization",
+      "score": 0.9
+    },
+    {
+      "domain_id": "devops_automation",
+      "domain_label": "DevOps & Automation",
+      "score": 0.8
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Аналіз повністю базується на наданому силабусі курсу, який детально описує лекційні теми, комплекси лабораторних робіт (Azure, AWS, VMware), пререквізити та систему оцінювання."
+  },
+  "discipline_tags": [
+    "Хмарні обчислення",
+    "ІТ-інфраструктура",
+    "Віртуалізація",
+    "DevOps"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Хмарні обчислення",
+      "Віртуалізація",
+      "Програмно-визначена інфраструктура",
+      "Гіперконвергентна інфраструктура",
+      "Еталонна архітектура хмарних обчислень",
+      "Безперервність бізнесу"
+    ],
+    "methods_models": [
+      "Infrastructure as Code (IaC)",
+      "Оркестрація хмарних послуг",
+      "Continuous Integration / Continuous Delivery (CI/CD)",
+      "DevOps",
+      "Мікросервісна архітектура",
+      "12-factor app"
+    ],
+    "data_modalities": [
+      "Обчислювальні ресурси",
+      "Мережеві ресурси",
+      "Ресурси сховищ даних"
+    ],
+    "problem_types": [
+      "Автоматизація розгортання",
+      "Відмовостійкість",
+      "Масштабованість систем",
+      "Захист даних (BaaS/DRaaS)"
+    ],
+    "application_domains": [
+      "Центри оброблення даних (ЦОД)",
+      "Приватні та гібридні хмари",
+      "Корпоративна ІТ-інфраструктура"
+    ],
+    "engineering_aspects": [
+      "Управління життєвим циклом послуг",
+      "Налаштування віртуальних машин",
+      "Розгортання хмарних мереж"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "VMware NSX",
+      "VMware vSAN"
+    ],
+    "systems_platforms_explicit": [
+      "Microsoft Azure",
+      "AWS",
+      "VMware"
+    ],
+    "technologies_inferred_strong": [
+      "Hypervisors",
+      "Docker",
+      "Kubernetes"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Moodle"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "system_software_basics",
+      "skill_label": "Основи системного програмного забезпечення",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системне програмне забезпечення"
+      ],
+      "evidence": [
+        "Міждисциплінарні зв'язки: для освоєння навчальної дисципліни «Інфраструктура інформаційних систем» необхідні знання з дисципліни «Системне програмне забезпечення»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "cloud_infrastructure_deployment",
+      "skill_label": "Розгортання хмарної інфраструктури",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розгортання ІТ-інфраструктури",
+        "управління ресурсами інфраструктури у хмарі Azure",
+        "Побудова інфраструктури з використанням хмарних послуг AWS"
+      ],
+      "evidence": [
+        "Комплекс лабораторних робіт «Управління ресурсами інфраструктури у хмарі Azure»",
+        "Комплекс лабораторних робіт «Побудова інфраструктури з використанням хмарних послуг AWS»"
+      ]
+    },
+    {
+      "skill_id": "virtualization_management",
+      "skill_label": "Управління віртуалізацією",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "системи віртуалізації",
+        "створення віртуалізованих середовищ на базі продуктів VMware"
+      ],
+      "evidence": [
+        "розробляти та використовувати технології та системи віртуалізації для різних моделей розгортання хмарних обчислень",
+        "Комплекс лабораторних робіт «Основи створення віртуалізованих середовищ на базі продуктів VMware»"
+      ]
+    },
+    {
+      "skill_id": "infrastructure_as_code",
+      "skill_label": "Infrastructure as Code (IaC)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "підхід ІаС (англ. Infrastructure as code)",
+        "Автоматизація розгортання інфраструктури"
+      ],
+      "evidence": [
+        "використовувати підхід ІаС (англ. Infrastructure as code) для автоматизації розгортання ресурсів в інфраструктурі підприємства"
+      ]
+    },
+    {
+      "skill_id": "hyperconverged_infrastructure_design",
+      "skill_label": "Проєктування гіперконвергентної інфраструктури",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "гіперконвергентна інфраструктура VSAN",
+        "Програмно-визначена ІТ-інфраструктура"
+      ],
+      "evidence": [
+        "Комплекс лабораторних робіт «Сучасна мережа NSX та гіперконвергентна інфраструктура vSAN на базі VMware»"
+      ]
+    },
+    {
+      "skill_id": "business_continuity_planning",
+      "skill_label": "Забезпечення безперервності бізнесу",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "безперервність бізнесу",
+        "забезпечення відмовостійкості",
+        "захист даних"
+      ],
+      "evidence": [
+        "використовувати підходи і технології, що забезпечують безперервність бізнесу",
+        "Механізми забезпечення відмовостійкості. Рішення щодо захисту даних."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння моделей розгортання та сервісних моделей хмарних обчислень (IaaS, PaaS, SaaS).",
+      "Знання архітектури сучасних ЦОД та програмно-визначеної ІТ-інфраструктури.",
+      "Розуміння принципів мікросервісної архітектури, DevOps та CI/CD."
+    ],
+    "practical_implementation": [
+      "Розгортання обчислювальних, мережевих ресурсів та систем зберігання в AWS та Azure.",
+      "Налаштування віртуалізованих середовищ за допомогою гіпервізорів та рішень VMware.",
+      "Автоматизація розгортання ресурсів підприємства з використанням підходу Infrastructure as Code."
+    ],
+    "analysis_validation": [
+      "Аналіз вимог та вибір відповідних хмарних сервісів для забезпечення відмовостійкості та безперервності бізнесу."
+    ],
+    "architecture_design": [
+      "Проєктування архітектури приватних, публічних та гібридних хмар.",
+      "Побудова програмно-визначених та гіперконвергентних інфраструктур."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Лабораторні роботи на базі платформ AWS Academy та VMware Lab platform",
+      "Практика у хмарному середовищі Microsoft Azure"
+    ],
+    "expected_artifacts": [
+      "Звіти про виконання лабораторних робіт зі скріншотами, екранними формами та коментарями",
+      "Налаштована хмарна та віртуальна інфраструктура"
+    ],
+    "implementation_tasks": [
+      "Управління ресурсами у хмарі Azure",
+      "Створення обчислювальних потужностей, мереж та сховищ в AWS",
+      "Розгортання віртуалізованого середовища у VMware",
+      "Налаштування програмно-визначеної мережі NSX та сховища vSAN"
+    ],
+    "engineering_practices": [
+      "Infrastructure as Code (IaC)",
+      "Оркестрація та автоматизація операцій (Operations Management)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "system_software_basics",
+      "to_id": "virtualization_management",
+      "from_label": "Основи системного програмного забезпечення",
+      "to_label": "Управління віртуалізацією",
+      "relation": "enables",
+      "reason": "Базові знання операційних систем та системного програмного забезпечення є критично необхідними для адміністрування гіпервізорів та віртуальних машин."
+    },
+    {
+      "from_id": "cloud_infrastructure_deployment",
+      "to_id": "infrastructure_as_code",
+      "from_label": "Розгортання хмарної інфраструктури",
+      "to_label": "Infrastructure as Code (IaC)",
+      "relation": "extends",
+      "reason": "Розуміння принципів розгортання ІТ-інфраструктури дозволяє перейти до автоматизації цього процесу за допомогою коду."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Принципи роботи сучасних ЦОД, гіпервізорів та програмно-визначеної інфраструктури.",
+      "Відмінності між традиційною, конвергентною та гіперконвергентною інфраструктурою."
+    ],
+    "what_student_can_build": [
+      "Повноцінну базову ІТ-інфраструктуру (мережі, сервери, сховища) в AWS та Azure.",
+      "Віртуальне середовище на базі VMware з використанням NSX та vSAN."
+    ],
+    "what_student_can_apply": [
+      "Підходи Infrastructure as Code (IaC) для автоматизації управління ІТ-ресурсами.",
+      "Методи забезпечення відмовостійкості та резервного копіювання даних у хмарі."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс спирається на платформи Microsoft Azure, AWS та VMware.",
+      "source_type": "syllabus",
+      "source_title": "Інфраструктура інформаційних систем",
+      "evidence_text": "Комплекс лабораторних робіт «Управління ресурсами інфраструктури у хмарі Azure», «Побудова інфраструктури з використанням хмарних послуг AWS...», «Основи створення віртуалізованих середовищ на базі продуктів VMware...»"
+    },
+    {
+      "claim": "Курс вимагає застосування Infrastructure as Code.",
+      "source_type": "syllabus",
+      "source_title": "Інфраструктура інформаційних систем",
+      "evidence_text": "використовувати підхід ІаС (англ. Infrastructure as code) для автоматизації розгортання ресурсів в інфраструктурі підприємства"
+    }
+  ],
+  "confidence": "high"
+}

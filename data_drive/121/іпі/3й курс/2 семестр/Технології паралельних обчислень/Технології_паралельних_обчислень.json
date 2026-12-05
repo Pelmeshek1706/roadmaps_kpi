@@ -1,0 +1,322 @@
+{
+  "status": "ok",
+  "course_name": "Технології паралельних обчислень",
+  "course_profile": {
+    "one_sentence_summary": "This course covers the principles, design, and implementation of highly efficient parallel and distributed algorithms using modern concurrency and message-passing technologies.",
+    "short_summary": "The discipline focuses on developing skills in parallel and distributed programming for multi-core and multi-processor systems. Students learn to use Java Multithreading, MPI, and other high-performance computing technologies while evaluating algorithm performance through experimental models and theoretical laws like Amdahl's Law.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "High-Performance Computing (HPC)",
+      "Distributed Systems"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "parallel_computing",
+      "domain_label": "Parallel Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.90
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.80
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides a comprehensive breakdown of lectures, laboratory topics, and practical classes, allowing for a detailed extraction of skills and technologies."
+  },
+  "discipline_tags": [
+    "Parallel Computing",
+    "Distributed Computing",
+    "Software Engineering",
+    "High-Performance Algorithms"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Multi-core architectures",
+      "Shared and distributed memory models",
+      "Thread lifecycle and synchronization",
+      "Amdahl's Law",
+      "Grid technologies"
+    ],
+    "methods_models": [
+      "Message Passing Interface (MPI)",
+      "Remote Method Invocation (RMI)",
+      "Client-server model",
+      "Petri nets for parallel modeling",
+      "SPMD and MPMD models"
+    ],
+    "data_modalities": [
+      "Matrices",
+      "Data arrays"
+    ],
+    "problem_types": [
+      "Parallel matrix multiplication",
+      "Parallel sorting",
+      "Deadlock prevention",
+      "Performance evaluation"
+    ],
+    "application_domains": [
+      "Supercomputing",
+      "High-performance data processing",
+      "Distributed systems engineering"
+    ],
+    "engineering_aspects": [
+      "Thread pool management",
+      "Concurrent execution",
+      "Socket programming",
+      "Experimental performance evaluation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java",
+      "C++"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "CUDA",
+      "OpenMPI",
+      "MPJ Express",
+      "Java Sockets",
+      "Java RPC",
+      "Java RMI",
+      "Java IDL",
+      "java.util.concurrent",
+      "ForkJoinFramework",
+      "CORBA"
+    ],
+    "systems_platforms_explicit": [
+      "Moodle",
+      "Zoom",
+      "Google Meet"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "OpenMP",
+      "Go",
+      "Scala",
+      "Hadoop"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_programming",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування»"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних",
+        "Проєктування алгоритмів"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін... «Алгоритми та структури даних», «Проєктування алгоритмів»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "java_multithreading",
+      "skill_label": "Java Multithreading",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "багатопотокові програми",
+        "низько- та високо-рівневі засоби паралельних обчислень мови Јаѵа",
+        "Java Multithreading"
+      ],
+      "evidence": [
+        "розробляти багатопотокові програми, використовуючи низько- та високо-рівневі засоби паралельних обчислень мови Јаѵа"
+      ]
+    },
+    {
+      "skill_id": "mpi_programming",
+      "skill_label": "MPI Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розподілені обчислення з використанням технології МРІ",
+        "OpenMPI",
+        "MPJ Express"
+      ],
+      "evidence": [
+        "програмувати розподілені обчислення в розподілених системах з використанням технології МРІ."
+      ]
+    },
+    {
+      "skill_id": "parallel_algorithm_design",
+      "skill_label": "Parallel Algorithm Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробка паралельних алгоритмів",
+        "алгоритми для паралельних програм"
+      ],
+      "evidence": [
+        "розробляти алгоритми для виконання розроблених паралельних програм"
+      ]
+    },
+    {
+      "skill_id": "performance_evaluation",
+      "skill_label": "Performance Evaluation",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дослідження ефективності експериментальними методами",
+        "оцінювання швидкодії обчислень"
+      ],
+      "evidence": [
+        "виконувати дослідження ефективності експериментальними методами"
+      ]
+    },
+    {
+      "skill_id": "distributed_systems_architecture",
+      "skill_label": "Distributed Systems Architecture",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "архітектуру багатоядерних та багатопроцесорних обчислювальних систем"
+      ],
+      "evidence": [
+        "Студент після засвоєння навчальної дисципліни повинен знати: архітектуру багатоядерних та багатопроцесорних обчислювальних систем"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the architecture of multi-core and multi-processor computing systems.",
+      "Understand theoretical models of parallel computing, including Flynn's taxonomy, Amdahl's Law, and Petri nets.",
+      "Comprehend shared and distributed memory models for concurrent execution."
+    ],
+    "practical_implementation": [
+      "Develop high-performance parallel programs in Java using low-level threads and high-level utilities (Executors, ForkJoinFramework).",
+      "Implement distributed applications using Message Passing Interface (MPI) and Java Sockets/RMI.",
+      "Program algorithms for parallel matrix multiplication and sorting."
+    ],
+    "analysis_validation": [
+      "Experimentally evaluate and measure the efficiency and performance of parallel applications.",
+      "Analyze potential synchronization issues, such as deadlocks, and apply techniques to resolve them."
+    ],
+    "architecture_design": [
+      "Design parallel and distributed systems utilizing client-server, CORBA, and Grid technologies."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Laboratory works",
+      "Computer practicums"
+    ],
+    "expected_artifacts": [
+      "Multithreaded Java applications",
+      "MPI-based distributed programs",
+      "Socket-based client-server applications",
+      "Performance evaluation reports"
+    ],
+    "implementation_tasks": [
+      "Implement matrix multiplication using parallel algorithms (Fox, Cannon, Striped).",
+      "Apply synchronization mechanisms (locks, synchronized methods) to prevent deadlocks.",
+      "Build parallel applications utilizing thread pools and the ForkJoinFramework.",
+      "Develop message-passing programs using point-to-point and collective MPI methods."
+    ],
+    "engineering_practices": [
+      "Experimental performance evaluation",
+      "Concurrency and thread management",
+      "Code parallelization and optimization"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "basic_programming",
+      "to_id": "java_multithreading",
+      "from_label": "Basic Programming",
+      "to_label": "Java Multithreading",
+      "relation": "enables",
+      "reason": "Foundational programming knowledge is required before writing concurrent and multithreaded applications."
+    },
+    {
+      "from_id": "algorithms_and_data_structures",
+      "to_id": "parallel_algorithm_design",
+      "from_label": "Algorithms and Data Structures",
+      "to_label": "Parallel Algorithm Design",
+      "relation": "extends",
+      "reason": "The course builds on standard algorithms by introducing ways to parallelize and distribute them across multiple compute nodes."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The underlying architecture and memory models of high-performance and distributed computing systems.",
+      "Theoretical limitations and performance metrics of parallelization, such as Amdahl's Law."
+    ],
+    "what_student_can_build": [
+      "Thread-safe, highly concurrent applications in Java using modern concurrency frameworks.",
+      "Distributed applications using standard MPI and RPC/RMI technologies."
+    ],
+    "what_student_can_apply": [
+      "Experimental techniques to benchmark, profile, and optimize the execution speed of parallel algorithms."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course focuses heavily on Java for multithreading.",
+      "source_type": "syllabus",
+      "source_title": "Технології паралельних обчислень",
+      "evidence_text": "Багатопоточна технологія Jаvа. Створення та запуск потоків в Јаѵа. Високорівневі засоби управління потоками з використанням бібліотеки паралельних обчислень java.util.concurrent."
+    },
+    {
+      "claim": "Students learn to use MPI for distributed computing.",
+      "source_type": "syllabus",
+      "source_title": "Технології паралельних обчислень",
+      "evidence_text": "Стандарт Message Passing Interface (MPI). Колективні методи обміну повідомленнями стандарту МРІ."
+    },
+    {
+      "claim": "Performance evaluation is a core practical component.",
+      "source_type": "syllabus",
+      "source_title": "Технології паралельних обчислень",
+      "evidence_text": "виконувати дослідження ефективності експериментальними методами; Практичне заняття 2 «Проведення експериментального дослідження ефективності паралельної програми»."
+    }
+  ],
+  "confidence": "high"
+}

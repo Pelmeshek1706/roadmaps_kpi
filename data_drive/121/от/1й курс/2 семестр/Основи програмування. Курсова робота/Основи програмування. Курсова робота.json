@@ -1,0 +1,282 @@
+{
+  "status": "ok",
+  "course_name": "Основи програмування. Курсова робота",
+  "course_profile": {
+    "one_sentence_summary": "Self-directed coursework in which students design, implement, document and defend one multi-module JavaScript/TypeScript project integrating the techniques of 'Programming Fundamentals. Part 2'.",
+    "short_summary": "The coursework (1 ECTS, no classroom sessions) runs alongside 'Programming Fundamentals. Part 2'. Students choose their own topic and, in six staged steps, build a single project in a public Git repository: project and library setup, iterators/generators with data structures and caching, functional abstractions, asynchronous interaction with cancellation, reactive and stream processing with design patterns, and generic programming. The final deliverable is the repository plus documentation (domain description, architecture and modules, implementation of each stage with justification, usage examples and tests, installation guide), defended before the supervisor.",
+    "discipline_positioning": [
+      "Integrative coursework of the first year of OP 'Software Engineering of Computer Systems' (F2/121), co-requisite of 'Programming Fundamentals. Part 2'",
+      "Prerequisite for Software Engineering Components parts 2-4 and their coursework, OOP, Systems Programming and the diploma project"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_engineering_practice", "domain_label": "Software Engineering Practice", "score": 0.85 },
+    { "domain_id": "programming_paradigms", "domain_label": "Programming Paradigms and Methodologies", "score": 0.7 },
+    { "domain_id": "backend_development", "domain_label": "Backend Development (Node.js)", "score": 0.5 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official 2026 ОТ syllabus for the coursework component ПО 03. Describes goals, six project stages, documentation requirements and defence. Technical content of each stage is defined by the parallel course ПО 02.2; methodological guidelines were not analysed."
+  },
+  "discipline_tags": [
+    "Software Project",
+    "JavaScript",
+    "TypeScript",
+    "Software Architecture",
+    "Technical Documentation",
+    "Version Control"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "multi-module project",
+      "library plus examples structure",
+      "architectural integration"
+    ],
+    "methods_models": [
+      "staged development",
+      "design justification",
+      "functional abstractions",
+      "asynchronous and reactive interaction",
+      "design patterns",
+      "generic programming"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "end-to-end development of a self-chosen software project"
+    ],
+    "application_domains": [
+      "student-chosen domain"
+    ],
+    "engineering_aspects": [
+      "public Git repository with development history",
+      "package.json and license",
+      "project documentation and installation guide",
+      "usage examples and tests",
+      "project defence"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["JavaScript", "TypeScript"],
+    "libraries_frameworks_tools_explicit": ["Git", "npm (package.json)", "Node.js"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["HowProgrammingWorks examples", "MDN Web Docs"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ПО 02.1 «Основи програмування. Частина 1. Базові конструкції»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ПО 01.1 «Алгоритми та структури даних. Частина 1»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "javascript_basics",
+      "skill_label": "JavaScript language fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["виконується одночасно з ПО 02.2 (кореквізит)"],
+      "evidence": ["Co-requisite ПО 02.2 provides the JavaScript/TypeScript skills applied in the project"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Git workflow",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": ["публічного Git-репозиторію"],
+      "evidence": ["Deliverable is a public Git repository; Git is taught in ПО 02.2"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_project_integration",
+      "skill_label": "Designing and integrating a multi-module software project from independent components",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["проєктувати та реалізовувати багатомодульний програмний проєкт", "перевірка цілісності та архітектурної інтеграції проєкту"],
+      "evidence": ["Learning outcomes", "Stage 6"]
+    },
+    {
+      "skill_id": "js_modules_and_npm",
+      "skill_label": "Modular code organization and npm packages",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["репозиторій Git, package.json, ліцензія, структура «бібліотека + приклади»"],
+      "evidence": ["Stage 1"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Maintaining development history in Git",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["вести історію розробки у системі контролю версій"],
+      "evidence": ["Learning outcomes"]
+    },
+    {
+      "skill_id": "functional_programming",
+      "skill_label": "Applying functional abstractions (composition, currying, functors) in a project",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Функціональні абстракції: композиція, каррінг, функтори"],
+      "evidence": ["Stage 3"]
+    },
+    {
+      "skill_id": "async_programming_js",
+      "skill_label": "Applying callbacks, Promises, async/await and cancellation in a project",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Асинхронна взаємодія: callback, Promise, async/await, скасування операцій"],
+      "evidence": ["Stage 4"]
+    },
+    {
+      "skill_id": "design_patterns",
+      "skill_label": "Applying design patterns (Proxy, Decorator, etc.) in a project",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["патерни проєктування (проксі, декоратор тощо)"],
+      "evidence": ["Stage 5"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Writing project documentation: architecture, implementation rationale, examples, installation guide",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["опис архітектури проєкту та його модулів", "інструкцію зі встановлення та запуску", "документувати проєкт"],
+      "evidence": ["Section 3 documentation requirements"]
+    },
+    {
+      "skill_id": "design_decision_justification",
+      "skill_label": "Justifying technical decisions during a project defence",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["обґрунтовувати прийняті рішення під час захисту"],
+      "evidence": ["Learning outcomes", "Defence in week 15"]
+    },
+    {
+      "skill_id": "software_testing_basics",
+      "skill_label": "Writing usage examples and tests for project components",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["приклади використання і тести"],
+      "evidence": ["Documentation requirements mention tests for each stage"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how separate components of a project fit into one architecture"
+    ],
+    "practical_implementation": [
+      "Set up a Git repository with package.json, license and library-plus-examples structure",
+      "Integrate iterators, data structures, caching, functional, asynchronous, reactive and pattern-based components into one project"
+    ],
+    "analysis_validation": [
+      "Provide usage examples and tests for each project component",
+      "Check the integrity of the integrated project before submission"
+    ],
+    "architecture_design": [
+      "Describe the project architecture and its modules",
+      "Justify chosen design solutions for each stage"
+    ],
+    "research_and_prototyping": [
+      "Analyse literature and code examples relevant to the chosen topic"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual coursework without classroom sessions",
+      "Supervisor consultations",
+      "Public defence"
+    ],
+    "expected_artifacts": [
+      "Public Git repository with project source code",
+      "Coursework documentation (title page, assignment, introduction, architecture, implementation per stage, installation guide, conclusions, references)"
+    ],
+    "implementation_tasks": [
+      "Project setup",
+      "Iterators, generators, data structures and caching",
+      "Functional abstractions",
+      "Asynchronous interaction with cancellation",
+      "Reactive and stream processing with design patterns",
+      "Generic programming and integration check"
+    ],
+    "engineering_practices": [
+      "Staged delivery with deadlines",
+      "Version control history",
+      "Technical documentation",
+      "Testing with examples"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "js_modules_and_npm", "to_id": "software_project_integration", "from_label": "Modules and npm", "to_label": "Software project integration", "relation": "enables", "reason": "Project is structured as a library plus examples" },
+    { "from_id": "git_workflow", "to_id": "software_project_integration", "from_label": "Git workflow", "to_label": "Software project integration", "relation": "supports", "reason": "Integration is tracked in a public Git history" },
+    { "from_id": "functional_programming", "to_id": "software_project_integration", "from_label": "Functional programming", "to_label": "Software project integration", "relation": "culminates_in", "reason": "Functional abstractions are integrated as stage 3" },
+    { "from_id": "async_programming_js", "to_id": "software_project_integration", "from_label": "Asynchronous programming", "to_label": "Software project integration", "relation": "culminates_in", "reason": "Async interaction is integrated as stage 4" },
+    { "from_id": "design_patterns", "to_id": "software_project_integration", "from_label": "Design patterns", "to_label": "Software project integration", "relation": "culminates_in", "reason": "Patterns are integrated as stage 5" },
+    { "from_id": "software_project_integration", "to_id": "technical_documentation", "from_label": "Software project integration", "to_label": "Technical documentation", "relation": "supports", "reason": "Documentation describes the integrated architecture" },
+    { "from_id": "technical_documentation", "to_id": "design_decision_justification", "from_label": "Technical documentation", "to_label": "Design decision justification", "relation": "supports", "reason": "Documented rationale is presented during defence" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How to plan a software project in stages and integrate components into one architecture"
+    ],
+    "what_student_can_build": [
+      "A documented multi-module JavaScript/TypeScript project in a public Git repository"
+    ],
+    "what_student_can_apply": [
+      "Version control, documentation and design justification in later project-based courses"
+    ]
+  },
+  "evidence": [
+    { "claim": "Coursework integrates ПО 02.2 topics into one project", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "самостійного розроблення єдиного цілісного програмного проєкту" },
+    { "claim": "Deliverable is a public Git repository with documentation", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "подається у вигляді публічного Git-репозиторію з вихідним кодом проєкту та документацією" },
+    { "claim": "Project uses JavaScript/TypeScript", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "багатомодульного програмного проєкту мовою JavaScript/TypeScript" },
+    { "claim": "Six staged steps", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "Виконання курсової роботи складається з шести етапів" }
+  ],
+  "confidence": "high"
+}

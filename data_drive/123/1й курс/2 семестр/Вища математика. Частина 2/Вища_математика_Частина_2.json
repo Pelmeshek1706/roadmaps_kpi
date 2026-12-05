@@ -1,0 +1,286 @@
+{
+  "status": "ok",
+  "course_name": "«Вища математика. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних»",
+  "course_profile": {
+    "one_sentence_summary": "A foundational mathematics course covering the differential and integral calculus of multivariable functions, field theory, and ordinary differential equations.",
+    "short_summary": "This course provides essential mathematical knowledge for computer engineering students. It focuses on multivariable calculus (limits, partial derivatives, extrema, multiple integrals, line and surface integrals), vector field theory (gradient, divergence, curl, integral theorems of Green, Stokes, and Gauss-Ostrogradsky), and solving ordinary differential equations and their systems.",
+    "discipline_positioning": [
+      "Higher Mathematics",
+      "Applied Mathematics",
+      "Computer Engineering Foundations"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematics",
+      "domain_label": "Mathematics",
+      "score": 1.0
+    },
+    {
+      "domain_id": "calculus",
+      "domain_label": "Calculus",
+      "score": 0.95
+    },
+    {
+      "domain_id": "differential_equations",
+      "domain_label": "Differential Equations",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 22,
+    "lectures_used_count": 23,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction is based on a comprehensive university syllabus detailing lecture topics, practical sessions, independent study assignments, and evaluation criteria."
+  },
+  "discipline_tags": [
+    "Higher Mathematics",
+    "Multivariable Calculus",
+    "Vector Analysis",
+    "Differential Equations",
+    "Integral Calculus"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Functions of Several Variables",
+      "Partial Derivatives",
+      "Multiple Integrals",
+      "Line and Surface Integrals",
+      "Vector Fields",
+      "Ordinary Differential Equations"
+    ],
+    "methods_models": [
+      "Taylor's Formula",
+      "Lagrange Multipliers",
+      "Change of Variables",
+      "Green's Theorem",
+      "Stokes' Theorem",
+      "Gauss-Ostrogradsky Theorem",
+      "Euler's Method",
+      "Method of Undetermined Coefficients"
+    ],
+    "data_modalities": [
+      "Scalar Fields",
+      "Vector Fields"
+    ],
+    "problem_types": [
+      "Finding Local and Conditional Extrema",
+      "Calculating Volumes and Surface Areas",
+      "Computing Work and Flux",
+      "Solving Initial Value Problems (Cauchy Problem)"
+    ],
+    "application_domains": [
+      "Physics",
+      "Mechanics",
+      "Geometry",
+      "Computer Engineering"
+    ],
+    "engineering_aspects": [
+      "Analytical Problem Solving",
+      "Mathematical Modeling"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "single_variable_calculus",
+      "skill_label": "Single Variable Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика. Частина 1",
+        "Диференціальне та інтегральне числення функцій однієї змінної"
+      ],
+      "evidence": [
+        "базується на знаннях, отриманих при вивченні кредитного модуля «Вища математика. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "multivariable_differentiation",
+      "skill_label": "Multivariable Differentiation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "частинні похідні",
+        "повні диференціали",
+        "екстремум функції двох змінних"
+      ],
+      "evidence": [
+        "Уміти знаходити частинні похідні та повні диференціали першого та другого порядків для функції двох змінних",
+        "знаходити екстремум функції двох змінних локально, умовно та на компакті"
+      ]
+    },
+    {
+      "skill_id": "multiple_integration",
+      "skill_label": "Multiple Integration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "подвійні та потрійні інтеграли",
+        "системах координат"
+      ],
+      "evidence": [
+        "Уміти обчислювати подвійні та потрійні інтеграли у різних системах координат"
+      ]
+    },
+    {
+      "skill_id": "vector_calculus",
+      "skill_label": "Vector Calculus",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "криволінійні та поверхневі інтеграли",
+        "ротор векторного поля",
+        "основні типи полів",
+        "роботу/циркуляцію"
+      ],
+      "evidence": [
+        "Уміти обчислювати поверхневі інтеграли, обчислювати роботу/циркуляцію, ротор векторного поля, визначати основні типи полів та дослідженням їх характеристик"
+      ]
+    },
+    {
+      "skill_id": "ordinary_differential_equations_solving",
+      "skill_label": "Ordinary Differential Equations Solving",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "звичайні диференціальні рівняння",
+        "системи лінійних однорідних та неоднорідних рівнянь"
+      ],
+      "evidence": [
+        "Уміти знаходити загальні та частинні розв'язки звичайних диференціальних рівнянь",
+        "знаходити загальні та частинні розв'язки систем лінійних однорідних та неоднорідних рівнянь"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the limits, continuity, and differentiability of multivariable functions.",
+      "Comprehend the fundamental theorems of vector calculus, including Green's, Stokes', and Gauss-Ostrogradsky theorems.",
+      "Understand the theory and structure of general and particular solutions for ordinary differential equations."
+    ],
+    "practical_implementation": [
+      "Compute partial derivatives, total differentials, and directional derivatives.",
+      "Evaluate double, triple, line, and surface integrals using various coordinate systems.",
+      "Solve first-order and higher-order linear differential equations and their systems."
+    ],
+    "analysis_validation": [
+      "Analyze vector fields to determine their fundamental properties (solenoidal, potential, harmonic).",
+      "Investigate functions of several variables to identify local and conditional extrema."
+    ],
+    "architecture_design": [
+      "Formulate mathematical models using differential equations to solve applied physics and geometry problems."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical problem-solving sessions"
+    ],
+    "expected_artifacts": [
+      "Calculation-graphic assignments (РГР)"
+    ],
+    "implementation_tasks": [
+      "Finding local and conditional extrema of multivariable functions.",
+      "Evaluating multiple integrals in Cartesian, polar, cylindrical, and spherical coordinates.",
+      "Calculating line and surface integrals to find work, circulation, and flux.",
+      "Solving ordinary differential equations using analytical methods like Euler's method and Lagrange's variation of constants."
+    ],
+    "engineering_practices": [
+      "Rigorous mathematical deduction and analytical problem solving."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "multivariable_differentiation",
+      "to_id": "multiple_integration",
+      "from_label": "Multivariable Differentiation",
+      "to_label": "Multiple Integration",
+      "relation": "enables",
+      "reason": "Differential calculus concepts, like Jacobians, are fundamental for changing variables in multiple integrals."
+    },
+    {
+      "from_id": "multivariable_differentiation",
+      "to_id": "vector_calculus",
+      "from_label": "Multivariable Differentiation",
+      "to_label": "Vector Calculus",
+      "relation": "enables",
+      "reason": "Vector field operations such as divergence, gradient, and curl are entirely based on partial derivatives."
+    },
+    {
+      "from_id": "multiple_integration",
+      "to_id": "vector_calculus",
+      "from_label": "Multiple Integration",
+      "to_label": "Vector Calculus",
+      "relation": "supports",
+      "reason": "Surface and volume integrals are directly utilized in evaluating vector calculus theorems like Stokes' and Gauss-Ostrogradsky."
+    },
+    {
+      "from_id": "single_variable_calculus",
+      "to_id": "ordinary_differential_equations_solving",
+      "from_label": "Single Variable Calculus",
+      "to_label": "Ordinary Differential Equations Solving",
+      "relation": "enables",
+      "reason": "Standard single-variable integration techniques are strictly required to solve differential equations."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical properties of multidimensional spaces, vector fields, and differential equations."
+    ],
+    "what_student_can_build": [
+      "Analytical solutions to complex physical and mechanical problems represented by ODEs."
+    ],
+    "what_student_can_apply": [
+      "Advanced calculus and integration techniques to calculate areas, volumes, fluxes, and work in engineering models."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course requires single-variable calculus as a prerequisite.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_2_ІО_51_54,_ІО_о51_2025_2026.pdf",
+      "evidence_text": "базується на знаннях, отриманих при вивченні кредитного модуля «Вища математика. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної»"
+    },
+    {
+      "claim": "The course encompasses multivariable calculus, field theory, and differential equations.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_2_ІО_51_54,_ІО_о51_2025_2026.pdf",
+      "evidence_text": "Знати основи диференціального числення функцій багатьох змінних... Знати основи інтегрального числення... Знати основи теорії поля... Знати основи теорії та практики звичайних диференціальних рівнянь"
+    },
+    {
+      "claim": "Evaluation relies on calculation-graphic works (RGR), modular tests (MKR), and a final exam.",
+      "source_type": "syllabus",
+      "source_title": "ФІОТ_Силабус_ВМ_2_ІО_51_54,_ІО_о51_2025_2026.pdf",
+      "evidence_text": "Рейтингова система оцінювання включає всі види семестрових завдань: роботу на практичних заняттях, виконання модульної контрольної роботи, якість виконання розрахунково-графічної роботи, складання екзамену."
+    }
+  ],
+  "confidence": "high"
+}

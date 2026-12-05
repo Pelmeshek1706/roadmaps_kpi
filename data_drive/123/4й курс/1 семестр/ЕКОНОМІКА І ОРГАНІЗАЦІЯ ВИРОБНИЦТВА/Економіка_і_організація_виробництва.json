@@ -1,0 +1,413 @@
+{
+    "status": "ok",
+    "course_name": "Економіка і організація виробництва",
+    "course_profile": {
+        "one_sentence_summary": "A foundational course teaching IT engineering students the economic mechanisms, resource management, cost optimization, and production organization principles of an enterprise.",
+        "short_summary": "This course provides future computer engineering professionals with the knowledge to organize efficient production, manage enterprise resources (fixed and working capital, personnel), optimize costs, and evaluate financial outcomes. It covers pricing, break-even analysis, business planning, and the functional modeling of business processes using CASE tools.",
+        "discipline_positioning": [
+            "Engineering Economics",
+            "Production Management",
+            "Business Administration",
+            "Operations Management"
+        ],
+        "course_nature": {
+            "theory_level": "high",
+            "implementation_level": "medium",
+            "research_orientation": "low",
+            "software_engineering_orientation": "low"
+        }
+    },
+    "domain_scores": [
+        {
+            "domain_id": "engineering_economics",
+            "domain_label": "Engineering Economics",
+            "score": 0.95
+        },
+        {
+            "domain_id": "production_management",
+            "domain_label": "Production Management",
+            "score": 0.85
+        },
+        {
+            "domain_id": "business_administration",
+            "domain_label": "Business Administration",
+            "score": 0.75
+        },
+        {
+            "domain_id": "systems_analysis",
+            "domain_label": "Systems Analysis",
+            "score": 0.5
+        }
+    ],
+    "source_coverage": {
+        "analysis_mode": "single_document",
+        "single_document_used": true,
+        "syllabus_used": true,
+        "lab_works_used_count": 0,
+        "lectures_used_count": 0,
+        "extra_materials_used_count": 0,
+        "coverage_comment": "The extracted text is a highly detailed official course syllabus (Силабус) containing learning outcomes, thematic plans, prerequisites, and evaluation criteria."
+    },
+    "discipline_tags": [
+        "Microeconomics",
+        "Enterprise Economics",
+        "Operations Management",
+        "Financial Analysis",
+        "Business Planning",
+        "Cost Accounting"
+    ],
+    "topic_tags": {
+        "core_concepts": [
+            "Enterprise Economic Mechanism",
+            "Fixed and Working Capital",
+            "Depreciation",
+            "Labor Productivity",
+            "Prime Cost (Cost of Goods Sold)",
+            "Break-Even Point",
+            "Profitability",
+            "Product Competitiveness"
+        ],
+        "methods_models": [
+            "Cost Calculation Methods",
+            "Depreciation Calculation Methods",
+            "Pricing Strategies",
+            "Financial State Assessment",
+            "Functional Business Modeling",
+            "Parametric Pricing"
+        ],
+        "data_modalities": [
+            "Financial Metrics",
+            "Production Volumes",
+            "Labor Time Balances",
+            "Cost Estimates"
+        ],
+        "problem_types": [
+            "Cost Optimization",
+            "Resource Allocation",
+            "Price Setting",
+            "Production Cycle Planning"
+        ],
+        "application_domains": [
+            "Industrial Enterprises",
+            "IT Product Companies",
+            "Production Systems"
+        ],
+        "engineering_aspects": [
+            "Technological Preparation of Production",
+            "Technical Maintenance Planning",
+            "Functional Modeling of Technical Systems"
+        ]
+    },
+    "technology_tags": {
+        "programming_languages": [],
+        "libraries_frameworks_tools_explicit": [
+            "CASE tools"
+        ],
+        "systems_platforms_explicit": [],
+        "technologies_inferred_strong": [
+            "Spreadsheets (Excel/Google Sheets)"
+        ],
+        "technologies_mentioned_in_resources_only": []
+    },
+    "input_skills_normalized": [
+        {
+            "skill_id": "mathematical_logic",
+            "skill_label": "Mathematical Logic",
+            "min_level_required": 2,
+            "importance": "required",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Математична логіка та теорія алгоритмів"
+            ],
+            "evidence": [
+                "Попередніми до вивчення дисципліни є такі освітні компоненти як «Математична логіка та теорія алгоритмів»"
+            ]
+        },
+        {
+            "skill_id": "optimization_methods",
+            "skill_label": "Optimization Methods",
+            "min_level_required": 2,
+            "importance": "required",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Методи оптимізації"
+            ],
+            "evidence": [
+                "Попередніми до вивчення дисципліни є такі освітні компоненти як... «Методи оптимізації»."
+            ]
+        }
+    ],
+    "output_skills_normalized": [
+        {
+            "skill_id": "depreciation_calculation",
+            "skill_label": "Depreciation Calculation",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "методи нарахування амортизації основних засобів"
+            ],
+            "evidence": [
+                "Л1, Л2: Економічна сутність, класифікація і структура основних фондів. Види зносу та методи нарахування амортизації основних засобів."
+            ]
+        },
+        {
+            "skill_id": "labor_metrics_calculation",
+            "skill_label": "Labor Productivity and Wage Calculation",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Тарифна система оплати праці",
+                "Продуктивність праці",
+                "Фонд оплати праці"
+            ],
+            "evidence": [
+                "П1, П2: Зміст та функції заробітної плати... Тарифна система оплати праці... Продуктивність праці, порядок її оцінювання"
+            ]
+        },
+        {
+            "skill_id": "production_cost_calculation",
+            "skill_label": "Production Cost Calculation",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Собівартість продукції",
+                "Калькуляція витрат",
+                "Кошторис витрат"
+            ],
+            "evidence": [
+                "П1, П2: Калькуляція витрат на продукцію підприємства. Оптимізація витрат на підприємстві."
+            ]
+        },
+        {
+            "skill_id": "break_even_analysis",
+            "skill_label": "Break-Even Analysis",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Поняття точки беззбитковості",
+                "Розрахунок точки беззбитковості"
+            ],
+            "evidence": [
+                "Перелік питань для підготовки до семестрового контролю: 94. Розрахунок точки беззбитковості."
+            ]
+        },
+        {
+            "skill_id": "pricing_strategy_formulation",
+            "skill_label": "Pricing Strategy Formulation",
+            "result_level": 2,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "процес утворення, стратегії",
+                "Методи визначення ціни",
+                "Параметричні методи ціноутворення"
+            ],
+            "evidence": [
+                "П1, П2... Ціна: визначення, функції, процес утворення, стратегії. Методи визначення ціни. Параметричні методи ціноутворення."
+            ]
+        },
+        {
+            "skill_id": "financial_state_assessment",
+            "skill_label": "Financial State Assessment",
+            "result_level": 3,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "оцінки фінансового стану підприємства",
+                "оцінка фінансової стійкості та платоспроможності"
+            ],
+            "evidence": [
+                "П1, П2, ПЗ: Методичні підходи до оцінювання фінансового стану підприємства та результатів його діяльності."
+            ]
+        },
+        {
+            "skill_id": "functional_business_modeling",
+            "skill_label": "Functional Business Modeling",
+            "result_level": 2,
+            "importance": "secondary",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "функціонального моделювання бізнес-процесів",
+                "функціональних моделей організаційно-економічних і виробничо-технічних систем",
+                "CASE-засобів"
+            ],
+            "evidence": [
+                "ПРН 15 - Застосовувати знання методології та CASE-засобів проєктування складних систем... при розробці і дослідженні функціональних моделей організаційно-економічних і виробничо-технічних систем."
+            ]
+        },
+        {
+            "skill_id": "production_planning",
+            "skill_label": "Production Planning",
+            "result_level": 2,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Організація виробництва",
+                "Виробничий цикл",
+                "планування діяльності підприємства"
+            ],
+            "evidence": [
+                "П1, П2, ПЗ: ... Управління виробничими запасами... Основні види планів підприємства. Планування стратегічних змін у діяльності підприємства"
+            ]
+        },
+        {
+            "skill_id": "business_planning",
+            "skill_label": "Business Planning",
+            "result_level": 2,
+            "importance": "core",
+            "source": "explicit",
+            "confidence": "high",
+            "raw_mentions": [
+                "Бізнес-план підприємства"
+            ],
+            "evidence": [
+                "Л1, Л2, ЛЗ: Сутність та організація стратегічного планування підприємства... Бізнес-план підприємства."
+            ]
+        }
+    ],
+    "learning_outcomes": {
+        "theoretical_understanding": [
+            "Understand the economic mechanisms and organizational structures of modern enterprises.",
+            "Understand the classification and function of fixed and working capital.",
+            "Understand the theories of labor motivation, productivity, and wage formation.",
+            "Understand the components of product prime cost and pricing strategies in a market economy."
+        ],
+        "practical_implementation": [
+            "Calculate depreciation using various methods (straight-line, cumulative, production).",
+            "Calculate unit production costs and compile enterprise cost estimates.",
+            "Determine the break-even point for a specific product or production line.",
+            "Calculate labor productivity metrics and payroll funds."
+        ],
+        "analysis_validation": [
+            "Assess the financial stability, profitability, and overall financial health of an enterprise.",
+            "Evaluate the competitiveness and quality of an enterprise's products.",
+            "Analyze and optimize production cycle durations."
+        ],
+        "architecture_design": [
+            "Model organizational, economic, and technical business processes using CASE tools.",
+            "Design the organizational stages for transitioning to the production of new product types."
+        ],
+        "research_and_prototyping": [
+            "Forecast production costs for new products during the design and initial production phases."
+        ]
+    },
+    "practical_components": {
+        "lab_formats": [
+            "Practical problem-solving sessions",
+            "Case study analysis and discussions",
+            "Analytical presentations and reports"
+        ],
+        "expected_artifacts": [
+            "Calculated cost estimates (кошторис)",
+            "Break-even analysis models",
+            "Analytical reports on enterprise financial standing",
+            "Presentations on selected economic topics (e.g., pricing strategies, resource optimization)"
+        ],
+        "implementation_tasks": [
+            "Solving mathematical problems related to cost, wages, and depreciation",
+            "Applying parametric methods to determine pricing",
+            "Evaluating investment and business plan viability"
+        ],
+        "engineering_practices": [
+            "Functional modeling of socio-technical and economic systems",
+            "Technological preparation and operations planning"
+        ]
+    },
+    "curricular_relations": [
+        {
+            "from_id": "optimization_methods",
+            "to_id": "production_cost_calculation",
+            "from_label": "Optimization Methods",
+            "to_label": "Production Cost Calculation",
+            "relation": "supports",
+            "reason": "Optimization techniques provide the mathematical foundation for minimizing enterprise expenditures and optimizing cost structures."
+        },
+        {
+            "from_id": "production_cost_calculation",
+            "to_id": "pricing_strategy_formulation",
+            "from_label": "Production Cost Calculation",
+            "to_label": "Pricing Strategy Formulation",
+            "relation": "enables",
+            "reason": "Knowing the exact prime cost of a product is essential for setting a profitable baseline price."
+        },
+        {
+            "from_id": "production_cost_calculation",
+            "to_id": "break_even_analysis",
+            "from_label": "Production Cost Calculation",
+            "to_label": "Break-Even Analysis",
+            "relation": "enables",
+            "reason": "Break-even analysis relies heavily on the separation of fixed and variable costs derived during cost calculation."
+        },
+        {
+            "from_id": "functional_business_modeling",
+            "to_id": "business_planning",
+            "from_label": "Functional Business Modeling",
+            "to_label": "Business Planning",
+            "relation": "supports",
+            "reason": "Modeling business processes helps in constructing more accurate and structurally sound business plans."
+        }
+    ],
+    "student_takeaway": {
+        "what_student_can_understand": [
+            "How an enterprise generates profit, manages its capital, and structures its resources.",
+            "The differences between fixed and variable costs, and how they impact financial stability.",
+            "The stages of preparing and launching new products from an organizational perspective."
+        ],
+        "what_student_can_build": [
+            "Basic business plans and strategic operational forecasts.",
+            "Detailed cost calculations and break-even models for new or existing products."
+        ],
+        "what_student_can_apply": [
+            "Pricing strategies based on market conditions and product parameters.",
+            "Financial analysis techniques to assess an enterprise's health.",
+            "CASE tools for modeling business and production processes."
+        ]
+    },
+    "evidence": [
+        {
+            "claim": "Course requires knowledge of mathematical logic and optimization methods.",
+            "source_type": "syllabus",
+            "source_title": "Економіка_і_організація_виробництва.pdf",
+            "evidence_text": "Пререквізити: Попередніми до вивчення дисципліни є такі освітні компоненти як «Математична логіка та теорія алгоритмів», «Методи оптимізації»."
+        },
+        {
+            "claim": "Students learn to calculate depreciation and analyze fixed assets.",
+            "source_type": "syllabus",
+            "source_title": "Економіка_і_організація_виробництва.pdf",
+            "evidence_text": "Види зносу та методи нарахування амортизації основних засобів. Показники оцінки стану та ефективності застосування основних фондів."
+        },
+        {
+            "claim": "The course involves functional modeling using CASE tools.",
+            "source_type": "syllabus",
+            "source_title": "Економіка_і_організація_виробництва.pdf",
+            "evidence_text": "ПРН 15 - Застосовувати знання методології та CASE-засобів проєктування складних систем... при розробці і дослідженні функціональних моделей організаційно-економічних і виробничо-технічних систем."
+        },
+        {
+            "claim": "Students are taught to calculate prime costs and determine the break-even point.",
+            "source_type": "syllabus",
+            "source_title": "Економіка_і_організація_виробництва.pdf",
+            "evidence_text": "Собівартість продукції, структура і методи її визначення. Поняття точки беззбитковості... Калькуляція витрат на продукцію підприємства."
+        },
+        {
+            "claim": "The course covers business planning and strategic forecasting.",
+            "source_type": "syllabus",
+            "source_title": "Економіка_і_організація_виробництва.pdf",
+            "evidence_text": "Прогнозування, його суть, зміст, типи та методи прогнозування. Система показників планування. Бізнес-план підприємства."
+        }
+    ],
+    "confidence": "high"
+}

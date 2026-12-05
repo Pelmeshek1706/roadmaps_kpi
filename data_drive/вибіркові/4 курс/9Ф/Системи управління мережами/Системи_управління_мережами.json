@@ -1,0 +1,313 @@
+{
+  "status": "ok",
+  "course_name": "Системи управління мережами",
+  "course_profile": {
+    "one_sentence_summary": "Вивчення технологій мережного управління, протоколів моделі OSI та програмно-конфігурованих мереж із застосуванням практичних навичок конфігурування на базі Linux[cite: 1].",
+    "short_summary": "Дисципліна спрямована на оволодіння технологіями мережного управління, аналіз протоколів всіх рівнів моделі OSI та стеків TCP/IP, IPX/SPX[cite: 1]. Студенти вивчають концепції TMN, NGN, SDN та IMS[cite: 1]. Практична частина охоплює конфігурування мереж у середовищі Linux, віддалене управління через SSH, автоматизацію за допомогою Ansible та Netmiko, використання SNMP, а також налаштування OpenFlow в SDN[cite: 1].",
+    "discipline_positioning": [
+      "Інженерія програмного забезпечення[cite: 1]",
+      "Комп'ютерна інженерія[cite: 1]",
+      "Інформаційні системи та технології[cite: 1]"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "network_engineering",
+      "domain_label": "Network Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "telecommunications",
+      "domain_label": "Telecommunications",
+      "score": 0.85
+    },
+    {
+      "domain_id": "network_automation",
+      "domain_label": "Network Automation",
+      "score": 0.8
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Спирається на наданий силабус (Робочу програму навчальної дисципліни)[cite: 1]."
+  },
+  "discipline_tags": [
+    "Комп'ютерні мережі[cite: 1]",
+    "Телекомунікації[cite: 1]",
+    "Мережеве управління[cite: 1]",
+    "Автоматизація мереж[cite: 1]"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Глобальна інформаційна інфраструктура (GII)[cite: 1]",
+      "Telecommunication Management Network (TMN)[cite: 1]",
+      "Мережі наступного покоління (NGN)[cite: 1]",
+      "Програмно-керовані мережі (SDN)[cite: 1]",
+      "Інтелектуальні мережі[cite: 1]"
+    ],
+    "methods_models": [
+      "Модель взаємодії відкритих систем (OSI)[cite: 1]",
+      "Управління трафіком та чергами[cite: 1]",
+      "Моделювання систем мережного управління[cite: 1]"
+    ],
+    "data_modalities": [
+      "Мережеві конфігураційні файли[cite: 1]",
+      "Пакети трафіку[cite: 1]",
+      "Сигнальні повідомлення[cite: 1]"
+    ],
+    "problem_types": [
+      "Організація мережного управління[cite: 1]",
+      "Забезпечення якості обслуговування (QoS)[cite: 1]",
+      "Маршрутизація та комутація пакетів[cite: 1]"
+    ],
+    "application_domains": [
+      "Телекомунікаційні системи[cite: 1]",
+      "Інформаційно-керуючі системи[cite: 1]",
+      "Глобальні та локальні комп'ютерні мережі[cite: 1]"
+    ],
+    "engineering_aspects": [
+      "Віддалене налаштування мереж[cite: 1]",
+      "Моніторинг мережі[cite: 1]",
+      "Конфігурування SDN-середовища[cite: 1]"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Ansible[cite: 1]",
+      "Netmiko[cite: 1]",
+      "OpenFlow[cite: 1]",
+      "SSH[cite: 1]",
+      "SCTP[cite: 1]",
+      "SNMP[cite: 1]"
+    ],
+    "systems_platforms_explicit": [
+      "Linux[cite: 1]",
+      "Debian[cite: 1]",
+      "SDN (Software-Defined Networking)[cite: 1]",
+      "IMS[cite: 1]",
+      "NGN[cite: 1]",
+      "TMN[cite: 1]"
+    ],
+    "technologies_inferred_strong": [
+      "Python",
+      "Bash"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Windows[cite: 1]",
+      "AppleTalk[cite: 1]"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_networks_fundamentals",
+      "skill_label": "Computer Networks Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з комп'ютерних мереж[cite: 1]"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з комп'ютерних мереж[cite: 1]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "linux_network_configuration",
+      "skill_label": "Linux Network Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мережеві конфігураційні файли в операційних системах на основі Debian[cite: 1]",
+        "Інструменти конфігурування мережі в Linux системах[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 1. Мережеві конфігураційні файли в операційних системах на основі Debian[cite: 1].",
+        "Лабораторна робота 2. Інструменти конфігурування мережі в Linux системах[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "snmp_monitoring",
+      "skill_label": "SNMP Monitoring",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання SNMP протоколу для керування та моніторингу мережі[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 4. Використання SNMP протоколу для керування та моніторингу мережі[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "ansible_network_automation",
+      "skill_label": "Ansible Network Automation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Віддалене конфігурування мережі з використанням Ansible[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 5. Віддалене конфігурування мережі з використанням Ansible[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "netmiko_automation",
+      "skill_label": "Netmiko Automation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Віддалене конфігурування мережі з використанням Netmiko[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 6. Віддалене конфігурування мережі з використанням Netmiko[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "sdn_openflow_configuration",
+      "skill_label": "SDN & OpenFlow Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налаштування Testbed з OpenFlow в SDN середовищі[cite: 1]"
+      ],
+      "evidence": [
+        "Лабораторна робота 7, 8. Налаштування Testbed з OpenFlow в SDN середовищі[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "osi_protocols_analysis",
+      "skill_label": "OSI Protocols Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Протоколи рівнів моделі взаємодії відкритих систем[cite: 1]",
+        "Стеки протоколів TCP/IP, IPX/SPX[cite: 1]"
+      ],
+      "evidence": [
+        "Розділ 1. Системи управління сучасних мереж. Протоколи рівнів моделі взаємодії відкритих систем[cite: 1]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння архітектури глобальної інформаційної інфраструктури (GII) та концепції TMN[cite: 1].",
+      "Знання функціонування протоколів всіх рівнів моделі OSI, включаючи TCP/IP, IPX/SPX[cite: 1].",
+      "Оволодіння принципами побудови мереж наступного покоління (NGN) та майбутнього покоління (FGN)[cite: 1]."
+    ],
+    "practical_implementation": [
+      "Налаштування мережевих інтерфейсів в ОС Linux (Debian)[cite: 1].",
+      "Віддалене конфігурування мережевого обладнання за допомогою SSH-over-SCTP, Ansible та Netmiko[cite: 1]."
+    ],
+    "analysis_validation": [
+      "Використання протоколу SNMP для моніторингу та управління мережевими пристроями[cite: 1].",
+      "Аналіз управління трафіком та чергами на мережевих вузлах[cite: 1]."
+    ],
+    "architecture_design": [
+      "Проектування та розгортання інтелектуальних програмно-конфігурованих мереж (SDN)[cite: 1].",
+      "Розгортання тестового середовища (Testbed) на базі OpenFlow[cite: 1]."
+    ],
+    "research_and_prototyping": [
+      "Вибір рішень для оптимізації транспортних мереж мобільного оператора за допомогою технологій SDN[cite: 1]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Комп'ютерні лабораторні роботи з використанням віртуалізованих середовищ[cite: 1].",
+      "Захист лабораторних робіт у два етапи: допуск та захист електронного звіту[cite: 1]."
+    ],
+    "expected_artifacts": [
+      "Електронні звіти з виконання лабораторних робіт[cite: 1]."
+    ],
+    "implementation_tasks": [
+      "Редагування мережевих конфігураційних файлів Linux[cite: 1].",
+      "Налаштування SSH-over-SCTP[cite: 1].",
+      "Розгортання та конфігурування Ansible та Netmiko[cite: 1].",
+      "Розгортання SDN Testbed на базі OpenFlow[cite: 1]."
+    ],
+    "engineering_practices": [
+      "Використання систем мережевої автоматизації (Infrastructure as Code)[cite: 1].",
+      "Віддалене адміністрування систем[cite: 1]."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_networks_fundamentals",
+      "to_id": "linux_network_configuration",
+      "from_label": "Computer Networks Fundamentals",
+      "to_label": "Linux Network Configuration",
+      "relation": "enables",
+      "reason": "Базові знання мереж необхідні для розуміння принципів налаштування конфігураційних файлів та інструментів Linux[cite: 1]."
+    },
+    {
+      "from_id": "linux_network_configuration",
+      "to_id": "ansible_network_automation",
+      "from_label": "Linux Network Configuration",
+      "to_label": "Ansible Network Automation",
+      "relation": "supports",
+      "reason": "Навички роботи в Linux є основою для використання засобів віддаленого конфігурування, таких як Ansible[cite: 1]."
+    },
+    {
+      "from_id": "osi_protocols_analysis",
+      "to_id": "snmp_monitoring",
+      "from_label": "OSI Protocols Analysis",
+      "to_label": "SNMP Monitoring",
+      "relation": "applies_to",
+      "reason": "Знання прикладного рівня моделі OSI використовується при практичному налаштуванні протоколу SNMP[cite: 1]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Архітектуру сучасних телекомунікаційних мереж, включаючи TMN, NGN, IMS та SDN[cite: 1].",
+      "Принципи роботи мережевих протоколів на всіх рівнях моделі OSI[cite: 1]."
+    ],
+    "what_student_can_build": [
+      "Скрипти віддаленої конфігурації за допомогою Ansible та Netmiko[cite: 1].",
+      "SDN Testbed з використанням протоколу OpenFlow[cite: 1]."
+    ],
+    "what_student_can_apply": [
+      "Інструменти конфігурування та моніторингу (SNMP, SSH) в середовищі Linux[cite: 1].",
+      "Методи управління трафіком та забезпечення QoS на мережевих вузлах[cite: 1]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Дисципліна вимагає знання комп'ютерних мереж.",
+      "source_type": "syllabus",
+      "source_title": "Системи управління мережами",
+      "evidence_text": "Вивчення дисципліни спирається на базові знання з комп'ютерних мереж[cite: 1]."
+    },
+    {
+      "claim": "Лабораторні роботи охоплюють інструменти Linux, Ansible, Netmiko та SDN.",
+      "source_type": "syllabus",
+      "source_title": "Системи управління мережами",
+      "evidence_text": "Лабораторна робота 2. Інструменти конфігурування мережі в Linux системах... Лабораторна робота 5. Віддалене конфігурування мережі з використанням Ansible... Лабораторна робота 7. Налаштування Testbed з OpenFlow в SDN середовищі[cite: 1]."
+    }
+  ],
+  "confidence": "high"
+}

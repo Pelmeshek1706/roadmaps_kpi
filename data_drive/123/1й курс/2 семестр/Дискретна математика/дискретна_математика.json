@@ -1,0 +1,414 @@
+{
+  "status": "ok",
+  "course_name": "Дискретна математика",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course covering set theory, combinatorics, and graph theory, emphasizing the practical implementation of discrete algorithms using Python.",
+    "short_summary": "This course provides essential knowledge in discrete structures for computer engineering. It covers operations on sets, binary relations, and combinatorics, alongside advanced graph theory algorithms including shortest path calculations, minimum spanning trees, graph coloring, and network flows. Students will practically implement these mathematical concepts as algorithms using Python and the tkinter graphical interface library.",
+    "discipline_positioning": [
+      "Computer Science Foundations",
+      "Applied Mathematics",
+      "Computer Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "discrete_mathematics",
+      "domain_label": "Discrete Mathematics",
+      "score": 1.0
+    },
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 0.85
+    },
+    {
+      "domain_id": "computer_science",
+      "domain_label": "Computer Science",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction based on a detailed university syllabus (Силабус) containing learning outcomes, detailed topics, and lab work descriptions."
+  },
+  "discipline_tags": [
+    "Discrete Mathematics",
+    "Graph Theory",
+    "Combinatorics",
+    "Algorithms",
+    "Set Theory"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Sets",
+      "Binary Relations",
+      "Equivalence Relations",
+      "Partial Order",
+      "Trees",
+      "Planar Graphs",
+      "Eulerian Cycles",
+      "Hamiltonian Cycles"
+    ],
+    "methods_models": [
+      "Depth-First Search (DFS)",
+      "Breadth-First Search (BFS)",
+      "Dijkstra's Algorithm",
+      "Kruskal's Algorithm",
+      "Prim's Algorithm",
+      "Ford-Fulkerson Algorithm",
+      "Graph Coloring Algorithms"
+    ],
+    "data_modalities": [
+      "Sets",
+      "Graphs",
+      "Matrices",
+      "Networks"
+    ],
+    "problem_types": [
+      "Shortest Path Calculation",
+      "Minimum Spanning Tree",
+      "Graph Coloring",
+      "Maximum Network Flow",
+      "Combinatorial Generation"
+    ],
+    "application_domains": [
+      "Computer Engineering",
+      "Computer Networks",
+      "Systems Programming"
+    ],
+    "engineering_aspects": [
+      "Algorithm Implementation",
+      "Graphical User Interface (GUI) Development"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "tkinter"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "higher_mathematics",
+      "skill_label": "Higher Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика"
+      ],
+      "evidence": [
+        "Навчальною базою курсу є обсяг математичних знань, який відповідає вимогам курсу «Вища математика»."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійна алгебра"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах «Вища математика: диференціальні обчислення, лінійна алгебра»."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування - 1",
+        "Програмування"
+      ],
+      "evidence": [
+        "Здобувачі ступеня бакалавра після засвоєння нормативної дисципліни «Програмування - 1»."
+      ]
+    },
+    {
+      "skill_id": "python_programming",
+      "skill_label": "Python Programming",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмічної мови Python"
+      ],
+      "evidence": [
+        "використанням бібліотеки tkinter алгоритмічної мови Python."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "set_operations",
+      "skill_label": "Set Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операції над множинами",
+        "алгебри множин"
+      ],
+      "evidence": [
+        "Лабораторна робота №1. Множини: основні властивості та операції над ними, діаграми Венна."
+      ]
+    },
+    {
+      "skill_id": "binary_relations_analysis",
+      "skill_label": "Binary Relations Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "бінарні відношення",
+        "властивостей відношень"
+      ],
+      "evidence": [
+        "Лабораторна робота №2. Бінарні відношення та їх основні властивості, операції над відношеннями."
+      ]
+    },
+    {
+      "skill_id": "combinatorial_generation",
+      "skill_label": "Combinatorial Generation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмам породження підмножин",
+        "генерації всіх двійкових векторів"
+      ],
+      "evidence": [
+        "Особлива увага приділяється алгоритмам породження підмножин, які відповідають стандартним комбінаторним вибіркам."
+      ]
+    },
+    {
+      "skill_id": "graph_traversal",
+      "skill_label": "Graph Traversal",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обхід у глибину",
+        "Обхід у ширину"
+      ],
+      "evidence": [
+        "Обхід у глибину. Програма обходу графа у глибину. Обхід у ширину."
+      ]
+    },
+    {
+      "skill_id": "minimum_spanning_tree_computation",
+      "skill_label": "Minimum Spanning Tree Computation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Остов найменшої ваги",
+        "Алгоритм Краскала",
+        "Алгоритм Прима"
+      ],
+      "evidence": [
+        "Остов найменшої ваги. Алгоритм Краскала. Алгоритм Прима."
+      ]
+    },
+    {
+      "skill_id": "shortest_path_routing",
+      "skill_label": "Shortest Path Routing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "пошуку найкоротших шляхів",
+        "алгоритмом Дейкстри",
+        "Алгоритм Флойда-Уоршелла"
+      ],
+      "evidence": [
+        "Пошук найкоротшого шляху у зваженому графі за алгоритмом Дейкстри. Алгоритм Форда-Беллмана... Алгоритм Флойда-Уоршелла."
+      ]
+    },
+    {
+      "skill_id": "graph_coloring",
+      "skill_label": "Graph Coloring",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розфарбування графа",
+        "алгоритми розфарбування"
+      ],
+      "evidence": [
+        "Лабораторна робота №4. Розфарбовування графа, алгоритми розфарбування."
+      ]
+    },
+    {
+      "skill_id": "network_flow_optimization",
+      "skill_label": "Network Flow Optimization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Потоки в мережах",
+        "максимальний потік",
+        "Алгоритм Форда-Фалкерсона"
+      ],
+      "evidence": [
+        "Потоки в мережах, максимальний потік в мережі, перерозподіл потоку. Алгоритм Форда-Фалкерсона."
+      ]
+    },
+    {
+      "skill_id": "desktop_gui_development",
+      "skill_label": "Desktop GUI Development",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "елементів графічного інтерфейсу",
+        "бібліотеки tkinter"
+      ],
+      "evidence": [
+        "включає використання елементів графічного інтерфейсу користувача, побудованого з використанням бібліотеки tkinter алгоритмічної мови Python."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the foundational concepts of set theory, combinations, permutations, and binary relations.",
+      "Comprehend the properties of graphs, including connectivity, planarity, and cyclomatic complexity."
+    ],
+    "practical_implementation": [
+      "Implement combinatorial algorithms for subset and permutation generation in Python.",
+      "Develop programs that execute graph traversal, shortest path finding, and graph coloring using graphical user interfaces."
+    ],
+    "analysis_validation": [
+      "Analyze the properties of binary relations (equivalence, partial order) programmatically.",
+      "Evaluate and select the most efficient mathematical apparatus or optimal algorithm for specific discrete mathematics problems."
+    ],
+    "architecture_design": [
+      "Formulate and model real-world problems using graph representations and set relations."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Programming assignments with graphical interfaces",
+      "Independent individual tasks followed by code and theory defense"
+    ],
+    "expected_artifacts": [
+      "Source code files",
+      "Laboratory reports detailing individual task solutions"
+    ],
+    "implementation_tasks": [
+      "Implementing set operations and evaluating logical expressions",
+      "Writing algorithms to evaluate binary relations and apply relation operations",
+      "Constructing spanning trees and finding shortest paths on graphs",
+      "Executing standard and heuristic graph coloring algorithms",
+      "Generating combinations, placements, and permutations"
+    ],
+    "engineering_practices": [
+      "Strict deadline adherence for code submission",
+      "Developing applications with visual UI feedback (tkinter)",
+      "Code review and theoretical defense with the instructor"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "desktop_gui_development",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Desktop GUI Development",
+      "relation": "enables",
+      "reason": "Basic programming knowledge is required to build applications using the tkinter library."
+    },
+    {
+      "from_id": "set_operations",
+      "to_id": "binary_relations_analysis",
+      "from_label": "Set Operations",
+      "to_label": "Binary Relations Analysis",
+      "relation": "supports",
+      "reason": "Binary relations are fundamentally sets of ordered pairs; understanding set operations is required to manipulate relations."
+    },
+    {
+      "from_id": "graph_traversal",
+      "to_id": "shortest_path_routing",
+      "from_label": "Graph Traversal",
+      "to_label": "Shortest Path Routing",
+      "relation": "enables",
+      "reason": "DFS and BFS traversal techniques form the basis for more advanced shortest path algorithms like Dijkstra's."
+    },
+    {
+      "from_id": "graph_traversal",
+      "to_id": "graph_coloring",
+      "from_label": "Graph Traversal",
+      "to_label": "Graph Coloring",
+      "relation": "supports",
+      "reason": "Iterating through vertices systematically (traversal) is necessary for sequential and heuristic coloring algorithms."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical foundations of discrete structures, including sets, relations, and graphs.",
+      "How different graph algorithms operate to solve routing, spanning, and optimization problems."
+    ],
+    "what_student_can_build": [
+      "Python applications with graphical interfaces that visualize discrete math operations.",
+      "Custom implementations of classical algorithms like Dijkstra, Kruskal, and DFS/BFS from scratch."
+    ],
+    "what_student_can_apply": [
+      "Combinatorial logic to generate permutations and sets for algorithmic search spaces.",
+      "Graph models to abstract and solve networking or scheduling problems."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course prerequisites include Higher Mathematics and Programming.",
+      "source_type": "syllabus",
+      "source_title": "Дискретна математика_2025_26UA.pdf",
+      "evidence_text": "Навчальною базою курсу є обсяг математичних знань, який відповідає вимогам курсу «Вища математика». Здобувачі ступеня бакалавра після засвоєння нормативної дисципліни «Програмування - 1»."
+    },
+    {
+      "claim": "Labs require Python and tkinter.",
+      "source_type": "syllabus",
+      "source_title": "Дискретна математика_2025_26UA.pdf",
+      "evidence_text": "Лабораторний практикум... включає використання елементів графічного інтерфейсу користувача, побудованого з використанням бібліотеки tkinter алгоритмічної мови Python."
+    },
+    {
+      "claim": "Major topics include sets, relations, spanning trees, pathfinding, coloring, and combinatorics.",
+      "source_type": "syllabus",
+      "source_title": "Дискретна математика_2025_26UA.pdf",
+      "evidence_text": "Теми лабораторних робіт... Множини... Бінарні відношення... Графи... Остовні дерева. Пошук найкоротших шляхів... Розфарбовування графа... Комбінаторика."
+    }
+  ],
+  "confidence": "high"
+}

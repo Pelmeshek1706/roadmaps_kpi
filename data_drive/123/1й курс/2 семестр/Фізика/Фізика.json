@@ -1,0 +1,344 @@
+{
+  "status": "ok",
+  "course_name": "Фізика",
+  "course_profile": {
+    "one_sentence_summary": "A foundational undergraduate physics course covering mechanics, electromagnetism, optics, and quantum physics, specifically tailored for computer engineering students.",
+    "short_summary": "This course provides essential theoretical and practical knowledge in general physics. It spans classical mechanics, electrostatics, magnetism, wave phenomena, and elements of quantum physics, emphasizing mathematical problem-solving and laboratory measurement techniques to prepare students for advanced hardware and electronics courses.",
+    "discipline_positioning": [
+      "Core Sciences",
+      "Undergraduate Engineering Foundation",
+      "Applied Physics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "physics",
+      "domain_label": "General Physics",
+      "score": 1.0
+    },
+    {
+      "domain_id": "electrical_engineering",
+      "domain_label": "Electrical Engineering",
+      "score": 0.6
+    },
+    {
+      "domain_id": "mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.5
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "multi_source",
+    "single_document_used": false,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a comprehensive single uploaded PDF containing the official syllabus, including lecture topics, laboratory work schedules, and learning outcomes."
+  },
+  "discipline_tags": [
+    "General Physics",
+    "Classical Mechanics",
+    "Electromagnetism",
+    "Optics",
+    "Experimental Physics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Kinematics",
+      "Rigid Body Dynamics",
+      "Conservation Laws",
+      "Electrostatics",
+      "Electromagnetic Induction",
+      "Wave Processes",
+      "Interference and Diffraction",
+      "Thermal Radiation"
+    ],
+    "methods_models": [
+      "Calculus-based derivations",
+      "Gauss's theorem",
+      "Maxwell's equations",
+      "Kirchhoff's rules",
+      "Schrödinger equation",
+      "Error analysis"
+    ],
+    "data_modalities": [
+      "Experimental laboratory measurements",
+      "Physical constants"
+    ],
+    "problem_types": [
+      "Kinematic trajectory calculation",
+      "DC circuit analysis",
+      "Electromagnetic field calculation",
+      "Interference pattern analysis"
+    ],
+    "application_domains": [
+      "Computer Engineering",
+      "Hardware Design Fundamentals",
+      "Information Technologies"
+    ],
+    "engineering_aspects": [
+      "Electrical instrumentation",
+      "Measurement techniques",
+      "Circuit assembly",
+      "Experimental documentation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "high_school_physics",
+      "skill_label": "High School Physics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання зі шкільного курсу фізики"
+      ],
+      "evidence": [
+        "Пререквізити: мати базові знання зі шкільного курсу фізики"
+      ]
+    },
+    {
+      "skill_id": "differential_calculus",
+      "skill_label": "Differential Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ диференціального числення"
+      ],
+      "evidence": [
+        "знання основ інтегрального та диференціального числення."
+      ]
+    },
+    {
+      "skill_id": "integral_calculus",
+      "skill_label": "Integral Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ інтегрального числення"
+      ],
+      "evidence": [
+        "знання основ інтегрального та диференціального числення."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "classical_mechanics_analysis",
+      "skill_label": "Classical Mechanics Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати закони механіки для дослідження нескладних рухів"
+      ],
+      "evidence": [
+        "застосовувати закони механіки для дослідження нескладних рухів тіл і систем"
+      ]
+    },
+    {
+      "skill_id": "electromagnetic_field_modeling",
+      "skill_label": "Electromagnetic Field Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розраховувати поля простих конфігурацій зарядів і струмів"
+      ],
+      "evidence": [
+        "розраховувати поля простих конфігурацій зарядів і струмів"
+      ]
+    },
+    {
+      "skill_id": "dc_circuit_analysis",
+      "skill_label": "DC Circuit Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розраховувати прості кола постійного струму"
+      ],
+      "evidence": [
+        "розраховувати прості кола постійного струму"
+      ]
+    },
+    {
+      "skill_id": "experimental_error_analysis",
+      "skill_label": "Experimental Error Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії обробки результатів вимірювань"
+      ],
+      "evidence": [
+        "Вивчення теорії обробки результатів вимірювань у фізичній лабораторії на прикладі математичного маятника."
+      ]
+    },
+    {
+      "skill_id": "wave_optics_application",
+      "skill_label": "Wave Optics Application",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вивчення інтерференції світла",
+        "Вивчення дифракції Фраунгофера"
+      ],
+      "evidence": [
+        "Вивчення інтерференції світла.",
+        "Вивчення дифракції Фраунгофера на щілині."
+      ]
+    },
+    {
+      "skill_id": "quantum_physics_basics",
+      "skill_label": "Quantum Physics Fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "елементи квантової фізики"
+      ],
+      "evidence": [
+        "отримати розуміння концепцій та понять сучасної фізики й здатність до формування наукової картини світу"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the fundamental laws of kinematics, dynamics, and conservation in classical mechanics",
+      "Comprehend the principles of electrostatics, Gauss's theorem, and Maxwell's equations",
+      "Grasp the foundational concepts of wave processes, interference, diffraction, and quantum hypothesis"
+    ],
+    "practical_implementation": [
+      "Set up physical laboratory experiments to measure mechanical and electrical properties",
+      "Measure electrical resistance using a DC bridge and capacitance using a ballistic galvanometer",
+      "Observe and record optical phenomena such as polarized light and diffraction patterns"
+    ],
+    "analysis_validation": [
+      "Apply mathematical calculus to solve theoretical physics problems",
+      "Process raw experimental data and calculate measurement errors",
+      "Analyze simple DC circuits and calculate fields of simple charge configurations"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Physical laboratory experiments",
+      "Experimental data collection",
+      "Error calculation and laboratory reporting"
+    ],
+    "expected_artifacts": [
+      "Laboratory reports",
+      "Solved mathematical problem sets",
+      "Module control works (written theoretical and practical tests)"
+    ],
+    "implementation_tasks": [
+      "Measuring periods of mathematical and physical pendulums",
+      "Operating a DC bridge to find conductor resistance",
+      "Using a ballistic galvanometer for capacitor capacitance",
+      "Conducting the Franck-Hertz experiment"
+    ],
+    "engineering_practices": [
+      "Measurement error estimation",
+      "Instrument reading and calibration principles",
+      "Technical documentation of experimental results"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "differential_calculus",
+      "to_id": "classical_mechanics_analysis",
+      "from_label": "Differential Calculus",
+      "to_label": "Classical Mechanics Analysis",
+      "relation": "requires",
+      "reason": "Differential calculus is explicitly required as a prerequisite and is heavily used to derive the equations of kinematics and dynamics."
+    },
+    {
+      "from_id": "integral_calculus",
+      "to_id": "electromagnetic_field_modeling",
+      "from_label": "Integral Calculus",
+      "to_label": "Electromagnetic Field Modeling",
+      "relation": "requires",
+      "reason": "Integral calculus is required to apply Gauss's Law and calculate electric/magnetic flux and fields for continuous charge distributions."
+    },
+    {
+      "from_id": "electrostatics_calculation",
+      "to_id": "dc_circuit_analysis",
+      "from_label": "Electrostatics Calculation",
+      "to_label": "DC Circuit Analysis",
+      "relation": "supports",
+      "reason": "Understanding of electric fields and potentials provides the foundational theory for voltage, current, and resistance in DC circuits."
+    },
+    {
+      "from_id": "classical_mechanics_analysis",
+      "to_id": "wave_optics_application",
+      "from_label": "Classical Mechanics Analysis",
+      "to_label": "Wave Optics Application",
+      "relation": "supports",
+      "reason": "The study of mechanical oscillations and pendulums provides the mathematical basis for understanding electromagnetic waves and optical interference."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The mathematical framework representing fundamental physical laws in mechanics, electromagnetism, and modern physics.",
+      "The theoretical limitations and valid conditions for applying classical physical models."
+    ],
+    "what_student_can_build": [
+      "Basic mathematical models to describe the motion of rigid bodies.",
+      "Theoretical models for analyzing simple direct current (DC) electrical circuits."
+    ],
+    "what_student_can_apply": [
+      "Differential and integral calculus to solve engineering physics problems.",
+      "Standard physical laboratory instruments for measuring mechanical, electrical, and optical properties.",
+      "Statistical error analysis techniques to validate experimental measurements."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course requires basic calculus as a prerequisite.",
+      "source_type": "syllabus",
+      "source_title": "Фізика.pdf",
+      "evidence_text": "Пререквізити: мати базові знання зі шкільного курсу фізики, знання основ інтегрального та диференціального числення."
+    },
+    {
+      "claim": "Students will calculate fields and analyze DC circuits.",
+      "source_type": "syllabus",
+      "source_title": "Фізика.pdf",
+      "evidence_text": "Уміння: розраховувати поля простих конфігурацій зарядів і струмів; розраховувати прості кола постійного струму;"
+    },
+    {
+      "claim": "The course includes extensive physical laboratory experiments involving electrical measurements.",
+      "source_type": "syllabus",
+      "source_title": "Фізика.pdf",
+      "evidence_text": "Визначення опору провідника за допомогою моста сталого струму. Визначення ємності конденсатора методом балістичного гальванометра."
+    }
+  ],
+  "confidence": "high"
+}

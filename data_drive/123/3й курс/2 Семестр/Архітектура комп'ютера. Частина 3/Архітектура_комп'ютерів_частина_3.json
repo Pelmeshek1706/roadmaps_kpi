@@ -1,0 +1,424 @@
+{
+  "status": "ok",
+  "course_name": "Computer Architecture. Part 3. Microprocessor Systems",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on the architecture, design, and programming of modern microprocessor systems, focusing heavily on the 32-bit STM32F4 microcontroller and ARM Cortex-M4 processor.",
+    "short_summary": "This course covers the theoretical foundations and practical application of microprocessor systems (MPS). Students learn both assembly and C programming for STM32 microcontrollers, gaining hands-on experience with peripheral interfaces, memory organization, interrupt handling, and hardware debugging using modern tools like STM32CubeMX and Keil MDK-ARM.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Embedded Systems",
+      "Hardware Engineering",
+      "Microcontroller Programming"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.85
+    },
+    {
+      "domain_id": "hardware_engineering",
+      "domain_label": "Hardware Engineering",
+      "score": 0.8
+    },
+    {
+      "domain_id": "systems_programming",
+      "domain_label": "Systems Programming",
+      "score": 0.7
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction based on a comprehensive course syllabus detailing lecture topics, practical laboratory assignments, prerequisites, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Computer Architecture",
+    "Embedded Systems",
+    "Microprocessors",
+    "Digital Electronics",
+    "Hardware Programming"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Microprocessor System (MPS) Architecture",
+      "System on Chip (SoC)",
+      "RISC vs CISC Architecture",
+      "Load/Store Architecture",
+      "Memory Hierarchy and MPU",
+      "Interrupts and Exceptions"
+    ],
+    "methods_models": [
+      "Direct Memory Access (DMA)",
+      "Pulse Width Modulation (PWM)",
+      "Analog-to-Digital Conversion (ADC)",
+      "Digital-to-Analog Conversion (DAC)",
+      "Hardware Synchronization"
+    ],
+    "data_modalities": [
+      "Analog Signals",
+      "Digital Signals",
+      "Sensor Telemetry",
+      "Display Buffers"
+    ],
+    "problem_types": [
+      "Hardware Interfacing",
+      "Peripheral Configuration",
+      "Signal Generation",
+      "Embedded System Debugging"
+    ],
+    "application_domains": [
+      "Internet of Things (IoT)",
+      "Real-Time Embedded Systems",
+      "Consumer Electronics"
+    ],
+    "engineering_aspects": [
+      "Bare-metal Programming",
+      "Register-level Access",
+      "Code Compilation and Flashing",
+      "Hardware Simulation and Emulation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C",
+      "Assembly"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "STM32CubeMX",
+      "Keil MDK-ARM",
+      "STM32 ST-LINK Utility",
+      "GitLab"
+    ],
+    "systems_platforms_explicit": [
+      "ARM Cortex-M4",
+      "STM32F4",
+      "STM32F407G-DISC1",
+      "Linux"
+    ],
+    "technologies_inferred_strong": [
+      "JTAG",
+      "Serial Interfaces (I2C, SPI, UART)"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "FPGA",
+      "Python",
+      "AVR Atmega",
+      "PIC",
+      "Intel Microcontrollers"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "digital_logic_design",
+      "skill_label": "Digital Logic Design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерна логіка",
+        "Цифрова схемотехніка"
+      ],
+      "evidence": [
+        "Доцільно використовувати знання, отримані при вивченні попередніх дисциплін: ... «Комп'ютерна логіка. Частина 1 і 2», «Цифрова схемотехніка»"
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_fundamentals",
+      "skill_label": "Computer Architecture Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп'ютера 1. Арифметичні та управляючі пристрої",
+        "Архітектура комп'ютерів. Частина 2. Процесори"
+      ],
+      "evidence": [
+        "Попередні дисципліни: ... «Архітектура комп'ютера 1», «Архітектура комп'ютерів. Частина 2»"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Попередні дисципліни: «Структури даних та алгоритми»"
+      ]
+    },
+    {
+      "skill_id": "linux_fundamentals",
+      "skill_label": "Linux Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Вступ до ОС Linux"
+      ],
+      "evidence": [
+        "Попередні дисципліни: «Вступ до ОС Linux»"
+      ]
+    },
+    {
+      "skill_id": "c_programming",
+      "skill_label": "C Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "мові програмування С"
+      ],
+      "evidence": [
+        "Практичний досвід пов'язаний з програмуванням для сучасного 32 розрядного мікроконтролера... на мові програмування С"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "arm_assembly",
+      "skill_label": "ARM Assembly Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "на асемблері",
+        "Вступ до розроблення та налагодження програм на асемблері"
+      ],
+      "evidence": [
+        "Вступ до розроблення та налагодження програм на асемблері для процесора архітектури CORTEX М4"
+      ]
+    },
+    {
+      "skill_id": "embedded_c_development",
+      "skill_label": "Embedded C Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "на мові програмування С",
+        "розроблення програмно-апаратного забезпечення на платі STM32F407VG"
+      ],
+      "evidence": [
+        "розроблення програмно-апаратного забезпечення на платі STM32F407VG Discovery з використанням... STM32 Cube MX, Keil MDK-ARM"
+      ]
+    },
+    {
+      "skill_id": "hardware_interrupt_handling",
+      "skill_label": "Hardware Interrupt Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обробка переривань",
+        "роботи зовнішніх переривань"
+      ],
+      "evidence": [
+        "Лабораторна робота №4. Обробка запитів від зовнішніх пристроїв... засвоєння принципів роботи зовнішніх переривань."
+      ]
+    },
+    {
+      "skill_id": "peripheral_interfacing",
+      "skill_label": "Peripheral Interfacing (I2C, SPI, UART)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтерфейс І2С",
+        "SPI-інтерфейс",
+        "RS-232"
+      ],
+      "evidence": [
+        "Лабораторна робота №3. Вивід інформації на монохромний дисплей через інтерфейс І2С",
+        "Лабораторна робота № 4. Вивід зображень... через SPI-інтерфейс"
+      ]
+    },
+    {
+      "skill_id": "pwm_signal_generation",
+      "skill_label": "PWM Signal Generation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "широтно-імпульсною модуляцією",
+        "генерації сигналів за допомогою PWM"
+      ],
+      "evidence": [
+        "Лабораторна робота №6. Генерація сигналів з широтно-імпульсною модуляцією"
+      ]
+    },
+    {
+      "skill_id": "analog_digital_conversion",
+      "skill_label": "Analog-to-Digital Conversion (ADC)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Зчитування даних з АЦП",
+        "аналого-цифрового перетворення"
+      ],
+      "evidence": [
+        "Лабораторна робота №7. Зчитування даних з АЦП та вивід на дисплей"
+      ]
+    },
+    {
+      "skill_id": "hardware_debugging",
+      "skill_label": "Hardware Debugging",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "працювати с Hard Ware, зневаджувачами",
+        "налагоджувати програми для STM32 з використанням інтерфейсу JTAG"
+      ],
+      "evidence": [
+        "працювати с Hard Ware, зневаджувачами та прошивати плати",
+        "налагоджувати програми для STM32 з використанням інтерфейсу JTAG"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the architectural concepts and instruction sets of modern ARM Cortex-M microprocessors.",
+      "Understand the concepts of memory hierarchy, direct memory access (DMA), and system-on-chip (SoC) components.",
+      "Understand the principles of digital-to-analog and analog-to-digital conversions."
+    ],
+    "practical_implementation": [
+      "Program 32-bit ARM Cortex-M4 processors using Assembly and C.",
+      "Configure and control microcontrollers via STM32CubeMX and Keil MDK-ARM environments.",
+      "Implement interrupt service routines, timer operations, and PWM generation on STM32 microcontrollers.",
+      "Interface microcontrollers with external components such as displays (OLED, TFT), keypads, and sensors (accelerometers) via I2C, SPI, and UART interfaces."
+    ],
+    "analysis_validation": [
+      "Debug embedded applications using hardware debuggers and JTAG interfaces.",
+      "Visualize analog signals by transmitting ADC data from the microcontroller to a PC."
+    ],
+    "architecture_design": [
+      "Design structural and functional architectures for microprocessor-based systems mapping to specific applied tasks."
+    ],
+    "research_and_prototyping": [
+      "Prototype interactive embedded systems combining sensors, input devices, and display modules on discovery boards."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Emulation-based Assembly programming",
+      "Hardware-based Embedded C programming",
+      "Interfacing external peripherals"
+    ],
+    "expected_artifacts": [
+      "Assembly programs for Cortex-M4",
+      "C code repositories on GitLab",
+      "Protocols and Lab Reports",
+      "Working hardware prototypes demonstrating GPIO, PWM, ADC, and communications"
+    ],
+    "implementation_tasks": [
+      "Writing a custom bootloader",
+      "Blinking LEDs via GPIO",
+      "Handling button press interrupts",
+      "Generating harmonic signals using PWM",
+      "Building a simple digital oscilloscope by reading ADC",
+      "Outputting text and graphics to OLED/TFT displays",
+      "Reading matrix keyboard inputs and accelerometer data"
+    ],
+    "engineering_practices": [
+      "Bare-metal programming",
+      "Version control using Git/GitLab",
+      "Register-level device configuration",
+      "Hardware debugging"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "digital_logic_design",
+      "to_id": "microcontroller_architecture",
+      "from_label": "Digital Logic Design",
+      "to_label": "Microcontroller Architecture",
+      "relation": "supports",
+      "reason": "Knowledge of digital logic is essential for understanding microcontroller registers, ports, and memory organization."
+    },
+    {
+      "from_id": "arm_assembly",
+      "to_id": "embedded_c_development",
+      "from_label": "ARM Assembly Programming",
+      "to_label": "Embedded C Development",
+      "relation": "culminates_in",
+      "reason": "Understanding low-level instruction execution enables more efficient C programming for embedded systems."
+    },
+    {
+      "from_id": "hardware_interrupt_handling",
+      "to_id": "peripheral_interfacing",
+      "from_label": "Hardware Interrupt Handling",
+      "to_label": "Peripheral Interfacing (I2C, SPI, UART)",
+      "relation": "enables",
+      "reason": "Handling hardware interrupts properly is required to build non-blocking serial communication drivers."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How modern 32-bit ARM microcontrollers operate internally.",
+      "The hardware-software integration mechanisms like memory mapping, DMA, and interrupts."
+    ],
+    "what_student_can_build": [
+      "Embedded C applications for STM32 microcontrollers.",
+      "Hardware systems that read sensors and drive displays.",
+      "Bare-metal routines for data acquisition and signal generation."
+    ],
+    "what_student_can_apply": [
+      "Hardware debugging techniques to troubleshoot microcontroller behaviors.",
+      "Configuration of communication protocols (SPI, I2C, UART) for IoT and peripheral networking."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course extensively uses STM32F4 and ARM Cortex-M4 architectures.",
+      "source_type": "syllabus",
+      "source_title": "Архітектура комп'ютерів. Частина 3",
+      "evidence_text": "Практичний досвід пов'язаний з програмуванням для сучасного 32 розрядного мікроконтролера STM32F4 на базі процесора ARM CORTEX-M4 на асемблері та мові програмування С"
+    },
+    {
+      "claim": "Laboratory work progresses from assembly emulation to hardware deployment.",
+      "source_type": "syllabus",
+      "source_title": "Архітектура комп'ютерів. Частина 3",
+      "evidence_text": "Перші дві лабораторні роботи... здійснюється мовою асемблера із використанням програмного емулятора. Наступні... виконуються з використанням сучасних засобів розробки: STM32CubeMX, Keil uVision... плати STM32F407G-DISC1."
+    },
+    {
+      "claim": "Advanced labs cover display and sensor interfacing.",
+      "source_type": "syllabus",
+      "source_title": "Архітектура комп'ютерів. Частина 3",
+      "evidence_text": "Вивід інформації на монохромний дисплей через інтерфейс I2C... Вивід зображень на кольоровий дисплей через SPI... роботи з акселерометром."
+    }
+  ],
+  "confidence": "high"
+}

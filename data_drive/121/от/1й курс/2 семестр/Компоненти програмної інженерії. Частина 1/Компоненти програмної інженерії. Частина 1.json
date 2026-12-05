@@ -1,0 +1,257 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Частина 1. Вступ до програмної інженерії",
+  "course_profile": {
+    "one_sentence_summary": "Introductory software engineering course covering the history and structure of the discipline, forward, reverse and empirical engineering, software life cycle models, development approaches, software metrics, process maturity models, cost estimation and software ecosystems.",
+    "short_summary": "The course presents software engineering as an engineering field: its history, key notions (program, software, software product), forward/reverse/empirical engineering with re-engineering, restructuring and redocumentation, life cycle processes, products and resources, life cycle models and supporting processes (quality management, documentation), component reuse and component-, process-, object- and model-oriented approaches, measurement and metrics, engineering culture and CMM/CMMI/P-CMM, software economics with COCOMO, COCOMO II and SLIM, and software ecosystem modelling with i*. Six labs cover life cycle modelling, reverse engineering, empirical metrics, cost estimation and ecosystem modelling. NOTE: substitute syllabus from the Department of Informatics and Software Engineering (ІПІ) for OP 'Інженерія програмного забезпечення інформаційних систем'.",
+    "discipline_positioning": [
+      "First part of the 'Software Engineering Components' sequence, taught in the second semester",
+      "Base for later software engineering components (requirements, architecture, quality and testing)"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_engineering", "domain_label": "Software Engineering", "score": 0.95 },
+    { "domain_id": "software_process_management", "domain_label": "Software Process and Project Management", "score": 0.5 },
+    { "domain_id": "software_metrics", "domain_label": "Software Measurement", "score": 0.35 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: 2024/25 syllabus of the ІПІ department for 121 OP 'Інженерія програмного забезпечення інформаційних систем', 1st year 2nd semester. The ОТ syllabus for this component was not available. The document lists OOP as a prerequisite, which conflicts with its own semester placement (OOP is in semester 3 at ОТ), so that prerequisite was not used. Lab titles are given without details; tools for labs are not named."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Software Life Cycle",
+    "Reverse Engineering",
+    "Software Metrics",
+    "Software Economics",
+    "Software Process Maturity"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "program vs software vs software product",
+      "forward, reverse and empirical engineering",
+      "re-engineering, restructuring, redocumentation",
+      "life cycle processes, products and resources",
+      "supporting life cycle processes",
+      "software reuse",
+      "software metrics",
+      "software engineering culture",
+      "software ecosystem"
+    ],
+    "methods_models": [
+      "life cycle models",
+      "component-, process-, object- and model-oriented approaches",
+      "CMM, CMMI, P-CMM",
+      "COCOMO, COCOMO II, SLIM",
+      "i* modelling"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "life cycle modelling",
+      "recovering information from existing software",
+      "measuring software components",
+      "software cost estimation",
+      "ecosystem modelling"
+    ],
+    "application_domains": [
+      "software development organizations"
+    ],
+    "engineering_aspects": [
+      "process maturity",
+      "quality management",
+      "documentation",
+      "SWEBOK knowledge areas",
+      "professional ethics"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Costar (cost estimation tool)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["UML (ISO/IEC 19501)", "SWEBOK Guide V3.0"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Basic programming experience",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Reverse engineering and metrics labs analyse existing program code; first-semester programming provides this"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "English for reading technical sources",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Core references (SWEBOK, NATO 1968 report, Lehman, Humphrey) are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Fundamental concepts and history of software engineering as an engineering discipline",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["історичного контексту щодо виникнення та розвитку інженерії програмного забезпечення", "Складові інженерії програмного забезпечення"],
+      "evidence": ["Sections 1-2"]
+    },
+    {
+      "skill_id": "software_lifecycle_modeling",
+      "skill_label": "Modelling software life cycles: processes, products, resources and life cycle models",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделювання життєвого циклу програмного забезпечення", "Моделі життєвого циклу"],
+      "evidence": ["Section 3", "Lab 1"]
+    },
+    {
+      "skill_id": "reverse_engineering_basics",
+      "skill_label": "Recovering information about software components with reverse engineering",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Відновлення інформації про компоненти програмних систем методами зворотної інженерії", "Реінженерія. Реструктурування. Редокументування."],
+      "evidence": ["Section 2.3", "Labs 2-3"]
+    },
+    {
+      "skill_id": "software_development_approaches",
+      "skill_label": "Understanding software reuse and component-, process-, object- and model-oriented development approaches",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Багатократне використання програмних компонентів", "Компонентне орієнтований підхід, процес орієнтований підхід, об’єктно орієнтований підхід, модельне орієнтований підхід"],
+      "evidence": ["Section 4"]
+    },
+    {
+      "skill_id": "software_metrics",
+      "skill_label": "Measuring software properties with metrics and empirical methods",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Вимірювання у програмному забезпеченні", "Метричне забезпечення", "Дослідження метричних характеристик програмного забезпечення методами емпіричної інженерії"],
+      "evidence": ["Section 5", "Lab 4"]
+    },
+    {
+      "skill_id": "process_maturity_models",
+      "skill_label": "Software process maturity models (CMM, CMMI, P-CMM)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Загальні положення моделей СММ, СММІ, P-СMM"],
+      "evidence": ["Section 6"]
+    },
+    {
+      "skill_id": "software_cost_estimation",
+      "skill_label": "Software cost estimation with COCOMO, COCOMO II and SLIM",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделі COCOMO, COCOMO II, SLIM, засіб Costar Estimation", "Оцінка вартості програмного забезпечення"],
+      "evidence": ["Section 7", "Lab 5"]
+    },
+    {
+      "skill_id": "software_ecosystem_modeling",
+      "skill_label": "Modelling software ecosystems with i*",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Моделювання екосистем програмного забезпечення", "Засоби моделювання екосистем програмного забезпечення (i*)"],
+      "evidence": ["Section 8", "Lab 6"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how software engineering emerged and how it is structured into forward, reverse and empirical engineering",
+      "Describe life cycle processes, products and resources and typical life cycle models",
+      "Describe CMM/CMMI process maturity levels and the notion of a software ecosystem"
+    ],
+    "practical_implementation": [
+      "Build a model of a software life cycle and its components",
+      "Recover information about an existing program's components with reverse engineering methods",
+      "Estimate software cost with COCOMO-family models"
+    ],
+    "analysis_validation": [
+      "Compute metric characteristics of software components with empirical methods"
+    ],
+    "architecture_design": [
+      "Compare component-, object-, process- and model-oriented approaches to building software"
+    ],
+    "research_and_prototyping": [
+      "Model a software ecosystem with the i* notation"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 computer labs",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "Lab reports with life cycle, ecosystem and cost models"
+    ],
+    "implementation_tasks": [
+      "Life cycle modelling",
+      "Reverse engineering of program components",
+      "Forward and reverse engineering study",
+      "Empirical metric analysis",
+      "Cost estimation",
+      "Ecosystem modelling"
+    ],
+    "engineering_practices": [
+      "Documentation",
+      "Measurement-based analysis"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "software_engineering_fundamentals", "to_id": "software_lifecycle_modeling", "from_label": "Software engineering fundamentals", "to_label": "Life cycle modelling", "relation": "enables", "reason": "Life cycle is introduced as a core component of the discipline" },
+    { "from_id": "software_engineering_fundamentals", "to_id": "reverse_engineering_basics", "from_label": "Software engineering fundamentals", "to_label": "Reverse engineering", "relation": "enables", "reason": "Reverse engineering is presented as one of the three kinds of software engineering" },
+    { "from_id": "software_lifecycle_modeling", "to_id": "software_development_approaches", "from_label": "Life cycle modelling", "to_label": "Development approaches", "relation": "supports", "reason": "Approaches are ways of implementing the life cycle" },
+    { "from_id": "software_metrics", "to_id": "software_cost_estimation", "from_label": "Software metrics", "to_label": "Cost estimation", "relation": "enables", "reason": "Cost models use size and other metric inputs" },
+    { "from_id": "software_lifecycle_modeling", "to_id": "process_maturity_models", "from_label": "Life cycle modelling", "to_label": "Process maturity models", "relation": "extends", "reason": "Maturity models assess the quality of life cycle processes" },
+    { "from_id": "software_development_approaches", "to_id": "software_ecosystem_modeling", "from_label": "Development approaches", "to_label": "Ecosystem modelling", "relation": "extends", "reason": "Ecosystems model interactions of reused components and actors" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "What software engineering is and how its life cycle, metrics, economics and process maturity fit together"
+    ],
+    "what_student_can_build": [
+      "Life cycle models, cost estimates and ecosystem models for a given software system"
+    ],
+    "what_student_can_apply": [
+      "COCOMO-based estimation and basic software metrics in later project courses"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course aims at modelling and analysis of the software life cycle", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "створення і супроводження програмного забезпечення в контексті обраної моделі життєвого циклу" },
+    { "claim": "Cost estimation models are taught", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "Моделі COCOMO, COCOMO II, SLIM, засіб Costar Estimation." },
+    { "claim": "Six labs", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "Моделювання життєвого циклу ...; Відновлення інформації ... методами зворотної інженерії; ... Оцінка вартості програмного забезпечення; Моделювання екосистем" },
+    { "claim": "Syllabus belongs to another OP", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "Освітня програма Інженерія програмного забезпечення інформаційних систем" }
+  ],
+  "confidence": "medium"
+}

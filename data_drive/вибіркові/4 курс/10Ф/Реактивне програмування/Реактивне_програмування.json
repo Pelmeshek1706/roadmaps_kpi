@@ -1,0 +1,707 @@
+{
+  "status": "ok",
+  "course_name": "Reactive Programming",
+  "course_profile": {
+    "one_sentence_summary": "This course teaches the reactive programming paradigm in JavaScript and TypeScript using RxJS and the Angular framework to design, build, and deploy asynchronous, event-driven single-page web applications (SPAs).",
+    "short_summary": "An undergraduate elective course focused on asynchronous data streams, event-driven architecture, and modern single-page web application (SPA) development with JavaScript, TypeScript, RxJS, and Angular. Students begin with the Reactive Manifesto, Observer and Iterator design patterns, and JavaScript callback mechanics before diving into RxJS fundamentals—Observables, Observers, Subscriptions, Hot/Cold streams, Subjects (BehaviorSubject, ReplaySubject, AsyncSubject), multicasting, higher-order and transformation/filtering/error-handling operators, and Schedulers. On the framework side, students master Angular's structural building blocks, standalone components, data binding, Change Detection (Default, OnPush, Zone.js), Angular Signals (writable, computed, effect, and RxJS Interop), custom directives, pure/impure/AsyncPipe pipes, hierarchical dependency injection, routing with guards, HTTP REST integration, and feature modules. Practical skills are built across five laboratory works—including 'HelloApp', 'Shopping list' deployed to Firebase, 'Blog', and the e-commerce 'SportShop' app with checkout, REST API integration, and an admin module.",
+    "discipline_positioning": [
+      "Reactive and Event-Driven Programming",
+      "Frontend and Single-Page Web Application (SPA) Development",
+      "Asynchronous Stream Processing (RxJS)",
+      "Component-Based Software Engineering (Angular)"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "frontend_development",
+      "domain_label": "Frontend and SPA Web Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "reactive_programming",
+      "domain_label": "Reactive and Asynchronous Stream Programming",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Component-Based Software Engineering",
+      "score": 0.75
+    },
+    {
+      "domain_id": "web_services_integration",
+      "domain_label": "Web APIs and Cloud Hosting",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a single 15-page official university syllabus containing course description, competencies, prerequisites, 18 lecture outlines across 17 topics, 5 detailed laboratory work specifications, 10 independent study modules, bibliography, and assessment structure. External Moodle course materials, the full laboratory manual PDF, and an optional alternative RxJava certificate course were not directly accessed; note also that the syllabus does not include a separate exam question appendix."
+  },
+  "discipline_tags": [
+    "Reactive Programming",
+    "Frontend Development",
+    "Web Development",
+    "Single-Page Applications (SPA)",
+    "Asynchronous Programming",
+    "Event-Driven Architecture",
+    "Component-Based Software Engineering",
+    "Software Architecture"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Reactive Manifesto and push vs. pull reactivity",
+      "Observer and Iterator design patterns",
+      "Asynchronous data streams and Event Loop",
+      "Single-Page Applications (SPA) vs. Multi-Page Applications (MPA)",
+      "Change Detection (Default, OnPush, Zone.js)",
+      "Angular Signals (writable, computed, effect) and RxJS Interop",
+      "Component lifecycle and standalone components",
+      "Data binding (interpolation, property, attribute, event, two-way)",
+      "Attribute and structural directives (ngClass, ngStyle, ng-template, HostListener, HostBinding)",
+      "Hierarchical Dependency Injection and services",
+      "Pure, Impure, and AsyncPipe pipes",
+      "SPA routing, nested routes, and Route Guards (canActivate, canDeactivate)",
+      "Hot vs. Cold Observables and Subjects",
+      "Multicasting and Schedulers"
+    ],
+    "methods_models": [
+      "JavaScript callbacks, first-class and higher-order functions, arrow functions",
+      "RxJS Observables, Observers, and Subscriptions",
+      "Subject, BehaviorSubject, ReplaySubject, and AsyncSubject",
+      "Multicasting operators (multicast, publish, share, refCount)",
+      "RxJS creation, transformation, filtering, conditional, mathematical, error-handling, and higher-order operators via pipe()",
+      "RxJS Schedulers (queue, asap, async, animationFrame) with observeOn() and subscribeOn()",
+      "Angular template-driven (NgModel, NgForm) and Reactive Forms with validation",
+      "HTTP REST integration via Angular HttpClient",
+      "Feature module architecture (data model, repository, store, admin module)",
+      "Angular unit testing, AOT compilation, animations, and i18n"
+    ],
+    "data_modalities": [
+      "Asynchronous user interaction event streams",
+      "Reactive state signals and computed values",
+      "Observable value streams and multicast subjects",
+      "HTTP REST API requests and responses",
+      "Form input models and validation state",
+      "Application configuration files (package.json, angular.json)"
+    ],
+    "problem_types": [
+      "Building modular reactive single-page web applications",
+      "Translating user DOM events into managed asynchronous streams",
+      "Managing reactive UI state with Signals and RxJS Observables",
+      "Optimizing UI rendering via Change Detection strategies",
+      "Debugging asynchronous streams and callback workflows",
+      "Protecting routes and structuring authenticated admin modules",
+      "Replacing mock repositories with HTTP REST web services",
+      "Deploying client-side SPAs to cloud hosting"
+    ],
+    "application_domains": [
+      "Web applications and Single-Page Applications (SPA)",
+      "E-commerce storefronts and admin dashboards (SportShop)",
+      "Content management and blogging interfaces (Blog)",
+      "Interactive productivity lists (Shopping list)"
+    ],
+    "engineering_aspects": [
+      "Node.js, npm, and Angular CLI project scaffolding and configuration",
+      "Standalone and feature-module code organization",
+      "Deployment to Firebase Hosting",
+      "Ahead-of-Time (AOT) compilation and template type checking",
+      "Unit testing of components, services, directives, and pipes"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Angular",
+      "RxJS",
+      "Node.js",
+      "npm",
+      "Angular CLI",
+      "Zone.js",
+      "HTTP",
+      "REST"
+    ],
+    "systems_platforms_explicit": [
+      "Firebase"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "RxJava",
+      "ASP.NET Core"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "об'єктно-орієнтованого програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Вивчення дисципліни спирається на базові знання студентів з об'єктно-орієнтованого програмування, паралельного програмування, багатопоточності, та функціонального програмування'"
+      ]
+    },
+    {
+      "skill_id": "parallel_programming_basics",
+      "skill_label": "Parallel Programming Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "паралельного програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Вивчення дисципліни спирається на базові знання студентів з об'єктно-орієнтованого програмування, паралельного програмування, багатопоточності, та функціонального програмування'"
+      ]
+    },
+    {
+      "skill_id": "multithreading_basics",
+      "skill_label": "Multithreading Fundamentals",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "багатопоточності"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'базові знання студентів з об'єктно-орієнтованого програмування, паралельного програмування, багатопоточності, та функціонального програмування'"
+      ]
+    },
+    {
+      "skill_id": "functional_programming_basics",
+      "skill_label": "Functional Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "функціонального програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'базові знання студентів з об'єктно-орієнтованого програмування, паралельного програмування, багатопоточності, та функціонального програмування'"
+      ]
+    },
+    {
+      "skill_id": "html_css_basics",
+      "skill_label": "HTML and CSS Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Прив'язка властивостей елементів HTML",
+        "Стилі та шаблони компонента"
+      ],
+      "evidence": [
+        "Розділ 5.3 (ЛР 1): 'Інтерполяція. Прив'язка властивостей елементів HTML. Прив'язка до атрибуту. Прив'язка до події.'",
+        "Розділ 5.2 (Лекція 7): 'Стилі та шаблони компонента.'"
+      ]
+    },
+    {
+      "skill_id": "javascript_basics",
+      "skill_label": "JavaScript Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "оволодіння парадигмою реактивного програмування на мові JavaScript та TypeScript"
+      ],
+      "evidence": [
+        "Розділ 1 (Опис навчальної дисципліни): 'Вивчення дисципліни спрямовано на оволодіння парадигмою реактивного програмування на мові JavaScript та TypeScript з використанням найвідомішого фреймворку Angular'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "reactive_programming_principles",
+      "skill_label": "Reactive Programming Principles and Observer/Iterator Patterns",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реактивність: основні поняття. Паттерни OBSERVER та ITERATOR. Маніфест реактивності",
+        "Типи реактивності: push-реактивність, pull-реактивність"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекції 1–2): 'Реактивність: основні поняття. Паттерни OBSERVER та ITERATOR. Маніфест реактивності. Типи реактивності: push-реактивність, pull реактивність. Паттерн Rx та об'єкт Observable.'; 'Паттерни Observers та Iterators: застосовність, учасники, відносини. Основні переваги та недоліки.'"
+      ]
+    },
+    {
+      "skill_id": "javascript_async_callbacks_event_loop",
+      "skill_label": "Asynchronous JavaScript, Callbacks, and Event Loop",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Історія створення Observables. Callback. Призначення функцій зворотного виклику",
+        "Функції першого класу та вищого порядку",
+        "Анонімні функції JavaScript. Стрілочні функції",
+        "Event Loop"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 12): 'Історія створення Observables. Callback. Призначення функцій зворотного виклику. Створення Callback. Функції першого класу та вищого порядку. ... Анонімні функції JavaScript. Стрілочні функції.'",
+        "Розділ 1 (Результати навчання): 'виявляти помилки при роботі з асинхронними потоками даних та функціями зворотного виклику'"
+      ]
+    },
+    {
+      "skill_id": "rxjs_observables_and_subjects",
+      "skill_label": "RxJS Observables, Subscriptions, Hot/Cold Streams, and Subjects",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання observables для передачі значень. Визначення спостерігачів. Підписка. Створення observables",
+        "Гарячі та холодні Observables в RxJS",
+        "Subject. BehaviorSubject. ReplaySubject. AsyncSubject"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекції 13–14): 'Ключові поняття RxJS: основні способи використання і терміни. Використання observables для передачи значень. Визначення спостерігачів. Підписка. Створення observables.'; 'Властивості потоку Hot та Cold observable. Subject. BehaviorSubject. ReplaySubject. AsyncSubject.'"
+      ]
+    },
+    {
+      "skill_id": "rxjs_operators_and_multicasting",
+      "skill_label": "RxJS Operators, Piping, Multicasting, and Stream Error Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мультикастинг: основні поняття, призначення, приклади використання. Multicast(), publish(), share()",
+        "Оператори RxJS. Оператори вищого порядку. Оператори і метод pipe. Створення операторів",
+        "Оператори обробки помилок"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекції 15–17): 'Мультикастинг: основні поняття, призначення, приклади використання. Multicast(), publish(), share(). Відмінності між share() та publish() + refCount(). Обробка помилок.'; 'Оператори RxJS. Оператори вищого порядку. Оператори і метод pipe. Створення операторів. Оператори створення, перетворення, фільтрації.'; 'Умовні оператори. Оператори обробки помилок. Математичні оператори.'"
+      ]
+    },
+    {
+      "skill_id": "rxjs_schedulers",
+      "skill_label": "RxJS Schedulers and Execution Context Control",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Schedulers в RxJS. ObserveOn(). SubscribeOn()",
+        "Типи RxJS Schedulers: queue, asap, async, animationFrame"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 18): 'Schedulers в RxJS. ObserveOn(). SubscribeOn(). ... Event Loop. Типи RxJS Schedulers: queue, asap, async, animationFrame. Перевизначення синхронної передачи даних на асинхронну.'"
+      ]
+    },
+    {
+      "skill_id": "angular_components_and_data_binding",
+      "skill_label": "Angular Component Development, Standalone Components, and Data Binding",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення дочірнього компонента. Передача даних між компонентами. Життєвий цикл компоненту",
+        "Standalone компоненти. Стилі та шаблони компонента. ng-content",
+        "Інтерполяція. Прив'язка властивостей елементів HTML. Прив'язка до атрибуту. Прив'язка до події. Двостороння прив'язка"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекції 6–7): 'Основні структурні блоки Angular-додатку. Створення дочірнього компонента. Передача даних між компонентами. Життєвий цикл компоненту.'; 'Standalone компоненти. Стилі та шаблони компонента. ng-content.'",
+        "Розділ 5.3 (ЛР 1–2): 'Інтерполяція. Прив'язка властивостей елементів HTML. Прив'язка до атрибуту. Прив'язка до події. Двостороння прив'язка.'; 'Створення додатку зі standalone компонентами.'"
+      ]
+    },
+    {
+      "skill_id": "angular_signals_state_management",
+      "skill_label": "Angular Signals Reactive State Management and RxJS Interop",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Концепція сигналів в Angular як сучасна модель реактивного управління станом",
+        "Записувані сигнали (writable). Обчислювальні сигнали computed. Сигнали Effect()",
+        "RxJS Interop – набір утиліт для поєднання сигналів і Observables"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 5): 'Концепція сигналів в Angular як сучасна модель реактивного управління станом. ... Записувані сигнали (writable). Обчислювальні сигнали computed. Сигнали Effect(). ... RxJS Interop – набір утиліт для поєднання сигналів і Observables.'",
+        "Розділ 5.3 (ЛР 2): 'Робота з продуктами при допомозі сигналів computed. Виведення повідомлень в консоль при допомозі сигналів effect(). Використання Observables з бібліотеки RxJS.'"
+      ]
+    },
+    {
+      "skill_id": "angular_change_detection",
+      "skill_label": "Angular Change Detection Strategies (Default, OnPush, Zone.js)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ChangeDetection. Стратегія Default. Цикл виявлення змін при стратегії Default. Zone.js. OnPush стратегія виявлення змін"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 4): 'ChangeDetection. Стратегія Default. Цикл виявлення змін при стратегії Default. Zone.js. OnPush стратегія виявлення змін. Зміна Input-посилання. Подія всередині компонента чи його нащадків. Ручний запуск виявлення змін. Async Pipe. Angular Signals.'"
+      ]
+    },
+    {
+      "skill_id": "angular_directives_and_pipes",
+      "skill_label": "Angular Directives and Custom Pipes (Pure, Impure, AsyncPipe)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Директиви. Створення атрибутивних та структурних директив. Директиви ngClass та ngStyle. HostListener та HostBinding",
+        "Pipe. Створення Pipes. Pure та Impure Pipes. AsyncPipe",
+        "Використання директиви ng-template"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекції 8, 10): 'Директиви. Створення атрибутивних та структурних директив. Директиви ngClass та ngStyle. Взаємодія з користувачем, HostListener та HostBinding.'; 'Pipe. Створення Pipes. Pure та Impure Pipes. AsyncPipe. Вбудовані pipes. Параметри в pipes. Форматування дат, форматування чисел. Форматування валюти. Ланцюжки pipes.'",
+        "Розділ 5.3 (ЛР 3): 'Фільтрація даних при допомозі pipes. Віведення поточного часу та дати при допомозі AsyncPipe. ... Використання директиви ng-template.'"
+      ]
+    },
+    {
+      "skill_id": "angular_services_and_dependency_injection",
+      "skill_label": "Angular Services and Hierarchical Dependency Injection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сервіси в Angular. Опціональні сервіси. Ієрархія сервісів",
+        "Впровадження залежностей в Angular. Ін'єкція залежностей в Angular. Ієрархічні інжектори"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 9): 'Сервіси в Angular. Опціональні сервіси. Ієрархія сервісів. Впровадження сервісу в інший сервіс. Сервіси глобального та локального рівня.'",
+        "Розділ 6 (СРС, Тема 9): 'Впровадження залежностей в Angular. Ін'єкція залежностей в Angular. Створення служби, що інжектується. Налаштування постачальників залежностей. Ієрархічні інжектори.'"
+      ]
+    },
+    {
+      "skill_id": "angular_routing_and_guards",
+      "skill_label": "Angular SPA Routing, Parameters, and Route Guards",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Маршрутизація в Angular. RouterOutlet. Маршрути з параметрами. Параметри рядка запиту. Вкладені маршрути. Guards. canActivate, CanDeactivate"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 11): 'Маршрутизація в Angular. Покрокове налаштування маршрутизації. RouterOutlet. Стилізація активних посилань. Маршрути з параметрами. Параметри рядка запиту. Вкладені маршрути. Guards. canActivate, CanDeactivate.'",
+        "Розділ 5.3 (ЛР 5): 'Створити автономний функціональний модуль admin.module.ts для адміністрування Angular додатку SportShop з відповідною маршрутизацією'"
+      ]
+    },
+    {
+      "skill_id": "angular_http_rest_integration",
+      "skill_label": "Angular HttpClient and REST Web Service Integration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Заміна фіктивного джерела даних у проекті джерелом, що надсилає запити до HTTP REST-сумісної веб-служби",
+        "HTTP та взаємодія з сервером. HttpClient та відправка запитів. Об'єкт Observable та бібліотека RxJS. Обробка помилок. Відправлення даних в запиті POST"
+      ],
+      "evidence": [
+        "Розділ 5.3 (ЛР 4): 'Заміна фіктивного джерела даних у проекті джерелом, що надсилає запити до HTTP REST-сумісної веб-служби.'",
+        "Розділ 6 (СРС, Тема 4, 5, 6): 'HTTP та взаємодія з сервером. HttpClient та відправка запитів. Об'єкт Observable та бібліотека RxJS. Обробка помилок. Відправлення даних в запиті POST.'"
+      ]
+    },
+    {
+      "skill_id": "angular_forms_and_validation",
+      "skill_label": "Angular Template-Driven and Reactive Forms with Validation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з формами в Angular. Модуль FormsModule та директива NgModel. Стан моделі та валідація. Директива NgForm. Reactive Forms",
+        "Створення компонентів post-form для створення нового поста",
+        "введення логіну та пароля адміністратора"
+      ],
+      "evidence": [
+        "Розділ 6 (СРС, Тема 1, 2, 3): 'Робота з формами в Angular. Модуль Forms Module та директива NgModel. Отримання і зміна моделі. Стан моделі та валідація. Директива NgForm. Reactive Forms.'",
+        "Розділ 5.3 (ЛР 3, ЛР 5): 'Створення компонентів post-form для створення нового поста'; 'введення логіну та пароля адміністратора; редагування наявних продуктів, видалення та створення нових продуктів'"
+      ]
+    },
+    {
+      "skill_id": "angular_modular_spa_architecture",
+      "skill_label": "Modular Angular SPA Architecture and Feature Modules",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "проектування та побудови модульних додатків з використанням Angular",
+        "створення кореневих структурних блоків для проекту (модель даних, фіктивне джерело даних, репозиторій моделі, сховище, компоненти магазина та шаблони)",
+        "Створити автономний функціональний модуль admin.module.ts"
+      ],
+      "evidence": [
+        "Розділ 5.3 (ЛР 4–5): 'створення кореневих структурних блоків для проекту (модель даних, фіктивне джерело даних, репозиторій моделі, сховище, компоненти магазина та шаблони).'; 'Створити автономний функціональний модуль admin.module.ts для адміністрування Angular додатку SportShop'"
+      ]
+    },
+    {
+      "skill_id": "angular_cli_and_firebase_deployment",
+      "skill_label": "Angular CLI, npm Tooling, and Firebase Hosting Deployment",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пакетний менеджер npm. Angular CLI. Створення Angular-додатку. Angular.json, package.json",
+        "Розгортання Angular-додатку «Shopping list» на платформі FireBase"
+      ],
+      "evidence": [
+        "Розділ 5.2 (Лекція 3): 'Інструментарій Angular-розробника. Пакетний менеджер npm. Angular CLI. Створення Angular-додатку. Angular.json, package.json.'",
+        "Розділ 5.3 (ЛР 1): 'Розгортання Angular-додатку «Shopping list» на платформі FireBase. Встановлення Node.js. Установка Angular CLI. Встановлення пакетів. Package.json.'"
+      ]
+    },
+    {
+      "skill_id": "angular_testing_basics",
+      "skill_label": "Angular Unit Testing Fundamentals",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Тестування в Angular. Тестування сервісів. Основи тестування компонентів. Тестування директив атрибутів. Тестування пайпів"
+      ],
+      "evidence": [
+        "Розділ 6 (СРС, Тема 6, 9): 'Тестування в Angular. Тестування сервісів. Основи тестування компонентів. Сценарії тестування компонентів. Тестування директив атрибутів. Тестування пайпів. API утіліти для тестування.'"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the Reactive Manifesto, push vs. pull reactivity, the Observer and Iterator design patterns, and how JavaScript callbacks, higher-order functions, and the Event Loop led to the Observable abstraction.",
+      "Differentiate Hot and Cold Observables, RxJS Subjects (Subject, BehaviorSubject, ReplaySubject, AsyncSubject), multicasting operators (multicast, publish, share, refCount), RxJS operator categories, and Schedulers (queue, asap, async, animationFrame).",
+      "Compare Angular's Change Detection strategies (Default with Zone.js vs. OnPush), Angular Signals (writable, computed, effect, and RxJS Interop), hierarchical dependency injection, pure vs. impure pipes, and Ahead-of-Time (AOT) compilation concepts."
+    ],
+    "practical_implementation": [
+      "Configure Node.js, npm, and Angular CLI workspaces (angular.json, package.json), build Angular components and standalone components with interpolation, property, attribute, event, and two-way binding, and deploy SPAs to Firebase Hosting.",
+      "Implement reactive state management combining Angular Signals (computed, effect) with RxJS Observables, custom pipes (including AsyncPipe filtering and date/time rendering), custom attribute/structural directives, and template/reactive forms.",
+      "Build modular multi-view Angular SPAs featuring data models, repositories, shopping cart/checkout workflows, routed feature modules (admin.module.ts with login and CRUD management for products and orders), and HTTP REST API integration via HttpClient."
+    ],
+    "analysis_validation": [
+      "Analyze reactive application execution and diagnose bugs in asynchronous data streams, subscriptions, and callback functions.",
+      "Compare RxJS Observables with Angular Signals and evaluate when to apply OnPush change detection, multicasting, or specific RxJS schedulers."
+    ],
+    "architecture_design": [
+      "Architect modular Angular single-page applications separating data models, repositories, services, reusable UI components, routed feature modules, and route guards (canActivate, canDeactivate)."
+    ],
+    "research_and_prototyping": [
+      "Build and deploy iterative functional web prototypes ('HelloApp', 'Shopping list', 'Blog', and 'SportShop') transitioning from mock data repositories to live HTTP REST web services."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Five progressive hands-on Angular and RxJS laboratory works (18 classroom hours) with report submission on Moodle and live app demonstration on Firebase Hosting or locally",
+      "Alternative assessment path allowing an external RxJava course certificate combined with Labs 2, 4, and 5",
+      "One lecture-based modular control work"
+    ],
+    "expected_artifacts": [
+      "Deployed Angular web applications 'HelloApp' and 'Shopping list' hosted on Firebase (Lab 1)",
+      "Standalone-component Angular application demonstrating computed/effect Signals and RxJS Observables (Lab 2)",
+      "'Blog' Angular SPA with post-form and post components, custom filtering pipes, AsyncPipe clock, and ng-template (Lab 3)",
+      "'SportShop' e-commerce SPA with data model, repository, cart, checkout, and HTTP REST service integration submitted as a zip archive without node_modules (Lab 4)",
+      "Autonomous admin feature module (admin.module.ts) with routing, login screen, product CRUD, and order management (Lab 5)",
+      "Structured laboratory reports defended orally"
+    ],
+    "implementation_tasks": [
+      "Install Node.js and Angular CLI, configure package.json, build 'HelloApp' and 'Shopping list' with all Angular data-binding types, and deploy 'Shopping list' to Firebase (Lab 1)",
+      "Build a standalone-component Angular app managing a product data source with computed signals, effect() console logging, and RxJS Observables (Lab 2)",
+      "Build a 'Blog' app with post creation/display components, built-in and custom parameterized pipes for data filtering, AsyncPipe date/time display, and ng-template (Lab 3)",
+      "Build 'SportShop' with data models, mock source, repository, store, cart, and checkout, then replace the mock data source with HTTP REST web service requests (Lab 4)",
+      "Extend 'SportShop' with an autonomous admin feature module (admin.module.ts), routing, admin authentication form, product CRUD operations, order listing/deletion, and admin navigation menu (Lab 5)"
+    ],
+    "engineering_practices": [
+      "npm dependency and Angular CLI workspace management",
+      "Separation of data access (repository/service) from UI components to enable swapping mock data for REST APIs",
+      "Feature-module encapsulation and route-based code organization",
+      "Cloud deployment and verification on Firebase Hosting"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "reactive_programming_principles",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Reactive Programming Principles and Observer/Iterator Patterns",
+      "relation": "enables",
+      "reason": "Object-oriented design patterns directly underpin the Observer and Iterator patterns that form the conceptual basis of Rx."
+    },
+    {
+      "from_id": "functional_programming_basics",
+      "to_id": "javascript_async_callbacks_event_loop",
+      "from_label": "Functional Programming Fundamentals",
+      "to_label": "Asynchronous JavaScript, Callbacks, and Event Loop",
+      "relation": "supports",
+      "reason": "Functional programming concepts support working with first-class functions, higher-order functions, and callbacks in JavaScript."
+    },
+    {
+      "from_id": "reactive_programming_principles",
+      "to_id": "rxjs_observables_and_subjects",
+      "from_label": "Reactive Programming Principles and Observer/Iterator Patterns",
+      "to_label": "RxJS Observables, Subscriptions, Hot/Cold Streams, and Subjects",
+      "relation": "enables",
+      "reason": "Push-based reactivity and the Observer/Iterator patterns are concretely implemented via RxJS Observables, Observers, and Subjects."
+    },
+    {
+      "from_id": "rxjs_observables_and_subjects",
+      "to_id": "rxjs_operators_and_multicasting",
+      "from_label": "RxJS Observables, Subscriptions, Hot/Cold Streams, and Subjects",
+      "to_label": "RxJS Operators, Piping, Multicasting, and Stream Error Handling",
+      "relation": "enables",
+      "reason": "Hot/cold Observables and Subjects are the foundation for multicast(), publish(), share(), and operator pipelines via pipe()."
+    },
+    {
+      "from_id": "multithreading_basics",
+      "to_id": "rxjs_schedulers",
+      "from_label": "Multithreading Fundamentals",
+      "to_label": "RxJS Schedulers and Execution Context Control",
+      "relation": "supports",
+      "reason": "Understanding concurrency and execution contexts supports controlling synchronous vs. asynchronous emission with RxJS Schedulers."
+    },
+    {
+      "from_id": "html_css_basics",
+      "to_id": "angular_components_and_data_binding",
+      "from_label": "HTML and CSS Fundamentals",
+      "to_label": "Angular Component Development, Standalone Components, and Data Binding",
+      "relation": "supports",
+      "reason": "HTML/CSS knowledge supports authoring Angular component templates, styles, and property/attribute/event bindings."
+    },
+    {
+      "from_id": "angular_components_and_data_binding",
+      "to_id": "angular_directives_and_pipes",
+      "from_label": "Angular Component Development, Standalone Components, and Data Binding",
+      "to_label": "Angular Directives and Custom Pipes (Pure, Impure, AsyncPipe)",
+      "relation": "enables",
+      "reason": "Template and component fundamentals enable building custom attribute/structural directives and transforming template data with pipes."
+    },
+    {
+      "from_id": "rxjs_observables_and_subjects",
+      "to_id": "angular_signals_state_management",
+      "from_label": "RxJS Observables, Subscriptions, Hot/Cold Streams, and Subjects",
+      "to_label": "Angular Signals Reactive State Management and RxJS Interop",
+      "relation": "supports",
+      "reason": "Understanding RxJS Observables enables comparing Signals with RxJS and combining both models through RxJS Interop utilities."
+    },
+    {
+      "from_id": "angular_signals_state_management",
+      "to_id": "angular_change_detection",
+      "from_label": "Angular Signals Reactive State Management and RxJS Interop",
+      "to_label": "Angular Change Detection Strategies (Default, OnPush, Zone.js)",
+      "relation": "extends",
+      "reason": "Angular Signals and AsyncPipe modernize and optimize Angular's Default/OnPush change detection triggers."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "angular_services_and_dependency_injection",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Angular Services and Hierarchical Dependency Injection",
+      "relation": "enables",
+      "reason": "Class-based design enables structuring injectable services and hierarchical providers in Angular."
+    },
+    {
+      "from_id": "angular_services_and_dependency_injection",
+      "to_id": "angular_http_rest_integration",
+      "from_label": "Angular Services and Hierarchical Dependency Injection",
+      "to_label": "Angular HttpClient and REST Web Service Integration",
+      "relation": "enables",
+      "reason": "Angular's HttpClient is injected into data services/repositories to communicate with REST web services."
+    },
+    {
+      "from_id": "rxjs_operators_and_multicasting",
+      "to_id": "angular_http_rest_integration",
+      "from_label": "RxJS Operators, Piping, Multicasting, and Stream Error Handling",
+      "to_label": "Angular HttpClient and REST Web Service Integration",
+      "relation": "applies_to",
+      "reason": "RxJS Observables and error-handling operators are applied to process asynchronous HTTP GET/POST responses in Angular."
+    },
+    {
+      "from_id": "angular_routing_and_guards",
+      "to_id": "angular_modular_spa_architecture",
+      "from_label": "Angular SPA Routing, Parameters, and Route Guards",
+      "to_label": "Modular Angular SPA Architecture and Feature Modules",
+      "relation": "culminates_in",
+      "reason": "Routing, guards, services, forms, and REST integration culminate in the modular 'SportShop' SPA and its routed admin feature module in Labs 4 and 5."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The Reactive Manifesto, Observer/Iterator patterns, push vs. pull reactivity, and how RxJS models asynchronous data streams via Observables, Subjects, operators, multicasting, and Schedulers.",
+      "How Angular manages UI rendering and state through Default/OnPush Change Detection, Zone.js, Angular Signals (writable, computed, effect), and RxJS Interop.",
+      "How modular Angular SPAs combine components, standalone components, directives, pipes, hierarchical dependency injection, routing/guards, forms, and HttpClient."
+    ],
+    "what_student_can_build": [
+      "Interactive Angular SPAs using standalone components, Angular Signals, RxJS Observables, custom directives, and Pure/Impure/AsyncPipe filters (e.g., 'Shopping list', 'Blog').",
+      "A modular e-commerce SPA ('SportShop') with a shopping cart, checkout flow, HTTP REST API integration, and a routed admin feature module for authentication, product CRUD, and order management, deployed on Firebase Hosting."
+    ],
+    "what_student_can_apply": [
+      "RxJS stream composition (pipeable creation, transformation, filtering, higher-order, and error-handling operators) to convert user events and HTTP requests into structured reactive flows.",
+      "Component-based architecture, hierarchical services, and Angular CLI/npm tooling to develop, debug, and deploy TypeScript/JavaScript web applications."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on reactive programming in JavaScript and TypeScript using Angular and RxJS to build asynchronous, event-driven SPAs.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1 (Опис та мета дисципліни): 'Вивчення дисципліни спрямовано на оволодіння парадигмою реактивного програмування на мові JavaScript та TypeScript з використанням найвідомішого фреймворку Angular, а також на вивчення особливостей створення асинхронних та багато потокових додатків. ... Дисципліна містить докладний виклад концепцій та принципів використання реактивного програмування взагалі та RxJS зокрема. Метою дисципліни є отримання студентами фундаментальних знань про принципи побудови і функціонування односторінкових веб-додатків (SPA)'"
+    },
+    {
+      "claim": "Explicit prerequisites are object-oriented programming, parallel programming, multithreading, and functional programming.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Пререквізити): 'Вивчення дисципліни спирається на базові знання студентів з об'єктно-орієнтованого програмування, паралельного програмування, багатопоточності, та функціонального програмування'"
+    },
+    {
+      "claim": "Lectures 1-11 cover reactivity concepts, Observer/Iterator patterns, Angular CLI/npm, Change Detection (Default/OnPush/Zone.js), Angular Signals and RxJS Interop, components/standalone components, directives, services, pipes/AsyncPipe, and routing with guards.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5.2 (Лекції 1–11): 'Паттерни OBSERVER та ITERATOR. Маніфест реактивності.'; 'Пакетний менеджер npm. Angular CLI.'; 'ChangeDetection. Стратегія Default. ... Zone.js. OnPush стратегія виявлення змін.'; 'Концепція сигналів в Angular ... Записувані сигнали (writable). Обчислювальні сигнали computed. Сигнали Effect(). ... RxJS Interop'; 'Standalone компоненти. ... ng-content.'; 'Директиви ngClass та ngStyle. ... HostListener та HostBinding.'; 'Сервіси в Angular. ... Ієрархія сервісів.'; 'Pure та Impure Pipes. AsyncPipe.'; 'Маршрутизація в Angular. ... Guards. canActivate, CanDeactivate.'"
+    },
+    {
+      "claim": "Lectures 12-18 cover JavaScript callbacks, RxJS Observables, Hot/Cold streams, Subjects, multicasting, RxJS operators, and Schedulers.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5.2 (Лекції 12–18): 'Історія створення Observables. Callback. ... Функції першого класу та вищого порядку.'; 'Властивості потоку Hot та Cold observable. Subject. BehaviorSubject. ReplaySubject. AsyncSubject.'; 'Мультикастинг ... Multicast(), publish(), share().'; 'Оператори RxJS. Оператори вищого порядку. Оператори і метод pipe. Створення операторів.'; 'Schedulers в RxJS. ObserveOn(). SubscribeOn(). ... Event Loop. Типи RxJS Schedulers: queue, asap, async, animationFrame.'"
+    },
+    {
+      "claim": "Five laboratory works build 'HelloApp', 'Shopping list' deployed on Firebase, a standalone Signals/RxJS app, 'Blog' with custom pipes and AsyncPipe, and 'SportShop' with cart, checkout, HTTP REST API, and an admin feature module.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5.3 (Лабораторні роботи 1–5): 'Створення Angular-додатків \"HelloApp\" і «Shopping list». ... Розгортання Angular-додатку «Shopping list» на платформі FireBase. Встановлення Node.js. Установка Angular CLI.'; 'Створення додатку зі standalone компонентами. ... Робота з продуктами при допомозі сигналів computed. Виведення повідомлень в консоль при допомозі сигналів effect(). Використання Observables з бібліотеки RxJS.'; 'Створення проекту «Blog». ... Фільтрація даних при допомозі pipes. Віведення поточного часу та дати при допомозі AsyncPipe.'; 'Створення проекту «SportShop». ... Заміна фіктивного джерела даних у проекті джерелом, що надсилає запити до HTTP REST-сумісної веб-служби.'; 'Створити автономний функціональний модуль admin.module.ts для адміністрування Angular додатку SportShop'"
+    },
+    {
+      "claim": "Independent study covers Angular Forms (template-driven and Reactive Forms), HttpClient, Dependency Injection, unit testing, Angular libraries, i18n, animations, and AOT compilation.",
+      "source_type": "syllabus",
+      "source_title": "Реактивне програмування — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 6 (Самостійна робота студента): 'Робота з формами в Angular. Модуль Forms Module та директива NgModel. ... Reactive Forms.'; 'HttpClient та відправка запитів. ... Відправлення даних в запиті POST.'; 'Ін'єкція залежностей в Angular. ... Ієрархічні інжектори.'; 'Тестування в Angular. Тестування сервісів. Основи тестування компонентів.'; 'Інтернаціоналізація в Angular.'; 'Анімація в Angular.'; 'AOT компілятор. Компіляція з випередженням часу.'"
+    },
+    {
+      "claim": "RxJava is referenced only as an optional alternative certificate course, and ASP.NET Core appears only in auxiliary literature.",
+      "source_type": "resource",
+      "source_title": "Реквізити курсу, Розділ 8 (Спосіб 2) та Додаткова література п. 11",
+      "evidence_text": "Розділ 8: 'Спосіб 2: ... за захист сертифікату по курсу RxJava (https://www.educative.io/courses/reactive-programming-rxjava) та трьох лабораторних робіт'; Розділ 4 (Додаткова література, п. 11): 'Valerio De Sanctis ASP.NET Core 5 and Angular: Full-stack web development with .NET 5 and Angular 11.'"
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,203 @@
+{
+  "status": "ok",
+  "course_name": "Філософські основи наукового пізнання",
+  "course_profile": {
+    "one_sentence_summary": "University-wide general-education course on the philosophy of scientific knowledge: worldview foundations, the history of rational and scientific cognition from antiquity to classical science, epistemology and methods of scientific research, and the limits of scientific knowledge.",
+    "short_summary": "Students study forms of human cognition and historical types of worldview, philosophy and science as forms of culture, the origins of rational knowledge in Greek natural philosophy, Socratic tradition, Plato and Aristotle, Hellenism, the development of knowledge in the Middle Ages and Renaissance, the formation of classical science and its logical problems, epistemological foundations of scientific cognition, the method of ascent from the abstract to the concrete, scientific knowledge of society and humans, and the principle of polytechnism and the limits of science. Seminars use discussion, case analysis, reports and essays.",
+    "discipline_positioning": [
+      "Normative general-education course of the Department of Philosophy taught to all bachelor programmes; placed in the 2nd year of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Linked with history, psychology and law courses and with university-catalogue electives such as Logic and Eristics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "philosophy_of_science", "domain_label": "Philosophy and Methodology of Science", "score": 0.9 },
+    { "domain_id": "history_of_science", "domain_label": "History of Science", "score": 0.5 },
+    { "domain_id": "research_methodology", "domain_label": "Research Methodology", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "General syllabus of the Department of Philosophy for all specialties ('Для всіх'). It states 2nd year spring, while the ІПЗКС structural-logical scheme places the course in semester 3; the folder follows the scheme. Topic list and lecture plans were analysed."
+  },
+  "discipline_tags": [
+    "Philosophy of Science",
+    "Epistemology",
+    "History of Science",
+    "Research Methodology",
+    "Critical Thinking",
+    "General Education"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "forms of human cognition of the world",
+      "historical types of worldview",
+      "philosophy and science as forms of culture",
+      "rational knowledge",
+      "classical science",
+      "epistemology",
+      "limits of scientific knowledge",
+      "principle of polytechnism in education"
+    ],
+    "methods_models": [
+      "ascent from the abstract to the concrete",
+      "logical and methodological foundations of science",
+      "methods of scientific knowledge of society and humans"
+    ],
+    "data_modalities": [
+      "philosophical and scientific texts"
+    ],
+    "problem_types": [
+      "analysing the evolution of research methods",
+      "argued discussion of problems of knowledge",
+      "essay writing"
+    ],
+    "application_domains": [
+      "science and engineering research",
+      "innovation activity"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "history_of_science_and_technology",
+      "skill_label": "General knowledge of the history of science and technology",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Course traces the history of scientific knowledge; 'History of Science and Technology' is taught in semester 1 (its syllabus was not available)"]
+    },
+    {
+      "skill_id": "academic_writing_integrity",
+      "skill_label": "Academic writing",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Seminars include reports, abstracts and essays"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "philosophy_of_science",
+      "skill_label": "Understanding philosophical foundations of scientific knowledge and worldview types",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Світоглядно-філософські засади наукового пізнання", "Філософія і наука як форми духовності"],
+      "evidence": ["Topic 1", "Course subject"]
+    },
+    {
+      "skill_id": "history_of_scientific_thought",
+      "skill_label": "Knowing how scientific cognition developed from antiquity to classical science",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Зародження раціонального пізнання", "Ґенеза пізнання в епоху Середньовіччя та Відродження", "Формування класичної науки"],
+      "evidence": ["Topics 2-4"]
+    },
+    {
+      "skill_id": "scientific_research_methodology",
+      "skill_label": "Epistemological and methodological principles of scientific research",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Гносеологічні основи наукового пізнання", "Метод сходження від абстрактного до конкретного", "еволюцією дослідницьких форм, методів і принципів"],
+      "evidence": ["Topics 6-7", "Course description"]
+    },
+    {
+      "skill_id": "critical_thinking_argumentation",
+      "skill_label": "Abstract and critical thinking, analysis and argued discussion",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Здатність до абстрактного мислення, аналізу та синтезу", "Здатність бути критичним і самокритичним", "дискусія, диспут, дебати"],
+      "evidence": ["Learning outcomes", "Teaching methods"]
+    },
+    {
+      "skill_id": "ethics_social_responsibility",
+      "skill_label": "Acting on ethical grounds and with social responsibility",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Здатність діяти на основі етичних міркувань", "Здатність діяти соціально відповідально та свідомо"],
+      "evidence": ["Learning outcomes"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe historical types of worldview and the place of science among them",
+      "Explain key stages in the development of scientific knowledge",
+      "Explain epistemological foundations and limits of scientific cognition"
+    ],
+    "practical_implementation": [
+      "Write essays and reports on problems of scientific knowledge"
+    ],
+    "analysis_validation": [
+      "Analyse and critically discuss methodological problems of science"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Apply general principles of scientific method to formulating new knowledge"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Seminars with discussion, reports and essays",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "Reports and essays"
+    ],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "philosophy_of_science", "to_id": "history_of_scientific_thought", "from_label": "Philosophy of science", "to_label": "History of scientific thought", "relation": "supports", "reason": "Worldview concepts frame the historical analysis" },
+    { "from_id": "history_of_scientific_thought", "to_id": "scientific_research_methodology", "from_label": "History of scientific thought", "to_label": "Research methodology", "relation": "enables", "reason": "Methods are studied through their historical evolution" },
+    { "from_id": "scientific_research_methodology", "to_id": "critical_thinking_argumentation", "from_label": "Research methodology", "to_label": "Critical thinking", "relation": "supports", "reason": "Methodological principles ground argued reasoning" },
+    { "from_id": "academic_writing_integrity", "to_id": "critical_thinking_argumentation", "from_label": "Academic writing", "to_label": "Critical thinking", "relation": "supports", "reason": "Essays are the main form of argument" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How science emerged and how its methods evolved",
+      "What distinguishes scientific knowledge and where its limits are"
+    ],
+    "what_student_can_build": [
+      "Argued essays and reports on philosophical problems of science"
+    ],
+    "what_student_can_apply": [
+      "Critical and methodological thinking in research and engineering tasks"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course is for all programmes", "source_type": "syllabus", "source_title": "Філософські основи наукового пізнання, силабус кафедри філософії", "evidence_text": "Спеціальність Для всіх" },
+    { "claim": "Course goal", "source_type": "syllabus", "source_title": "Філософські основи наукового пізнання, силабус кафедри філософії", "evidence_text": "формуванні здатності виробляти нове наукове знання та вирішувати завдання інноваційного характеру" },
+    { "claim": "Method topic", "source_type": "syllabus", "source_title": "Філософські основи наукового пізнання, силабус кафедри філософії", "evidence_text": "Метод сходження від абстрактного до конкретного в науково-теоретичному пізнанні" }
+  ],
+  "confidence": "high"
+}

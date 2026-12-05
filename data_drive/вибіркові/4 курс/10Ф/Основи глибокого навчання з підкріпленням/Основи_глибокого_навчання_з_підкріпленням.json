@@ -1,0 +1,784 @@
+{
+  "status": "ok",
+  "course_name": "Fundamentals of Deep Reinforcement Learning",
+  "course_profile": {
+    "one_sentence_summary": "This course provides theoretical foundations and practical implementation skills in classical and deep reinforcement learning, progressing from Markov decision processes and tabular algorithms to modern deep neural network methods for discrete and continuous control.",
+    "short_summary": "An undergraduate elective course covering mathematical models, classical algorithms, and modern deep learning techniques for reinforcement learning (RL) and optimal decision-making under uncertainty. Students progress sequentially from Markov chains, Markov Decision Processes (MDPs), dynamic programming, multi-armed bandits, Monte Carlo methods, and temporal-difference algorithms (TD(0), SARSA, Q-learning, Dyna-Q) to function approximation, state-space optimal control (LQR), and Deep RL architectures including Deep CEM, DQN (with Experience Replay and Target Networks), REINFORCE, Actor-Critic (A2C/A3C), PPO, DDPG, TD3, and SAC. Practical competence is developed through four computer lab workshops using Python, PyTorch or TensorFlow, and simulation environments such as OpenAI Gym (including Frozen Lake, CartPole, Pendulum) and MuJoCo, culminating in experimental evaluation, hyperparameter tuning, and reproducibility analysis.",
+    "discipline_positioning": [
+      "Reinforcement Learning and Deep Reinforcement Learning",
+      "Machine Learning and Artificial Intelligence",
+      "Optimal Control and Sequential Decision-Making",
+      "Intelligent Autonomous Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning and Reinforcement Learning",
+      "score": 0.95
+    },
+    {
+      "domain_id": "deep_learning",
+      "domain_label": "Deep Learning",
+      "score": 0.85
+    },
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence and Intelligent Agents",
+      "score": 0.85
+    },
+    {
+      "domain_id": "control_systems",
+      "domain_label": "Optimal Control and Decision Systems",
+      "score": 0.7
+    },
+    {
+      "domain_id": "robotics",
+      "domain_label": "Robotics and Autonomous Systems",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a single comprehensive 15-page official university syllabus containing course description, learning outcomes, prerequisites, 18 detailed lecture outlines with self-study tasks, 4 computer lab descriptions, 11 independent study topics, assessment policy, bibliography, and Appendix 1 with 115 theoretical exam questions. External distance-learning course materials hosted on Moodle/Sikorsky were not accessible; therefore, exact lab starter code, specific Deep RL algorithm choices in Lab 4, and concrete coding rubrics are not directly verified."
+  },
+  "discipline_tags": [
+    "Reinforcement Learning",
+    "Deep Reinforcement Learning",
+    "Machine Learning",
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Optimal Control",
+    "Stochastic Processes",
+    "Autonomous Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Agent-environment interaction loop",
+      "Markov property and stochastic transitions",
+      "Markov Decision Processes (MDP)",
+      "State-value (V) and action-value (Q) functions",
+      "Bellman expectation and optimality equations",
+      "Discounted return and policies",
+      "Exploration vs. exploitation trade-off",
+      "On-policy vs. off-policy learning",
+      "Bootstrapping and temporal-difference error",
+      "Function approximation and state representation",
+      "Experience Replay and Target Networks",
+      "Advantage function and variance reduction",
+      "Entropy regularization",
+      "Partial observability (HMM and POMDP)",
+      "Reward shaping and intrinsic motivation",
+      "Sim-to-Real transfer and domain randomization"
+    ],
+    "methods_models": [
+      "Policy Iteration and Value Iteration",
+      "Epsilon-greedy action selection",
+      "First-Visit and Every-Visit Monte Carlo",
+      "Importance sampling",
+      "TD(0), n-step TD, and TD(lambda)",
+      "SARSA, Expected SARSA, Q-learning, and Double Q-learning",
+      "Dyna-Q planning",
+      "Deep Cross-Entropy Method (Deep CEM)",
+      "Deep Q-Network (DQN), Double DQN, Dueling Networks, and Prioritized Experience Replay",
+      "REINFORCE with baseline",
+      "Actor-Critic and A2C/A3C",
+      "Proximal Policy Optimization (PPO) with clipping",
+      "DDPG, TD3, and Soft Actor-Critic (SAC)",
+      "Linear-Quadratic Regulator (LQR)",
+      "Imitation learning and behavioral cloning",
+      "Offline RL, World Models, Hierarchical RL, and Multi-Agent RL"
+    ],
+    "data_modalities": [
+      "Discrete and continuous state spaces",
+      "Discrete and continuous action spaces",
+      "Sequential agent-environment trajectories and episodes",
+      "State-action-reward-next-state transitions",
+      "Transition probability matrices",
+      "Fixed offline experience datasets and expert demonstrations"
+    ],
+    "problem_types": [
+      "Sequential decision-making under uncertainty",
+      "Optimal control in discrete and continuous action spaces",
+      "Policy evaluation and optimal policy discovery",
+      "Value function approximation in large state spaces",
+      "Training stabilization and variance reduction",
+      "Hyperparameter tuning and multi-seed evaluation",
+      "Policy transfer from simulation to real-world systems"
+    ],
+    "application_domains": [
+      "Robotics",
+      "Autonomous vehicles and autonomous systems",
+      "Game AI",
+      "Logistics and process optimization",
+      "Financial modeling",
+      "Adaptive control of technological processes"
+    ],
+    "engineering_aspects": [
+      "Simulation environment integration (Frozen Lake, CartPole, Pendulum, MuJoCo)",
+      "Neural network policy and Q-network architecture design",
+      "Hyperparameter sensitivity analysis",
+      "Separated agent evaluation and multi-seed benchmarking",
+      "Experimental reproducibility and logging"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "PyTorch",
+      "TensorFlow",
+      "OpenAI Gym",
+      "MuJoCo"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з програмування"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Для успішного опанування дисципліни здобувач повинен мати базові знання з програмування, алгоритмів, дискретної математики, теорії ймовірностей і математичної статистики, лінійної алгебри та математичного аналізу (зокрема похідні та градієнти).'"
+      ]
+    },
+    {
+      "skill_id": "algorithms_basics",
+      "skill_label": "Algorithms Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмів"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'здобувач повинен мати базові знання з програмування, алгоритмів, дискретної математики...'"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретної математики"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'здобувач повинен мати базові знання з програмування, алгоритмів, дискретної математики...'"
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability Theory and Mathematical Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії ймовірностей і математичної статистики"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'теорії ймовірностей і математичної статистики'"
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійної алгебри"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'лінійної алгебри та математичного аналізу'"
+      ]
+    },
+    {
+      "skill_id": "calculus_derivatives_gradients",
+      "skill_label": "Mathematical Analysis (Derivatives and Gradients)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичного аналізу (зокрема похідні та градієнти)"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'математичного аналізу (зокрема похідні та градієнти)'"
+      ]
+    },
+    {
+      "skill_id": "python_basics",
+      "skill_label": "Python Programming Basics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "навички роботи з мовою програмування Python"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'Бажаними є навички роботи з мовою програмування Python, розуміння основних концепцій машинного навчання...'"
+      ]
+    },
+    {
+      "skill_id": "supervised_machine_learning_basics",
+      "skill_label": "Supervised Machine Learning Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розуміння основних концепцій машинного навчання (задачі класифікації, регресії, градієнтний спуск, регуляризація)"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'розуміння основних концепцій машинного навчання (задачі класифікації, регресії, градієнтний спуск, регуляризація)'"
+      ]
+    },
+    {
+      "skill_id": "neural_network_basics",
+      "skill_label": "Neural Network Architecture and Backpropagation Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базове знайомство з архітектурою нейронних мереж (повнозв'язні шари, функції активації, алгоритм зворотного поширення помилки)"
+      ],
+      "evidence": [
+        "Розділ 2 (Пререквізити): 'базове знайомство з архітектурою нейронних мереж (повнозв'язні шари, функції активації, алгоритм зворотного поширення помилки)'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "markov_chains_and_mdp_modeling",
+      "skill_label": "Markov Chains and MDP Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "марковські процеси прийняття рішень, функції цінності (V і Q), рівняння Беллмана",
+        "описувати дискретний MDP, будувати матрицю ймовірностей переходів для заданої політики"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 2–3): 'Імовірнісні моделі. Марковська властивість. Матриці переходів, розподіли ймовірностей та моделювання траєкторій.'; 'Стани, дії, переходи та винагороди. Дисконтований дохід. Політики, функції цінності та рівняння Беллмана.'",
+        "Розділ 5 (КП 1): 'Навчитися описувати дискретний MDP, будувати матрицю ймовірностей переходів для заданої політики, досліджувати розподіли станів і обчислювати функцію цінності. Порівняти результати розрахунків із результатами моделювання траєкторій агента.'"
+      ]
+    },
+    {
+      "skill_id": "dynamic_programming_rl",
+      "skill_label": "Dynamic Programming for RL (Policy and Value Iteration)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ітерацію за цінністю та за політикою",
+        "Алгоритми Policy Iteration і Value Iteration",
+        "пошуку оптимальної політики за відомою моделлю середовища методами динамічного програмування"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 4): 'Оптимальні функції цінності. Оцінювання та покращення політики. Алгоритми Policy Iteration і Value Iteration.'",
+        "Розділ 5 (КП 2): 'Набути практичних навичок пошуку оптимальної політики за відомою моделлю середовища методами динамічного програмування'"
+      ]
+    },
+    {
+      "skill_id": "exploration_exploitation_bandits",
+      "skill_label": "Exploration-Exploitation Strategies and Multi-Armed Bandits",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дилему exploration/exploitation",
+        "Задача багаторукого бандита та дослідження середовища",
+        "ε-жадібною стратегією"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 5): 'Компроміс між дослідженням і використанням наявних знань. Оцінювання цінності дій. Стратегії вибору дій. Для заданих оцінок цінності дій визначити ймовірності їх вибору за ε-жадібною стратегією.'",
+        "Розділ 5 (КП 3): 'дослідити вплив кроку навчання та параметра дослідження середовища на процес навчання й якість отриманих політик.'"
+      ]
+    },
+    {
+      "skill_id": "monte_carlo_rl_methods",
+      "skill_label": "Monte Carlo Value Estimation and Control",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи Монте-Карло для оцінювання функцій цінності",
+        "Методи First-Visit та Every-Visit",
+        "Пошук політики методами Монте-Карло",
+        "Навчання on-policy та off-policy"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 6–7): 'Оцінювання за вибіркою епізодів. Методи First-Visit та Every-Visit.'; 'Покращення політики за результатами епізодів. Дослідження середовища. Навчання on-policy та off-policy.'",
+        "Розділ 5 (КП 2): 'наближено оптимальної політики на основі досвіду методами Монте-Карло. Дослідити вплив коефіцієнта дисконтування, кількості навчальних епізодів та дослідження середовища на якість отриманої політики.'"
+      ]
+    },
+    {
+      "skill_id": "temporal_difference_learning",
+      "skill_label": "Temporal-Difference Learning (TD(0), SARSA, Q-Learning)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Метод TD(0). Алгоритми SARSA, Expected SARSA, Q-learning і Double Q-learning",
+        "Опанувати методи керування на основі часових різниць SARSA та Q-learning"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 8): 'Метод TD(0). Алгоритми SARSA, Expected SARSA, Q-learning і Double Q-learning. Порівняння методів та умови збіжності.'",
+        "Розділ 5 (КП 3): 'Опанувати методи керування на основі часових різниць SARSA та Q-learning; набути навичок їх програмної реалізації та застосування в середовищі Frozen Lake'"
+      ]
+    },
+    {
+      "skill_id": "model_based_rl_planning",
+      "skill_label": "Multi-Step TD Methods and Model-Based Planning (Dyna-Q)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Огляд багатокрокових оновлень і TD(λ)",
+        "Побудова моделі середовища з накопиченого досвіду. Алгоритм Dyna-Q",
+        "Нейромережеві моделі середовища та світові моделі в Deep RL"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 9): 'Огляд багатокрокових оновлень і TD(λ). Побудова моделі середовища з накопиченого досвіду. Алгоритм Dyna-Q.'",
+        "Розділ 6 (СРС 8): 'Нейромережеві моделі середовища та світові моделі в Deep RL. Прогнозування динаміки й використання моделі для навчання та планування.'"
+      ]
+    },
+    {
+      "skill_id": "rl_function_approximation",
+      "skill_label": "Function Approximation and Neural Network Policies (Deep CEM)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Функціональна апроксимація в навчанні з підкріпленням",
+        "Апроксимація функцій цінності та політики",
+        "Нейромережева політика та метод Deep CEM"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 10): 'Обмеження табличного подання. Апроксимація функцій цінності та політики. Подання станів і вибір апроксиматора.'",
+        "Розділ 5 (Лекція 11): 'Нейромережева політика та метод Deep CEM. Для середовища CartPole визначити розмірності входу та виходу нейромережевої політики й пояснити спосіб вибору дії.'"
+      ]
+    },
+    {
+      "skill_id": "deep_q_networks",
+      "skill_label": "Deep Q-Networks (DQN) and Stabilization Techniques",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "архітектурою DQN, відтворенням досвіду (Experience Replay), цільовими мережами (Target Networks)",
+        "Глибоке Q-навчання: алгоритм DQN",
+        "Double DQN",
+        "Dueling Networks та пріоритетного відтворення досвіду"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 12): 'Нейромережева апроксимація Q-функції. Буфер досвіду та цільова мережа. Алгоритм DQN, приклади застосування й огляд модифікацій.'",
+        "Додаток 1 (питання 74–76): 'Які основні етапи циклу навчання DQN, включаючи формування функції втрат та оновлення параметрів Q-мережі?'; 'Чим Double DQN відрізняється від DQN...'; 'Які основні ідеї Dueling Networks та пріоритетного відтворення досвіду?'"
+      ]
+    },
+    {
+      "skill_id": "policy_gradient_methods",
+      "skill_label": "Policy Gradient Optimization and REINFORCE",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "градієнтами стратегій (REINFORCE)",
+        "Градієнт політики та алгоритм REINFORCE",
+        "призначення базового рівня (baseline) та його роль у зменшенні дисперсії оцінки градієнта"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 13): 'Параметризовані стохастичні політики. Цільова функція та градієнт політики. Алгоритм REINFORCE і зменшення дисперсії оцінок.'"
+      ]
+    },
+    {
+      "skill_id": "actor_critic_methods",
+      "skill_label": "Actor-Critic Architectures (A2C / A3C)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "підходами актор-критик (A2C/A3C)",
+        "Методи актор-критик",
+        "TD-помилка й функція переваги. Базова схема Actor-Critic та алгоритм A2C"
+      ],
+      "evidence": [
+        "Розділ 1 (Програмні результати навчання): 'підходами актор-критик (A2C/A3C)'",
+        "Розділ 5 (Лекція 14): 'Спільне навчання політики та функції цінності. TD-помилка й функція переваги. Базова схема Actor-Critic та алгоритм A2C.'"
+      ]
+    },
+    {
+      "skill_id": "proximal_policy_optimization",
+      "skill_label": "Proximal Policy Optimization (PPO)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Проксимальна оптимізація політики: алгоритм PPO",
+        "механізм відсікання (clipping) у цільовій функції PPO"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 15): 'Стабільність оновлення політики. Обмеження зміни політики. Основні складові алгоритму PPO та організація навчання.'",
+        "Додаток 1 (питання 90–92): 'Яку роль у PPO відіграє відношення ймовірностей дії за новою та попередньою політиками? У чому полягає механізм відсікання (clipping) у цільовій функції PPO?'"
+      ]
+    },
+    {
+      "skill_id": "continuous_control_deep_rl",
+      "skill_label": "Continuous Action-Space Deep RL (DDPG, TD3, SAC)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Навчання з підкріпленням у неперервному просторі дій",
+        "Огляд алгоритмів DDPG, TD3 та SAC",
+        "Ентропійна регуляризація"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекції 16–17): 'Особливості неперервного керування. Детерміновані та стохастичні політики. Параметризація розподілу дій і дослідження середовища.'; 'Основні ідеї алгоритмів для неперервних дій. Використання буфера досвіду та цільових мереж. Ентропійна регуляризація.'"
+      ]
+    },
+    {
+      "skill_id": "rl_simulation_implementation",
+      "skill_label": "RL and Deep RL Implementation in Python with Simulation Environments",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "уміти програмно реалізовувати основні алгоритми RL і DRL з використанням мови Python, спеціалізованих бібліотек (PyTorch або TensorFlow) та симуляційних середовищ (OpenAI Gym, MuJoCo тощо)"
+      ],
+      "evidence": [
+        "Розділ 1 (Програмні результати навчання): 'уміти програмно реалізовувати основні алгоритми RL і DRL з використанням мови Python, спеціалізованих бібліотек (PyTorch або TensorFlow) та симуляційних середовищ (OpenAI Gym, MuJoCo тощо)'",
+        "Розділ 5 (КП 3–4): 'набути навичок їх програмної реалізації та застосування в середовищі Frozen Lake'; 'дослідити його нейромережеву архітектуру та вплив гіперпараметрів на процес навчання і поведінку агента.'"
+      ]
+    },
+    {
+      "skill_id": "rl_experiment_evaluation_and_reproducibility",
+      "skill_label": "RL Agent Evaluation, Hyperparameter Analysis, and Reproducibility",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналізувати результати роботи навчених агентів, оцінювати стабільність, збіжність та ефективність алгоритмів",
+        "Налаштування гіперпараметрів, оцінювання та відтворюваність результатів"
+      ],
+      "evidence": [
+        "Розділ 1 (Програмні результати навчання): 'аналізувати результати роботи навчених агентів, оцінювати стабільність, збіжність та ефективність алгоритмів, обирати найдоцільніший метод для конкретної прикладної задачі'",
+        "Розділ 5 (Лекція 18): 'Налаштування гіперпараметрів, оцінювання та відтворюваність результатів. Визначити порядок оцінювання навченого агента з повторними запусками та засоби забезпечення відтворюваності результатів.'"
+      ]
+    },
+    {
+      "skill_id": "reward_shaping_design",
+      "skill_label": "Reward Design and Reward Shaping",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Формування винагороди",
+        "Формування винагороди в задачах навчання з підкріпленням. Reward shaping та узгодження винагороди з метою керування"
+      ],
+      "evidence": [
+        "Розділ 5 (Лекція 18): 'Вибір середовища й алгоритму. Формування винагороди.'",
+        "Розділ 6 (СРС 4): 'Формування винагороди в задачах навчання з підкріпленням. Reward shaping та узгодження винагороди з метою керування.'"
+      ]
+    },
+    {
+      "skill_id": "state_space_optimal_control_lqr",
+      "skill_label": "State-Space Dynamic Systems and LQR Optimal Control",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розуміти принципи класичного оптимального керування в просторі станів та усвідомлювати їхній зв'язок із задачами RL",
+        "Лінійно-квадратичне оптимальне керування (LQR)"
+      ],
+      "evidence": [
+        "Розділ 1 (Програмні результати навчання): 'розуміти принципи класичного оптимального керування в просторі станів та усвідомлювати їхній зв'язок із задачами RL'",
+        "Розділ 6 (СРС 2–3): 'Моделі динамічних систем у просторі станів. Рівняння стану та спостереження. Поняття керованості й спостережуваності.'; 'Лінійно-квадратичне оптимальне керування (LQR). Постановка задачі, зворотний зв'язок за станом та зв'язок із навчанням з підкріпленням.'"
+      ]
+    },
+    {
+      "skill_id": "pomdp_and_partial_observability",
+      "skill_label": "Partial Observability, HMM, and POMDP Concepts",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Приховані марковські моделі та частково спостережувані марковські процеси прийняття рішень (POMDP)"
+      ],
+      "evidence": [
+        "Розділ 6 (СРС 1): 'Часткова спостережуваність у марковських моделях. Приховані марковські моделі та частково спостережувані марковські процеси прийняття рішень (POMDP).'",
+        "Додаток 1 (питання 105): 'Чим відрізняються прихована марковська модель та POMDP? Яку інформацію про стан може використовувати агент у POMDP?'"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Formulate sequential decision-making problems as Markov chains and Markov Decision Processes (MDPs), defining transition matrices, discounted returns, V/Q value functions, and Bellman expectation and optimality equations.",
+      "Compare classical tabular RL algorithms—Policy Iteration, Value Iteration, First-Visit/Every-Visit Monte Carlo, TD(0), SARSA, Expected SARSA, Q-learning, Double Q-learning, n-step TD, and Dyna-Q—in terms of model requirements, bootstrapping, on-policy vs. off-policy updates, and convergence.",
+      "Explain deep reinforcement learning architectures and stabilization mechanisms, including Deep CEM, DQN (Experience Replay, Target Networks, Double DQN, Dueling Networks), REINFORCE with baseline, Actor-Critic (A2C/A3C), PPO clipping, and continuous-action algorithms (DDPG, TD3, SAC with entropy regularization).",
+      "Describe the connection between classical state-space optimal control (controllability, observability, LQR) and RL, as well as advanced RL paradigms including POMDPs, reward shaping, intrinsic motivation, imitation learning, offline RL, world models, hierarchical RL, multi-agent RL, and Sim-to-Real transfer."
+    ],
+    "practical_implementation": [
+      "Implement discrete MDP transition matrices, state distribution propagation, policy evaluation, and trajectory simulation to cross-check analytical value calculations.",
+      "Implement optimal policy search using Dynamic Programming, Monte Carlo control, and temporal-difference algorithms (SARSA and Q-learning) in Python and simulation environments such as Frozen Lake.",
+      "Implement and train deep reinforcement learning agents using Python, PyTorch or TensorFlow, and simulation environments such as OpenAI Gym and MuJoCo."
+    ],
+    "analysis_validation": [
+      "Analyze how discount factors, learning rates, episode counts, and exploration parameters affect convergence speed and policy quality across tabular and deep RL methods.",
+      "Evaluate trained RL agents separately from training across multiple independent random seeds, comparing stability, convergence, and sample efficiency.",
+      "Select appropriate RL or Deep RL algorithms based on environment properties (discrete vs. continuous actions, observability, model availability) and ensure experimental reproducibility."
+    ],
+    "architecture_design": [
+      "Design state representations and neural network input/output architectures for value-function approximators (Q-networks) and deterministic or stochastic policy networks in discrete and continuous action spaces.",
+      "Design reward functions and experimental evaluation plans aligned with target control objectives."
+    ],
+    "research_and_prototyping": [
+      "Investigate the neural network architecture and hyperparameter sensitivity of a selected Deep RL method through structured empirical experiments (Lab 4).",
+      "Prototype adaptive RL agents in simulated benchmarks as a foundation for applications in robotics, autonomous systems, game AI, and process optimization."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Four structured computer laboratory workshops (18 classroom hours plus 18 self-study hours)",
+      "Two-stage laboratory defense consisting of an admission task followed by oral defense with a required electronic report/protocol",
+      "Two-part modular control work and analytical self-study exercises across 18 lecture topics"
+    ],
+    "expected_artifacts": [
+      "Python implementations of discrete MDPs, Dynamic Programming, Monte Carlo, SARSA, Q-learning, and a Deep RL agent",
+      "Electronic laboratory reports/protocols documenting derivations, experimental results, and parameter analyses",
+      "Comparative analyses of analytical value calculations versus simulated agent trajectories",
+      "Experimental evaluation plan covering environment selection, algorithm, hyperparameters, multi-seed metrics, and reproducibility controls"
+    ],
+    "implementation_tasks": [
+      "Model a discrete MDP, construct its transition probability matrix for a given policy, compute state distributions and value functions, and compare analytical results with trajectory simulations (Lab 1)",
+      "Implement policy evaluation and policy improvement via Dynamic Programming (known model) and Monte Carlo methods (experience-based), analyzing discount factor, episode count, and exploration effects (Lab 2)",
+      "Implement SARSA and Q-learning in the Frozen Lake environment and investigate the impact of learning rate and exploration parameters on training and policy quality (Lab 3)",
+      "Implement and empirically investigate a chosen Deep RL algorithm, analyzing its neural network architecture and hyperparameter sensitivity on training dynamics and agent behavior (Lab 4)"
+    ],
+    "engineering_practices": [
+      "Cross-checking analytical mathematical computations against stochastic simulation trajectories",
+      "Systematic hyperparameter sensitivity testing (discount factor, learning rate, exploration rate, episode budget)",
+      "Separating agent evaluation from training loops and running multi-seed experiments",
+      "Logging environment, algorithm, and seed configurations for experimental reproducibility"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "probability_statistics",
+      "to_id": "markov_chains_and_mdp_modeling",
+      "from_label": "Probability Theory and Mathematical Statistics",
+      "to_label": "Markov Chains and MDP Modeling",
+      "relation": "enables",
+      "reason": "Probability distributions and stochastic modeling underpin Markov transition matrices, state distributions, and expected discounted returns in MDPs."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "markov_chains_and_mdp_modeling",
+      "from_label": "Linear Algebra",
+      "to_label": "Markov Chains and MDP Modeling",
+      "relation": "supports",
+      "reason": "Matrix-vector operations are used to propagate state probability distributions and solve Bellman equations for discrete MDPs."
+    },
+    {
+      "from_id": "markov_chains_and_mdp_modeling",
+      "to_id": "dynamic_programming_rl",
+      "from_label": "Markov Chains and MDP Modeling",
+      "to_label": "Dynamic Programming for RL (Policy and Value Iteration)",
+      "relation": "enables",
+      "reason": "Bellman equations and known MDP transition models directly enable Policy Iteration and Value Iteration."
+    },
+    {
+      "from_id": "exploration_exploitation_bandits",
+      "to_id": "monte_carlo_rl_methods",
+      "from_label": "Exploration-Exploitation Strategies and Multi-Armed Bandits",
+      "to_label": "Monte Carlo Value Estimation and Control",
+      "relation": "supports",
+      "reason": "Epsilon-greedy exploration strategies ensure all state-action pairs are visited during sample-based Monte Carlo control."
+    },
+    {
+      "from_id": "monte_carlo_rl_methods",
+      "to_id": "temporal_difference_learning",
+      "from_label": "Monte Carlo Value Estimation and Control",
+      "to_label": "Temporal-Difference Learning (TD(0), SARSA, Q-Learning)",
+      "relation": "extends",
+      "reason": "Temporal-difference learning extends sample-based model-free RL by introducing bootstrapping for online step-by-step updates."
+    },
+    {
+      "from_id": "temporal_difference_learning",
+      "to_id": "model_based_rl_planning",
+      "from_label": "Temporal-Difference Learning (TD(0), SARSA, Q-Learning)",
+      "to_label": "Multi-Step TD Methods and Model-Based Planning (Dyna-Q)",
+      "relation": "extends",
+      "reason": "Multi-step TD(lambda) and Dyna-Q extend single-step Q-learning by integrating learned environment models and planning updates."
+    },
+    {
+      "from_id": "neural_network_basics",
+      "to_id": "rl_function_approximation",
+      "from_label": "Neural Network Architecture and Backpropagation Basics",
+      "to_label": "Function Approximation and Neural Network Policies (Deep CEM)",
+      "relation": "enables",
+      "reason": "Gradient-based neural network training and backpropagation enable parameterized value and policy approximation beyond tabular grids."
+    },
+    {
+      "from_id": "temporal_difference_learning",
+      "to_id": "deep_q_networks",
+      "from_label": "Temporal-Difference Learning (TD(0), SARSA, Q-Learning)",
+      "to_label": "Deep Q-Networks (DQN) and Stabilization Techniques",
+      "relation": "enables",
+      "reason": "DQN generalizes off-policy Q-learning using neural network Q-function approximators stabilized with experience replay and target networks."
+    },
+    {
+      "from_id": "rl_function_approximation",
+      "to_id": "deep_q_networks",
+      "from_label": "Function Approximation and Neural Network Policies (Deep CEM)",
+      "to_label": "Deep Q-Networks (DQN) and Stabilization Techniques",
+      "relation": "supports",
+      "reason": "State feature representation and neural function approximation directly support building Q-networks in DQN."
+    },
+    {
+      "from_id": "calculus_derivatives_gradients",
+      "to_id": "policy_gradient_methods",
+      "from_label": "Mathematical Analysis (Derivatives and Gradients)",
+      "to_label": "Policy Gradient Optimization and REINFORCE",
+      "relation": "requires",
+      "reason": "Computing log-probability policy gradients and updating parameterized stochastic policies requires differential calculus and gradients."
+    },
+    {
+      "from_id": "policy_gradient_methods",
+      "to_id": "actor_critic_methods",
+      "from_label": "Policy Gradient Optimization and REINFORCE",
+      "to_label": "Actor-Critic Architectures (A2C / A3C)",
+      "relation": "extends",
+      "reason": "Actor-Critic methods reduce REINFORCE gradient variance by pairing a policy actor with a learned value-function critic using TD-error and advantage estimates."
+    },
+    {
+      "from_id": "actor_critic_methods",
+      "to_id": "proximal_policy_optimization",
+      "from_label": "Actor-Critic Architectures (A2C / A3C)",
+      "to_label": "Proximal Policy Optimization (PPO)",
+      "relation": "extends",
+      "reason": "PPO builds on Actor-Critic updates by introducing clipped probability ratios to stabilize policy optimization."
+    },
+    {
+      "from_id": "actor_critic_methods",
+      "to_id": "continuous_control_deep_rl",
+      "from_label": "Actor-Critic Architectures (A2C / A3C)",
+      "to_label": "Continuous Action-Space Deep RL (DDPG, TD3, SAC)",
+      "relation": "enables",
+      "reason": "Actor-Critic frameworks combined with replay buffers, target networks, and entropy regularization enable continuous-action control in DDPG, TD3, and SAC."
+    },
+    {
+      "from_id": "rl_simulation_implementation",
+      "to_id": "rl_experiment_evaluation_and_reproducibility",
+      "from_label": "RL and Deep RL Implementation in Python with Simulation Environments",
+      "to_label": "RL Agent Evaluation, Hyperparameter Analysis, and Reproducibility",
+      "relation": "culminates_in",
+      "reason": "Hands-on algorithm implementation in Python and Gym environments culminates in rigorous multi-seed evaluation, hyperparameter study, and reproducible benchmarking."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The mathematical framework of Markov chains, MDPs, Bellman equations, and how classical optimal control (LQR) relates to reinforcement learning.",
+      "Trade-offs across tabular RL (Dynamic Programming, Monte Carlo, SARSA, Q-learning, Dyna-Q) and Deep RL families (Deep CEM, DQN variants, REINFORCE, A2C/A3C, PPO, DDPG, TD3, SAC).",
+      "Core practical challenges in Deep RL, including training instability, gradient variance, reward shaping, partial observability (POMDP), offline/imitation/multi-agent settings, and Sim-to-Real transfer."
+    ],
+    "what_student_can_build": [
+      "Python solvers for discrete MDPs using Dynamic Programming, Monte Carlo control, SARSA, and Q-learning in benchmark environments such as Frozen Lake.",
+      "Neural network-based Deep RL agents implemented with PyTorch or TensorFlow and integrated with simulation environments such as OpenAI Gym and MuJoCo."
+    ],
+    "what_student_can_apply": [
+      "Algorithm selection criteria to match discrete or continuous decision-making problems with appropriate value-based, policy-gradient, or actor-critic methods.",
+      "Controlled empirical evaluation workflows involving hyperparameter analysis, separated evaluation loops, multi-seed testing, and reproducibility tracking."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course systematically progresses from MDPs and classical tabular RL through function approximation and state-space optimal control to modern Deep RL algorithms implemented in Python with OpenAI Gym and PyTorch/TensorFlow.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1 (Опис навчальної дисципліни): 'У межах дисципліни послідовно розглядаються: математичний апарат марковських процесів прийняття рішень, класичні алгоритми RL (динамічне програмування, методи Монте-Карло, часові різниці, SARSA, Q-Learning), функціональна апроксимація без нейронних мереж, а також основи класичного оптимального керування в просторі станів як методологічний місток до глибокого навчання. Заключна частина курсу охоплює сучасні алгоритми глибокого навчання з підкріпленням: Deep Q-Networks, PPO, SAC та інші. Значна увага приділяється практичній реалізації алгоритмів із використанням симуляційних середовищ (OpenAI Gym) та бібліотек глибокого навчання (PyTorch/TensorFlow), аналізу поведінки агентів та оцінюванню ефективності методів.'"
+    },
+    {
+      "claim": "Learning outcomes explicitly mandate Python, PyTorch or TensorFlow, OpenAI Gym, and MuJoCo along with mastery of DQN, Experience Replay, Target Networks, REINFORCE, A2C/A3C, PPO, SAC, and DDPG/TD3.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 1 (Програмні результати навчання): 'володіти методами глибокого навчання з підкріпленням: архітектурою DQN, відтворенням досвіду (Experience Replay), цільовими мережами (Target Networks), градієнтами стратегій (REINFORCE), підходами актор-критик (A2C/A3C) та сучасними алгоритмами (PPO, SAC, DDPG/TD3); уміти програмно реалізовувати основні алгоритми RL і DRL з використанням мови Python, спеціалізованих бібліотек (PyTorch або TensorFlow) та симуляційних середовищ (OpenAI Gym, MuJoCo тощо)'"
+    },
+    {
+      "claim": "Prerequisites require programming, algorithms, discrete math, probability and statistics, linear algebra, and calculus (derivatives/gradients), with Python, basic ML, and basic neural networks recommended.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Пререквізити): 'Для успішного опанування дисципліни здобувач повинен мати базові знання з програмування, алгоритмів, дискретної математики, теорії ймовірностей і математичної статистики, лінійної алгебри та математичного аналізу (зокрема похідні та градієнти). Бажаними є навички роботи з мовою програмування Python, розуміння основних концепцій машинного навчання (задачі класифікації, регресії, градієнтний спуск, регуляризація), а також базове знайомство з архітектурою нейронних мереж (повнозв'язні шари, функції активації, алгоритм зворотного поширення помилки).'"
+    },
+    {
+      "claim": "18 lectures cover Markov chains, MDPs, Dynamic Programming, Bandits, Monte Carlo, TD learning, Dyna-Q, function approximation, Deep CEM, DQN, REINFORCE, Actor-Critic/A2C, PPO, continuous control (DDPG, TD3, SAC), and Deep RL evaluation/reproducibility.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Лекції 1–18): 'Лекція 4. Методи динамічного програмування'; 'Лекція 5. Задача багаторукого бандита та дослідження середовища'; 'Лекція 8. Навчання на основі часових різниць'; 'Лекція 9. Багатокрокові методи та поєднання навчання з плануванням ... Алгоритм Dyna-Q.'; 'Лекція 11. ... Нейромережева політика та метод Deep CEM.'; 'Лекція 12. Глибоке Q-навчання: алгоритм DQN'; 'Лекція 13. Градієнт політики та алгоритм REINFORCE'; 'Лекція 14. Методи актор-критик ... алгоритм A2C.'; 'Лекція 15. Проксимальна оптимізація політики: алгоритм PPO'; 'Лекція 17. Огляд алгоритмів DDPG, TD3 та SAC'; 'Лекція 18. Побудова та оцінювання систем глибокого навчання з підкріпленням'"
+    },
+    {
+      "claim": "Four computer workshops provide progressive hands-on practice from discrete MDPs to DP/Monte Carlo, SARSA/Q-learning in Frozen Lake, and Deep RL architecture/hyperparameter experiments.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 5 (Комп'ютерні практикуми 1–4): 'Комп'ютерний практикум 1. Дослідження дискретних марковських процесів прийняття рішень та оцінювання заданих політик'; 'Комп'ютерний практикум 2. Пошук оптимальної політики методами динамічного програмування та Монте-Карло'; 'Комп'ютерний практикум 3. Пошук оптимальної політики методами SARSA та Q-learning ... застосування в середовищі Frozen Lake'; 'Комп'ютерний практикум 4. Дослідження методів глибокого навчання з підкріпленням ... дослідити його нейромережеву архітектуру та вплив гіперпараметрів на процес навчання і поведінку агента.'"
+    },
+    {
+      "claim": "Independent study expands coverage to POMDPs, state-space models, LQR optimal control, reward shaping, intrinsic motivation, imitation learning, offline RL, world models, hierarchical RL, multi-agent RL, and Sim-to-Real transfer.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 6 (СРС, теми 1–11): 'Приховані марковські моделі та частково спостережувані марковські процеси прийняття рішень (POMDP).'; 'Моделі динамічних систем у просторі станів.'; 'Лінійно-квадратичне оптимальне керування (LQR).'; 'Reward shaping та узгодження винагороди з метою керування.'; 'Імітаційне навчання та навчання за демонстраціями.'; 'Офлайн-навчання з підкріпленням.'; 'Нейромережеві моделі середовища та світові моделі в Deep RL.'; 'Основи ієрархічного навчання з підкріпленням.'; 'Основи багатоагентного навчання з підкріпленням.'; 'Перенесення навчених політик із симуляції в реальні системи (Sim-to-Real).'"
+    },
+    {
+      "claim": "Target application domains include robotics, autonomous transport, game AI, logistics optimization, financial modeling, and adaptive process control.",
+      "source_type": "syllabus",
+      "source_title": "Основи глибокого навчання з підкріпленням — Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Розділ 2 (Постреквізити): 'у різноманітних прикладних сферах, зокрема в робототехніці, автономному транспорті, логістичній оптимізації, фінансовому моделюванні, адаптивному управлінні технологічними процесами та розробці інтелектуальних ігрових систем.'"
+    }
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,467 @@
+{
+  "status": "ok",
+  "course_name": "Data Analysis using Python",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive foundational course on data preprocessing, statistical analysis, visualization, and basic machine learning using standard Python libraries.",
+    "short_summary": "This course equips third-year students with practical skills in data manipulation and analysis using Python. It covers essential libraries such as NumPy and Pandas for data structures, SciPy for statistical hypothesis testing, Matplotlib and Seaborn for visualization, and scikit-learn for implementing fundamental machine learning algorithms like regression, classification, and clustering.",
+    "discipline_positioning": [
+      "Data Science",
+      "Data Analytics",
+      "Computer Science",
+      "Information Systems"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.95
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.75
+    },
+    {
+      "domain_id": "statistics",
+      "domain_label": "Statistics",
+      "score": 0.70
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from an official course syllabus detailing lecture topics, laboratory assignments, prerequisites, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Data Science",
+    "Data Analytics",
+    "Machine Learning",
+    "Applied Statistics",
+    "Data Visualization"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "data preprocessing",
+      "descriptive statistics",
+      "hypothesis testing",
+      "correlation",
+      "multidimensional arrays",
+      "dataframes",
+      "time series",
+      "classification",
+      "clustering",
+      "regression"
+    ],
+    "methods_models": [
+      "linear regression",
+      "logistic regression",
+      "K-means clustering",
+      "decision trees",
+      "ensemble methods",
+      "boosting",
+      "Pearson correlation",
+      "Spearman correlation",
+      "PCA",
+      "cross-validation"
+    ],
+    "data_modalities": [
+      "tabular data",
+      "time series data",
+      "JSON",
+      "web data"
+    ],
+    "problem_types": [
+      "missing data imputation",
+      "anomaly detection",
+      "binary classification",
+      "recommendation"
+    ],
+    "application_domains": [
+      "recommendation systems",
+      "general data analytics"
+    ],
+    "engineering_aspects": [
+      "data cleaning",
+      "feature scaling",
+      "hyperparameter tuning",
+      "train-test splitting",
+      "feature extraction",
+      "file I/O"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Pandas",
+      "scikit-learn"
+    ],
+    "systems_platforms_explicit": [
+      "Google Classroom"
+    ],
+    "technologies_inferred_strong": [
+      "Jupyter Notebook",
+      "Git"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "IPython"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "python_programming_basics",
+      "skill_label": "Python Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мати досвід написання простих програм мовою Python"
+      ],
+      "evidence": [
+        "Пререквізити: ... мати досвід написання простих програм мовою Python."
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability and Statistics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичної статистики"
+      ],
+      "evidence": [
+        "Пререквізити: ... базові знання з ... математичної статистики"
+      ]
+    },
+    {
+      "skill_id": "mathematical_analysis",
+      "skill_label": "Mathematical Analysis",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичного аналізу"
+      ],
+      "evidence": [
+        "Пререквізити: ... базові знання з ... математичного аналізу"
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "структур даних та алгоритмів"
+      ],
+      "evidence": [
+        "Пререквізити: ... базові знання з ... структур даних та алгоритмів"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "tabular_data_processing",
+      "skill_label": "Tabular Data Processing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних Pandas",
+        "Об'єднання та групування даних в Pandas"
+      ],
+      "evidence": [
+        "Тема 3.2. Структури даних Pandas. Об'єкт Series... Двовимірний об'єкт DataFrame... Тема 3.3. Об'єднання та групування даних в Pandas"
+      ]
+    },
+    {
+      "skill_id": "data_cleaning",
+      "skill_label": "Data Cleaning",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Попередня обробка даних",
+        "Очищення та трансформація даних"
+      ],
+      "evidence": [
+        "Тема 5.3. Очищення та трансформація даних. Визначення помилкових та аномальних даних... Відсутні дані, їх виявлення, видалення та заповнення."
+      ]
+    },
+    {
+      "skill_id": "statistical_hypothesis_testing",
+      "skill_label": "Statistical Hypothesis Testing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перевірка статистичних гіпотез за допомогою SciPy",
+        "Дескриптивна статистика з Python"
+      ],
+      "evidence": [
+        "Тема 2.2. Перевірка статистичних гіпотез за допомогою SciPy. Перевірка гіпотез про рівність математичних сподівань. Параметричні і непараметричні тести"
+      ]
+    },
+    {
+      "skill_id": "data_visualization",
+      "skill_label": "Data Visualization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Візуалізація даних",
+        "Діаграми для однієї та двох характеристик"
+      ],
+      "evidence": [
+        "Тема 4.1. Візуалізація даних. Основні бібліотеки для візуалізації даних: matplotlib, Pandas, Seaborn. Стовпчикові діаграми. Гістограми... Діаграми розмаху... теплокарт"
+      ]
+    },
+    {
+      "skill_id": "regression_modeling",
+      "skill_label": "Regression Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Регресія та кластеризація в scikit-learn",
+        "Модель простої лінійної регресії"
+      ],
+      "evidence": [
+        "Тема 6.2. Регресія та кластеризація в scikit-learn. Лінійна регресія. Навчання та тестування моделі. Метрики для оцінки моделі регресії."
+      ]
+    },
+    {
+      "skill_id": "classification_modeling",
+      "skill_label": "Classification Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класифікація в scikit-learn"
+      ],
+      "evidence": [
+        "Тема 6.3. Класифікація в scikit-learn. Бінарна класифікація і логістична регресія... Дерево рішень, ансамблеві методи та бустинг."
+      ]
+    },
+    {
+      "skill_id": "clustering_algorithms",
+      "skill_label": "Clustering Algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "кластеризації в scikit-learn",
+        "алгоритм к-середніх"
+      ],
+      "evidence": [
+        "Тема 6.2... Задача кластеризації, алгоритм к-середніх. Метрики для оцінки моделі кластеризації."
+      ]
+    },
+    {
+      "skill_id": "time_series_analysis",
+      "skill_label": "Time Series Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Часові ряди в Pandas"
+      ],
+      "evidence": [
+        "Тема 4.3. Часові ряди в Pandas. Поняття часових рядів. Робота з часовими рядами в Pandas... Аналіз часових рядів засобами Pandas."
+      ]
+    },
+    {
+      "skill_id": "model_hyperparameter_tuning",
+      "skill_label": "Model Hyperparameter Tuning",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вдосконалення моделей в scikit-learn",
+        "Пошук найкращих гіперпараметрів за допомогою класу GridSearch"
+      ],
+      "evidence": [
+        "Тема 6.4. Вдосконалення моделей в scikit-learn. Пошук найкращих гіперпараметрів за допомогою класу GridSearch. Перехресна перевірка."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the primary tasks and mathematical foundations of data preprocessing and statistical processing.",
+      "Understand statistical hypothesis testing procedures, including parametric and nonparametric tests.",
+      "Understand the theoretical differences between supervised and unsupervised machine learning algorithms (classification, regression, clustering)."
+    ],
+    "practical_implementation": [
+      "Load, merge, group, and filter datasets efficiently using NumPy and Pandas.",
+      "Perform data cleaning, handling missing values, anomalies, and duplicate records.",
+      "Build basic machine learning models using scikit-learn, including linear regression, logistic regression, decision trees, and K-means.",
+      "Write functional Python code utilizing industry-standard data analysis packages."
+    ],
+    "analysis_validation": [
+      "Assess statistical properties of datasets using SciPy.",
+      "Validate machine learning models using appropriate metrics, cross-validation, and hyperparameter tuning with GridSearchCV.",
+      "Interpret data visually through histograms, box plots, scatter plots, and heatmaps created in Matplotlib and Seaborn."
+    ],
+    "architecture_design": [
+      "Design end-to-end basic data pipelines including ingestion, preprocessing, modeling, and evaluation."
+    ],
+    "research_and_prototyping": [
+      "Prototype simple recommendation systems and anomaly detection algorithms based on given datasets."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "hands-on coding assignments",
+      "data analysis and modeling tasks",
+      "in-class defense of lab results"
+    ],
+    "expected_artifacts": [
+      "Python scripts / Jupyter notebooks",
+      "generated statistical and visual reports",
+      "trained and evaluated scikit-learn models"
+    ],
+    "implementation_tasks": [
+      "Filtering and analyzing array data with NumPy",
+      "Reading data from files (JSON, CSV, Web) into Pandas DataFrames",
+      "Handling null values, transforming data types, and grouping datasets",
+      "Running hypothesis tests and correlation calculations using SciPy",
+      "Plotting various analytical charts with Matplotlib and Seaborn",
+      "Splitting datasets and scaling features for ML applications",
+      "Training and evaluating classification, regression, and clustering models"
+    ],
+    "engineering_practices": [
+      "handling missing values and anomalies",
+      "data encoding and centering/scaling",
+      "train-test splitting",
+      "cross-validation"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "probability_statistics",
+      "to_id": "statistical_hypothesis_testing",
+      "from_label": "Probability and Statistics",
+      "to_label": "Statistical Hypothesis Testing",
+      "relation": "supports",
+      "reason": "Foundational knowledge of mathematical statistics is required to understand parametric vs nonparametric hypothesis tests in SciPy."
+    },
+    {
+      "from_id": "python_programming_basics",
+      "to_id": "tabular_data_processing",
+      "from_label": "Python Programming Basics",
+      "to_label": "Tabular Data Processing",
+      "relation": "enables",
+      "reason": "Basic Python syntax and programming experience are needed before working with complex libraries like NumPy and Pandas."
+    },
+    {
+      "from_id": "tabular_data_processing",
+      "to_id": "data_visualization",
+      "from_label": "Tabular Data Processing",
+      "to_label": "Data Visualization",
+      "relation": "applies_to",
+      "reason": "Dataframes and arrays prepared in Pandas/NumPy are the direct inputs for plotting libraries like Matplotlib and Seaborn."
+    },
+    {
+      "from_id": "data_cleaning",
+      "to_id": "regression_modeling",
+      "from_label": "Data Cleaning",
+      "to_label": "Regression Modeling",
+      "relation": "requires",
+      "reason": "Machine learning models require preprocessed and cleaned data without missing values or severe anomalies."
+    },
+    {
+      "from_id": "classification_modeling",
+      "to_id": "model_hyperparameter_tuning",
+      "from_label": "Classification Modeling",
+      "to_label": "Model Hyperparameter Tuning",
+      "relation": "culminates_in",
+      "reason": "After learning how to build classification models, the course progresses to improving them via hyperparameter tuning (GridSearchCV)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The end-to-end lifecycle of exploratory data analysis.",
+      "How to choose the correct statistical test for hypothesis verification.",
+      "The underlying mechanics of basic classification, clustering, and regression models."
+    ],
+    "what_student_can_build": [
+      "Data ingestion and preprocessing pipelines using Pandas.",
+      "Comprehensive data visualization dashboards or reports.",
+      "Trained and evaluated machine learning predictive models using scikit-learn."
+    ],
+    "what_student_can_apply": [
+      "Python programming to solve practical data handling problems.",
+      "Statistical inference to validate data-driven claims.",
+      "Grid search and cross-validation to optimize model performance."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Students are required to have prerequisite knowledge in math stats, math analysis, algorithms, and basic Python.",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента",
+      "evidence_text": "Пререквізити: вміти користуватися комп'ютером, мати базові знання з програмування, структур даних та алгоритмів, математичного аналізу, математичної статистики, мати досвід написання простих програм мовою Python."
+    },
+    {
+      "claim": "The course covers processing structured data heavily utilizing NumPy and Pandas structures.",
+      "source_type": "lecture",
+      "source_title": "Розділ 3. Структури даних бібліотек NumPy та Pandas",
+      "evidence_text": "Тема 3.1. Структури даних бібліотеки NumPy ... Тема 3.2. Структури даних Pandas ... Тема 3.3. Об'єднання та групування даних в Pandas"
+    },
+    {
+      "claim": "The course dedicates specific labs to machine learning tasks such as clustering, regression, and classification using scikit-learn.",
+      "source_type": "lab",
+      "source_title": "Лабораторні заняття",
+      "evidence_text": "Лабораторна робота №7. Кластеризація та регресія в scikit-learn ... Лабораторна робота №8. Класифікація в scikit-learn"
+    },
+    {
+      "claim": "Advanced topics like recommendation systems and anomaly detection are introduced.",
+      "source_type": "lecture",
+      "source_title": "Тема 6.5. Рекомендаційні системи",
+      "evidence_text": "Пошук аномалій за допомогою машинного навчання. Рекомендаційні системи, їх види."
+    },
+    {
+      "claim": "GridSearchCV and cross-validation are taught as methods to improve models.",
+      "source_type": "lecture",
+      "source_title": "Тема 6.4. Вдосконалення моделей в scikit-learn",
+      "evidence_text": "Пошук найкращих гіперпараметрів за допомогою класу GridSearch. Перехресна перевірка."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,666 @@
+{
+  "status": "ok",
+  "course_name": "Web Application Development",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering client-server web fundamentals, HTML/CSS responsive layout and animations, JavaScript and DOM manipulation, Vue.js frontend development, Python (Flask) server-side scripting, Postman API testing, and database integration culminating in a personal full-stack web application project.",
+    "short_summary": "This course trains bachelor's students to analyze requirements and build end-to-end web applications and web services serving as interfaces to IT infrastructure. Across 16 lectures and 11 computer labs, students progress from HTTP client-server architecture, semantic HTML and forms, CSS selectors, box-model/elastic layouts, and CSS animations to JavaScript fundamentals, DOM scripting, Vue.js templates and CRUD operations, web server setup, Python (Flask) backend development handling GET/POST requests and file processing, Postman request testing, and relational/non-relational DBMS integration. The final four labs (Labs 8-11) guide students through designing and implementing the frontend, database, and backend of their own full-stack web application.",
+    "discipline_positioning": [
+      "Core undergraduate professional-training course for Bachelor's in Integrated Information Systems (Specialty F6)",
+      "Full-stack web engineering curriculum combining HTML/CSS/JavaScript/Vue.js frontend development with Python (Flask) backend services and DBMS integration",
+      "Direct prerequisite for Information Systems Engineering (IT Infrastructure and Intelligent Information Systems) and capstone thesis projects"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.98
+    },
+    {
+      "domain_id": "frontend_development",
+      "domain_label": "Frontend Development",
+      "score": 0.85
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.78
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.5
+    },
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases",
+      "score": 0.35
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 11,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from an 8-page official course syllabus PDF containing competencies, program learning outcomes, explicit prerequisites and postrequisites, 3 thematic sections, 16 lecture entries (Lecture 15 is the Modular Control Work), 11 computer lab titles (including a 4-lab personal project sequence), resource lists, and grading rules. Confidence is set to medium because lab entries provide concise titles without detailed step-by-step specifications, no specific DBMS engine is prescribed for Lab 10/Lecture 16, and no standalone lecture slides, lab manuals, or credit question banks were included."
+  },
+  "discipline_tags": [
+    "Web Development",
+    "Frontend Development",
+    "Backend Development",
+    "Full-Stack Development",
+    "Web Services",
+    "Software Engineering",
+    "Client-Server Architecture",
+    "Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Client-server web architecture",
+      "URI, URL, and URN identifiers",
+      "HTTP protocol, requests (GET, POST), and server responses",
+      "HTML document structure, elements, attributes, and forms",
+      "CSS cascade, specificity, inheritance, selectors, box model, and positioning",
+      "Document Object Model (DOM)",
+      "JavaScript types, scopes, functions, classes, constructors, and prototypes",
+      "Reactive templates and CRUD operations in Vue.js",
+      "Web server operation and server-side routing",
+      "Frontend-backend integration",
+      "Relational and non-relational DBMS interfaces and data security"
+    ],
+    "methods_models": [
+      "Block, elastic, and liquid web page layout construction",
+      "Form data validation",
+      "Simple and complex CSS animations",
+      "Regular expressions and pattern matching in JavaScript",
+      "Component/template-based CRUD implementation in Vue.js",
+      "Server-side HTTP GET/POST request handling in Python (Flask)",
+      "File data processing on the server",
+      "Modern web application design and development methodologies",
+      "HTTP endpoint testing with Postman",
+      "Web-to-DBMS interfacing and debugging"
+    ],
+    "data_modalities": [
+      "HTML/CSS hypertext documents and stylesheets",
+      "HTTP request/response payloads and form inputs",
+      "Server-side files",
+      "Relational and non-relational database records"
+    ],
+    "problem_types": [
+      "Layout implementation from visual mockups",
+      "Client-side DOM interactivity and form validation",
+      "Single-page/reactive frontend CRUD interface creation",
+      "Web server setup, routing, and GET/POST request processing",
+      "Frontend-to-backend route integration and endpoint verification",
+      "End-to-end design and implementation of a personal full-stack web application"
+    ],
+    "application_domains": [
+      "Web portals and interactive websites",
+      "Web interfaces for IT infrastructure services",
+      "Integrated information systems with external data integration"
+    ],
+    "engineering_aspects": [
+      "Browser CSS compatibility and layout responsiveness",
+      "API route testing and debugging via Postman",
+      "Web server installation and configuration",
+      "Database-backed web application integration and debugging",
+      "Two-stage lab verification (admission task, electronic protocol, and defense)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "HTML",
+      "CSS",
+      "Vue.js",
+      "Flask",
+      "Postman"
+    ],
+    "systems_platforms_explicit": [
+      "Web Servers",
+      "Relational DBMS",
+      "Non-Relational (NoSQL) DBMS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "TypeScript",
+      "Angular",
+      "React",
+      "Redux"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: Програмування. Частина 1. Основи програмування",
+        "Програмування. Курсова робота"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Programming Part 1 (Programming Fundamentals) and the Programming Coursework as prerequisites."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування. Частина 2. Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Programming Part 2 (Data Structures and Algorithms) as a prerequisite."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming_basics",
+      "skill_label": "Object-Oriented Programming Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Властивості і методи ключових об'єктів",
+        "Класи, конструктори і прототипи"
+      ],
+      "evidence": [
+        "Inferred from Lectures 10 and 12 covering object properties/methods, classes, constructors, and prototypes building upon prior programming coursework."
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Комп'ютерний практикум №10. Створення БД для власного проєкту",
+        "Реляційні нереляційні бази даних",
+        "Інтерфейси взаємодії веб-застосувань з СКБД"
+      ],
+      "evidence": [
+        "Inferred because Lab 10 requires students to create a database for their own project while Lecture 16 allocates only a single lecture to DBMS interaction."
+      ]
+    },
+    {
+      "skill_id": "technical_english_reading",
+      "skill_label": "Technical English Reading",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Boris Cherny. Programming TypeScript",
+        "Heitor Ramon Ribeiro. Vue.js 3 Cookbook",
+        "Postman",
+        "Python (Flask)"
+      ],
+      "evidence": [
+        "Inferred from English-language supplementary literature in Section 4.2 and standard framework documentation for Vue.js, Flask, and Postman."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "http_and_web_architecture_fundamentals",
+      "skill_label": "Web Client-Server Architecture and HTTP Fundamentals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Клієнт-серверна архітектура веб. Ідентифікатори URI, URL, URN. Протокол HTTP. Структура запитів клієнта та відповідей сервера"
+      ],
+      "evidence": [
+        "Theme 1.1 and Lecture 1 establish client-server web architecture, URI/URL/URN identifiers, and HTTP request/response structures."
+      ]
+    },
+    {
+      "skill_id": "html_document_structuring_and_forms",
+      "skill_label": "HTML Document Structuring, Forms, and Input Validation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Елементи та атрибути HTML-документу",
+        "Основи HTML. Базові теги. Форми",
+        "Тема 2.2. Верифікація даних форм",
+        "Комп'ютерний практикум №1. Елементи та атрибути HTML-документу"
+      ],
+      "evidence": [
+        "Themes 1.2 and 2.2, Lectures 2-3 and 6, and Lab 1 train building structured HTML documents, semantic tags, web forms, and form data validation."
+      ]
+    },
+    {
+      "skill_id": "css_styling_and_responsive_layout",
+      "skill_label": "CSS Styling, Box Model, and Responsive Layout Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синтаксис CSS правила. Каскадування. Специфічність. Наслідування. Селектори. Модель контейнерів. Позиціонування",
+        "Верстка HTML-документу за макетом. Блочне оформлення структури сайту. Еластичний макет. Розробка «рідкого» макету",
+        "Комп'ютерний практикум №2. Синтаксис CSS; №3. Блочне оформлення структури сайту. Еластичний макет"
+      ],
+      "evidence": [
+        "Theme 1.3, Lectures 4-5, and Labs 2-3 train CSS selectors, cascading/specificity, box model, positioning, and mockup-based block, elastic, and fluid layouts."
+      ]
+    },
+    {
+      "skill_id": "css_animations",
+      "skill_label": "CSS Animations Development",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 2.3. Створення анімації за допомогою CSS",
+        "Анімація за допомогою CSS; Складна анімація за допомогою CSS",
+        "Комп'ютерний практикум №4. Анімація за допомогою CSS"
+      ],
+      "evidence": [
+        "Theme 2.3, Lectures 6-7, and Lab 4 cover creating simple and complex CSS animations."
+      ]
+    },
+    {
+      "skill_id": "javascript_programming_basics",
+      "skill_label": "Client-Side JavaScript Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 3.1. Основи мови програмування JavaScript",
+        "Способи функціонального застосування JavaScript у HTML-документі. Шаблони і регулярні вирази. Змінні, типи даних, простір імен, операнди, об'єкти, функції, класи, конструктори і прототипи",
+        "Комп'ютерний практикум №5. Застосування JavaScript у HTML-документі"
+      ],
+      "evidence": [
+        "Theme 3.1, Lectures 8-12, and Lab 5 train JavaScript syntax, types, regular expressions, functions, objects, classes, prototypes, and integration into HTML documents."
+      ]
+    },
+    {
+      "skill_id": "dom_manipulation",
+      "skill_label": "DOM Manipulation and Programmatic HTML Control",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 2.1. Програмне управління HTML-документом",
+        "Тема 3.2. Основи керування DOM",
+        "Комп'ютерний практикум №6. Програмне управління HTML-документом"
+      ],
+      "evidence": [
+        "Themes 2.1 and 3.2, Lectures 8-10, and Lab 6 train programmatic manipulation of HTML elements via the DOM."
+      ]
+    },
+    {
+      "skill_id": "vue_frontend_development",
+      "skill_label": "Vue.js Frontend Development and CRUD Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 4.1. Основи Vue.js; Тема 4.2. Виконання CRUD операцій на мові Vue.js",
+        "Комп'ютерний практикум №7. Основи Vue.js. Створення змінних, шаблони",
+        "Комп'ютерний практикум №9. Створення фронтенд частини власного проєкту"
+      ],
+      "evidence": [
+        "Themes 4.1-4.2, Lectures 11-12, Lab 7, and high-weight Lab 9 (4h, 15 points) require building Vue.js templates, reactive variables, CRUD interfaces, and the frontend of a custom project."
+      ]
+    },
+    {
+      "skill_id": "web_server_setup_and_configuration",
+      "skill_label": "Web Server Fundamentals and Configuration",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Тема 5.1. Веб-сервери та принципи їх роботи",
+        "Тема 5.2. Встановлення та конфігурування веб-сервера",
+        "Створення серверу"
+      ],
+      "evidence": [
+        "Themes 5.1-5.2 and Lecture 13 cover web server operating principles, installation, and configuration."
+      ]
+    },
+    {
+      "skill_id": "python_flask_backend_development",
+      "skill_label": "Server-Side Web Development with Python (Flask)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 5.3. Мова розроблення серверних сценаріїв Python (Flask)",
+        "Тема 5.4. Розробка сценаріїв обробки даних з файлів",
+        "Тема 5.5. Обробка GET та POST запитів",
+        "Комп'ютерний практикум №11. Написання бекенд частини власного проєкту"
+      ],
+      "evidence": [
+        "Themes 5.3-5.5, Lectures 13-14, and high-weight Lab 11 (4h, 15 points) require developing Python Flask backend routes, processing file data, handling GET/POST requests, and implementing the backend of a personal project."
+      ]
+    },
+    {
+      "skill_id": "api_testing_with_postman",
+      "skill_label": "HTTP API Testing with Postman",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Створення серверу, використання Postman для тестування"
+      ],
+      "evidence": [
+        "Lecture 13 explicitly introduces using Postman to test server endpoints and HTTP requests."
+      ]
+    },
+    {
+      "skill_id": "frontend_backend_integration",
+      "skill_label": "Frontend-Backend Integration and Route Wiring",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 5.7. Особливості взаємодії фронтенду та бекенду",
+        "Лекція 13-14. Взаємодія користувацького інтерфейсу та серверу, налаштування запитів; Під'єднання Vue застосунку до маршрутів серверу"
+      ],
+      "evidence": [
+        "Theme 5.7, Lectures 13-14, and the personal project labs (Labs 9 and 11) cover configuring client-server requests and connecting a Vue.js frontend to Python Flask server routes."
+      ]
+    },
+    {
+      "skill_id": "web_database_integration",
+      "skill_label": "Web Application Database Design and DBMS Integration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Тема 6.1 Інтерфейси взаємодії веб-застосувань з СКБД; Тема 6.2 Налагодження взаємодії веб-застосувань з СКБД",
+        "Лекція 16. Використання баз даних. Реляційні нереляційні бази даних. Безпека даних при використанні різних типів баз даних",
+        "Комп'ютерний практикум №10. Створення БД для власного проєкту"
+      ],
+      "evidence": [
+        "Themes 6.1-6.2, Lecture 16, and Lab 10 (4h) require creating a database for a personal web project, integrating web applications with relational/non-relational DBMS interfaces, debugging database connectivity, and considering data security."
+      ]
+    },
+    {
+      "skill_id": "web_application_design_and_prototyping",
+      "skill_label": "Full-Stack Web Application Requirements Analysis and Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПРН14. Демонструвати вміння аналізувати вимоги та розробляти веб-додатки, веб-сервіси, веб-сайти",
+        "Тема 5.6. Сучасні методології проектування та розробки веб-застосувань",
+        "Комп'ютерний практикум №8. Проектування власного застосунку"
+      ],
+      "evidence": [
+        "Section 1 (ПРН14), Theme 5.6, and Labs 8-11 require analyzing requirements, designing a custom web application architecture, and implementing its frontend, database, and backend."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain client-server web architecture, URI/URL/URN addressing, and HTTP request/response structures including GET and POST semantics.",
+      "Explain HTML document semantics, CSS cascade/specificity/inheritance/box-model rules, DOM hierarchy, and JavaScript language mechanics (types, scopes, functions, classes, constructors, prototypes).",
+      "Describe web server operating principles, modern web development methodologies, frontend-backend communication patterns, and relational versus non-relational DBMS integration and data security considerations."
+    ],
+    "practical_implementation": [
+      "Build structured HTML pages with validated forms, mockup-driven block/elastic/fluid CSS layouts, and simple and complex CSS animations.",
+      "Implement client-side interactivity using JavaScript, regular expressions, and DOM manipulation, and develop reactive CRUD frontend interfaces with Vue.js.",
+      "Configure a web server and write Python (Flask) backend services handling GET/POST requests, server-side file processing, and DBMS persistence.",
+      "Connect a Vue.js frontend to Python Flask server routes and verify API behavior using Postman."
+    ],
+    "analysis_validation": [
+      "Validate web form inputs, inspect HTTP endpoints via Postman, and debug frontend-to-backend and web-to-DBMS interactions.",
+      "Analyze user and system requirements prior to designing a custom full-stack web application."
+    ],
+    "architecture_design": [
+      "Design the architecture, data storage schema, frontend component structure, and backend routes of a custom full-stack web application (Labs 8-11)."
+    ],
+    "research_and_prototyping": [
+      "Prototype and deliver a complete personal full-stack web application spanning UI design, Vue.js frontend, database creation, and Python Flask backend."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "11 computer lab works (28 classroom hours total): 7 foundational skill labs (Labs 1-7) followed by a 4-stage personal full-stack project (Labs 8-11)",
+      "Two-stage lab defense requiring a pre-defense admission task, electronic protocol/report submission, and oral defense",
+      "1 Modular Control Work conducted in Lecture 15",
+      "Credit assessment (automatic credit for RD >= 60 with all tasks completed, or oral credit control work with 2 theoretical questions and 1 practical task)"
+    ],
+    "expected_artifacts": [
+      "HTML document with semantic elements, attributes, and forms (Lab 1)",
+      "CSS styled pages, block/elastic layouts, and CSS animations (Labs 2-4)",
+      "JavaScript and DOM manipulation scripts embedded in HTML pages (Labs 5-6)",
+      "Vue.js reactive templates and variable bindings (Lab 7)",
+      "Personal web application design specification (Lab 8)",
+      "Vue.js frontend implementation of the personal project (Lab 9, 15 points)",
+      "Database schema and setup for the personal project (Lab 10)",
+      "Python (Flask) backend implementation connected to the frontend and database (Lab 11, 15 points)",
+      "Formatted electronic lab protocols/reports for all 11 computer labs"
+    ],
+    "implementation_tasks": [
+      "Create HTML documents, apply CSS styling, build block/elastic layouts, and implement CSS animations (Labs 1-4)",
+      "Embed JavaScript logic and programmatically manipulate the HTML DOM (Labs 5-6)",
+      "Build reactive templates and variables in Vue.js (Lab 7)",
+      "Design a custom web application and implement its frontend, database, and backend layers (Labs 8-11)"
+    ],
+    "engineering_practices": [
+      "Staged full-stack software delivery (design -> frontend -> database -> backend integration)",
+      "Endpoint verification and request debugging with Postman",
+      "Client-side form validation and server-side request/file handling",
+      "Formal electronic lab protocol reporting and oral technical defense"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "javascript_programming_basics",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Client-Side JavaScript Programming",
+      "relation": "enables",
+      "reason": "Foundational programming concepts (variables, types, control flow, functions) directly enable learning JavaScript."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "python_flask_backend_development",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Server-Side Web Development with Python (Flask)",
+      "relation": "enables",
+      "reason": "Core programming proficiency enables developing Python Flask server scripts and file-processing handlers."
+    },
+    {
+      "from_id": "object_oriented_programming_basics",
+      "to_id": "javascript_programming_basics",
+      "from_label": "Object-Oriented Programming Basics",
+      "to_label": "Client-Side JavaScript Programming",
+      "relation": "supports",
+      "reason": "Basic OOP concepts support understanding JavaScript object properties, methods, classes, constructors, and prototypes."
+    },
+    {
+      "from_id": "http_and_web_architecture_fundamentals",
+      "to_id": "html_document_structuring_and_forms",
+      "from_label": "Web Client-Server Architecture and HTTP Fundamentals",
+      "to_label": "HTML Document Structuring, Forms, and Input Validation",
+      "relation": "supports",
+      "reason": "Understanding HTTP requests, responses, and URLs frames how HTML documents and forms communicate with web servers."
+    },
+    {
+      "from_id": "html_document_structuring_and_forms",
+      "to_id": "css_styling_and_responsive_layout",
+      "from_label": "HTML Document Structuring, Forms, and Input Validation",
+      "to_label": "CSS Styling, Box Model, and Responsive Layout Implementation",
+      "relation": "enables",
+      "reason": "HTML element trees and attributes provide the target structure styled via CSS selectors, box model rules, and layouts."
+    },
+    {
+      "from_id": "css_animations",
+      "to_id": "css_styling_and_responsive_layout",
+      "from_label": "CSS Animations Development",
+      "to_label": "CSS Styling, Box Model, and Responsive Layout Implementation",
+      "relation": "extends",
+      "reason": "Simple and complex CSS animations extend static CSS styling and positioning techniques."
+    },
+    {
+      "from_id": "javascript_programming_basics",
+      "to_id": "dom_manipulation",
+      "from_label": "Client-Side JavaScript Programming",
+      "to_label": "DOM Manipulation and Programmatic HTML Control",
+      "relation": "enables",
+      "reason": "JavaScript syntax, functions, and object methods enable programmatically querying and updating the HTML DOM."
+    },
+    {
+      "from_id": "dom_manipulation",
+      "to_id": "vue_frontend_development",
+      "from_label": "DOM Manipulation and Programmatic HTML Control",
+      "to_label": "Vue.js Frontend Development and CRUD Operations",
+      "relation": "supports",
+      "reason": "Understanding imperative DOM updates provides context for declarative template rendering and reactive CRUD operations in Vue.js."
+    },
+    {
+      "from_id": "web_server_setup_and_configuration",
+      "to_id": "python_flask_backend_development",
+      "from_label": "Web Server Fundamentals and Configuration",
+      "to_label": "Server-Side Web Development with Python (Flask)",
+      "relation": "supports",
+      "reason": "Understanding web server configuration and HTTP routing supports building Python Flask backend services."
+    },
+    {
+      "from_id": "python_flask_backend_development",
+      "to_id": "api_testing_with_postman",
+      "from_label": "Server-Side Web Development with Python (Flask)",
+      "to_label": "HTTP API Testing with Postman",
+      "relation": "applies_to",
+      "reason": "Postman is used to send GET/POST requests and verify the behavior of Flask server routes."
+    },
+    {
+      "from_id": "vue_frontend_development",
+      "to_id": "frontend_backend_integration",
+      "from_label": "Vue.js Frontend Development and CRUD Operations",
+      "to_label": "Frontend-Backend Integration and Route Wiring",
+      "relation": "enables",
+      "reason": "Building Vue.js templates and CRUD views enables wiring the frontend to backend HTTP routes."
+    },
+    {
+      "from_id": "python_flask_backend_development",
+      "to_id": "frontend_backend_integration",
+      "from_label": "Server-Side Web Development with Python (Flask)",
+      "to_label": "Frontend-Backend Integration and Route Wiring",
+      "relation": "enables",
+      "reason": "Implementing Flask GET/POST routes provides the server endpoints consumed by the Vue.js client."
+    },
+    {
+      "from_id": "database_fundamentals",
+      "to_id": "web_database_integration",
+      "from_label": "Database Fundamentals",
+      "to_label": "Web Application Database Design and DBMS Integration",
+      "relation": "supports",
+      "reason": "Prior database fundamentals support designing a project database in Lab 10 and integrating it with a web backend."
+    },
+    {
+      "from_id": "web_database_integration",
+      "to_id": "web_application_design_and_prototyping",
+      "from_label": "Web Application Database Design and DBMS Integration",
+      "to_label": "Full-Stack Web Application Requirements Analysis and Design",
+      "relation": "culminates_in",
+      "reason": "Database creation, frontend construction, and backend scripting culminate in delivering a complete custom web application in Labs 8-11."
+    },
+    {
+      "from_id": "frontend_backend_integration",
+      "to_id": "web_application_design_and_prototyping",
+      "from_label": "Frontend-Backend Integration and Route Wiring",
+      "to_label": "Full-Stack Web Application Requirements Analysis and Design",
+      "relation": "culminates_in",
+      "reason": "Connecting the Vue.js frontend to Flask backend endpoints completes the end-to-end personal web project."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Client-server web architecture, URI/URL/URN identifiers, HTTP GET/POST mechanics, and web server operating principles.",
+      "How HTML semantics, CSS cascade/box model/animations, JavaScript objects/prototypes, and the DOM work together in browsers.",
+      "How reactive Vue.js frontends communicate with Python (Flask) backend routes and interface with relational or non-relational databases."
+    ],
+    "what_student_can_build": [
+      "Responsive block, elastic, and fluid HTML/CSS web pages with validated forms and CSS animations.",
+      "Interactive JavaScript DOM scripts and reactive Vue.js CRUD frontend applications.",
+      "Python (Flask) backend web services handling GET/POST requests, server-side files, and database connectivity for a custom full-stack project."
+    ],
+    "what_student_can_apply": [
+      "Full-stack web application design and implementation workflows from requirements analysis through frontend, database, and backend delivery.",
+      "API route verification using Postman and debugging practices for client-server and web-to-DBMS integration."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course trains students to analyze requirements and build web applications, web services, and web interfaces integrating external data.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Section 1 (Competencies and Outcomes)",
+      "evidence_text": "ФК17: здатність застосовувати технології та інструментальні засоби для розроблення веб-застосувань, веб-сервісів, веб-сайтів та веб-інтерфейсів з інтеграцією зовнішніх даних і програмних продуктів. ПРН14: Демонструвати вміння аналізувати вимоги та розробляти веб-додатки, веб-сервіси, веб-сайти з використанням базових принципів, сучасних технологій та мов програмування."
+    },
+    {
+      "claim": "Explicit prerequisites are Programming Part 1 (Programming Fundamentals), Programming Part 2 (Data Structures and Algorithms), and Programming Coursework.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Section 2 (Prerequisites and Postrequisites)",
+      "evidence_text": "Пререквізити: Програмування. Частина 1. Основи програмування, Програмування. Частина 2. Структури даних та алгоритми, Програмування. Курсова робота."
+    },
+    {
+      "claim": "TypeScript, Angular, React, and Redux appear only in supporting literature rather than the core course lectures or labs.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Section 4.2 (Supporting Literature)",
+      "evidence_text": "4.2. Допоміжна: Boris Cherny. Programming TypeScript; Learning Angular 10 and TypeScript; Vue.js 3 Cookbook (with TypeScript); Functional Architecture with React and Redux."
+    },
+    {
+      "claim": "Section 1 (Lectures 1-7, Labs 1-4) covers client-server web architecture, HTTP, HTML elements and forms, form validation, CSS syntax/cascade/box model/elastic and liquid layouts, and simple/complex CSS animations.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Sections 3 and 5 (Lectures 1-7, Labs 1-4)",
+      "evidence_text": "Лекції 1-7 та КП 1-4: Клієнт-серверна архітектура веб, URI/URL/URN, HTTP; елементи та атрибути HTML, базові теги, форми, верифікація даних форм; синтаксис CSS, каскадування, специфічність, селектори, модель контейнерів, блочне оформлення, еластичний та «рідкий» макети; проста та складна анімація за допомогою CSS."
+    },
+    {
+      "claim": "Section 2 (Lectures 8-12, Labs 5-7) covers JavaScript programming, regular expressions, DOM manipulation, and Vue.js templates, variables, functions, classes/prototypes, and CRUD operations.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Sections 3 and 5 (Lectures 8-12, Labs 5-7)",
+      "evidence_text": "Лекції 8-12 та КП 5-7: Основи JavaScript, шаблони і регулярні вирази, змінні, типи даних, простір імен, основи керування DOM, програмне управління HTML-документом; основи Vue.js, створення змінних, шаблони, функції, класи/конструктори/прототипи, виконання CRUD операцій на Vue.js."
+    },
+    {
+      "claim": "Section 3 (Lectures 13-14 and 16, Labs 8-11) covers web servers, Python (Flask) backend scripting, Postman testing, file processing, GET/POST handling, connecting Vue.js to server routes, DBMS interfaces, and a 4-lab personal full-stack project.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Sections 3 and 5 (Lectures 13-16, Labs 8-11)",
+      "evidence_text": "Лекції 13-14, 16 та КП 8-11: Веб-сервери, Python (Flask), використання Postman для тестування, обробка даних з файлів, GET та POST запити, під'єднання Vue застосунку до маршрутів серверу, інтерфейси взаємодії з СКБД (реляційні/нереляційні БД); КП 8-11: Проектування власного застосунку, Створення фронтенд частини, Створення БД, Написання бекенд частини власного проєкту."
+    },
+    {
+      "claim": "Assessment combines 11 two-stage defended computer labs (75 points, with Labs 9 and 11 weighted at 15 points each), 1 Modular Control Work (25 points), and an oral credit or automatic credit.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf — Sections 7 and 8",
+      "evidence_text": "Виконання та захист 11 комп'ютерних практикумів (9 робіт по 5 балів + роботи 9 та 11 по 15 балів = 75 балів; допуск + електронний протокол + захист); МКР (25 балів); АвтоЗалік від 60 балів або усний залік із двох теоретичних та одного практичного завдання."
+    }
+  ],
+  "confidence": "medium"
+}

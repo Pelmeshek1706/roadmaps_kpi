@@ -1,0 +1,572 @@
+{
+  "status": "ok",
+  "course_name": "History of Science and Technology",
+  "course_profile": {
+    "one_sentence_summary": "A mandatory first-year humanities course covering the genesis, patterns, and milestones in the development of world science and technology from prehistory to the 21st century, integrated with global historical and cultural processes.",
+    "short_summary": "The course combines humanitarian and natural-science perspectives to trace the evolution of scientific knowledge and technological achievement across three macro-epochs: agrarian (prehistory through the Early Modern period), industrial (mid-18th to early 20th century), and informational (1920s to present). Students engage through lectures, seminars with oral presentations and discussions, modular tests, and independent research. The course is designed to develop a scientific worldview, historical-critical thinking, and awareness of the role of science and engineering in societal development, including the history of engineering education and KPI itself.",
+    "discipline_positioning": [
+      "General education / humanities cycle for all bachelor programs at KPI",
+      "Interdisciplinary: bridges humanities, natural sciences, and engineering history",
+      "Normative (mandatory) discipline, 1st year, 2 ECTS credits"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "history_of_science",
+      "domain_label": "History of Science",
+      "score": 0.95
+    },
+    {
+      "domain_id": "history_of_technology",
+      "domain_label": "History of Technology",
+      "score": 0.90
+    },
+    {
+      "domain_id": "philosophy_of_science",
+      "domain_label": "Philosophy and Methodology of Science",
+      "score": 0.35
+    },
+    {
+      "domain_id": "general_history",
+      "domain_label": "General History",
+      "score": 0.30
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on the full official syllabus (19 pages) which includes course description, learning outcomes, detailed lecture and seminar plans with sub-topics, assessment criteria, exam question lists, and modular test descriptions. The document is comprehensive for a syllabus-level extraction. No separate lab or lecture materials were available."
+  },
+  "discipline_tags": [
+    "History of Science",
+    "History of Technology",
+    "History of Engineering",
+    "Philosophy of Science",
+    "Science and Society",
+    "History of Engineering Education",
+    "Ukrainian Science History",
+    "Industrial Revolution History",
+    "Information Age History"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "periodization of science and technology history",
+      "scientific worldview formation",
+      "scientific revolutions",
+      "industrial revolution",
+      "scientific-technical revolution",
+      "information society",
+      "classical vs non-classical science",
+      "humanization of scientific-technical knowledge"
+    ],
+    "methods_models": [
+      "comparative-historical method",
+      "source analysis methodology",
+      "historiography of science and technology",
+      "periodization models"
+    ],
+    "data_modalities": [
+      "historical sources and documents",
+      "scientific literature and textbooks",
+      "archival materials"
+    ],
+    "problem_types": [
+      "historical analysis of scientific discoveries",
+      "comparative analysis of technological developments across civilizations",
+      "impact assessment of science and technology on society and ecology",
+      "tracing evolution of engineering disciplines"
+    ],
+    "application_domains": [
+      "ancient civilizations technology",
+      "medieval manufacturing and crafts",
+      "industrial-era engineering",
+      "20th century physics and electronics",
+      "space exploration",
+      "computer technology evolution",
+      "energy systems development",
+      "military technology history",
+      "engineering education history"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Moodle",
+      "Google Classroom",
+      "Google Meet",
+      "Zoom"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_world_history",
+      "skill_label": "Secondary-school-level World History",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з всесвітньої історії"
+      ],
+      "evidence": [
+        "Syllabus explicitly states prerequisites are basic knowledge of world history acquired in secondary education."
+      ]
+    },
+    {
+      "skill_id": "secondary_school_history_of_ukraine",
+      "skill_label": "Secondary-school-level History of Ukraine",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з історії України"
+      ],
+      "evidence": [
+        "Explicitly listed as a prerequisite alongside world history."
+      ]
+    },
+    {
+      "skill_id": "secondary_school_natural_sciences",
+      "skill_label": "Secondary-school-level Natural Sciences",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "базові знання з інших гуманітарних, природничих й точних дисциплін, набутих в межах загальної середньої освіти"
+      ],
+      "evidence": [
+        "Syllabus mentions basic knowledge from natural and exact sciences obtained in secondary school as a foundation."
+      ]
+    },
+    {
+      "skill_id": "academic_reading_ukrainian",
+      "skill_label": "Academic Reading in Ukrainian",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "опрацювати заплановану базову та допоміжну літературу"
+      ],
+      "evidence": [
+        "Students are expected to independently study Ukrainian-language textbooks and historical sources for seminar preparation."
+      ]
+    },
+    {
+      "skill_id": "oral_presentation_skills",
+      "skill_label": "Basic Oral Presentation Skills",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "готують доповіді",
+        "доповіді бажано супроводжувати власноруч підготовленими презентаціями"
+      ],
+      "evidence": [
+        "Seminars require students to prepare and deliver oral reports with presentations; some baseline ability to present is assumed."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "periodization_of_science_and_technology",
+      "skill_label": "Periodization of Science and Technology History",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основні етапи, процеси і події з історії розвитку науки і техніки від найдавніших часів до сьогодення",
+        "Порівняйте основні версії періодизації історії науки і техніки"
+      ],
+      "evidence": [
+        "Course goal explicitly targets forming understanding of main stages and processes. Exam questions require comparing periodization models."
+      ]
+    },
+    {
+      "skill_id": "historical_source_analysis",
+      "skill_label": "Historical Source Analysis for Science and Technology",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "сформувати у студентів вміння працювати з історичною, суспільно-політичною, науковою та навчально-методичною літературою",
+        "Охарактеризуйте джерельну базу історії науки і техніки"
+      ],
+      "evidence": [
+        "Seminar objectives explicitly aim to develop skills in working with historical and scientific literature. Exam questions require characterizing the source base."
+      ]
+    },
+    {
+      "skill_id": "comparative_historical_analysis_of_civilizations",
+      "skill_label": "Comparative Historical Analysis of Civilizations' S&T Achievements",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "порівняльний аналіз науково-технічних досягнень давніх цивілізацій Єгипту і Межиріччя",
+        "Порівняйте підходи до розвитку наукових знань у християнському та мусульманському світі",
+        "Користуючись порівняльно-історичним методом"
+      ],
+      "evidence": [
+        "Multiple exam questions explicitly demand comparative analysis across civilizations and epochs using comparative-historical methodology."
+      ]
+    },
+    {
+      "skill_id": "understanding_scientific_revolutions",
+      "skill_label": "Understanding Scientific Revolutions and Paradigm Shifts",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "наукової революції ХVІІ ст.",
+        "різниця між некласичною та класичною наукою",
+        "структуру, періодизацію і основні наслідки науково-технічної революції"
+      ],
+      "evidence": [
+        "Exam questions require explaining the 17th-century scientific revolution, differentiating classical and non-classical science, and analyzing the structure and consequences of the S&T revolution."
+      ]
+    },
+    {
+      "skill_id": "industrial_revolution_analysis",
+      "skill_label": "Analysis of the Industrial Revolution and Industrialization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Причини, початок та етапи промислової революції кінця XVIII – 70-х рр. ХІХ ст.",
+        "що спричинило промисловий переворот ХVІІІ—ХІХ ст.",
+        "порівняльну характеристику машинного та мануфактурного виробництва"
+      ],
+      "evidence": [
+        "Dedicated lecture theme and multiple exam questions on causes, stages, and consequences of the industrial revolution."
+      ]
+    },
+    {
+      "skill_id": "modern_st_trends_assessment",
+      "skill_label": "Assessment of 20th-21st Century S&T Development Trends",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розвиток науки і техніки у другій половині ХХ – на початку ХХІ ст.",
+        "Розвиток комп'ютерної техніки та цифрових технологій",
+        "Сучасні космічні програми",
+        "інформаційного суспільства"
+      ],
+      "evidence": [
+        "Section 3 of the course and multiple exam questions address information society, computing, space, and ecological transport in modern era."
+      ]
+    },
+    {
+      "skill_id": "argumentation_and_discussion",
+      "skill_label": "Argumentation and Discussion on Historical-Scientific Topics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "формулювати та відстоювати свою позицію, брати активну участь у дискусії",
+        "робити науково обґрунтовані оцінки досягненням минулого"
+      ],
+      "evidence": [
+        "Seminar objectives explicitly state skills in formulating and defending positions, participating in discussions, and making evidence-based evaluations."
+      ]
+    },
+    {
+      "skill_id": "academic_presentation_preparation",
+      "skill_label": "Preparation of Academic Presentations and Reports",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "готують доповіді за власним планом на основі вивчення джерел та літератури",
+        "доповіді бажано супроводжувати власноруч підготовленими презентаціями"
+      ],
+      "evidence": [
+        "Every seminar session requires preparation of a report based on independent source study, ideally accompanied by a self-made presentation."
+      ]
+    },
+    {
+      "skill_id": "science_technology_ecology_nexus",
+      "skill_label": "Understanding the Nexus of S&T Progress and Ecology",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "позитивні та негативні впливи науково-технічного прогресу на екосистему",
+        "ефективності основних міжнародних природозахисних програм"
+      ],
+      "evidence": [
+        "Exam questions on positive/negative ecological impacts of S&T progress and evaluation of international environmental programs."
+      ]
+    },
+    {
+      "skill_id": "engineering_education_history",
+      "skill_label": "Knowledge of Engineering Education History including KPI",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Історія виникнення та розвитку інженерної освіти і технічних наук",
+        "КПІ ім. Ігоря Сікорського: історія та сучасність"
+      ],
+      "evidence": [
+        "Dedicated lecture (Theme 3.3) and exam questions cover the origins of engineering education, technical universities in Ukraine, and KPI history."
+      ]
+    },
+    {
+      "skill_id": "ukrainian_science_contribution_assessment",
+      "skill_label": "Assessment of Ukraine's Contributions to Science and Technology",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Особливості розвитку історико-наукових та історико-технічних досліджень в Україні",
+        "науково-технічного розвитку України в ринкових умовах",
+        "міжнародну співпрацю України у сфері науки і техніки"
+      ],
+      "evidence": [
+        "Multiple seminar self-study tasks and exam questions focus specifically on Ukrainian science history, computing in Ukraine, and international S&T cooperation."
+      ]
+    },
+    {
+      "skill_id": "critical_evaluation_historical_events",
+      "skill_label": "Critical Evaluation and Generalization of Historical Events",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "узагальнювати, критично осмислювати та адекватно оцінювати нагромаджений в історії зарубіжний та вітчизняний історико-культурний досвід",
+        "Дайте аргументовану оцінку"
+      ],
+      "evidence": [
+        "Seminar objectives and numerous exam questions require students to generalize, critically evaluate, and provide reasoned assessments of historical events and figures."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the main stages, processes, and events in the history of science and technology from prehistory to the present",
+      "Comprehend science and technology as an integral historical-cultural phenomenon",
+      "Distinguish between classical and non-classical science paradigms",
+      "Understand the periodization of scientific and technological revolutions",
+      "Know the structure and consequences of the scientific-technical revolution"
+    ],
+    "practical_implementation": [
+      "Prepare and deliver oral reports with self-made presentations based on independent source study",
+      "Work with historical, socio-political, and scientific literature to construct reasoned arguments"
+    ],
+    "analysis_validation": [
+      "Perform comparative-historical analysis of S&T achievements across different civilizations and epochs",
+      "Critically evaluate the positive and negative impacts of S&T progress on society and ecology",
+      "Provide evidence-based assessments of historical events and contributions of specific scientists and inventors"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Conduct independent research on historical-scientific topics for conference thesis preparation",
+      "Identify and evaluate the reliability of historical sources"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 seminar sessions with oral reports and discussions (biweekly)",
+      "3-part modular test (МКР) covering each of the three course sections",
+      "3 express-control written tasks or tests during lectures (5-10 min each)",
+      "Independent self-study with recommended literature"
+    ],
+    "expected_artifacts": [
+      "Oral seminar reports (доповіді) with optional presentation slides",
+      "Written modular control work (3 parts)",
+      "Written express-control responses",
+      "Optional: conference theses for the annual student conference on Ukrainian history, culture, and memory",
+      "Optional: essay based on a recommended film"
+    ],
+    "implementation_tasks": [
+      "Prepare source-based reports addressing 3-4 thematic questions per seminar",
+      "Participate in seminar discussions and respond to questions from peers and instructor",
+      "Independently study assigned pages from base and supplementary textbooks",
+      "Write modular tests covering lecture material from each of the three course sections"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "secondary_school_world_history",
+      "to_id": "periodization_of_science_and_technology",
+      "from_label": "Secondary-school-level World History",
+      "to_label": "Periodization of Science and Technology History",
+      "relation": "enables",
+      "reason": "Basic world history knowledge provides the chronological framework needed to learn S&T periodization."
+    },
+    {
+      "from_id": "periodization_of_science_and_technology",
+      "to_id": "comparative_historical_analysis_of_civilizations",
+      "from_label": "Periodization of Science and Technology History",
+      "to_label": "Comparative Historical Analysis of Civilizations' S&T",
+      "relation": "supports",
+      "reason": "Understanding periodization is foundational to performing cross-civilization comparative analysis."
+    },
+    {
+      "from_id": "historical_source_analysis",
+      "to_id": "argumentation_and_discussion",
+      "from_label": "Historical Source Analysis",
+      "to_label": "Argumentation and Discussion",
+      "relation": "enables",
+      "reason": "Ability to work with historical sources is required to construct evidence-based arguments in seminar discussions."
+    },
+    {
+      "from_id": "historical_source_analysis",
+      "to_id": "critical_evaluation_historical_events",
+      "from_label": "Historical Source Analysis",
+      "to_label": "Critical Evaluation of Historical Events",
+      "relation": "enables",
+      "reason": "Source analysis skills are prerequisite for making critically reasoned evaluations of past events."
+    },
+    {
+      "from_id": "industrial_revolution_analysis",
+      "to_id": "modern_st_trends_assessment",
+      "from_label": "Analysis of the Industrial Revolution",
+      "to_label": "Assessment of 20th-21st Century S&T Trends",
+      "relation": "supports",
+      "reason": "Understanding the industrial revolution provides context for analyzing subsequent S&T revolutions and the information age."
+    },
+    {
+      "from_id": "understanding_scientific_revolutions",
+      "to_id": "modern_st_trends_assessment",
+      "from_label": "Understanding Scientific Revolutions",
+      "to_label": "Assessment of Modern S&T Trends",
+      "relation": "supports",
+      "reason": "Knowledge of paradigm shifts (classical vs non-classical science) informs evaluation of contemporary S&T developments."
+    },
+    {
+      "from_id": "comparative_historical_analysis_of_civilizations",
+      "to_id": "critical_evaluation_historical_events",
+      "from_label": "Comparative Analysis of Civilizations",
+      "to_label": "Critical Evaluation of Historical Events",
+      "relation": "extends",
+      "reason": "Comparative skills across civilizations deepen the ability to critically evaluate specific historical events and contributions."
+    },
+    {
+      "from_id": "modern_st_trends_assessment",
+      "to_id": "science_technology_ecology_nexus",
+      "from_label": "Assessment of Modern S&T Trends",
+      "to_label": "S&T and Ecology Nexus",
+      "relation": "applies_to",
+      "reason": "Understanding current S&T trends is applied to assess ecological consequences and evaluate environmental protection programs."
+    },
+    {
+      "from_id": "modern_st_trends_assessment",
+      "to_id": "ukrainian_science_contribution_assessment",
+      "from_label": "Assessment of Modern S&T Trends",
+      "to_label": "Assessment of Ukraine's S&T Contributions",
+      "relation": "applies_to",
+      "reason": "General understanding of modern S&T trends provides context for evaluating Ukraine's specific contributions and international cooperation."
+    },
+    {
+      "from_id": "academic_reading_ukrainian",
+      "to_id": "historical_source_analysis",
+      "from_label": "Academic Reading in Ukrainian",
+      "to_label": "Historical Source Analysis",
+      "relation": "requires",
+      "reason": "Reading academic Ukrainian texts is a prerequisite for performing historical source analysis in this course."
+    },
+    {
+      "from_id": "argumentation_and_discussion",
+      "to_id": "academic_presentation_preparation",
+      "from_label": "Argumentation and Discussion",
+      "to_label": "Academic Presentation Preparation",
+      "relation": "supports",
+      "reason": "Discussion and argumentation skills directly support the quality of oral report preparation and delivery at seminars."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The main stages and driving forces in the evolution of science and technology from prehistory through the information age",
+      "How scientific revolutions and paradigm shifts (classical to non-classical science) have shaped modern knowledge",
+      "The role of the industrial revolution, electrification, and the digital revolution in societal transformation",
+      "The place of Ukrainian scientists and institutions (including KPI) in the global history of S&T"
+    ],
+    "what_student_can_build": [
+      "Source-based oral presentations with self-made visual aids on historical-scientific topics",
+      "Written analytical responses to complex historical-evaluative questions for modular tests and exams"
+    ],
+    "what_student_can_apply": [
+      "Comparative-historical method to analyze S&T achievements across different civilizations and epochs",
+      "Critical evaluation of historical events to form and defend an evidence-based position in discussions",
+      "Understanding of S&T history to assess contemporary technological trends, ecological impacts, and Ukraine's role in international scientific cooperation"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course is a mandatory 1st-year general-education discipline for all specialties at KPI, 2 ECTS credits.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Статус дисципліни: Нормативна. Рік підготовки, семестр: 1 курс, осінній/весняний семестр. Обсяг дисципліни: 2 кредити ЄКТС / 60 год."
+    },
+    {
+      "claim": "Prerequisites are limited to secondary-school knowledge; no university-level prerequisites.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Пререквізити – навчальна дисципліна викладається в 1-му (2-му) семестрі 1-го курсу навчання... та не залежить від інших навчальних дисциплін. Основою вивчення є базові знання з всесвітньої історії, історії України та інших гуманітарних, природничих й точних дисциплін, набутих в межах загальної середньої освіти."
+    },
+    {
+      "claim": "Course covers three macro-epochs: agrarian, industrial, and informational.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Розділ 1. Історичні аспекти розвитку науки і техніки в аграрну епоху. Розділ 2. Наукова думка і технологічні можливості людства в індустріальну епоху. Розділ 3. Визначальні тенденції розвитку науки і техніки в інформаційну епоху."
+    },
+    {
+      "claim": "Seminars require oral reports with presentations and active discussion participation.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Очікується, що студенти підготовлять доповідь / презентацію, висловлять власну думку з обґрунтуванням наступних питань... готують доповіді за власним планом на основі вивчення джерел та літератури з обов'язковим посиланням на них."
+    },
+    {
+      "claim": "Assessment: 64% seminars, 21% modular control, 15% express controls.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Робота на семінарських заняттях: 64%, ваговий бал 8, кількість 8. Модульна контрольна робота: 21%. Контроль залишкових знань на лекційних заняттях: 15%."
+    },
+    {
+      "claim": "Exam questions require comparative-historical analysis and evidence-based argumentation.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Зробіть порівняльний аналіз науково-технічних досягнень давніх цивілізацій Єгипту і Межиріччя. Дайте аргументовану оцінку... Користуючись порівняльно-історичним методом, виявіть нові риси..."
+    },
+    {
+      "claim": "Course explicitly addresses history of computing, space exploration, information society, and engineering education.",
+      "source_type": "syllabus",
+      "source_title": "Силабус Історія науки і техніки",
+      "evidence_text": "Тема 3.2. Розвиток науки і техніки у другій половині ХХ – на початку ХХІ ст.: Електротехніка та зв'язок. Комп'ютерні системи. Тема 3.3 Історія виникнення та розвитку інженерної освіти і технічних наук."
+    }
+  ],
+  "confidence": "high"
+}

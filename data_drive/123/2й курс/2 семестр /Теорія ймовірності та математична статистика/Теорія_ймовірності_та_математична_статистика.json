@@ -1,0 +1,464 @@
+{
+  "status": "ok",
+  "course_name": "Probability Theory and Mathematical Statistics",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course covering probability, random processes, queuing theory, and mathematical statistics, tailored for modeling and analyzing computer engineering systems.",
+    "short_summary": "This course provides computer engineering students with rigorous mathematical tools to model uncertainty and analyze data. It covers fundamental probability theory, random variables and distributions, Markov processes, queuing systems (M/M/1), statistical inference, hypothesis testing, and regression analysis. A strong emphasis is placed on applying these concepts to evaluate the reliability of hardware, optimize computational processes, and develop algorithms for statistical data processing.",
+    "discipline_positioning": [
+      "Applied Mathematics",
+      "Computer Engineering Fundamentals",
+      "Data Analysis Foundations"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "probability_and_statistics",
+      "domain_label": "Probability and Statistics",
+      "score": 1.0
+    },
+    {
+      "domain_id": "computer_engineering",
+      "domain_label": "Computer Engineering",
+      "score": 0.8
+    },
+    {
+      "domain_id": "systems_modeling",
+      "domain_label": "Systems Modeling",
+      "score": 0.7
+    },
+    {
+      "domain_id": "data_science_foundations",
+      "domain_label": "Data Science Foundations",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction based entirely on the provided official course syllabus (Силабус), which includes detailed topic breakdowns, lecture plans, practical class topics, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Probability Theory",
+    "Mathematical Statistics",
+    "Stochastic Processes",
+    "Queuing Theory",
+    "Information Theory"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Probability axioms",
+      "Random variables",
+      "Probability distributions",
+      "Central Limit Theorem",
+      "Confidence intervals",
+      "Statistical hypotheses",
+      "Entropy"
+    ],
+    "methods_models": [
+      "Bayes' theorem",
+      "Bernoulli trials",
+      "Poisson process",
+      "Markov chains",
+      "M/M/1 queuing models",
+      "Linear and nonlinear regression",
+      "Neyman-Pearson lemma"
+    ],
+    "data_modalities": [
+      "Discrete event streams",
+      "Continuous numerical data",
+      "Experimental measurements",
+      "System performance metrics"
+    ],
+    "problem_types": [
+      "System reliability evaluation",
+      "Queue length and delay estimation",
+      "Measurement error evaluation",
+      "Statistical decision making",
+      "Data encoding optimization"
+    ],
+    "application_domains": [
+      "Computer system reliability",
+      "Network routing and queuing",
+      "Software diagnostics",
+      "Cybersecurity (anomaly detection)",
+      "Data compression"
+    ],
+    "engineering_aspects": [
+      "Mathematical modeling of hardware/software",
+      "Algorithm design for stochastic computation",
+      "Statistical experiment design",
+      "Random variable generation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "MathCAD"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "differential_calculus",
+      "skill_label": "Differential Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вища математика: диференціальні обчислення"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах 'Вища математика: диференціальні обчислення, лінійна алгебра'"
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійна алгебра"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах 'Вища математика: диференціальні обчислення, лінійна алгебра'"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "Навчальною базою курсу є обсяг математичних знань, який відповідає вимогам курсів ... 'Дискретна математика'"
+      ]
+    },
+    {
+      "skill_id": "basic_programming",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах ... 'Програмування'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "probability_computation",
+      "skill_label": "Probability Computation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обчислювати їх ймовірність",
+        "формула повної ймовірності",
+        "формула Бейеса",
+        "формула Бернуллі"
+      ],
+      "evidence": [
+        "самостійно проводити аналіз випадкових подій, обчислювати їх ймовірність"
+      ]
+    },
+    {
+      "skill_id": "probability_distribution_analysis",
+      "skill_label": "Probability Distribution Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналізувати дискретні та неперервні випадкові величини",
+        "законами розподілу",
+        "нормальний закон розподілу"
+      ],
+      "evidence": [
+        "обчислювати ймовірносні характеристики величин з різними законами розподілу"
+      ]
+    },
+    {
+      "skill_id": "queuing_system_modeling",
+      "skill_label": "Queuing System Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії масового обслуговування",
+        "системи масового обслуговування",
+        "середньої довжини черги"
+      ],
+      "evidence": [
+        "самостійно застосовувати математичний апарат теорії масового обслуговування для аналізу характеристик процесів обробки інформації в комп'ютерних системах"
+      ]
+    },
+    {
+      "skill_id": "markov_process_analysis",
+      "skill_label": "Markov Process Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "випадкові процеси Маркова",
+        "марківські ланцюги"
+      ],
+      "evidence": [
+        "визначати параметри перехідного процесу та стаціонарні характеристики дискретних і неперервних випадкових процесів Маркова"
+      ]
+    },
+    {
+      "skill_id": "statistical_inference",
+      "skill_label": "Statistical Inference",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "статистичної обробки результатів вимірювань",
+        "перевірки гіпотез",
+        "довірча ймовірність",
+        "довірчий інтервал"
+      ],
+      "evidence": [
+        "самостійно проводити оцінювання відповідності результатів вимірювань теоретичним розподіленням"
+      ]
+    },
+    {
+      "skill_id": "regression_and_correlation_analysis",
+      "skill_label": "Regression and Correlation Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "кореляційного та регресійного аналізу",
+        "лінійна та нелінійна регресія"
+      ],
+      "evidence": [
+        "проводити кореляційних та регресивний аналіз",
+        "методика відтворення лінійної регресійної залежності для багатьох змінних"
+      ]
+    },
+    {
+      "skill_id": "statistical_decision_making",
+      "skill_label": "Statistical Decision Making",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "прийняття рішень в умовах статистичної невизначеності",
+        "методика Неймана-Пірсона"
+      ],
+      "evidence": [
+        "застосовувати методи прийняття рішень в умовах статистичної невизначеності"
+      ]
+    },
+    {
+      "skill_id": "information_theory_basics",
+      "skill_label": "Information Theory Basics",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії інформації",
+        "ентропії",
+        "кодування даних"
+      ],
+      "evidence": [
+        "визначати кількісні характеристики інформації, проводити оптимізацію кодування даних"
+      ]
+    },
+    {
+      "skill_id": "stochastic_algorithm_development",
+      "skill_label": "Stochastic Algorithm Development",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробляти програми розв'язання наукових та технічних обчислень",
+        "програми генерації випадкових величин"
+      ],
+      "evidence": [
+        "самостійно розробляти програми розв'язання наукових та технічних обчислень, пов'язаних з випадковими подіями, величинами і процесами"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Master the fundamental axioms and theorems of probability theory.",
+      "Understand discrete and continuous random variables, probability distributions, and the Central Limit Theorem.",
+      "Comprehend the mathematical foundations of statistical inference, hypothesis testing, and regression models.",
+      "Understand discrete and continuous Markov processes and the principles of queuing theory.",
+      "Grasp the basic quantitative measures of information and entropy."
+    ],
+    "practical_implementation": [
+      "Calculate probabilities for complex events using combinatorial analysis, Bayes' theorem, and probability distributions.",
+      "Develop programs to simulate random variables and stochastic processes.",
+      "Calculate stationary probabilities and transition characteristics for Markov chains.",
+      "Determine queuing system metrics such as average queue length and expected delay."
+    ],
+    "analysis_validation": [
+      "Evaluate the reliability and performance characteristics of computer hardware and software components.",
+      "Process experimental measurement data to extract valid statistical bounds (confidence intervals).",
+      "Test statistical hypotheses regarding the homogeneity of samples and distributional fit using Kolmogorov, Wilcoxon, and Neyman-Pearson methodologies.",
+      "Evaluate statistical errors of the first and second kind in decision-making contexts."
+    ],
+    "architecture_design": [
+      "Build regression models to forecast computational process behaviors.",
+      "Optimize data encoding processes based on information-theoretic metrics.",
+      "Model computer networks and data processing pipelines using multiple-stream queuing system formulations."
+    ],
+    "research_and_prototyping": [
+      "Apply statistical decision theory for diagnostic tasks like detecting hardware failures or identifying anomalous behavior (e.g., hacker attacks or malware)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Problem-solving sessions (Практичні заняття)",
+      "Mathematical modeling exercises",
+      "Programming tasks for stochastic simulation"
+    ],
+    "expected_artifacts": [
+      "Mathematical calculations and proofs",
+      "Statistical hypotheses evaluations",
+      "Queuing system characteristic computations",
+      "Software programs for generating distinct random variables"
+    ],
+    "implementation_tasks": [
+      "Calculate probability distributions and apply the Central Limit Theorem to discrete models.",
+      "Determine queue lengths and system delays for arbitrary distribution and prioritized M/M/x queues.",
+      "Compute confidence intervals for mathematical expectation, variance, and correlation.",
+      "Reconstruct linear regression dependencies across multiple variables.",
+      "Code data structures or algorithms to generate variables fitting specific stochastic laws."
+    ],
+    "engineering_practices": [
+      "Statistical modeling of computer processes",
+      "Algorithm design under uncertainty",
+      "Experimental data processing and reliability validation"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "differential_calculus",
+      "to_id": "probability_distribution_analysis",
+      "from_label": "Differential Calculus",
+      "to_label": "Probability Distribution Analysis",
+      "relation": "supports",
+      "reason": "Calculus is required to work with continuous random variables, probability density functions, and expected values."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "markov_process_analysis",
+      "from_label": "Linear Algebra",
+      "to_label": "Markov Process Analysis",
+      "relation": "supports",
+      "reason": "Markov chains and steady-state probabilities involve solving systems of linear equations and utilizing transition matrices."
+    },
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "probability_computation",
+      "from_label": "Discrete Mathematics",
+      "to_label": "Probability Computation",
+      "relation": "supports",
+      "reason": "Combinatorics and set theory from discrete math form the foundational basis for defining discrete probability spaces and event outcomes."
+    },
+    {
+      "from_id": "basic_programming",
+      "to_id": "stochastic_algorithm_development",
+      "from_label": "Basic Programming",
+      "to_label": "Stochastic Algorithm Development",
+      "relation": "enables",
+      "reason": "Basic programming skills allow students to write code simulating random variables and implementing statistical algorithms."
+    },
+    {
+      "from_id": "probability_computation",
+      "to_id": "markov_process_analysis",
+      "from_label": "Probability Computation",
+      "to_label": "Markov Process Analysis",
+      "relation": "enables",
+      "reason": "Fundamental probability theory and Bayes' formulations are prerequisites for analyzing conditional state transitions in Markov models."
+    },
+    {
+      "from_id": "probability_distribution_analysis",
+      "to_id": "statistical_inference",
+      "from_label": "Probability Distribution Analysis",
+      "to_label": "Statistical Inference",
+      "relation": "requires",
+      "reason": "Understanding distinct distribution laws (normal, uniform, etc.) is strictly necessary before forming hypotheses about sample data fit."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical properties of random events, variables, and processes.",
+      "The mathematical formulation of Markov processes and queueing systems.",
+      "How to infer population parameters and evaluate the validity of assumptions using statistical hypothesis tests.",
+      "The relationship between probability theory and information coding (entropy)."
+    ],
+    "what_student_can_build": [
+      "Regression models to describe relationships between multiple variables in complex systems.",
+      "Computer programs that generate simulated data representing specific random variables.",
+      "Mathematical models representing the operational wait-times and queues of computing infrastructure."
+    ],
+    "what_student_can_apply": [
+      "Statistical inference techniques to interpret experimental data correctly.",
+      "Decision-making algorithms to evaluate hardware/software states under high uncertainty.",
+      "Probability formulas to estimate the failure rates and reliability thresholds of computer hardware."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is designed specifically for computer engineering students.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Теорія ймовірностей та математична статистика",
+      "evidence_text": "Спеціальність 123 Комп'ютерна інженерія... застосування вказаних методів для ефективного вирішення практичних задач комп'ютерної інженерії."
+    },
+    {
+      "claim": "The course explicitly covers Markov processes and Queuing theory.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Теорія ймовірностей та математична статистика",
+      "evidence_text": "Тема 1.9. Елементи теорії масового обслуговування... Тема 1.10. Дискретні та неперервні випадкові процеси Маркова."
+    },
+    {
+      "claim": "Students are expected to program solutions generating random variables.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Теорія ймовірностей та математична статистика",
+      "evidence_text": "самостійно розробляти програми розв'язання наукових та технічних обчислень... програми генерації випадкових величин з заданими характеристиками розподілу."
+    },
+    {
+      "claim": "Requires knowledge of higher math, linear algebra, discrete math, and programming.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Теорія ймовірностей та математична статистика",
+      "evidence_text": "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах 'Вища математика: диференціальні обчислення, лінійна алгебра', 'Програмування' та 'Дискретна математика'."
+    }
+  ],
+  "confidence": "high"
+}

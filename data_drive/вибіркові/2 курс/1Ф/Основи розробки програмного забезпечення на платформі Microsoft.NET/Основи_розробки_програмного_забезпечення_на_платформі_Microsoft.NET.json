@@ -1,0 +1,368 @@
+```json
+{
+  "status": "ok",
+  "course_name": "Основи розробки програмного забезпечення на платформі .NET",
+  "course_profile": {
+    "one_sentence_summary": "Курс присвячений об'єктно-орієнтованому проєктуванню, використанню шаблонів GOF, принципів SOLID та технологій LINQ і ADO.NET для розробки програмного забезпечення мовою C#.",
+    "short_summary": "Дисципліна охоплює фундаментальні аспекти розробки архітектури програмного забезпечення на платформі .NET. Студенти вивчають об'єктно-орієнтований аналіз та дизайн (OOAD), шаблони проєктування GOF (породжуючі, структурні, поведінкові) та принципи SOLID. Значна увага приділяється роботі з даними за допомогою LINQ (LINQ to Objects, XML, JSON) та доступу до реляційних баз даних через ADO.NET.",
+    "discipline_positioning": [
+      "Інженерія програмного забезпечення",
+      "Розробка на .NET",
+      "Об'єктно-орієнтоване проєктування"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.85
+    },
+    {
+      "domain_id": "database_integration",
+      "domain_label": "Database Integration",
+      "score": 0.8
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Оцінка базується на офіційному силабусі, який містить детальний опис 18 лекцій, 6 лабораторних робіт та тем для самостійного опрацювання."
+  },
+  "discipline_tags": [
+    "C#",
+    ".NET",
+    "Design Patterns",
+    "Software Engineering",
+    "OOAD",
+    "LINQ",
+    "ADO.NET"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Об'єктно-орієнтована парадигма (OOAD)",
+      "Принципи SOLID",
+      "Шаблони проєктування GOF",
+      "Делегати та події"
+    ],
+    "methods_models": [
+      "Породжуючі шаблони",
+      "Структурні шаблони",
+      "Поведінкові шаблони",
+      "Підключений та автономний рівні ADO.NET",
+      "Чистий код (Clean Code)"
+    ],
+    "data_modalities": [
+      "Реляційні бази даних",
+      "XML",
+      "JSON",
+      "Колекції в пам'яті (Objects)"
+    ],
+    "problem_types": [
+      "Архітектурне проєктування",
+      "Повторне використання коду",
+      "Обробка та трансформація даних",
+      "Взаємодія з базами даних"
+    ],
+    "application_domains": [
+      "Розробка корпоративного ПЗ",
+      "Інформаційні системи"
+    ],
+    "engineering_aspects": [
+      "Застосування патернів",
+      "Рефакторинг коду",
+      "Робота з транзакціями",
+      "Специфікація вимог та абстрагування"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      ".NET Framework SDK",
+      "Visual Studio Community",
+      "Microsoft SQL Server Express",
+      "LINQ",
+      "LINQ to XML",
+      "LINQ to JSON",
+      "ADO.NET",
+      "Entity Framework"
+    ],
+    "systems_platforms_explicit": [
+      ".NET"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "WPF",
+      ".NET Core 3",
+      "C# 10",
+      ".NET 6"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Основи програмування",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ... ПО 02 Основи програмування;"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Алгоритми та структури даних",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 02 Алгоритми та структури даних;"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Основи баз даних",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ... ПО 05 Бази даних."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "csharp_programming",
+      "skill_label": "Програмування мовою C#",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки програмного забезпечення на мові С#",
+        "мови програмування С#"
+      ],
+      "evidence": [
+        "формування практичних навиків розробки програмного забезпечення на мові С# з використанням шаблонів проєктування."
+      ]
+    },
+    {
+      "skill_id": "gof_design_patterns",
+      "skill_label": "Шаблони проєктування GOF",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосування шаблонів проєктування",
+        "GOF патерни проектування"
+      ],
+      "evidence": [
+        "вміти застосовувати у професійній діяльності шаблони проектування ... вміти проектувати складне об'єктно-орієнтоване програмне забезпечення із застосуванням шаблонів"
+      ]
+    },
+    {
+      "skill_id": "solid_principles",
+      "skill_label": "Принципи SOLID",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "SOLID принципи об'єктно-орієнтованого програмування",
+        "Принцип єдиного обов'язку (SRP)",
+        "Принцип відкритості/закритості (ОСР)"
+      ],
+      "evidence": [
+        "Тема 2.2 SOLID принципи об'єктно-орієнтованого програмування"
+      ]
+    },
+    {
+      "skill_id": "linq_queries",
+      "skill_label": "Запити LINQ",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології LINQ для роботи з даними",
+        "LINQ to Objects",
+        "LINQ to XML",
+        "LINQ to json"
+      ],
+      "evidence": [
+        "Розділ 1 Технології LINQ для роботи з даними ... Обробка локальних даних з використанням LINQ to Objects ... Обробка XML даних ... Обробка json"
+      ]
+    },
+    {
+      "skill_id": "ado_net_data_access",
+      "skill_label": "Доступ до даних ADO.NET",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології ADO.NET",
+        "Робота з реляційними базами даних в .NET Framework"
+      ],
+      "evidence": [
+        "Тема 3.2 Технології ADO.NET. Поняття підключеного рівня у ADO.NET. Поняття автономного рівня у ADO.NET. Робота із транзакціями."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння об'єктно-орієнтованої парадигми (OOAD) та принципів гнучкого проєктування архітектури.",
+      "Знання принципів SOLID та категорій шаблонів проєктування GOF (породжуючі, структурні, поведінкові).",
+      "Розуміння архітектури технології LINQ, способів її реалізації та механізмів обробки даних (LINQ to Objects, XML, JSON).",
+      "Розуміння принципів роботи з реляційними базами даних в .NET за допомогою ADO.NET (автономний та підключений рівні)."
+    ],
+    "practical_implementation": [
+      "Написання коду мовою C# з використанням делегатів, подій та лямбда-виразів.",
+      "Реалізація запитів LINQ для фільтрації, трансформації та агрегації структур даних у пам'яті, XML та JSON.",
+      "Практичне впровадження шаблонів GOF у програмний код для вирішення типових архітектурних проблем.",
+      "Створення підключення до БД, виконання SQL-запитів та обробка транзакцій за допомогою ADO.NET."
+    ],
+    "analysis_validation": [
+      "Аналіз проблем проєктування та вибір необхідного патерну для їх вирішення.",
+      "Оцінка застосовності різних підходів ADO.NET (підключений vs автономний рівень) до конкретної задачі."
+    ],
+    "architecture_design": [
+      "Проєктування архітектури об'єктно-орієнтованих програм з використанням принципів SOLID та шаблонів GOF.",
+      "Побудова структур даних із дотриманням принципів чистого коду (Clean Code)."
+    ],
+    "research_and_prototyping": [
+      "Дослідження рефлексії типів, пізнього зв'язування та програмування із використанням атрибутів (в межах самостійної роботи)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Комп'ютерні практикуми з програмування мовою C#.",
+      "Захист лабораторних робіт з демонстрацією коду та оформленням звітів у системі дистанційного навчання (Moodle)."
+    ],
+    "expected_artifacts": [
+      "Консольні або десктопні програми мовою C#.",
+      "Класи, що реалізують конкретні шаблони проєктування.",
+      "Модулі доступу до даних (Data Access Layer), що використовують LINQ або ADO.NET.",
+      "Електронні звіти з результатами виконання робіт."
+    ],
+    "implementation_tasks": [
+      "Розробка запитів за допомогою LINQ to Objects, LINQ to XML та LINQ to JSON.",
+      "Реалізація породжуючих, структурних та поведінкових шаблонів GOF.",
+      "Створення класів для управління з'єднанням з базою даних (наприклад, реалізація Singleton для БД).",
+      "Виконання CRUD операцій в БД через ADO.NET з обробкою зовнішніх ключів (FK) та первинних ключів (PK)."
+    ],
+    "engineering_practices": [
+      "Використання принципів «чистого коду» (кожен клас в окремому файлі, правильне іменування змінних).",
+      "Абстрагування постачальників даних за допомогою інтерфейсів.",
+      "Використання конфігураційних файлів для рядків підключення до БД."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "csharp_programming",
+      "from_label": "Основи програмування",
+      "to_label": "Програмування мовою C#",
+      "relation": "supports",
+      "reason": "Базові навички програмування необхідні для ефективного освоєння синтаксису та можливостей мови C#."
+    },
+    {
+      "from_id": "algorithms_and_data_structures",
+      "to_id": "linq_queries",
+      "from_label": "Алгоритми та структури даних",
+      "to_label": "Запити LINQ",
+      "relation": "supports",
+      "reason": "Розуміння структур даних є основою для ефективної роботи з колекціями в пам'яті через LINQ to Objects."
+    },
+    {
+      "from_id": "csharp_programming",
+      "to_id": "gof_design_patterns",
+      "from_label": "Програмування мовою C#",
+      "to_label": "Шаблони проєктування GOF",
+      "relation": "enables",
+      "reason": "Володіння мовою C# та ООП дозволяє перейти до вивчення та реалізації архітектурних шаблонів."
+    },
+    {
+      "from_id": "database_fundamentals",
+      "to_id": "ado_net_data_access",
+      "from_label": "Основи баз даних",
+      "to_label": "Доступ до даних ADO.NET",
+      "relation": "enables",
+      "reason": "Знання реляційних баз даних є критично важливими для роботи з підключеннями, SQL-запитами та транзакціями в ADO.NET."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Як правильно структурувати код і класи, використовуючи принципи SOLID та парадигму OOAD.",
+      "Які існують шаблони проєктування GOF і в яких випадках їх доцільно застосовувати для вирішення архітектурних проблем.",
+      "Відмінності між підключеним та автономним рівнями роботи з базами даних в ADO.NET."
+    ],
+    "what_student_can_build": [
+      "Об'єктно-орієнтовані застосунки мовою C# з чистою архітектурою.",
+      "Модулі обміну та обробки даних у форматах XML та JSON.",
+      "Рішення для доступу до реляційних баз даних із підтримкою транзакцій та параметризованих запитів."
+    ],
+    "what_student_can_apply": [
+      "Технологію LINQ для зручного та ефективного маніпулювання даними.",
+      "Принципи «чистого коду» при розробці та рефакторингу програмного забезпечення."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс вимагає знання алгоритмів, основ програмування та баз даних.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Microsoft.NET.pdf",
+      "evidence_text": "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 02 Алгоритми та структури даних; ПО 02 Основи програмування; ... ПО 05 Бази даних."
+    },
+    {
+      "claim": "Вивчаються шаблони проєктування GOF, принципи SOLID та OOAD.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Microsoft.NET.pdf",
+      "evidence_text": "Розділ 2 OOAD та GOF патерни проектування. Тема 2.1 OOAD – об'єктно-орієнтована парадигма. Тема 2.2 SOLID принципи... Тема 2.3 GOF. Породжуючі патерни... Структурні патерни... Поведінкові патерни."
+    },
+    {
+      "claim": "Практична частина включає роботу з LINQ та шаблонами.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Microsoft.NET.pdf",
+      "evidence_text": "Тематика комп'ютерних практикумів/лабораторних робіт: a) Механізми роботи LINQ. LINQ to Objects b) Робота з XML, LINQ to XML c) Робота з json d) Породжуючі шаблони e) Структурні шаблони f) Шаблони поведінки"
+    },
+    {
+      "claim": "Доступ до БД здійснюється через ADO.NET.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення на платформі Microsoft.NET.pdf",
+      "evidence_text": "Тема 3.2 Технології ADO.NET. Поняття підключеного рівня у ADO.NET. Поняття автономного рівня у ADO.NET. Робота із транзакціями."
+    }
+  ],
+  "confidence": "high"
+}
+
+```

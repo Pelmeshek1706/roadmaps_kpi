@@ -1,0 +1,373 @@
+{
+"status": "ok",
+"course_name": "Основи візуального програмування",
+"course_profile": {
+"one_sentence_summary": "The course focuses on teaching visual programming in LabVIEW for designing human-machine interfaces and simulating information-control systems.",
+"short_summary": "Students learn the LabVIEW visual programming environment, including virtual instruments, data types, and algorithmic structures. The curriculum covers data acquisition (DAQ) systems, signal processing, and hardware integration using NI-DAQmx. Additionally, it introduces industrial automation concepts, MODBUS protocol communication, and integration with CoDeSys.",
+"discipline_positioning": [
+"Information Systems ",
+"Automation and Control ",
+"Industrial Engineering "
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "industrial_automation",
+"domain_label": "Industrial Automation",
+"score": 0.8
+},
+{
+"domain_id": "systems_engineering",
+"domain_label": "Systems Engineering",
+"score": 0.7
+},
+{
+"domain_id": "software_engineering",
+"domain_label": "Software Engineering",
+"score": 0.5
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 6,
+"lectures_used_count": 43,
+"extra_materials_used_count": 0,
+"coverage_comment": "The analysis is based on a comprehensive official syllabus detailing lectures, lab works, and independent study topics."
+},
+"discipline_tags": [
+"Visual Programming",
+"Systems Modeling",
+"Data Acquisition",
+"Industrial Automation",
+"Control Systems"
+],
+"topic_tags": {
+"core_concepts": [
+"Virtual Instruments ",
+"Data Acquisition (DAQ) ",
+"Signal Processing ",
+"Polymorphism ",
+"Event-driven Programming "
+],
+"methods_models": [
+"Visual Dataflow Programming ",
+"Information-control System Simulation "
+],
+"data_modalities": [
+"Analog Signals ",
+"Digital Signals ",
+"Arrays ",
+"Clusters ",
+"Strings "
+],
+"problem_types": [
+"Hardware Interface Communication ",
+"Data Logging ",
+"Process Automation ",
+"Signal Conversion "
+],
+"application_domains": [
+"Industrial Automation ",
+"Measurement Systems ",
+"Control Engineering "
+],
+"engineering_aspects": [
+"Human-Machine Interface (HMI) Design ",
+"Hardware-in-the-loop Integration ",
+"Protocol Integration "
+]
+},
+"technology_tags": {
+"programming_languages": [
+"LabVIEW ",
+"C "
+],
+"libraries_frameworks_tools_explicit": [
+"NI-DAQmx ",
+"Measurement and Automation Explorer (MAX) "
+],
+"systems_platforms_explicit": [
+"CoDeSys "
+],
+"technologies_inferred_strong": [
+"Data Acquisition (DAQ) Hardware "
+],
+"technologies_mentioned_in_resources_only": []
+},
+"input_skills_normalized": [
+{
+"skill_id": "mathematics_basics",
+"skill_label": "Mathematics Basics",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"математика ",
+"вища математика "
+],
+"evidence": [
+"Пререквізити: математика, вища математика."
+]
+},
+{
+"skill_id": "physics_basics",
+"skill_label": "Physics Basics",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"фізика "
+],
+"evidence": [
+"Пререквізити: ... фізика."
+]
+},
+{
+"skill_id": "programming_basics",
+"skill_label": "Programming Basics",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інформатика ",
+"програмування ",
+"теорія алгоритмів "
+],
+"evidence": [
+"Пререквізити: ... інформатика, програмування, теорія алгоритмів."
+]
+},
+{
+"skill_id": "systems_analysis",
+"skill_label": "Systems Analysis",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "medium",
+"raw_mentions": [
+"теорія систем та системний аналіз "
+],
+"evidence": [
+"Пререквізити: ... теорія систем та системний аналіз."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "labview_programming",
+"skill_label": "LabVIEW Programming",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"програмування в LabVIEW ",
+"візуального програмування "
+],
+"evidence": [
+"Формування практичних навиків з програмування в LabVIEW."
+]
+},
+{
+"skill_id": "hmi_design",
+"skill_label": "Human-Machine Interface Design",
+"result_level": 2,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"розробкою людино-машинного інтерфейсу "
+],
+"evidence": [
+"Пов'язаних з розробкою людино-машинного інтерфейсу."
+]
+},
+{
+"skill_id": "data_acquisition_configuration",
+"skill_label": "Data Acquisition Configuration",
+"result_level": 2,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"систем збору даних ",
+"DAQ ",
+"NI-DAQmx "
+],
+"evidence": [
+"Вибір та конфігурація вимірювальної апаратної складової систем збору даних (DAQ)."
+]
+},
+{
+"skill_id": "modbus_communication",
+"skill_label": "MODBUS Communication",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"протоколу MODBUS ",
+"MODBUS-комунікація "
+],
+"evidence": [
+"Функції протоколу MODBUS в LabVIEW."
+]
+},
+{
+"skill_id": "codesys_basics",
+"skill_label": "CoDeSys Basics",
+"result_level": 1,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"середовище CoDeSys "
+],
+"evidence": [
+"Базові відомості про середовище CoDeSys."
+]
+},
+{
+"skill_id": "control_system_simulation",
+"skill_label": "Control System Simulation",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"моделюванням інформаційних та інформаційно-керуючих процесів ",
+"Симуляція інформаційно-керуючої системи "
+],
+"evidence": [
+"Симуляція інформаційно-керуючої системи в LabVIEW."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Understand the role and capabilities of LabVIEW in designing information systems.",
+"Comprehend the principles of building software models and data acquisition systems."
+],
+"practical_implementation": [
+"Develop human-machine interfaces using LabVIEW front panels and controls.",
+"Implement data processing logic using arrays, clusters, strings, and loops.",
+"Configure analog and digital I/O for hardware communication."
+],
+"analysis_validation": [
+"Analyze automation object requirements to select appropriate programming methods in LabVIEW."
+],
+"architecture_design": [
+"Design the structure of virtual instruments, integrating subprograms (subVIs) and event structures.",
+"Architect communication channels between LabVIEW and industrial controllers via MODBUS."
+],
+"research_and_prototyping": [
+"Prototype and simulate information-control system models before physical deployment."
+]
+},
+"practical_components": {
+"lab_formats": [
+"In-person or virtual laboratory sessions requiring electronic reports.",
+"Hands-on software configuration and implementation in LabVIEW."
+],
+"expected_artifacts": [
+"Virtual instruments (VIs) featuring functional block diagrams and interactive front panels.",
+"Electronic lab reports documenting the methodology, logic, and results.",
+"Simulated programmatic model of an information-control system."
+],
+"implementation_tasks": [
+"Deploy and configure the LabVIEW IDE environment.",
+"Implement loops, case structures, and sequence structures to govern execution flow.",
+"Process diverse data types including multi-dimensional arrays, data clusters, and strings."
+],
+"engineering_practices": [
+"Adherence to visual dataflow programming principles and structured logic design.",
+"Step-by-step verification of programmatic functional blocks and network communications."
+]
+},
+"curricular_relations": [
+{
+"from_id": "programming_basics",
+"to_id": "labview_programming",
+"from_label": "Programming Basics",
+"to_label": "LabVIEW Programming",
+"relation": "supports",
+"reason": "Foundational programming concepts support the transition to visual dataflow programming."
+},
+{
+"from_id": "mathematics_basics",
+"to_id": "data_acquisition_configuration",
+"from_label": "Mathematics Basics",
+"to_label": "Data Acquisition Configuration",
+"relation": "enables",
+"reason": "Mathematical foundations enable the understanding of analog/digital signal transformations and waveform analysis during data acquisition."
+},
+{
+"from_id": "labview_programming",
+"to_id": "control_system_simulation",
+"from_label": "LabVIEW Programming",
+"to_label": "Control System Simulation",
+"relation": "culminates_in",
+"reason": "Basic LabVIEW dataflow and structural programming skills are combined to build a complete simulation of an information-control system."
+},
+{
+"from_id": "labview_programming",
+"to_id": "data_acquisition_configuration",
+"from_label": "LabVIEW Programming",
+"to_label": "Data Acquisition Configuration",
+"relation": "extends",
+"reason": "Core software logic and UI design skills in LabVIEW are extended to physically interface with external DAQ hardware."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"The architecture of virtual instruments and visual programming paradigms.",
+"How data acquisition systems interface physical real-world signals with software environments."
+],
+"what_student_can_build": [
+"Interactive human-machine interfaces utilizing LabVIEW controls, indicators, and charts.",
+"Automated applications for data logging, parsing, and signal processing."
+],
+"what_student_can_apply": [
+"Communication protocols like MODBUS to interlink software routines with industrial hardware and CoDeSys controllers.",
+"Event-driven programming structures to handle user UI interactions and asynchronous triggers."
+]
+},
+"evidence": [
+{
+"claim": "The course primarily utilizes LabVIEW for visual programming and system design.",
+"source_type": "syllabus",
+"source_title": "Основи візуального програмування",
+"evidence_text": "Завданнями вивчення дисципліни є розробка інформаційних технологій в пакеті візуального програмування LabVIEW."
+},
+{
+"claim": "Math, physics, and basic programming are strict prerequisites.",
+"source_type": "syllabus",
+"source_title": "Основи візуального програмування",
+"evidence_text": "Пререквізити: математика, вища математика, фізика, метрологія, інформатика, програмування, теорія алгоритмів...."
+},
+{
+"claim": "The course includes integration with the CoDeSys automation environment.",
+"source_type": "syllabus",
+"source_title": "Основи візуального програмування",
+"evidence_text": "Базові відомості про середовище CoDeSys... MODBUS-комунікація між LabVIEW та CoDeSys."
+},
+{
+"claim": "Practical labs culminate in the simulation of an information-control system.",
+"source_type": "syllabus",
+"source_title": "Основи візуального програмування",
+"evidence_text": "Тема 06: Симуляція інформаційно-керуючої системи в LabVIEW... реалізувати на базі цієї схеми програмну модель інформаційно-керуючої системи."
+}
+],
+"confidence": "high"
+}

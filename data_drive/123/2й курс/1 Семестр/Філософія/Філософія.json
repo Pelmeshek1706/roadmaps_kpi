@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "course_name": "Філософія",
+  "discipline_tags": [
+    "Introduction to Philosophy",
+    "History of Philosophy",
+    "Ontology",
+    "Epistemology",
+    "Philosophical Anthropology",
+    "Social Philosophy",
+    "Philosophy of Science",
+    "Ukrainian Philosophy"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "High School Science Fundamentals",
+    "World History",
+    "World Literature"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course topics explicitly include the essence of philosophy, ancient philosophy, Middle Ages and Renaissance, Modern time and German classical philosophy, non-classical philosophy, ontology (problem of being), epistemology (foundations of cognition), and Ukrainian philosophy.",
+    "Prerequisites explicitly mentioned: natural-science knowledge within the high school program (природничо-наукові знання в межах програми середньої школи).",
+    "Prerequisites explicitly mentioned: knowledge of world history and social problems (основних етапів всесвітньої історії).",
+    "Prerequisites explicitly mentioned: familiarity with world and national literature (творами світової та вітчизняної художньої літератури)."
+  ]
+}

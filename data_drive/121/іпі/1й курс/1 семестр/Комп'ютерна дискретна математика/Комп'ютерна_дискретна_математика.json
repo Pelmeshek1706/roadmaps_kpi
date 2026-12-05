@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "course_name": "Комп'ютерна дискретна математика",
+  "discipline_tags": [
+    "Discrete Mathematics",
+    "Set Theory",
+    "Boolean Algebra",
+    "Mathematical Logic",
+    "Graph Theory",
+    "Automata Theory",
+    "Algebraic Structures"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "High School Mathematics"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The syllabus covers seven major sections: Sets, Relations, Algebraic Structures, Boolean Functions, Mathematical Logic, Graph Theory, and Automata.",
+    "Topics include Karnaugh maps, Quine-McCluskey minimization, predicate logic, Euler/Hamilton graphs, Dijkstra/Floyd algorithms, network flows, Moore/Mealy automata, and Chomsky hierarchy.",
+    "Prerequisites are explicitly stated as none: 'Пререквізити – відсутні, дисципліна є базовою.'",
+    "Post-requisites listed are Algorithms and Data Structures, Data Analysis in Information Systems, and Probabilistic Models, confirming this is a foundational course.",
+    "No programming languages, tools, or software platforms are mentioned anywhere in the syllabus."
+  ]
+}

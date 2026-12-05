@@ -1,0 +1,373 @@
+{
+  "status": "ok",
+  "course_name": "Права і свободи людини",
+  "course_profile": {
+    "one_sentence_summary": "University-wide general-education law course on the state and civil society, law as a regulator, the legal status of the person, basics of public and private law (constitutional, administrative, criminal, civil and labour law), protection of human rights, sustainable development and anti-corruption activity.",
+    "short_summary": "Students study the origins, functions and forms of the state, civil society and the rule-of-law state; the concept, functions and forms of law, legal norms and normative acts; the legal status of the person, rights, freedoms and duties, legal capacity and legal relations; the Constitution of Ukraine, types of human rights, citizenship and forms of democracy; administrative offences and liability (КУпАП) and crimes, elements of crime and guilt (ККУ); civil law relations, contractual obligations and liability; the right to work, employment contracts, working time and disciplinary and material liability; the court system of Ukraine and international courts (ECHR, ICC, UN Court); sustainable development and legal culture; anti-corruption legislation, NACP, NABU and SAP, whistleblower protection, and the anti-corruption policy of KPI. Seminars use case studies, role plays and legal analysis.",
+    "discipline_positioning": [
+      "Normative general-education course of the Department of Information, Economic and Administrative Law for all bachelor programmes except Law; 3rd year of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Linked with other social and humanities courses"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "law",
+      "domain_label": "Law and Human Rights",
+      "score": 0.95
+    },
+    {
+      "domain_id": "civic_education",
+      "domain_label": "Civil Society and Sustainable Development",
+      "score": 0.4
+    },
+    {
+      "domain_id": "anti_corruption",
+      "domain_label": "Anti-corruption",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "General syllabus 'для всіх' (2025) of the Department of Information, Economic and Administrative Law, read from the copy published on the xtf.kpi.ua site via web text extraction (summarised by the fetch tool). The file previously downloaded from ipze.kpi.ua was broken (HTML instead of PDF) and is in '_биті_файли'; the new file is not on disk. Detailed: 9 lecture topics and 9 seminars."
+  },
+  "discipline_tags": [
+    "Law",
+    "Human Rights",
+    "Constitutional Law",
+    "Labour Law",
+    "Civil Law",
+    "Anti-corruption",
+    "Sustainable Development",
+    "General Education"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "state, its functions and forms",
+      "civil society and rule-of-law state",
+      "law, legal norms and normative acts",
+      "legal status of the person",
+      "rights, freedoms and duties",
+      "legal capacity",
+      "types of human rights and citizenship",
+      "administrative offences and liability",
+      "crime and guilt",
+      "civil law relations and contractual obligations",
+      "right to work and employment contract",
+      "court system and international courts",
+      "sustainable development",
+      "legal culture",
+      "corruption and whistleblowers"
+    ],
+    "methods_models": [
+      "case method",
+      "legal norm analysis and interpretation",
+      "role plays",
+      "comparative legal analysis"
+    ],
+    "data_modalities": [
+      "legal texts"
+    ],
+    "problem_types": [
+      "resolving legal cases",
+      "writing a reasoned legal position",
+      "comparing legal status of citizens, foreigners and refugees"
+    ],
+    "application_domains": [
+      "everyday life and professional activity",
+      "employment relations",
+      "university anti-corruption policy"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_law_basics",
+      "skill_label": "School course of the basics of law",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "знань зі шкільного курсу основ правознавства"
+      ],
+      "evidence": [
+        "Prerequisites section"
+      ]
+    },
+    {
+      "skill_id": "critical_thinking_argumentation",
+      "skill_label": "Argued reasoning",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": [
+        "Seminars require reasoned legal positions and discussion"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "legal_system_basics",
+      "skill_label": "Basics of state and law: forms of state, legal norms, normative acts and forms of law realization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Виникнення, ознаки та функції держави",
+        "Право як інструмент для регулювання суспільних відносин"
+      ],
+      "evidence": [
+        "Topics 1-2"
+      ]
+    },
+    {
+      "skill_id": "human_rights_knowledge",
+      "skill_label": "Legal status of the person, human rights and their national and international protection mechanisms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Правовий статус особи",
+        "Забезпечення та реалізація прав людини",
+        "Європейський суд з прав людини"
+      ],
+      "evidence": [
+        "Topics 3, 6"
+      ]
+    },
+    {
+      "skill_id": "public_law_basics",
+      "skill_label": "Basics of constitutional, administrative and criminal law",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи публічного права (конституційне, кримінальне, адміністративне право)"
+      ],
+      "evidence": [
+        "Topic 4"
+      ]
+    },
+    {
+      "skill_id": "labour_and_civil_law_basics",
+      "skill_label": "Basics of civil and labour law: contracts, employment agreements, working time and liability",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи приватного права (цивільне та трудове право)",
+        "порядок укладання трудового договору"
+      ],
+      "evidence": [
+        "Topic 5"
+      ]
+    },
+    {
+      "skill_id": "anti_corruption_compliance",
+      "skill_label": "Anti-corruption legislation, institutions, whistleblower protection and reporting",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Антикорупційна діяльність в Україні",
+        "Правовий статус викривача",
+        "Засади антикорупційної політики КПІ"
+      ],
+      "evidence": [
+        "Topics 8-9"
+      ]
+    },
+    {
+      "skill_id": "sustainable_development_awareness",
+      "skill_label": "Sustainable development goals and human rights under globalization",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сталий розвиток суспільства",
+        "Цілі сталого розвитку до 2030 року"
+      ],
+      "evidence": [
+        "Topic 7"
+      ]
+    },
+    {
+      "skill_id": "legal_case_analysis",
+      "skill_label": "Analysing legal situations and giving a short reasoned conclusion",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Давати короткий обґрунтований висновок щодо окремих фактичних обставин",
+        "розв'язання юридичного кейсу"
+      ],
+      "evidence": [
+        "Learning outcomes (ПК5)",
+        "Seminars 4-5"
+      ]
+    },
+    {
+      "skill_id": "ethics_social_responsibility",
+      "skill_label": "Respect for human dignity and responsible civic behaviour",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "реалізовувати свої права і обов'язки як члена суспільства",
+        "повага до гідності людини"
+      ],
+      "evidence": [
+        "Competences ЗК 11, ФК 3"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the relation of rights, freedoms and duties in the legal status of a person",
+      "Describe the main branches of public and private law in Ukraine",
+      "Describe national and international human rights protection mechanisms"
+    ],
+    "practical_implementation": [
+      "Write a reasoned legal position on a case"
+    ],
+    "analysis_validation": [
+      "Analyse legal situations with reference to legislation",
+      "Distinguish lawful and unlawful restrictions of rights"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Collect and analyse legal materials from different sources"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Seminars with case studies, role plays and tests",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "Written legal positions and presentations"
+    ],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "school_law_basics",
+      "to_id": "legal_system_basics",
+      "from_label": "School law basics",
+      "to_label": "Legal system basics",
+      "relation": "enables",
+      "reason": "The course deepens school law knowledge"
+    },
+    {
+      "from_id": "legal_system_basics",
+      "to_id": "human_rights_knowledge",
+      "from_label": "Legal system basics",
+      "to_label": "Human rights",
+      "relation": "enables",
+      "reason": "Rights are defined through legal norms and status"
+    },
+    {
+      "from_id": "legal_system_basics",
+      "to_id": "public_law_basics",
+      "from_label": "Legal system basics",
+      "to_label": "Public law",
+      "relation": "enables",
+      "reason": "Branches of law build on general theory"
+    },
+    {
+      "from_id": "legal_system_basics",
+      "to_id": "labour_and_civil_law_basics",
+      "from_label": "Legal system basics",
+      "to_label": "Civil and labour law",
+      "relation": "enables",
+      "reason": "Private law branches build on general theory"
+    },
+    {
+      "from_id": "public_law_basics",
+      "to_id": "anti_corruption_compliance",
+      "from_label": "Public law",
+      "to_label": "Anti-corruption",
+      "relation": "supports",
+      "reason": "Corruption offences are administrative and criminal"
+    },
+    {
+      "from_id": "human_rights_knowledge",
+      "to_id": "sustainable_development_awareness",
+      "from_label": "Human rights",
+      "to_label": "Sustainable development",
+      "relation": "supports",
+      "reason": "Human rights are studied in the sustainable development context"
+    },
+    {
+      "from_id": "public_law_basics",
+      "to_id": "legal_case_analysis",
+      "from_label": "Public law",
+      "to_label": "Legal case analysis",
+      "relation": "applies_to",
+      "reason": "Cases apply administrative and criminal law norms"
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How rights and freedoms are guaranteed and limited in Ukraine",
+      "Main rules of labour and civil law relevant to employment"
+    ],
+    "what_student_can_build": [
+      "Reasoned legal positions on practical situations"
+    ],
+    "what_student_can_apply": [
+      "Knowledge of employment contracts and liability at work",
+      "Anti-corruption rules and reporting procedures"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course is for all programmes except Law",
+      "source_type": "syllabus",
+      "source_title": "Права і свободи людини, силабус кафедри ІГАП 2025",
+      "evidence_text": "Спеціальність Для всіх (крім 081 Право)"
+    },
+    {
+      "claim": "Prerequisites",
+      "source_type": "syllabus",
+      "source_title": "Права і свободи людини, силабус кафедри ІГАП 2025",
+      "evidence_text": "знань зі шкільного курсу основ правознавства"
+    },
+    {
+      "claim": "Anti-corruption topic",
+      "source_type": "syllabus",
+      "source_title": "Права і свободи людини, силабус кафедри ІГАП 2025",
+      "evidence_text": "Антикорупційна діяльність в Україні"
+    }
+  ],
+  "confidence": "medium"
+}

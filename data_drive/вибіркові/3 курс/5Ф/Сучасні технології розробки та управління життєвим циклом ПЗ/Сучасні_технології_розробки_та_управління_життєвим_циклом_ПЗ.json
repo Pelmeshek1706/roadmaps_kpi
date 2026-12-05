@@ -1,0 +1,386 @@
+{
+  "status": "ok",
+  "course_name": "Modern Technologies of Software Development and Lifecycle Management",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on software development lifecycle management, focusing on requirements engineering, UML modeling, software architecture, DevOps practices, CI/CD automation, and cloud deployment.",
+    "short_summary": "This course equips third-year students with modern approaches to software engineering lifecycle management. It bridges the gap between software development and IT operations (DevOps) by teaching requirements analysis, system design using UML, automated testing, continuous integration and delivery (CI/CD) pipelines, and application deployment across major cloud platforms like AWS, Azure, and Google Cloud.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "DevOps",
+      "Systems Architecture",
+      "Project Management"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.95
+    },
+    {
+      "domain_id": "devops",
+      "domain_label": "DevOps",
+      "score": 0.90
+    },
+    {
+      "domain_id": "systems_architecture",
+      "domain_label": "Systems Architecture",
+      "score": 0.80
+    },
+    {
+      "domain_id": "cloud_computing",
+      "domain_label": "Cloud Computing",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 3,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the official syllabus detailing prerequisites, lecture topics, laboratory works, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "DevOps",
+    "Systems Analysis and Design",
+    "Software Testing",
+    "Cloud Computing"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Software Development Lifecycle (SDLC)",
+      "Requirements Analysis",
+      "Software Architecture",
+      "UML Modeling",
+      "Continuous Integration (CI)",
+      "Continuous Deployment (CD)",
+      "DevOps"
+    ],
+    "methods_models": [
+      "Agile/Waterfall Methodologies",
+      "UML",
+      "Test Automation",
+      "Cloud Architecture"
+    ],
+    "data_modalities": [
+      "Software Requirements Documentation",
+      "UML Diagrams"
+    ],
+    "problem_types": [
+      "Resource Estimation",
+      "System Design",
+      "Deployment Automation",
+      "Release Planning"
+    ],
+    "application_domains": [
+      "Enterprise Software Systems",
+      "Cloud-native Applications"
+    ],
+    "engineering_aspects": [
+      "Requirements Engineering",
+      "CI/CD Pipeline Configuration",
+      "Cloud Deployment",
+      "System Monitoring",
+      "Software Maintenance"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "UML"
+    ],
+    "systems_platforms_explicit": [
+      "AWS",
+      "Azure",
+      "Google Cloud"
+    ],
+    "technologies_inferred_strong": [
+      "Git",
+      "Docker",
+      "Jenkins/GitLab CI"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Jira"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "Дисципліна базується на знаннях, отриманих студентами у процесі вивчення курсів «Алгоритми та структури даних»..."
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "Дисципліна базується на знаннях... «Основи програмування»"
+      ]
+    },
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software Engineering Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Компоненти програмної інженерії"
+      ],
+      "evidence": [
+        "Дисципліна базується на знаннях... «Компоненти програмної інженерії»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "requirements_engineering",
+      "skill_label": "Requirements Engineering",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз вимог і створення документації",
+        "Методи збору та аналізу вимог"
+      ],
+      "evidence": [
+        "Лабораторна робота 1. Аналіз вимог і створення документації."
+      ]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення UML-діаграм для проєкту",
+        "Основи UML та моделювання процесів"
+      ],
+      "evidence": [
+        "Лабораторна робота 2. Створення UML-діаграм для проєкту."
+      ]
+    },
+    {
+      "skill_id": "software_architecture_design",
+      "skill_label": "Software Architecture Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура програмних систем",
+        "Оцінка проектних рішень"
+      ],
+      "evidence": [
+        "Лекція 5. Архітектура програмних систем: підходи та принципи. ... Лекція 8. Оцінка проектних рішень."
+      ]
+    },
+    {
+      "skill_id": "automated_software_testing",
+      "skill_label": "Automated Software Testing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи тестування програмного забезпечення",
+        "Автоматизація тестування за допомогою інструментів CI/CD"
+      ],
+      "evidence": [
+        "Лабораторна робота 3. Автоматизація тестування за допомогою інструментів CI/CD."
+      ]
+    },
+    {
+      "skill_id": "ci_cd_pipeline_development",
+      "skill_label": "CI/CD Pipeline Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи CI/CD, інструменти та процеси",
+        "Впровадження CI/CD у проєкти"
+      ],
+      "evidence": [
+        "Лекція 11. Основи CI/CD, інструменти та процеси. Лекція 12. Впровадження CI/CD у проєкти."
+      ]
+    },
+    {
+      "skill_id": "cloud_application_deployment",
+      "skill_label": "Cloud Application Deployment",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура хмарних рішень: AWS, Azure, Google Cloud",
+        "Розгортання додатків у хмарному середовищі"
+      ],
+      "evidence": [
+        "Лекція 14. Розгортання додатків у хмарному середовищі."
+      ]
+    },
+    {
+      "skill_id": "software_release_management",
+      "skill_label": "Software Release Management",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Планування релізів: управління оновленнями",
+        "Моніторинг і підтримка програмного забезпечення"
+      ],
+      "evidence": [
+        "Лекція 15. Планування релізів: управління оновленнями."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the fundamental phases, iterations, and methodologies of the software development lifecycle.",
+      "Understand the principles of DevOps and the architecture of cloud solutions (AWS, Azure, Google Cloud).",
+      "Comprehend various software architecture approaches and evaluation methods."
+    ],
+    "practical_implementation": [
+      "Formulate software requirements and compile proper project documentation.",
+      "Implement Continuous Integration and Continuous Deployment (CI/CD) pipelines.",
+      "Deploy software applications into cloud environments."
+    ],
+    "analysis_validation": [
+      "Evaluate software tasks, estimate required resources, and assess architectural decisions.",
+      "Apply automated testing methods to validate software reliability through CI/CD tools."
+    ],
+    "architecture_design": [
+      "Design software system structures and processes using Unified Modeling Language (UML) diagrams."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "System analysis and design tasks",
+      "Diagram modeling sessions",
+      "Pipeline configuration and automation",
+      "Defense of laboratory reports"
+    ],
+    "expected_artifacts": [
+      "Software requirements specifications",
+      "UML diagrams",
+      "Configured CI/CD test automation pipelines",
+      "Technical laboratory protocols"
+    ],
+    "implementation_tasks": [
+      "Gathering, analyzing, and documenting software requirements",
+      "Creating structural and behavioral UML diagrams for a software project",
+      "Automating software testing workflows using modern CI/CD tools"
+    ],
+    "engineering_practices": [
+      "Requirements engineering",
+      "Visual architectural modeling",
+      "DevOps practices",
+      "Continuous Integration / Continuous Deployment"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "software_engineering_fundamentals",
+      "to_id": "requirements_engineering",
+      "from_label": "Software Engineering Fundamentals",
+      "to_label": "Requirements Engineering",
+      "relation": "supports",
+      "reason": "Basic software engineering knowledge is necessary to correctly gather and formalize system requirements."
+    },
+    {
+      "from_id": "requirements_engineering",
+      "to_id": "uml_modeling",
+      "from_label": "Requirements Engineering",
+      "to_label": "UML Modeling",
+      "relation": "enables",
+      "reason": "UML diagrams are designed based on the formalized requirements drafted in the initial phases of the lifecycle."
+    },
+    {
+      "from_id": "automated_software_testing",
+      "to_id": "ci_cd_pipeline_development",
+      "from_label": "Automated Software Testing",
+      "to_label": "CI/CD Pipeline Development",
+      "relation": "applies_to",
+      "reason": "Automated tests act as the core validation mechanisms executed within CI/CD pipelines."
+    },
+    {
+      "from_id": "ci_cd_pipeline_development",
+      "to_id": "cloud_application_deployment",
+      "from_label": "CI/CD Pipeline Development",
+      "to_label": "Cloud Application Deployment",
+      "relation": "supports",
+      "reason": "Modern cloud deployments are typically orchestrated and automated using CI/CD pipelines."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The complete lifecycle of software products, from initial requirements gathering to deployment, maintenance, and monitoring.",
+      "The core principles of DevOps, CI/CD automation, and cloud-native application hosting."
+    ],
+    "what_student_can_build": [
+      "Comprehensive UML architectural models for software systems.",
+      "Automated CI/CD pipelines for testing and deployment."
+    ],
+    "what_student_can_apply": [
+      "Modern project management and software engineering methodologies in team environments.",
+      "Cloud computing platforms (AWS, Azure, GCP) to host and scale software solutions."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Prerequisite knowledge includes Data Structures, Programming Basics, and Software Engineering Components.",
+      "source_type": "syllabus",
+      "source_title": "Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Дисципліна базується на знаннях, отриманих студентами у процесі вивчення курсів «Алгоритми та структури даних», «Основи програмування», «Компоненти програмної інженерії»."
+    },
+    {
+      "claim": "The course has a strong focus on CI/CD and DevOps.",
+      "source_type": "lecture",
+      "source_title": "Розділ 3. Впровадження сучасних технологій розробки",
+      "evidence_text": "Лекція 11. Основи CI/CD, інструменти та процеси. Лекція 12. Впровадження CI/CD у проєкти."
+    },
+    {
+      "claim": "Cloud deployment is taught covering major providers like AWS, Azure, and Google Cloud.",
+      "source_type": "lecture",
+      "source_title": "Розділ 3. Впровадження сучасних технологій розробки",
+      "evidence_text": "Лекція 13. Архітектура хмарних рішень: AWS, Azure, Google Cloud. Лекція 14. Розгортання додатків у хмарному середовищі."
+    },
+    {
+      "claim": "Labs involve requirements documentation, UML modeling, and automated testing.",
+      "source_type": "lab",
+      "source_title": "Навчальний контент (Лабораторні роботи)",
+      "evidence_text": "Лабораторна робота 1. Аналіз вимог і створення документації. ... Лабораторна робота 2. Створення UML-діаграм для проєкту. ... Лабораторна робота 3. Автоматизація тестування за допомогою інструментів CI/CD."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "course_name": "Інженерія програмного забезпечення",
+  "discipline_tags": [
+    "Software Engineering",
+    "Design Patterns",
+    "Software Architecture",
+    "Software Testing",
+    "Project Management",
+    "CI/CD",
+    "GUI Design",
+    "Software Modeling"
+  ],
+  "technology_tags_explicit": [
+    "Java",
+    "Git",
+    "Maven",
+    "Gradle",
+    "JUnit",
+    "Selenium",
+    "JMeter",
+    "Tomcat",
+    "Spring MVC",
+    "Django",
+    "Jenkins",
+    "GitHub Actions"
+  ],
+  "technology_tags_inferred": [
+    "Python"
+  ],
+  "prerequisite_tags": [
+    "Programming Fundamentals",
+    "Data Structures and Algorithms"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers the software development life cycle [cite: 35], GOF design patterns [cite: 47], MVC [cite: 58], client-server architecture [cite: 55], software quality assurance [cite: 63], and project management[cite: 76].",
+    "The document explicitly mentions tools and frameworks such as Java [cite: 97], Git [cite: 41], SVN [cite: 41], Maven [cite: 42], Gradle [cite: 42], JUnit [cite: 69], Selenium [cite: 69], JMeter [cite: 69], Tomcat [cite: 129], Spring MVC [cite: 129], Django [cite: 155], Jenkins [cite: 129], and GitHub Actions[cite: 129].",
+    "Explicit prerequisites listed in the document are 'Programming 1' [cite: 26], 'Programming 2' [cite: 27], and 'Data Structures and Algorithms'[cite: 28]."
+  ]
+}

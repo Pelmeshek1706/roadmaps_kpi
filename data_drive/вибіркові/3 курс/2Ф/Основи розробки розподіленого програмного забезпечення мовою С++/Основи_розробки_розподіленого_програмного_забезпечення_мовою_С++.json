@@ -1,0 +1,343 @@
+{
+  "status": "ok",
+  "course_name": "Основи розробки розподіленого програмного забезпечення мовою С++",
+  "course_profile": {
+    "one_sentence_summary": "This course focuses on the principles of organizing distributed computing processes, emphasizing process scheduling, inter-process communication, and thread management using C++ within multitasking operating systems.",
+    "short_summary": "Students explore system software development by mastering Windows API and POSIX for managing processes and threads. The curriculum places heavy emphasis on the practical implementation of synchronization mechanisms, memory management, and various inter-process communication techniques including sockets, pipes, and shared memory.",
+    "discipline_positioning": [
+      "Systems Programming",
+      "Software Engineering",
+      "Computer Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "systems_programming",
+      "domain_label": "Systems Programming",
+      "score": 0.95
+    },
+    {
+      "domain_id": "operating_systems",
+      "domain_label": "Operating Systems",
+      "score": 0.9
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.8
+    },
+    {
+      "domain_id": "software_development",
+      "domain_label": "Software Development",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the official course syllabus containing detailed descriptions of 18 lectures, 9 laboratory works, and independent study topics."
+  },
+  "discipline_tags": [
+    "Systems Programming",
+    "Operating Systems",
+    "Distributed Systems",
+    "Software Engineering",
+    "Computer Architecture"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "process scheduling",
+      "thread management",
+      "inter-process communication",
+      "process synchronization",
+      "virtual memory"
+    ],
+    "methods_models": [
+      "Dekker's algorithm",
+      "Round Robin scheduling",
+      "Shortest Job First (SJF)",
+      "client-server architecture",
+      "memory mapped files"
+    ],
+    "data_modalities": [
+      "system calls",
+      "message queues",
+      "data streams"
+    ],
+    "problem_types": [
+      "race conditions",
+      "deadlocks",
+      "producer-consumer problem",
+      "readers-writers problem"
+    ],
+    "application_domains": [
+      "distributed applications",
+      "backend systems",
+      "operating system utilities"
+    ],
+    "engineering_aspects": [
+      "multithreaded programming",
+      "API integration",
+      "performance optimization",
+      "memory leak prevention"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C++",
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Windows API",
+      "POSIX",
+      "Visual Studio",
+      "Boost.Interprocess",
+      "Valgrind"
+    ],
+    "systems_platforms_explicit": [
+      "Windows",
+      "Linux"
+    ],
+    "technologies_inferred_strong": [
+      "Git"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "ZeroMQ"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з програмування"
+      ],
+      "evidence": [
+        "Prerequisites include basic knowledge of programming."
+      ]
+    },
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційних систем"
+      ],
+      "evidence": [
+        "Prerequisites include basic knowledge of operating systems."
+      ]
+    },
+    {
+      "skill_id": "computer_networks_basics",
+      "skill_label": "Computer Networks Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп'ютерних мереж"
+      ],
+      "evidence": [
+        "Prerequisites include basic knowledge of computer networks."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "process_and_thread_management",
+      "skill_label": "Process and Thread Management",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління процесами в ОС Windows",
+        "Управління потоками в ОС Windows"
+      ],
+      "evidence": [
+        "Students learn to manage processes and threads using Windows API, including functions like CreateProcess and CreateThread."
+      ]
+    },
+    {
+      "skill_id": "inter_process_communication",
+      "skill_label": "Inter-Process Communication",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Взаємодії між процесами"
+      ],
+      "evidence": [
+        "The course covers implementing IPC methods such as shared memory, mailboxes, pipes, sockets, and message queues."
+      ]
+    },
+    {
+      "skill_id": "concurrent_synchronization",
+      "skill_label": "Concurrent Synchronization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синхронізація процесів"
+      ],
+      "evidence": [
+        "Practical application of synchronization using memory locks, Dekker's algorithm, semaphores, and mutexes to solve parallel computing tasks."
+      ]
+    },
+    {
+      "skill_id": "socket_programming",
+      "skill_label": "Socket Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "сокети",
+        "Реалізація сокетів"
+      ],
+      "evidence": [
+        "Implementation of sockets as a communication method in distributed client-server applications."
+      ]
+    },
+    {
+      "skill_id": "system_memory_management",
+      "skill_label": "System Memory Management",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Керування реальною пам'яттю",
+        "Керування віртуальною пам'яттю"
+      ],
+      "evidence": [
+        "Understanding and applying static and dynamic memory allocation, virtual memory mapping, and preventing memory leaks in C++."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the classification, architecture, and primary tasks of system software and operating systems.",
+      "Analyze strategies and criteria for process scheduling and dispatching.",
+      "Comprehend the conceptual foundations of real and virtual memory management in OS environments."
+    ],
+    "practical_implementation": [
+      "Develop C++ applications that utilize system calls for process and thread management.",
+      "Implement client-server communication using sockets, pipes, and message queues.",
+      "Build graphical interfaces and utilize user input control mechanisms via the Windows API."
+    ],
+    "analysis_validation": [
+      "Analyze process dispatching algorithms and their impact on computational system efficiency.",
+      "Identify and resolve race conditions, deadlocks, and memory leaks using proper synchronization and debugging tools."
+    ],
+    "architecture_design": [
+      "Design distributed application architectures utilizing client-server models and memory-mapped files.",
+      "Design safe parallel execution flows using mutexes, condition variables, and semaphores."
+    ],
+    "research_and_prototyping": [
+      "Prototype simple system utilities to read OS process information and manipulate system resources."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums",
+      "Code implementation assignments",
+      "Laboratory defense and reporting"
+    ],
+    "expected_artifacts": [
+      "C++ source code for system utilities",
+      "Client-server applications",
+      "Electronic laboratory reports"
+    ],
+    "implementation_tasks": [
+      "Develop utilities to extract and display system information.",
+      "Implement a multithreaded application utilizing standard synchronization mechanisms.",
+      "Write distributed applications using sockets, mailboxes, and memory-mapped files."
+    ],
+    "engineering_practices": [
+      "System call integration",
+      "Concurrency control",
+      "Resource cleanup and memory management"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "process_and_thread_management",
+      "from_label": "Basic Programming",
+      "to_label": "Process and Thread Management",
+      "relation": "enables",
+      "reason": "Foundational programming capabilities are essential to invoke and manage low-level system APIs for processes."
+    },
+    {
+      "from_id": "process_and_thread_management",
+      "to_id": "concurrent_synchronization",
+      "from_label": "Process and Thread Management",
+      "to_label": "Concurrent Synchronization",
+      "relation": "requires",
+      "reason": "Creating multiple threads inherently requires synchronization to prevent data races and deadlocks."
+    },
+    {
+      "from_id": "computer_networks_basics",
+      "to_id": "socket_programming",
+      "from_label": "Computer Networks Basics",
+      "to_label": "Socket Programming",
+      "relation": "applies_to",
+      "reason": "Basic networking knowledge is directly applied when establishing communication between processes across network sockets."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The internal mechanisms of operating systems, including process scheduling, dispatching, and virtual memory mapping.",
+      "The classical problems of parallel computing, such as the producer-consumer and dining philosophers scenarios, and how they apply to real-world software."
+    ],
+    "what_student_can_build": [
+      "Multithreaded C++ applications optimized for Windows or POSIX environments.",
+      "Distributed software utilizing robust inter-process communication like memory-mapped files, pipes, and sockets."
+    ],
+    "what_student_can_apply": [
+      "Advanced synchronization primitives including mutexes, semaphores, and condition variables to manage shared resources safely.",
+      "Dynamic and static memory allocation techniques to ensure high performance and prevent memory leaks."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course specifically teaches OS internals and practical distributed programming using C++.",
+      "source_type": "syllabus",
+      "source_title": "Опис навчальної дисципліни",
+      "evidence_text": "Особлива увага приділяється практичним питанням розробки розподіленого програмного забезпечення мовою С++ для планування, диспетчеризації, управління, комунікації процесів та міжпотокової взаємодії в ОС Windows."
+    },
+    {
+      "claim": "Students learn advanced inter-process communication techniques including sockets, mailboxes, and memory mapped files.",
+      "source_type": "lab",
+      "source_title": "Лабораторні заняття",
+      "evidence_text": "Реалізація сокетів, як одного з методів комунікації в розподілених додатках клієнт-серверної архітектури... Реалізація відображення (проекції) файлу в пам'ять..."
+    },
+    {
+      "claim": "The curriculum strongly emphasizes process synchronization to solve parallel computing challenges.",
+      "source_type": "lecture",
+      "source_title": "Тема 8. Синхронізація процесів",
+      "evidence_text": "Види задач синхронізації паралельних процесів: Проблема виробника-споживача. Проблема читачів-письменників. Проблема обідніх філософів."
+    }
+  ],
+  "confidence": "high"
+}

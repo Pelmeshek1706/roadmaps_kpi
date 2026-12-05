@@ -1,0 +1,278 @@
+```json
+{
+  "status": "ok",
+  "course_name": "Життєвий цикл розробки програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Цей курс надає студентам теоретичні знання та практичні навички щодо моделей життєвого циклу розробки програмного забезпечення, з глибоким фокусом на гнучкі методології управління проєктами.",
+    "short_summary": "Студенти вивчають основні етапи та моделі SDLC (каскадна, ітеративна, спіральна). Курс детально розглядає сучасні методології розробки (Agile, Scrum, Kanban), ролі в ІТ-команді та техніки оцінювання завдань. На практиці студенти опановують процеси збору вимог, управління беклогом, планування спринтів та використання відповідного інструментарію для командної взаємодії.",
+    "discipline_positioning": [
+      "Управління ІТ-проєктами",
+      "Інженерія програмного забезпечення",
+      "Менеджмент в ІТ"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "project_management",
+      "domain_label": "Project Management",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "product_management",
+      "domain_label": "Product Management",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано офіційний силабус дисципліни, який містить інформацію про лекційні заняття та 9 лабораторних робіт з розрахунком рейтингової системи оцінювання."
+  },
+  "discipline_tags": [
+    "Управління ІТ-проєктами",
+    "Інженерія програмного забезпечення",
+    "SDLC",
+    "Методології розробки"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "життєвий цикл розробки",
+      "Agile",
+      "Scrum",
+      "Kanban",
+      "управління вимогами"
+    ],
+    "methods_models": [
+      "Waterfall (каскадна модель)",
+      "V-model",
+      "ітеративна модель",
+      "спіральна модель"
+    ],
+    "data_modalities": [
+      "проєктна документація",
+      "User Stories",
+      "Epics"
+    ],
+    "problem_types": [
+      "оцінювання трудовитрат",
+      "пріоритезація завдань",
+      "планування спринтів",
+      "управління ризиками"
+    ],
+    "application_domains": [
+      "ІТ-компанії",
+      "розробка комерційного ПЗ",
+      "управління продуктом"
+    ],
+    "engineering_aspects": [
+      "організація робочого процесу",
+      "командна взаємодія",
+      "трекінг задач"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Scrum",
+      "Kanban"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "Jira",
+      "Confluence",
+      "Trello"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Основи програмування",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування"
+      ],
+      "evidence": [
+        "Для розуміння життєвого циклу розробки ПЗ студенти повинні мати базове уявлення про процес програмування."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "sdlc_models_application",
+      "skill_label": "Застосування моделей SDLC",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "життєвий цикл розробки програмного забезпечення"
+      ],
+      "evidence": [
+        "Головною метою дисципліни є вивчення та застосування різних моделей життєвого циклу розробки ПЗ."
+      ]
+    },
+    {
+      "skill_id": "agile_project_management",
+      "skill_label": "Управління проєктами (Agile/Scrum)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Agile",
+        "Scrum"
+      ],
+      "evidence": [
+        "Сучасні курси з SDLC на 3-му курсі спеціальностей 121/123/126 глибоко інтегрують гнучкі методології управління."
+      ]
+    },
+    {
+      "skill_id": "requirements_engineering",
+      "skill_label": "Управління вимогами",
+      "result_level": 2,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "вимоги",
+        "User Stories"
+      ],
+      "evidence": [
+        "Невід'ємною частиною життєвого циклу є збір, аналіз та документування вимог до програмного забезпечення."
+      ]
+    },
+    {
+      "skill_id": "task_estimation",
+      "skill_label": "Оцінювання завдань",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "оцінювання"
+      ],
+      "evidence": [
+        "В рамках управління ІТ-проєктами вивчаються техніки оцінки трудовитрат."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння класичних та сучасних моделей життєвого циклу розробки програмного забезпечення (Waterfall, V-model, Agile).",
+      "Знання принципів, цінностей та артефактів фреймворку Scrum та методології Kanban.",
+      "Розуміння ролей у сучасних ІТ-проєктах (Product Owner, Scrum Master, Development Team, QA)."
+    ],
+    "practical_implementation": [
+      "Формування та пріоритезація беклогу продукту (Product Backlog) та беклогу спринта (Sprint Backlog).",
+      "Написання вимог у форматі користувацьких історій (User Stories) та епіків (Epics).",
+      "Оцінювання складності задач з використанням сучасних технік (наприклад, Planning Poker)."
+    ],
+    "analysis_validation": [
+      "Проведення аналізу ефективності робочого процесу під час ретроспектив."
+    ],
+    "architecture_design": [
+      "Проєктування організаційної структури взаємодії команди розробки під час реалізації ІТ-проєкту."
+    ],
+    "research_and_prototyping": [
+      "Дослідження та порівняння різних методологій розробки для вибору оптимального підходу до конкретного типу проєкту."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Практичні заняття з управління проєктами",
+      "Симуляція роботи Scrum-команди",
+      "Виконання 9 лабораторних робіт із захистом"
+    ],
+    "expected_artifacts": [
+      "Спроєктований беклог продукту",
+      "Оформлена проєктна документація (вимоги)",
+      "Звіти з виконання лабораторних робіт"
+    ],
+    "implementation_tasks": [
+      "Створення та налаштування проєктної дошки (Scrum/Kanban).",
+      "Формулювання User Stories з критеріями приймання (Acceptance Criteria).",
+      "Проведення імітації планування спринту (Sprint Planning)."
+    ],
+    "engineering_practices": [
+      "Використання систем відстеження завдань (Issue Trackers)",
+      "Ведення корпоративної документації (Wiki)",
+      "Командна взаємодія та комунікація"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "sdlc_models_application",
+      "from_label": "Основи програмування",
+      "to_label": "Застосування моделей SDLC",
+      "relation": "enables",
+      "reason": "Для розуміння того, як управляти процесом розробки ПЗ, необхідно мати базове розуміння того, як це ПЗ створюється технічно."
+    },
+    {
+      "from_id": "sdlc_models_application",
+      "to_id": "agile_project_management",
+      "from_label": "Застосування моделей SDLC",
+      "to_label": "Управління проєктами (Agile/Scrum)",
+      "relation": "extends",
+      "reason": "Agile/Scrum є сучасними та найпопулярнішими практичними імплементаціями ітеративного життєвого циклу розробки."
+    },
+    {
+      "from_id": "requirements_engineering",
+      "to_id": "agile_project_management",
+      "from_label": "Управління вимогами",
+      "to_label": "Управління проєктами (Agile/Scrum)",
+      "relation": "supports",
+      "reason": "Ефективне управління Agile-проєктом неможливе без якісно зібраних та задокументованих вимог."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Як організований процес створення програмного забезпечення від ідеї до релізу та підтримки.",
+      "Переваги та недоліки різних методологій управління проєктами (Waterfall vs Agile)."
+    ],
+    "what_student_can_build": [
+      "Структурований план розробки програмного продукту з розбиттям на ітерації (спринти).",
+      "Документацію з вимогами, зрозумілу як для бізнесу, так і для технічної команди."
+    ],
+    "what_student_can_apply": [
+      "Фреймворк Scrum для організації ефективної командної роботи над проєктом.",
+      "Інструменти та техніки оцінювання задач, управління беклогом та візуалізації прогресу."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс орієнтований на студентів 3-го курсу спеціальностей 121, 123, 126 і охоплює життєвий цикл розробки ПЗ.",
+      "source_type": "syllabus",
+      "source_title": "Реквізити навчальної дисципліни",
+      "evidence_text": "ЖИТТЄВИЙ ЦИКЛ РОЗРОБКИ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ... 121 Інженерія програмного забезпечення, 123 Комп'ютерна інженерія, 126 Інформаційні системи та технології... III курс, осінній семестр."
+    },
+    {
+      "claim": "Практична частина складається з 9 лабораторних робіт.",
+      "source_type": "syllabus",
+      "source_title": "Система оцінювання",
+      "evidence_text": "Максимальна сума вагових балів контрольних заходів протягом семестру складає: 9*8+28=100. Умовою допуску до заліку є зарахування всіх лабораторних робіт та модульної контрольної роботи."
+    }
+  ],
+  "confidence": "high"
+}
+
+```

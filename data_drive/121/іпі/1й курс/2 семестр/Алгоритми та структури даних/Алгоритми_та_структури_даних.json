@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "course_name": "Алгоритми та структури даних. Частина 2. Структура даних",
+  "discipline_tags": [
+    "Algorithms",
+    "Data Structures",
+    "Sorting Algorithms",
+    "Graph Algorithms",
+    "Dynamic Programming",
+    "Computational Complexity",
+    "Hashing",
+    "Greedy Algorithms"
+  ],
+  "technology_tags_explicit": [
+    "Python",
+    "R"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Discrete Mathematics",
+    "Mathematical Analysis",
+    "Programming Fundamentals",
+    "Algorithms and Data Structures"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers sorting (insertion, merge, quick, linear-time), heaps, hash tables, binary search trees, red-black trees, greedy algorithms, dynamic programming, and NP-completeness.",
+    "Prerequisites explicitly listed: 'Комп'ютерна дискретна математика', 'Дискретні структури', 'Математичний аналіз', 'Алгоритмізація та програмування', 'Алгоритми та структури даних'.",
+    "Software tools explicitly mentioned: 'бібліотеки R та Python, bigml.com, spmf'.",
+    "Primary textbook is Cormen et al. 'Introduction to Algorithms' (CLRS), with Kleinberg & Tardos and Dasgupta et al. as supplementary.",
+    "Complexity theory section covers P, NP, NP-complete problems, SAT, Hamiltonian cycles, and PSPACE."
+  ]
+}

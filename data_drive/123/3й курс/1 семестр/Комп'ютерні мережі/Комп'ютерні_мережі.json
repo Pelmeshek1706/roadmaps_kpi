@@ -1,0 +1,486 @@
+{
+  "status": "ok",
+  "course_name": "Комп’ютерні мережі",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive course on the architecture, protocols, and practical configuration of local and wide area computer networks.",
+    "short_summary": "This course covers the foundational concepts, topologies, and the OSI/TCP-IP models of computer networks, extending into LAN and WAN technologies. Students gain practical skills in network administration, routing, subnetting, and configuring network equipment using Linux and Cisco Packet Tracer.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Information Technology",
+      "Telecommunications"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_networking",
+      "domain_label": "Computer Networking",
+      "score": 0.95
+    },
+    {
+      "domain_id": "system_administration",
+      "domain_label": "System Administration",
+      "score": 0.75
+    },
+    {
+      "domain_id": "telecommunications",
+      "domain_label": "Telecommunications",
+      "score": 0.5
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 27,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The provided text is a detailed syllabus (working program) containing comprehensive outlines for lectures, independent work, and laboratory assignments."
+  },
+  "discipline_tags": [
+    "Computer Networks",
+    "Network Administration",
+    "Telecommunications",
+    "Systems Engineering"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "OSI Model",
+      "TCP/IP Stack",
+      "Network Topologies",
+      "Packet Switching",
+      "Subnetting",
+      "MAC Addressing",
+      "IP Addressing"
+    ],
+    "methods_models": [
+      "Dijkstra's Algorithm",
+      "Ford-Fulkerson Algorithm",
+      "Dynamic Routing",
+      "Static Routing",
+      "CSMA/CA",
+      "Token Passing"
+    ],
+    "data_modalities": [
+      "Network Traffic",
+      "Data Frames",
+      "IP Packets",
+      "Datagrams"
+    ],
+    "problem_types": [
+      "Routing Optimization",
+      "Network Configuration",
+      "Address Translation",
+      "Traffic Management",
+      "Subnet Allocation"
+    ],
+    "application_domains": [
+      "Local Area Networks (LAN)",
+      "Wide Area Networks (WAN)",
+      "Wireless Networks (Wi-Fi, WiMAX)",
+      "Software-Defined Networking (SDN)",
+      "Internet Protocol Telephony (IP-Telephony)"
+    ],
+    "engineering_aspects": [
+      "Network Administration",
+      "Firewall Configuration",
+      "Network Simulation",
+      "Interface Configuration",
+      "Diagnostic Troubleshooting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Cisco Packet Tracer",
+      "Git"
+    ],
+    "systems_platforms_explicit": [
+      "Linux",
+      "Windows",
+      "UNIX",
+      "NetWare",
+      "ATM",
+      "MPLS"
+    ],
+    "technologies_inferred_strong": [
+      "iptables",
+      "CLI"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: 'Програмування'"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об'єктна орієнтоване програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... 'Об'єктна орієнтоване програмування'"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми",
+        "Алгоритми та методи обчислень"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... 'Структури даних та алгоритми', ... 'Алгоритми та методи обчислень'"
+      ]
+    },
+    {
+      "skill_id": "system_programming",
+      "skill_label": "System Programming",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Системне програмування"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... 'Системне програмування'"
+      ]
+    },
+    {
+      "skill_id": "software_engineering",
+      "skill_label": "Software Engineering",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Інженерія програмного забезпечення"
+      ],
+      "evidence": [
+        "Необхідні дисципліни: ... 'Інженерія програмного забезпечення'"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "osi_model_application",
+      "skill_label": "OSI Model Application",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Еталонна модель взаємодії відкритих систем",
+        "Рівні еталонної моделі"
+      ],
+      "evidence": [
+        "Тема 1.3. Еталонна модель взаємодії відкритих систем."
+      ]
+    },
+    {
+      "skill_id": "network_architecture_design",
+      "skill_label": "Network Architecture Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи проектування комп'ютерних мереж",
+        "проектування, впроваджувати та обслуговувати комп'ютерні системи"
+      ],
+      "evidence": [
+        "Вміти: ... орієнтуватися в питаннях проектування, побудови, експлуатації комп'ютерних мереж."
+      ]
+    },
+    {
+      "skill_id": "ip_subnetting",
+      "skill_label": "IP Subnetting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розділення мережі на підмережі",
+        "Система IP-адресації"
+      ],
+      "evidence": [
+        "Лабораторна робота 3: Розділення мережі на підмережі."
+      ]
+    },
+    {
+      "skill_id": "static_routing_configuration",
+      "skill_label": "Static Routing Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Статична маршрутизація"
+      ],
+      "evidence": [
+        "Лабораторна робота 3: ... Статична маршрутизація."
+      ]
+    },
+    {
+      "skill_id": "dynamic_routing_configuration",
+      "skill_label": "Dynamic Routing Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Динамічна маршрутизація",
+        "Протоколи внутрішньої маршрутизації RIP, RIP2, IS-IS, IGRP, OSPF",
+        "Протоколи зовнішньої маршрутизації EGP, BGP"
+      ],
+      "evidence": [
+        "Лабораторна робота 4: Динамічна маршрутизація."
+      ]
+    },
+    {
+      "skill_id": "linux_network_administration",
+      "skill_label": "Linux Network Administration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налаштування мережних інтерфейсів та використання діагностичних утиліт в OC Linux",
+        "ОС Linux"
+      ],
+      "evidence": [
+        "Лабораторна робота 7: Налаштування мережних інтерфейсів та використання діагностичних утиліт в OC Linux."
+      ]
+    },
+    {
+      "skill_id": "nat_configuration",
+      "skill_label": "NAT Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Трансляція мережних адрес (NAT)"
+      ],
+      "evidence": [
+        "Лабораторна робота 6: Трансляція мережних адрес (NAT)"
+      ]
+    },
+    {
+      "skill_id": "dhcp_configuration",
+      "skill_label": "DHCP Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Динамічне конфігурування мережних інтерфейсів за допомогою протоколу DHCP"
+      ],
+      "evidence": [
+        "Лабораторна робота 2: Динамічне конфігурування мережних інтерфейсів за допомогою протоколу DHCP."
+      ]
+    },
+    {
+      "skill_id": "firewall_configuration",
+      "skill_label": "Firewall Configuration",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "firewall в ОС Linux"
+      ],
+      "evidence": [
+        "Лабораторна робота 9: Налаштування статичної, динамічної маршрутизації, та firewall в ОС Linux."
+      ]
+    },
+    {
+      "skill_id": "network_simulation",
+      "skill_label": "Network Simulation (Cisco Packet Tracer)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "симуляції ком'ютерної мережі Cisco Packet Tracer"
+      ],
+      "evidence": [
+        "Лабораторна робота 1: Знайомство з програмою симуляції ком'ютерної мережі Cisco Packet Tracer"
+      ]
+    },
+    {
+      "skill_id": "sdn_architecture_understanding",
+      "skill_label": "SDN Architecture Understanding",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмно-конфігуруванні мережі",
+        "SDN"
+      ],
+      "evidence": [
+        "Тема 4.3. Програмно-конфігуруванні мереж"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the OSI and TCP/IP reference models and the functions of their respective layers.",
+      "Comprehend the principles of routing algorithms like Dijkstra and Ford-Fulkerson.",
+      "Understand the architecture of LANs, WANs, and Wireless networks.",
+      "Explain the concepts of Software-Defined Networks (SDN) and modern ATM/MPLS technologies."
+    ],
+    "practical_implementation": [
+      "Configure static and dynamic routing protocols.",
+      "Implement subnetting and IP addressing schemes, including IPv6.",
+      "Set up and configure DHCP, NAT, and application layer protocols.",
+      "Administer network interfaces and routing using Linux command-line utilities."
+    ],
+    "analysis_validation": [
+      "Diagnose network issues using Linux utilities.",
+      "Analyze network traffic and QoS parameters.",
+      "Assess network performance and implement log management (syslog)."
+    ],
+    "architecture_design": [
+      "Design basic network topologies using Cisco Packet Tracer.",
+      "Plan IP addressing and routing for interconnected local and global networks."
+    ],
+    "research_and_prototyping": [
+      "Simulate complex network environments before physical deployment."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Simulation-based labs",
+      "Operating system configuration labs",
+      "Interactive defense of lab reports"
+    ],
+    "expected_artifacts": [
+      "Network simulation configuration files",
+      "Lab protocols/reports",
+      "Git repositories with scripts or configurations",
+      "Video recordings of task execution (for remote defense)"
+    ],
+    "implementation_tasks": [
+      "Building network topologies in Cisco Packet Tracer",
+      "Configuring DHCP and NAT",
+      "Setting up static and dynamic routing in Linux",
+      "Configuring a Linux firewall",
+      "Subnetting networks"
+    ],
+    "engineering_practices": [
+      "Version control usage (Git) for submitting configuration code",
+      "Deadline management with penalty system",
+      "Systematic protocol documentation",
+      "Network testing and troubleshooting methodology"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "data_structures_and_algorithms",
+      "to_id": "dynamic_routing_configuration",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Dynamic Routing Configuration",
+      "relation": "enables",
+      "reason": "Understanding graphs and algorithms like Dijkstra is crucial for comprehending how dynamic routing protocols (like OSPF) compute shortest paths."
+    },
+    {
+      "from_id": "ip_subnetting",
+      "to_id": "static_routing_configuration",
+      "from_label": "IP Subnetting",
+      "to_label": "Static Routing Configuration",
+      "relation": "requires",
+      "reason": "Correctly configuring static routes requires a prior understanding of subnetting and IP addressing boundaries."
+    },
+    {
+      "from_id": "network_simulation",
+      "to_id": "network_architecture_design",
+      "from_label": "Network Simulation (Cisco Packet Tracer)",
+      "to_label": "Network Architecture Design",
+      "relation": "enables",
+      "reason": "Simulation tools allow students to safely design, test, and validate network architectures before real-world implementation."
+    },
+    {
+      "from_id": "system_programming",
+      "to_id": "linux_network_administration",
+      "from_label": "System Programming",
+      "to_label": "Linux Network Administration",
+      "relation": "supports",
+      "reason": "Familiarity with system-level operations supports advanced administration and firewall configuration within Linux environments."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How data packets traverse local and global computer networks.",
+      "The role and responsibilities of each layer in the OSI and TCP/IP models.",
+      "The algorithms behind dynamic network routing (e.g., OSPF, BGP)."
+    ],
+    "what_student_can_build": [
+      "Simulated enterprise networks in Cisco Packet Tracer.",
+      "Functional Linux-based routers configured with NAT, DHCP, and firewall rules."
+    ],
+    "what_student_can_apply": [
+      "Subnetting calculations to allocate IP addresses efficiently across organizational departments.",
+      "Diagnostic command-line tools to troubleshoot network connectivity and routing issues."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course requires programming, object-oriented programming, and data structures as prerequisites.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерні мережі Робоча програма",
+      "evidence_text": "Необхідні дисципліни: 'Програмування', 'Об'єктна орієнтоване програмування', 'Системне програмування', 'Структури даних та алгоритми', 'Інженерія програмного забезпечення', 'Алгоритми та методи обчислень'"
+    },
+    {
+      "claim": "Students use Cisco Packet Tracer for simulation.",
+      "source_type": "lab",
+      "source_title": "Laboratory Work 1",
+      "evidence_text": "Знайомство з програмою симуляції ком'ютерної мережі Cisco Packet Tracer"
+    },
+    {
+      "claim": "Students configure static/dynamic routing and firewalls in Linux.",
+      "source_type": "lab",
+      "source_title": "Laboratory Work 9",
+      "evidence_text": "Налаштування статичної, динамічної маршрутизації, та firewall в ОС Linux."
+    },
+    {
+      "claim": "Students are evaluated on strict deadlines with video or Git repository submission.",
+      "source_type": "syllabus",
+      "source_title": "Course Policy",
+      "evidence_text": "До протоколу додаються посилання на Git з кодом програм (за необхідності) і посилання на всі необхідні супровідні матеріали для захисту, зокрема на відеозапис виконання практичного завдання"
+    }
+  ],
+  "confidence": "high"
+}

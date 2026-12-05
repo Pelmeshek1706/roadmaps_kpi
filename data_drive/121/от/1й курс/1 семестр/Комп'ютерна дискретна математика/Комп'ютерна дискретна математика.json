@@ -1,0 +1,571 @@
+{
+  "status": "ok",
+  "course_name": "Комп’ютерна дискретна математика",
+  "course_profile": {
+    "one_sentence_summary": "Foundational first-semester course on discrete mathematics for software engineers covering set theory, relations, functions, lattices, Boolean algebra and minimization, combinational circuit synthesis, finite automata and linear codes.",
+    "short_summary": "The course introduces discrete structures used as the basis of algorithms and programs: sets and their representation in programs, binary relations and their properties and closures, functions, order relations and lattices, basic algebraic structures, Boolean algebra and Boolean functions (canonical forms, Zhegalkin algebra, functional completeness, Quine and Karnaugh minimization), synthesis of combinational circuits (adders, decoders, multiplexers), Mealy and Moore finite automata, linear automata, cyclic codes, Hamming codes and CRC. Work is organized as lectures plus problem-solving practicals, two home control works, a modular calculation work and a written exam.",
+    "discipline_positioning": [
+      "Mathematical foundation course of the bachelor programme 'Software Engineering of Computer Systems' (F2/121)",
+      "Prerequisite for algorithms and data structures, programming fundamentals, databases, probability theory, systems programming, operating systems, networks, physical foundations of computer systems and AI technologies"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "discrete_mathematics",
+      "domain_label": "Discrete Mathematics",
+      "score": 0.95
+    },
+    {
+      "domain_id": "digital_logic_design",
+      "domain_label": "Digital Logic Design",
+      "score": 0.5
+    },
+    {
+      "domain_id": "theory_of_computation",
+      "domain_label": "Theory of Computation",
+      "score": 0.4
+    },
+    {
+      "domain_id": "coding_theory",
+      "domain_label": "Coding Theory",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official 2026 syllabus of the Department of Computer Engineering (кафедра ОТ) for OP 'Інженерія програмного забезпечення комп'ютерних систем', 1st year autumn. Contains course content, a lecture-by-lecture plan (15 lectures), a list of 15 practical sessions, prerequisites/postrequisites and assessment structure. Lecture slides and the textbook were not analysed."
+  },
+  "discipline_tags": [
+    "Discrete Mathematics",
+    "Set Theory",
+    "Mathematical Logic",
+    "Boolean Algebra",
+    "Automata Theory",
+    "Digital Logic",
+    "Coding Theory"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "sets and multisets",
+      "power set",
+      "set partitions and coverings",
+      "Cartesian product",
+      "binary and n-ary relations",
+      "relation closure",
+      "injection, surjection, bijection",
+      "partial order",
+      "Hasse diagram",
+      "lattice",
+      "monoid, group, ring, field",
+      "Boolean function",
+      "functional completeness",
+      "duality principle",
+      "finite automaton",
+      "Galois field",
+      "Turing machine"
+    ],
+    "methods_models": [
+      "truth tables",
+      "disjunctive and conjunctive normal forms",
+      "Shannon expansion",
+      "Zhegalkin polynomial",
+      "Quine minimization method",
+      "Karnaugh-Veitch maps",
+      "Mealy automaton",
+      "Moore automaton",
+      "canonical synthesis of digital automata",
+      "Petri nets",
+      "algorithm graph model",
+      "Euclidean algorithm",
+      "cyclic redundancy check",
+      "Hamming code"
+    ],
+    "data_modalities": [
+      "binary data",
+      "logical expressions"
+    ],
+    "problem_types": [
+      "simplification of set expressions",
+      "solving set equations",
+      "checking properties of relations",
+      "Boolean function minimization",
+      "combinational circuit synthesis",
+      "automaton representation",
+      "Diophantine equations",
+      "error detection and correction"
+    ],
+    "application_domains": [
+      "computer hardware logic",
+      "data encoding and transmission",
+      "algorithm design"
+    ],
+    "engineering_aspects": [
+      "representation of sets, relations and functions in programs",
+      "bit vectors and hash tables for sets",
+      "adders, subtractors, decoders, multiplexers",
+      "pseudo-random sequence generators"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "VHDL"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_mathematics",
+      "skill_label": "School-level mathematics (arithmetic and algebra)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "знання арифметики, алгебри в межах шкільного курсу"
+      ],
+      "evidence": [
+        "Prerequisites section of the syllabus"
+      ]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Basic English (A1) for reading technical sources",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовий рівень володіння англійською мовою не нижче А1"
+      ],
+      "evidence": [
+        "Prerequisites section of the syllabus"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Set theory: operations, set algebra, partitions, power sets, set equations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія множин",
+        "Алгебра множин",
+        "Розв’язування рівнянь з множинами",
+        "Булеан"
+      ],
+      "evidence": [
+        "Topic 2 and lectures 4-5",
+        "Practicals 4-5 on set operations and set equations"
+      ]
+    },
+    {
+      "skill_id": "binary_relations",
+      "skill_label": "Binary relations: operations, composition, powers, properties, closure",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бінарні відношення",
+        "Композиція відношень",
+        "Властивості відношень",
+        "Замикання відношення"
+      ],
+      "evidence": [
+        "Lectures 6-7",
+        "Practicals 6-8"
+      ]
+    },
+    {
+      "skill_id": "functions_and_mappings",
+      "skill_label": "Functions as relations: injection, surjection, bijection, composition",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ін'єкція, сюр'єкція та бієкція",
+        "Суперпозиція функцій"
+      ],
+      "evidence": [
+        "Lecture 8",
+        "Practical 9"
+      ]
+    },
+    {
+      "skill_id": "partial_orders_and_lattices",
+      "skill_label": "Order relations, Hasse diagrams and lattices",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Відношення порядку",
+        "Діаграма Хасе",
+        "Алгебра решіток",
+        "Лексикографічний порядок"
+      ],
+      "evidence": [
+        "Lecture 9",
+        "Practical 10"
+      ]
+    },
+    {
+      "skill_id": "algebraic_structures_basics",
+      "skill_label": "Basic algebraic structures: monoid, group, ring, field",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Моноїд, група, кільце, поле",
+        "Приклади моноїда, кільця, поля"
+      ],
+      "evidence": [
+        "Lecture 2",
+        "Practical 2"
+      ]
+    },
+    {
+      "skill_id": "boolean_algebra",
+      "skill_label": "Boolean algebra and Boolean functions: truth tables, canonical forms, Shannon expansion, Zhegalkin polynomials, functional completeness, duality",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Булева алгебра",
+        "Канонічні форми булевої функції",
+        "Розширення Шеннона",
+        "Алгебра Жегалкіна",
+        "Функціонально завершені системи"
+      ],
+      "evidence": [
+        "Topic 3, lectures 10-11",
+        "Practicals 11-12"
+      ]
+    },
+    {
+      "skill_id": "boolean_function_minimization",
+      "skill_label": "Minimization of Boolean functions (DNF/CNF, Quine method, Karnaugh-Veitch maps)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мінімізація булевих функцій",
+        "Метод Квайна",
+        "Метод Карно – Вейча"
+      ],
+      "evidence": [
+        "Lecture 12",
+        "Practical 13"
+      ]
+    },
+    {
+      "skill_id": "combinational_logic_synthesis",
+      "skill_label": "Synthesis of combinational logic circuits (adder, subtractor, decoder, multiplexer) in a given element basis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Синтез комбінаційних схем",
+        "Суматор",
+        "Дешифратор",
+        "Мультиплексор"
+      ],
+      "evidence": [
+        "Lecture 12",
+        "Practical 13"
+      ]
+    },
+    {
+      "skill_id": "finite_state_machines",
+      "skill_label": "Finite automata: Mealy and Moore models, automaton graphs, automata with Boolean signals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Автомат Мілі",
+        "Автомат Мура",
+        "Скінченний автомат з булевими сигналами",
+        "Метод канонічного синтезу цифрових автоматів"
+      ],
+      "evidence": [
+        "Topic 4, lecture 13",
+        "Practical 14"
+      ]
+    },
+    {
+      "skill_id": "formal_models_of_algorithms",
+      "skill_label": "Formal models of algorithms: Turing machine, Petri nets, algorithm graph, flowcharts",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Машина Тюринга",
+        "Мережа Петрі",
+        "Графова модель алгоритму",
+        "Блок-схема алгоритму"
+      ],
+      "evidence": [
+        "Lecture 3",
+        "Practical 3"
+      ]
+    },
+    {
+      "skill_id": "error_detecting_codes",
+      "skill_label": "Linear and cyclic codes: Hamming codes, CRC, Galois fields, linear automata",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Коди Хемінга",
+        "Циклічні перевіряючі коди",
+        "Поле Галуа",
+        "Лінійні автомати"
+      ],
+      "evidence": [
+        "Lectures 14-15",
+        "Practical 14 on binary polynomial operations"
+      ]
+    },
+    {
+      "skill_id": "discrete_structures_in_code",
+      "skill_label": "Representing sets, relations and functions in programs (bit vectors, arrays, hash tables)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Представлення множин у програмах",
+        "Бітова шкала",
+        "Множини в хеш-таблицях",
+        "Представлення відношень у програмах"
+      ],
+      "evidence": [
+        "Lectures 5, 7, 8",
+        "Practical 5 on the bit scale"
+      ]
+    },
+    {
+      "skill_id": "elementary_number_theory",
+      "skill_label": "Elementary number theory: Euclidean algorithm, Diophantine equations",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Дослідження алгоритму Евкліда",
+        "Діофантові рівняння"
+      ],
+      "evidence": [
+        "Practical 1"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the axioms and laws of set algebra and Boolean algebra",
+      "Distinguish properties of binary relations (reflexive, symmetric, transitive, etc.) and of functions (injective, surjective, bijective)",
+      "Describe order relations and lattices using Hasse diagrams",
+      "Describe Mealy and Moore automata and their role in computers",
+      "Outline formal definitions of an algorithm (Turing, Markov, Kolmogorov) and their graph models",
+      "Explain the principles of Hamming and cyclic (CRC) codes based on Galois fields"
+    ],
+    "practical_implementation": [
+      "Simplify set expressions and solve set equations",
+      "Build compositions, powers and closures of relations",
+      "Convert Boolean functions between truth tables, canonical forms and Zhegalkin polynomials",
+      "Minimize Boolean functions with the Quine method and Karnaugh-Veitch maps",
+      "Synthesize combinational circuits such as adders, decoders and multiplexers in a given element basis",
+      "Represent finite automata as tables and graphs"
+    ],
+    "analysis_validation": [
+      "Check whether a system of Boolean functions is functionally complete",
+      "Verify properties of a relation or function on a given set"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Problem-solving practical sessions (15, including a modular test)",
+      "Written modular test",
+      "Written exam with two theoretical questions and one practical task"
+    ],
+    "expected_artifacts": [
+      "Two home control works submitted as documents",
+      "Modular calculation work (МРР) submitted as a document",
+      "Optional essay (реферат) on a given topic"
+    ],
+    "implementation_tasks": [
+      "Solve problems on sets, relations, functions and lattices",
+      "Minimize Boolean functions and synthesize combinational circuits",
+      "Represent Mealy and Moore automata and perform operations on binary polynomials",
+      "Investigate the Euclidean and Heron algorithms and model a Petri net"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "set_theory",
+      "to_id": "binary_relations",
+      "from_label": "Set theory",
+      "to_label": "Binary relations",
+      "relation": "enables",
+      "reason": "Relations are introduced as subsets of the Cartesian product of sets"
+    },
+    {
+      "from_id": "binary_relations",
+      "to_id": "functions_and_mappings",
+      "from_label": "Binary relations",
+      "to_label": "Functions and mappings",
+      "relation": "enables",
+      "reason": "Functions are defined as a special kind of relation"
+    },
+    {
+      "from_id": "binary_relations",
+      "to_id": "partial_orders_and_lattices",
+      "from_label": "Binary relations",
+      "to_label": "Order relations and lattices",
+      "relation": "extends",
+      "reason": "Order relations and lattices are built on relation properties"
+    },
+    {
+      "from_id": "set_theory",
+      "to_id": "discrete_structures_in_code",
+      "from_label": "Set theory",
+      "to_label": "Discrete structures in code",
+      "relation": "applies_to",
+      "reason": "Sets are represented in programs as bit scales, arrays and hash tables"
+    },
+    {
+      "from_id": "boolean_algebra",
+      "to_id": "boolean_function_minimization",
+      "from_label": "Boolean algebra",
+      "to_label": "Boolean function minimization",
+      "relation": "enables",
+      "reason": "Minimization relies on normal forms and Boolean algebra laws"
+    },
+    {
+      "from_id": "boolean_function_minimization",
+      "to_id": "combinational_logic_synthesis",
+      "from_label": "Boolean function minimization",
+      "to_label": "Combinational logic synthesis",
+      "relation": "enables",
+      "reason": "Minimized forms are mapped into combinational circuits"
+    },
+    {
+      "from_id": "boolean_algebra",
+      "to_id": "finite_state_machines",
+      "from_label": "Boolean algebra",
+      "to_label": "Finite automata",
+      "relation": "supports",
+      "reason": "The course covers automata with Boolean signals and their canonical synthesis"
+    },
+    {
+      "from_id": "algebraic_structures_basics",
+      "to_id": "error_detecting_codes",
+      "from_label": "Basic algebraic structures",
+      "to_label": "Linear and cyclic codes",
+      "relation": "supports",
+      "reason": "Cyclic codes and CRC are built on Galois fields"
+    },
+    {
+      "from_id": "finite_state_machines",
+      "to_id": "error_detecting_codes",
+      "from_label": "Finite automata",
+      "to_label": "Linear and cyclic codes",
+      "relation": "supports",
+      "reason": "Linear automata are used to implement operations with cyclic codes"
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Core discrete structures: sets, relations, functions, orders, lattices and basic algebraic structures",
+      "How Boolean functions describe digital logic and how finite automata model sequential behaviour",
+      "The idea behind error-detecting codes such as Hamming codes and CRC"
+    ],
+    "what_student_can_build": [
+      "Minimized Boolean expressions and simple combinational circuits (adder, decoder, multiplexer) on paper",
+      "Table and graph representations of Mealy and Moore automata"
+    ],
+    "what_student_can_apply": [
+      "Set and relation reasoning when designing data representations in programs",
+      "Logical reasoning and formal notation in later algorithms, programming and computer systems courses"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course aims to build skills of using discrete mathematics methods in programming",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "формування навичок використання методів дискретної математики у програмуванні"
+    },
+    {
+      "claim": "Prerequisites are school arithmetic/algebra and A1 English",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "знання арифметики, алгебри в межах шкільного курсу; базовий рівень володіння англійською мовою не нижче А1"
+    },
+    {
+      "claim": "Boolean function minimization methods are taught",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "Метод Квайна. Метод Карно – Вейча."
+    },
+    {
+      "claim": "Combinational circuit synthesis is practised",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "Синтез комбінаційних схем. Відображення булевих рівнянь у комбінаційні схеми."
+    },
+    {
+      "claim": "Mealy and Moore automata are covered",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "Автомат Мілі. Автомат Мура."
+    },
+    {
+      "claim": "Coding theory topics are included",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "Поле Галуа. Циклічний код. Метод перевіряючих циклічних кодів (CRC)."
+    },
+    {
+      "claim": "VHDL appears only as a lecture topic, not as a student tool",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "Розробка скінченного автомата з використанням мови VHDL."
+    },
+    {
+      "claim": "Practical work is problem solving at the board plus written control works",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна дискретна математика, силабус 2026",
+      "evidence_text": "на практичних заняттях студенти розв’язують задачі біля дошки"
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "course_name": "Лінійна алгебра та аналітична геометрія",
+  "discipline_tags": [
+    "Linear Algebra",
+    "Analytic Geometry",
+    "Vector Algebra",
+    "Matrix Theory"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "High School Mathematics"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers elements of linear algebra (matrices, determinants, systems of linear equations), vector algebra, and analytic geometry (lines, planes, curves, and surfaces of the second order).",
+    "Prerequisites are explicitly stated as the high school mathematics course, specifically algebra and geometry."
+  ]
+}

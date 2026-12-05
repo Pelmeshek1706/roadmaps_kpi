@@ -1,0 +1,313 @@
+{
+  "status": "ok",
+  "course_name": "Комп'ютерна графіка та обробка зображень",
+  "course_profile": {
+    "one_sentence_summary": "Комплексний курс з основ комп'ютерної графіки та обробки зображень, що охоплює колірні моделі, алгоритми растрової та векторної графіки, афінні перетворення та програмування 3D-сцен з використанням OpenGL.",
+    "short_summary": "Ця дисципліна формує базові знання та навички для роботи з двовимірною та тривимірною графікою. Студенти вивчають математичні основи геометричних трансформацій, алгоритми проектування та зафарбування. Практична складова зосереджена на створенні 3D-програм за допомогою OpenGL мовами Python, Java, C++ або Delphi, реалізації білінійної інтерполяції, накладанні 2D та панорамних текстур, а також базовій обробці цифрових зображень.",
+    "discipline_positioning": [
+      "Комп'ютерна графіка",
+      "Обробка зображень",
+      "Програмна інженерія"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_graphics",
+      "domain_label": "Computer Graphics",
+      "score": 0.95
+    },
+    {
+      "domain_id": "image_processing",
+      "domain_label": "Image Processing",
+      "score": 0.85
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.60
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Силабус містить вичерпний опис 18 лекцій, 7 лабораторних робіт та тем для самостійного опрацювання."
+  },
+  "discipline_tags": [
+    "Комп'ютерна графіка",
+    "Обробка зображень",
+    "Програмна інженерія",
+    "Візуалізація даних"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Колірні моделі",
+      "Растрова та векторна графіка",
+      "Фрактальна графіка",
+      "Афінні перетворення",
+      "Проектування"
+    ],
+    "methods_models": [
+      "Білінійна інтерполяція",
+      "Однорідні координати",
+      "Алгоритми зафарбування",
+      "Стиснення JPEG",
+      "Частотні методи"
+    ],
+    "data_modalities": [
+      "Зображення",
+      "2D-текстури",
+      "3D-моделі",
+      "Пірамідальні текстури"
+    ],
+    "problem_types": [
+      "Обробка зображень",
+      "Стиснення зображень",
+      "Відновлення зображень",
+      "Текстурування"
+    ],
+    "application_domains": [
+      "Комп'ютерний зір",
+      "Мультимедіа",
+      "Розпізнавання образів"
+    ],
+    "engineering_aspects": [
+      "Програмування графічних бібліотек",
+      "Порівняльний аналіз ПЗ"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "C++",
+      "Delphi"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "OpenGL"
+    ],
+    "systems_platforms_explicit": [
+      "Windows",
+      "Linux",
+      "MacOS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Figma",
+      "Adobe Illustrator",
+      "WebGL"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійної алгебри та аналітичної геометрії"
+      ],
+      "evidence": [
+        "Пререквізити: для успішного засвоєння дисципліни необхідно мати знання з лінійної алгебри та аналітичної геометрії..."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ програмування"
+      ],
+      "evidence": [
+        "Пререквізити: для успішного засвоєння дисципліни необхідно мати знання з ... основ програмування"
+      ]
+    },
+    {
+      "skill_id": "mathematical_analysis",
+      "skill_label": "Mathematical Analysis",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "математичний аналіз"
+      ],
+      "evidence": [
+        "Міждисциплінарні зв'язки. Базові знання з дисциплін: математичний аналіз, дискретна математика..."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "digital_image_processing",
+      "skill_label": "Digital Image Processing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати методи та засоби обробки цифрових зображень",
+        "Обробка зображень"
+      ],
+      "evidence": [
+        "Після вивчення дисципліні студенти будуть вміти: застосовувати методи та засоби обробки цифрових зображень"
+      ]
+    },
+    {
+      "skill_id": "opengl_3d_programming",
+      "skill_label": "OpenGL 3D Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "застосовувати графічну бібліотеку OpenGL",
+        "Створення мінімальної 3D-програми"
+      ],
+      "evidence": [
+        "Лабораторна робота 2: Створення мінімальної 3D-програми... з використанням графічної бібліотеки OpenGL."
+      ]
+    },
+    {
+      "skill_id": "geometric_transformations",
+      "skill_label": "Geometric Transformations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Афінні перетворення на площині",
+        "Аффінні (лінійні) перетворення у просторі"
+      ],
+      "evidence": [
+        "Лекція 9. Афінні перетворення на площині. Однорідні координати точки. Лекція 10. Аффінні (лінійні) перетворення у просторі."
+      ]
+    },
+    {
+      "skill_id": "texture_mapping",
+      "skill_label": "Texture Mapping",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "2D-текстури",
+        "Текстурні координати",
+        "Пірамідальні текстури",
+        "Напівпрозорі та панорамні текстури"
+      ],
+      "evidence": [
+        "Лабораторні роботи 4-6 присвячені підготовці, завантаженню та роботі з 2D, пірамідальними, напівпрозорими та панорамними текстурами."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміти математичні основи дво- та тривимірної графіки, включаючи афінні перетворення та однорідні координати.",
+      "Знати основні колірні моделі, формати графічних файлів та відмінності між растровою, векторною і фрактальною графікою.",
+      "Розуміти базові алгоритми комп'ютерної графіки, зокрема алгоритми зафарбування та види проектування."
+    ],
+    "practical_implementation": [
+      "Створювати 3D-програми з використанням графічної бібліотеки OpenGL.",
+      "Реалізовувати відтворення кольорів з використанням білінійної інтерполяції.",
+      "Завантажувати та застосовувати різні типи текстур (2D, пірамідальні, панорамні) до тривимірних об'єктів."
+    ],
+    "analysis_validation": [
+      "Проводити порівняльний аналіз графічного програмного забезпечення для операційних систем Windows, Linux та MacOS."
+    ],
+    "architecture_design": [
+      "Проектувати мінімальні графічні сцени в тривимірному просторі з урахуванням центрального та паралельного проектування."
+    ],
+    "research_and_prototyping": [
+      "Досліджувати методи покращення, стиснення та відновлення зображень (наприклад, алгоритм JPEG, частотні методи)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Комп'ютерні практикуми"
+    ],
+    "expected_artifacts": [
+      "Програмний код 3D-додатків",
+      "Текстуровані тривимірні моделі",
+      "Звіти з порівняльного аналізу ПЗ"
+    ],
+    "implementation_tasks": [
+      "Створення мінімальної 3D-програми в OpenGL.",
+      "Реалізація білінійної інтерполяції кольорів.",
+      "Налаштування текстурних координат та текстурної матриці.",
+      "Проектування об'єктів у тривимірному просторі."
+    ],
+    "engineering_practices": [
+      "Використання мов програмування (Python, Java, C++, Delphi)",
+      "Робота з графічними бібліотеками (API)",
+      "Оформлення та захист звітів за розробленими критеріями"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "linear_algebra",
+      "to_id": "geometric_transformations",
+      "from_label": "Linear Algebra",
+      "to_label": "Geometric Transformations",
+      "relation": "enables",
+      "reason": "Знання лінійної алгебри (матриці, вектори) необхідне для розуміння та реалізації афінних перетворень та однорідних координат."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "opengl_3d_programming",
+      "from_label": "Programming Fundamentals",
+      "to_label": "OpenGL 3D Programming",
+      "relation": "enables",
+      "reason": "Навички програмування є базовою умовою для написання коду з використанням бібліотеки OpenGL."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Теоретичні засади комп'ютерної графіки: від колірних моделей і форматів файлів до складних геометричних трансформацій та алгоритмів зафарбування.",
+      "Основи систем розпізнавання образів та комп'ютерного зору."
+    ],
+    "what_student_can_build": [
+      "Власні тривимірні графічні застосунки з використанням OpenGL.",
+      "Програми для маніпуляції з текстурами та обробки растрових зображень."
+    ],
+    "what_student_can_apply": [
+      "Математичний апарат для просторових перетворень.",
+      "Мови програмування високого рівня (Python, C++, Java) у поєднанні з графічними API."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс вимагає створення програм з використанням графічної бібліотеки OpenGL.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та обробка зображень",
+      "evidence_text": "Лабораторна робота 2. Створення мінімальної 3D-програми з використанням графічної бібліотеки OpenGL."
+    },
+    {
+      "claim": "Для виконання робіт використовуються мови Python, Java, C++, Delphi.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та обробка зображень",
+      "evidence_text": "Лабораторні роботи виконуються з використанням мов програмування Python, Java, C++ [та Delphi у таблиці]."
+    },
+    {
+      "claim": "Дисципліна потребує попередніх знань з лінійної алгебри та основ програмування.",
+      "source_type": "syllabus",
+      "source_title": "Комп'ютерна графіка та обробка зображень",
+      "evidence_text": "Пререквізити: для успішного засвоєння дисципліни необхідно мати знання з лінійної алгебри та аналітичної геометрії, основ програмування..."
+    }
+  ],
+  "confidence": "high"
+}

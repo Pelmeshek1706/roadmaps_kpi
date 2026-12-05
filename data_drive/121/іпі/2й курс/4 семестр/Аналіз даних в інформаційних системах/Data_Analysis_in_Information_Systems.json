@@ -1,0 +1,472 @@
+{
+  "status": "ok",
+  "course_name": "Data Analysis in Information Systems ",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course covering the data analysis pipeline, from data warehousing and ETL to statistical evaluation, visualization, and machine learning model building. ",
+    "short_summary": "This course equips students with theoretical knowledge and practical skills in data analysis for information systems. It covers data gathering, ETL processes, and Data Warehousing (OLAP/OLTP), followed by descriptive and inferential statistics. Students gain hands-on experience creating BI dashboards in Power BI and implementing regression, classification, clustering, time series, and text analysis models using Python. ",
+    "discipline_positioning": [
+      "Data Science ",
+      "Software Engineering ",
+      "Information Systems "
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.9
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.8
+    },
+    {
+      "domain_id": "business_intelligence",
+      "domain_label": "Business Intelligence",
+      "score": 0.75
+    },
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases and Data Warehousing",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The provided text is a comprehensive course syllabus detailing lectures, practical labs, topics, and grading policies. "
+  },
+  "discipline_tags": [
+    "Data Science",
+    "Machine Learning",
+    "Business Intelligence",
+    "Data Warehousing",
+    "Statistics"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Data Mining ",
+      "ETL Process ",
+      "OLAP vs OLTP ",
+      "Descriptive Statistics ",
+      "Inferential Statistics ",
+      "Statistical Hypothesis Testing "
+    ],
+    "methods_models": [
+      "Linear Regression ",
+      "Decision Trees ",
+      "Random Forest ",
+      "Clustering ",
+      "ARIMA ",
+      "Factor Analysis ",
+      "Window Functions "
+    ],
+    "data_modalities": [
+      "Tabular Data ",
+      "Time Series ",
+      "Text Data "
+    ],
+    "problem_types": [
+      "Classification ",
+      "Regression ",
+      "Forecasting ",
+      "Dimensionality Reduction "
+    ],
+    "application_domains": [
+      "Business Analytics ",
+      "Information Systems "
+    ],
+    "engineering_aspects": [
+      "Data Preprocessing ",
+      "Missing Value Imputation ",
+      "Dashboard Creation ",
+      "Cross-Validation "
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python ",
+      "SQL "
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Power BI "
+    ],
+    "systems_platforms_explicit": [
+      "Data Warehouse "
+    ],
+    "technologies_inferred_strong": [
+      "pandas",
+      "scikit-learn",
+      "matplotlib",
+      "nltk"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "R "
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "mathematical_analysis",
+      "skill_label": "Mathematical Analysis / Calculus",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Математичний аналіз "
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite in the structural-logical scheme. "
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability Theory and Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірностей "
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite. "
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерна дискретна математика "
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite. "
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних "
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite. "
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Basics of Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування ",
+        "Проектування алгоритмів "
+      ],
+      "evidence": [
+        "Listed explicitly as prerequisites. "
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних "
+      ],
+      "evidence": [
+        "Listed explicitly as a prerequisite, essential for the data warehousing section. "
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "data_warehousing",
+      "skill_label": "Data Warehousing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи сховищ даних ",
+        "Створення сховища даних "
+      ],
+      "evidence": [
+        "Students build a data warehouse in Lab 2. "
+      ]
+    },
+    {
+      "skill_id": "etl_pipeline_development",
+      "skill_label": "ETL Pipeline Development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ETL- процес "
+      ],
+      "evidence": [
+        "Covered in Lecture 3 and evaluated practically. "
+      ]
+    },
+    {
+      "skill_id": "sql_window_functions",
+      "skill_label": "SQL Window Functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "SQL Window functions "
+      ],
+      "evidence": [
+        "Dedicated topic in Lecture 4. "
+      ]
+    },
+    {
+      "skill_id": "business_intelligence_dashboards",
+      "skill_label": "BI Dashboard Creation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення дашбордів у Power BI ",
+        "Business Inteligence та дашборди "
+      ],
+      "evidence": [
+        "Students create BI solutions in Lab 3 using Power BI. "
+      ]
+    },
+    {
+      "skill_id": "statistical_hypothesis_testing",
+      "skill_label": "Statistical Hypothesis Testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перевірка статистичних гіпотез "
+      ],
+      "evidence": [
+        "Covered in depth during Lecture 9. "
+      ]
+    },
+    {
+      "skill_id": "regression_modeling",
+      "skill_label": "Regression Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Регресійні моделі ",
+        "Прогнозування кількісної ознаки "
+      ],
+      "evidence": [
+        "Lab 5 involves forecasting quantitative features using regression models in Python. "
+      ]
+    },
+    {
+      "skill_id": "classification_modeling",
+      "skill_label": "Classification Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Кластеризація та класифікація ",
+        "Прогнозування якісної ознаки "
+      ],
+      "evidence": [
+        "Lab 6 focuses on classification using Python. "
+      ]
+    },
+    {
+      "skill_id": "clustering",
+      "skill_label": "Clustering Algorithms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Кластеризація "
+      ],
+      "evidence": [
+        "Covered alongside classification in Lab 6. "
+      ]
+    },
+    {
+      "skill_id": "time_series_forecasting",
+      "skill_label": "Time Series Forecasting",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз часових послідовностей "
+      ],
+      "evidence": [
+        "Taught in Lecture 17 and applied in Lab 7. "
+      ]
+    },
+    {
+      "skill_id": "natural_language_processing",
+      "skill_label": "Natural Language Processing (NLP)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз текстів "
+      ],
+      "evidence": [
+        "Covered in Lecture 18 and applied in Lab 8 using Python. "
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the ecosystem of modern data, distinguishing between OLAP and OLTP. ",
+      "Comprehend descriptive and inferential statistics, including hypothesis testing and distributions. ",
+      "Understand the principles behind machine learning models, including decision trees, random forests, and regression. "
+    ],
+    "practical_implementation": [
+      "Develop ETL pipelines and construct data warehouses. ",
+      "Create interactive business intelligence dashboards using Power BI. ",
+      "Write advanced SQL queries utilizing Window Functions. ",
+      "Implement machine learning algorithms for classification and regression tasks using Python. "
+    ],
+    "analysis_validation": [
+      "Evaluate statistical hypotheses and determine factor influence using ANOVA and correlation. ",
+      "Assess and verify the quality of machine learning models using cross-validation techniques. ",
+      "Prepare and clean data, handling missing values and anomalies effectively. "
+    ],
+    "architecture_design": [
+      "Design dimensional models for data marts (Slowly Changing Dimensions). "
+    ],
+    "research_and_prototyping": [
+      "Analyze text data using foundational NLP techniques. ",
+      "Model and forecast time series data using ARIMA and smoothing methods. "
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums ",
+      "Independent laboratory tasks ",
+      "Lab defense with report submissions via Google Classroom "
+    ],
+    "expected_artifacts": [
+      "Data Warehouse architectures ",
+      "Power BI Dashboards ",
+      "Python scripts/notebooks for data processing and machine learning ",
+      "Formal laboratory reports "
+    ],
+    "implementation_tasks": [
+      "Connecting to data sources ",
+      "Exploratory data analysis (EDA) and predictor identification ",
+      "Building regression models ",
+      "Performing classification and clustering ",
+      "Analyzing time series and text data "
+    ],
+    "engineering_practices": [
+      "Data preprocessing and imputation ",
+      "Model verification and cross-validation ",
+      "Visualization design optimization "
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "database_fundamentals",
+      "to_id": "data_warehousing",
+      "from_label": "Database Fundamentals",
+      "to_label": "Data Warehousing",
+      "relation": "extends",
+      "reason": "Data warehousing builds upon standard database principles, transitioning from OLTP to OLAP. "
+    },
+    {
+      "from_id": "probability_statistics",
+      "to_id": "statistical_hypothesis_testing",
+      "from_label": "Probability Theory and Statistics",
+      "to_label": "Statistical Hypothesis Testing",
+      "relation": "applies_to",
+      "reason": "Statistical hypothesis testing requires foundational knowledge of probability theory. "
+    },
+    {
+      "from_id": "programming_basics",
+      "to_id": "regression_modeling",
+      "from_label": "Basics of Programming",
+      "to_label": "Regression Modeling",
+      "relation": "enables",
+      "reason": "Programming fundamentals are necessary to write Python scripts for machine learning. "
+    },
+    {
+      "from_id": "data_warehousing",
+      "to_id": "business_intelligence_dashboards",
+      "from_label": "Data Warehousing",
+      "to_label": "BI Dashboard Creation",
+      "relation": "supports",
+      "reason": "Dashboards visualize the structured data extracted from data warehouses. "
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The end-to-end lifecycle of corporate data, from collection and storage to advanced analytics. ",
+      "The theoretical math and statistics behind algorithm performance and evaluation. "
+    ],
+    "what_student_can_build": [
+      "Dimensional data models and data warehouses. ",
+      "Interactive, multi-visual analytical dashboards in Power BI. ",
+      "Predictive models using Random Forest, Decision Trees, and Linear Regression in Python. "
+    ],
+    "what_student_can_apply": [
+      "Statistical tests to validate data-driven hypotheses. ",
+      "Techniques for resolving data missingness and anomalies. ",
+      "SQL Window functions for complex analytical queries. "
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course necessitates prior knowledge in Mathematics, Statistics, Databases, and Programming.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Аналіз даних в інформаційних системах",
+      "evidence_text": "Пререквізити: Математичний аналіз, Теорія ймовірностей, Комп'ютерна дискретна математика, Алгоритми та структури даних, Основи програмування, Проектування алгоритмів, Бази даних. "
+    },
+    {
+      "claim": "The course features strong practical components using Python and Power BI.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Аналіз даних в інформаційних системах",
+      "evidence_text": "Створення ВІ рішення (АДЗ). Обробка даних... (Python1)... Прогнозування кількісної ознаки. Регресійні моделі (Python3, Python4)... Аналіз текстів (Python7) "
+    },
+    {
+      "claim": "Topics include data mining, ETL, hypothesis testing, and advanced machine learning algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Аналіз даних в інформаційних системах",
+      "evidence_text": "Що таке Data mining. ETL- процес... Перевірка статистичних гіпотез... Дерева рішень. Випадковий ліс... Аналіз часових послідовностей... Аналіз текстів "
+    }
+  ],
+  "confidence": "high"
+}

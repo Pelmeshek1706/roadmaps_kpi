@@ -1,0 +1,441 @@
+{
+  "status": "ok",
+  "course_name": "Архітектура комп'ютерів. Частина 2",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive study of modern processor architectures, focusing on ARM systems, memory organization, I/O interfaces, and practical Linux kernel development for embedded devices.",
+    "short_summary": "This course explores the functional principles and architectural organization of modern processors, comparing CISC and RISC architectures with a strong focus on ARMv7. It covers memory management (Cache, MMU, DMA), input/output systems, pipeline execution, and modern trends like RISC-V and IoT. The practical component emphasizes low-level C programming, cross-compilation, bootloader configuration, and deploying custom Linux kernel modules on emulators (QEMU) and physical boards (BeagleBone Black).",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Embedded Systems",
+      "Hardware Architecture",
+      "Operating Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "hardware_architecture",
+      "domain_label": "Hardware Architecture",
+      "score": 0.9
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.85
+    },
+    {
+      "domain_id": "operating_systems_development",
+      "domain_label": "Operating Systems Development",
+      "score": 0.8
+    },
+    {
+      "domain_id": "low_level_programming",
+      "domain_label": "Low-level Programming",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction based on a comprehensive official syllabus document (Силабус), which explicitly details lectures, practical labs, prerequisites, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Computer Architecture",
+    "Embedded Systems",
+    "Systems Programming",
+    "Microprocessors",
+    "Hardware-Software Co-design"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Von Neumann Architecture",
+      "RISC and CISC",
+      "Instruction Pipeline",
+      "Virtual Memory",
+      "Cache Memory",
+      "Direct Memory Access (DMA)",
+      "System on Chip (SoC)"
+    ],
+    "methods_models": [
+      "Cross-compilation",
+      "Kernel Initialization",
+      "Hardware-level Debugging"
+    ],
+    "data_modalities": [
+      "Binary Code"
+    ],
+    "problem_types": [
+      "Hardware-Software Interface",
+      "Memory Optimization",
+      "System Configuration"
+    ],
+    "application_domains": [
+      "Embedded Devices",
+      "Internet of Things (IoT)",
+      "Industry 4.0"
+    ],
+    "engineering_aspects": [
+      "Kernel Module Development",
+      "Firmware Flashing",
+      "Remote Console Configuration",
+      "Version Control"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Git",
+      "GitLab",
+      "Kbuild",
+      "QEMU",
+      "U-Boot",
+      "Linux Kernel",
+      "Toolchains"
+    ],
+    "systems_platforms_explicit": [
+      "Linux",
+      "ARM",
+      "ARMv7",
+      "Cortex-A",
+      "BeagleBone Black",
+      "RISC-V",
+      "Raspberry Pi",
+      "FPGA"
+    ],
+    "technologies_inferred_strong": [
+      "GCC",
+      "Make"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "vim",
+      "Eclipse"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linux_basics",
+      "skill_label": "Linux OS Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вступ до ОС Лінукс"
+      ],
+      "evidence": [
+        "Knowledge from the previous discipline 'Introduction to Linux OS' is required."
+      ]
+    },
+    {
+      "skill_id": "digital_logic_design",
+      "skill_label": "Digital Logic Design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерна логіка",
+        "Цифрова схемотехніка"
+      ],
+      "evidence": [
+        "Prerequisite disciplines include 'Computer Logic' and 'Digital Circuitry'."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп'ютера 1. Арифметичні та управляючі пристрої"
+      ],
+      "evidence": [
+        "Prerequisite disciplines include 'Computer Architecture 1. Arithmetic and Control Units'."
+      ]
+    },
+    {
+      "skill_id": "c_programming",
+      "skill_label": "C Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "С",
+        "розробка модулів процесорного ядра на C"
+      ],
+      "evidence": [
+        "Students will develop processor kernel modules in C, which implies prior knowledge of the language."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Структри даних та алгоритми"
+      ],
+      "evidence": [
+        "Listed among prerequisite disciplines."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "processor_architecture_analysis",
+      "skill_label": "Processor Architecture Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "архітектурної та функціональної організації сучасних RISC та CISC процесорів"
+      ],
+      "evidence": [
+        "Analyze the architectural and functional organization of modern RISC and CISC processors."
+      ]
+    },
+    {
+      "skill_id": "cross_compilation",
+      "skill_label": "Cross-compilation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Компіляція та кроскомпіляція",
+        "Інструменти для кроскомпіляції (Toolchains)"
+      ],
+      "evidence": [
+        "Using toolchains for cross-compilation; building u-boot, kernel, and RootFs."
+      ]
+    },
+    {
+      "skill_id": "embedded_linux_deployment",
+      "skill_label": "Embedded Linux Deployment",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "збирання, налагодження та використання операційних систем типу Linux на процесорах ARM",
+        "Етапи розвертання операційної системи"
+      ],
+      "evidence": [
+        "Deploying the Linux OS in QEMU emulator and flashing BeagleBone Black boards."
+      ]
+    },
+    {
+      "skill_id": "linux_kernel_module_development",
+      "skill_label": "Linux Kernel Module Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка модулів процесорного ядра на C"
+      ],
+      "evidence": [
+        "Practical works 4 and 5 focus on developing Linux kernel modules in C."
+      ]
+    },
+    {
+      "skill_id": "hardware_debugging",
+      "skill_label": "Hardware/Low-level Debugging",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налагодження модулів ядра (Debagging)",
+        "Дослідження Device Tree"
+      ],
+      "evidence": [
+        "Practical work 6 involves debugging kernel modules and researching Device Trees."
+      ]
+    },
+    {
+      "skill_id": "memory_systems_design_understanding",
+      "skill_label": "Memory Systems Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Організація кеш пам'яті",
+        "Організація віртуальної пам'яті",
+        "Модуль керування пам'яттю (MMU)",
+        "Прямий доступ до пам'яті (DMA)"
+      ],
+      "evidence": [
+        "Topics cover multi-level memory, Cache, MMU, and DMA interactions."
+      ]
+    },
+    {
+      "skill_id": "version_control_git",
+      "skill_label": "Version Control (Git)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Введення в систему керування версіями Git",
+        "Створення проекту на GitLab"
+      ],
+      "evidence": [
+        "Students use Git for version control and submit protocols via GitLab."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the architectural organization of modern RISC and CISC processors, including Von Neumann architecture in ARM.",
+      "Understand multi-level memory hierarchies, Cache memory, Virtual Memory, and MMU (Memory Management Unit).",
+      "Understand the organization of input/output spaces, interrupts, and DMA."
+    ],
+    "practical_implementation": [
+      "Use Linux command line tools and the Git version control system.",
+      "Compile and cross-compile bootloaders (U-Boot), Linux kernels, and file systems for ARM processors.",
+      "Develop system-level kernel modules in C for the Linux kernel.",
+      "Flash physical embedded boards (e.g., BeagleBone Black) and configure remote UART consoles."
+    ],
+    "analysis_validation": [
+      "Debug kernel modules effectively.",
+      "Analyze and modify Device Trees to manage hardware configurations in embedded Linux."
+    ],
+    "architecture_design": [
+      "Design and integrate architecture-dependent operating system layers on microcontrollers and embedded computers."
+    ],
+    "research_and_prototyping": [
+      "Explore modern architectural trends such as RISC-V and the use of FPGA co-processors for high-performance computing."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Hardware Emulation (QEMU)",
+      "Physical Board Bring-up (BeagleBone Black)",
+      "Code Reviews via Git/GitLab"
+    ],
+    "expected_artifacts": [
+      "Compiled Cross-toolchain output",
+      "Configured U-Boot Bootloader",
+      "Compiled Linux Kernel Image",
+      "Custom C Kernel Modules",
+      "Lab Protocols submitted via GitLab"
+    ],
+    "implementation_tasks": [
+      "Using Kbuild system to build executable files from open-source code.",
+      "Deploying the Linux kernel in the QEMU emulator.",
+      "Setting up a remote console via UART.",
+      "Flashing a BeagleBone Black board.",
+      "Writing and injecting custom Linux kernel modules."
+    ],
+    "engineering_practices": [
+      "Using version control (Git/GitLab) for all code submissions.",
+      "Maintaining coding standards for Linux Kernel development.",
+      "Using remote debugging techniques for embedded systems."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "linux_basics",
+      "to_id": "embedded_linux_deployment",
+      "from_label": "Linux OS Basics",
+      "to_label": "Embedded Linux Deployment",
+      "relation": "enables",
+      "reason": "Basic knowledge of the Linux operating system is required to navigate and deploy custom embedded Linux distributions."
+    },
+    {
+      "from_id": "c_programming",
+      "to_id": "linux_kernel_module_development",
+      "from_label": "C Programming",
+      "to_label": "Linux Kernel Module Development",
+      "relation": "requires",
+      "reason": "Kernel module development is strictly performed in C."
+    },
+    {
+      "from_id": "digital_logic_design",
+      "to_id": "processor_architecture_analysis",
+      "from_label": "Digital Logic Design",
+      "to_label": "Processor Architecture Analysis",
+      "relation": "supports",
+      "reason": "Understanding logic gates and digital circuits supports the comprehension of processor pipeline and memory architectures."
+    },
+    {
+      "from_id": "cross_compilation",
+      "to_id": "embedded_linux_deployment",
+      "from_label": "Cross-compilation",
+      "to_label": "Embedded Linux Deployment",
+      "relation": "supports",
+      "reason": "You must cross-compile the kernel and bootloader to deploy Linux on an ARM target from an x86 host."
+    },
+    {
+      "from_id": "linux_kernel_module_development",
+      "to_id": "hardware_debugging",
+      "from_label": "Linux Kernel Module Development",
+      "to_label": "Hardware/Low-level Debugging",
+      "relation": "culminates_in",
+      "reason": "After writing kernel modules, students apply low-level debugging to trace device interactions via the Device Tree."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How modern RISC and CISC processors execute instructions and manage memory.",
+      "The role of the MMU, Cache, and DMA in computer architectures.",
+      "How an operating system interacts with the underlying hardware via bootloaders and kernels."
+    ],
+    "what_student_can_build": [
+      "Custom Linux kernel modules written in C.",
+      "A fully cross-compiled Linux environment (U-Boot, Kernel, RootFS) targeted for ARM processors.",
+      "Working deployments on physical boards like BeagleBone Black."
+    ],
+    "what_student_can_apply": [
+      "Cross-compilation toolchains for embedded software engineering.",
+      "Git and GitLab for version control of system-level projects.",
+      "Kernel debugging and Device Tree exploration."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course has a strong focus on ARM architectures and Linux Kernel development.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Особливості збирання, налагодження та використання операційних систем типу Linux на процесорах ARMv7... Розробка модулів процесорного ядра на C."
+    },
+    {
+      "claim": "Prerequisite knowledge of digital electronics and Linux is required.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "При вивченні дисципліни... доцільно використовувати знання: «Вступ до ОС Лінукс», «Цифрова схемотехніка», «Архітектура комп'ютера 1»."
+    },
+    {
+      "claim": "Practical labs involve QEMU emulation and BeagleBone Black boards.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Розвертання Linux Kernel в середовищі програмного емулятора QEMU... Прошивка плати BeagleBone Black."
+    },
+    {
+      "claim": "Students learn cross-compilation.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Компіляція та кроскомпіляція. Інструменти для кроскомпіляції (Toolchains). Збирання виконуваних програм завантажувальника (u-boot), ядра (Kernel), файлової системи (RootFs)."
+    }
+  ],
+  "confidence": "high"
+}

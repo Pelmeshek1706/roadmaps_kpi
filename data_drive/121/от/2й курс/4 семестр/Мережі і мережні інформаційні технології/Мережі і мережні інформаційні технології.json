@@ -1,0 +1,337 @@
+{
+  "status": "ok",
+  "course_name": "Мережі і мережні інформаційні технології",
+  "course_profile": {
+    "one_sentence_summary": "Course on TCP/IP application-layer network services and their configuration on Linux: DNS, TLS, e-mail (SMTP, POP3, IMAP), file transfer and network storage (FTP, NFS, SMB/CIFS), HTTP with sessions, caching and load balancing, and instant messaging (XMPP, Matrix).",
+    "short_summary": "Students study DNS name space, resource records, resolution modes and message format (with DNSSEC), the TLS handshake, certificates, key exchange, encryption and hashing; e-mail architecture, SMTP commands and reply codes, SMTP security with DKIM, SPF and DMARC, POP3 and IMAP; network storage architectures, FTP active/passive modes, FTPS, SCP and SFTP, NFS architecture and exports, SMB/CIFS and NetBIOS services; HTTP requests, responses, methods and status codes, client identification and cookies, caching with Cache-Control and conditional GET, forward and reverse proxies, persistent connections and pipelining, load balancing algorithms and high availability; and instant messaging with XMPP and Matrix. Seven labs in two Linux virtual machines configure DNS, mail, FTP, NFS, SMB and Web servers and use TCP/IP diagnostic tools (ping, dig, netstat, nmap, tcpdump, nc, scapy, curl, openssl).",
+    "discipline_positioning": [
+      "Normative course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering; semester 4 in the structural-logical scheme, 3rd year autumn in the 2026/27 syllabus",
+      "Builds on Linux Practicum and Fundamentals of Computer Systems and Networks; feeds Operating Systems and network-aware software development"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "computer_networks", "domain_label": "Computer Networks and Internet Protocols", "score": 0.95 },
+    { "domain_id": "system_administration", "domain_label": "Network Service Administration", "score": 0.6 },
+    { "domain_id": "network_security", "domain_label": "Network Security Protocols", "score": 0.3 },
+    { "domain_id": "web_technologies", "domain_label": "Web Protocols", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus 2026/27 for OP 'Інженерія програмного забезпечення комп'ютерних систем'. It states 3rd year autumn (semester 5), while the structural-logical scheme places the course in semester 4; the folder follows the scheme. Detailed: 5 sections, 18 lectures with self-study tasks and 7 labs with tools."
+  },
+  "discipline_tags": [
+    "Computer Networks",
+    "TCP/IP",
+    "Application-Layer Protocols",
+    "Network Services",
+    "HTTP",
+    "Network Security",
+    "Linux Server Administration"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "DNS name space and resource records",
+      "DNS resolution modes and message format",
+      "TLS handshake and digital certificates",
+      "e-mail architecture",
+      "SMTP commands and reply codes",
+      "POP3 and IMAP sessions",
+      "network storage architectures",
+      "FTP active and passive modes",
+      "NFS architecture and exports",
+      "SMB/CIFS and NetBIOS services",
+      "HTTP request/response structure, methods and status codes",
+      "cookies and HTTP sessions",
+      "HTTP caching",
+      "forward and reverse proxies",
+      "persistent connections and pipelining",
+      "load balancing and high availability",
+      "instant messaging architectures"
+    ],
+    "methods_models": [
+      "DKIM, SPF and DMARC",
+      "key exchange, encryption and hashing in TLS",
+      "conditional GET and Cache-Control",
+      "load balancing algorithms",
+      "session persistence in load balancing",
+      "TCP/IP diagnostics"
+    ],
+    "data_modalities": [
+      "network packets",
+      "protocol messages"
+    ],
+    "problem_types": [
+      "configuring network services",
+      "diagnosing protocol-level problems",
+      "securing e-mail and transport"
+    ],
+    "application_domains": [
+      "Internet services",
+      "e-mail systems",
+      "file sharing",
+      "Web services",
+      "messaging"
+    ],
+    "engineering_aspects": [
+      "Linux server setup in virtual machines",
+      "protocol-aware software development",
+      "service security (PKI, DNSSEC, Kerberos for NFS)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["ping", "traceroute", "nslookup", "dig", "netstat", "nmap", "tcpdump", "telnet", "netcat", "scapy", "nfsstat", "showmount", "nbtscan", "nmblookup", "smbtree", "openssl", "curl", "VirtualBox"],
+    "systems_platforms_explicit": ["GNU/Linux", "DNS", "SMTP", "POP3", "IMAP", "FTP", "NFS", "SMB/CIFS", "HTTP", "TLS", "XMPP", "Matrix"],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["SpamAssassin", "exim", "postfix", "FileZilla", "Kerberos", "ejabberd", "Synapse", "Element", "HTTP/3", "DNSSEC"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "linux_command_line",
+      "skill_label": "Linux command line",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Вступ до операційної системи Linux»"],
+      "evidence": ["Prerequisites section (= Linux Practicum); all labs on Linux servers"]
+    },
+    {
+      "skill_id": "linux_network_configuration",
+      "skill_label": "Basic Linux network configuration",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Вступ до операційної системи Linux»"],
+      "evidence": ["Prerequisites section; two networked VMs are needed"]
+    },
+    {
+      "skill_id": "linux_package_management",
+      "skill_label": "Installing software packages on Linux",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Labs install DNS, mail, FTP, NFS, SMB and Web servers"]
+    },
+    {
+      "skill_id": "network_troubleshooting",
+      "skill_label": "TCP/IP diagnostic utilities",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Lab 1 extends diagnostic tools met in Linux Practicum"]
+    },
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Basics of computer networks (OSI/TCP-IP layers, addressing)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Основи комп'ютерних систем і мереж»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "os_installation_virtualization",
+      "skill_label": "Setting up virtual machines",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["робоче місце у вигляді двух віртуальних машин", "VirtualBox"],
+      "evidence": ["Labs section"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical documentation in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Main supplementary references are in English (Kurose & Ross, Peterson & Davie)"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "dns_service",
+      "skill_label": "DNS: name space, records, resolution and configuring a DNS server",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Структура та простір імен DNS", "Налаштування DNS-сервера на базі ОС GNU/Linux"],
+      "evidence": ["Lectures 1-2", "Lab 2"]
+    },
+    {
+      "skill_id": "tls_basics",
+      "skill_label": "TLS handshake, certificates and cryptographic primitives in TLS",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Протокол рукостискання в TLS", "Автентифікація сервера за допомогою цифрових сертифікатів"],
+      "evidence": ["Lecture 3", "Lab 7 (openssl)"]
+    },
+    {
+      "skill_id": "email_protocols",
+      "skill_label": "E-mail protocols SMTP, POP3, IMAP and their security (DKIM, SPF, DMARC), configuring a mail server",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Протокол SMTP", "DKIM", "SPF. DMARC", "Протоколи IMAP та POP3", "Налаштування поштового сервера"],
+      "evidence": ["Lectures 4-6", "Lab 3"]
+    },
+    {
+      "skill_id": "network_file_services",
+      "skill_label": "File transfer and network storage: FTP/FTPS/SFTP/SCP, NFS and SMB/CIFS servers",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Протокол FTP", "Мережна файлова система NFS", "Протоколи SMB/CIFS"],
+      "evidence": ["Lectures 7-11", "Labs 4-6"]
+    },
+    {
+      "skill_id": "http_protocol",
+      "skill_label": "HTTP: requests, responses, methods, status codes, cookies and sessions, caching, persistent connections",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Структура HTTP-запиту. Структура HTTP-відповіді", "Збереження стану через Cookies", "Заголовок Cache-Control", "Постійне з'єднання в HTTP"],
+      "evidence": ["Lectures 12-15"]
+    },
+    {
+      "skill_id": "web_server_configuration",
+      "skill_label": "Configuring and diagnosing a Web server on Linux, proxies and reverse proxies",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Налаштування Web-сервера на базі ОС GNU/Linux", "Web проксі-сервер. Зворотній проксі-сервер"],
+      "evidence": ["Lecture 14", "Lab 7"]
+    },
+    {
+      "skill_id": "load_balancing",
+      "skill_label": "Load balancing for Web services: algorithms, session persistence and high availability",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Балансування навантаження для Web-сервісів", "Алгоритми балансування навантаження", "Висока доступність балансувальника"],
+      "evidence": ["Lecture 16"]
+    },
+    {
+      "skill_id": "instant_messaging_protocols",
+      "skill_label": "Instant messaging protocols and architectures (XMPP, Matrix)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Протокол XMPP", "Сервіси миттєвих повідомлень Matrix"],
+      "evidence": ["Lectures 17-18"]
+    },
+    {
+      "skill_id": "network_troubleshooting",
+      "skill_label": "Diagnosing TCP/IP and service problems with ping, dig, netstat, nmap, tcpdump, netcat, scapy, curl",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Діагностичні утиліти стеку протоколів TCP/IP", "ping, traceroute, nslookup, dig, netstat, nmap, tcpdump, telnet, nc, scapy"],
+      "evidence": ["Lab 1", "Labs 5-7"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how DNS, TLS, e-mail, file, Web and messaging protocols work",
+      "Explain HTTP state, caching and connection management",
+      "Explain load balancing approaches and high availability"
+    ],
+    "practical_implementation": [
+      "Configure DNS, mail, FTP, NFS, SMB and Web servers on Linux",
+      "Inspect protocol traffic with tcpdump, netcat, openssl and curl"
+    ],
+    "analysis_validation": [
+      "Diagnose network service failures with TCP/IP utilities",
+      "Assess e-mail authentication with DKIM, SPF and DMARC"
+    ],
+    "architecture_design": [
+      "Choose protocols and services for reliable and secure data transfer",
+      "Plan Web service scaling with proxies and load balancers"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "7 labs on two Linux virtual machines",
+      "Self-study tasks after each lecture"
+    ],
+    "expected_artifacts": [
+      "Working DNS, mail, FTP, NFS, SMB and Web servers in virtual machines"
+    ],
+    "implementation_tasks": [
+      "TCP/IP diagnostics",
+      "DNS server setup",
+      "Mail server with SMTP, POP3 and IMAP",
+      "FTP server",
+      "NFS server",
+      "SMB server",
+      "Web server"
+    ],
+    "engineering_practices": [
+      "Service configuration and troubleshooting",
+      "Traffic inspection"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "computer_systems_networks_basics", "to_id": "dns_service", "from_label": "Computer networks basics", "to_label": "DNS", "relation": "enables", "reason": "Application services build on the TCP/IP stack" },
+    { "from_id": "linux_command_line", "to_id": "web_server_configuration", "from_label": "Linux command line", "to_label": "Web server configuration", "relation": "enables", "reason": "Servers are configured on Linux from the shell" },
+    { "from_id": "linux_package_management", "to_id": "email_protocols", "from_label": "Linux package management", "to_label": "E-mail protocols", "relation": "supports", "reason": "Mail server software is installed from packages" },
+    { "from_id": "dns_service", "to_id": "email_protocols", "from_label": "DNS", "to_label": "E-mail protocols", "relation": "enables", "reason": "Mail routing and SPF/DKIM rely on DNS records" },
+    { "from_id": "tls_basics", "to_id": "email_protocols", "from_label": "TLS", "to_label": "E-mail protocols", "relation": "supports", "reason": "Mail transport is secured with TLS" },
+    { "from_id": "tls_basics", "to_id": "network_file_services", "from_label": "TLS", "to_label": "File services", "relation": "supports", "reason": "FTPS uses TLS" },
+    { "from_id": "http_protocol", "to_id": "web_server_configuration", "from_label": "HTTP", "to_label": "Web server configuration", "relation": "applies_to", "reason": "Web servers implement HTTP features" },
+    { "from_id": "http_protocol", "to_id": "load_balancing", "from_label": "HTTP", "to_label": "Load balancing", "relation": "enables", "reason": "Balancing must preserve HTTP sessions" },
+    { "from_id": "network_troubleshooting", "to_id": "web_server_configuration", "from_label": "Network troubleshooting", "to_label": "Web server configuration", "relation": "supports", "reason": "curl, netcat and openssl diagnose Web servers" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How main Internet application protocols work on the wire",
+      "How HTTP state, caching and balancing affect Web applications"
+    ],
+    "what_student_can_build": [
+      "Configured Linux servers for DNS, mail, file sharing and Web"
+    ],
+    "what_student_can_apply": [
+      "Protocol knowledge when developing networked software",
+      "TCP/IP tools to troubleshoot services"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal: TCP/IP networks", "source_type": "syllabus", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27", "evidence_text": "на базі стеку протоколів TCP/IP" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27", "evidence_text": "«Вступ до операційної системи Linux», «Основи комп'ютерних систем і мереж»" },
+    { "claim": "Semester in syllabus", "source_type": "syllabus", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27", "evidence_text": "3 курс, осінній семестр" },
+    { "claim": "E-mail security", "source_type": "lecture", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27 — лекція 5", "evidence_text": "Автентифікація повідомлень за допомогою DKIM" },
+    { "claim": "Diagnostic tools lab", "source_type": "lab", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27 — лабораторна 1", "evidence_text": "ping, traceroute, nslookup, dig, netstat, nmap, tcpdump" }
+  ],
+  "confidence": "high"
+}

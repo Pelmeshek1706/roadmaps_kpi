@@ -1,0 +1,401 @@
+{
+  "status": "ok",
+  "course_name": "Математичні основи і програмування комп'ютерної графіки та віртуальної реальності",
+  "course_profile": {
+    "one_sentence_summary": "Third-year computer graphics course on the mathematical and physical foundations and programming of 3D graphics: graphics APIs (GDI, Android Canvas, OpenGL ES with shaders), coordinate transformations and projections, lighting and shading, textures, polygon meshes, kinematics and skeletal animation, ray tracing and modern GPUs.",
+    "short_summary": "Students learn colour models and raster vs vector graphics, the device context and primitives of Windows GDI and Android Canvas, OpenGL/OpenGL ES versions, vertex arrays and shaders. The mathematical part covers surface description models, coordinate systems and linear transformations in matrix form, parallel and central projections, world/view/window coordinates, view volume, camera and animation, diffuse and specular reflection, the Phong reflection model and materials, modelling of cylinders, spheres and tori with Gouraud and Phong shading. Further topics are textures (texture coordinates, atlases, multitexturing, light and shadow maps, skyboxes), polygon meshes (storage formats, normals, terrain texturing), kinematic models and skeletal animation, forward and backward ray tracing with the Whitted model and acceleration, and GPU architectures, fixed vs programmable pipelines, shader languages, DirectX and Vulkan. Seven practicum works build Android OpenGL ES applications in Android Studio or Visual Studio.",
+    "discipline_positioning": [
+      "Normative 3rd-year spring course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering, with a separate coursework",
+      "Builds on Linear Algebra and Analytic Geometry, Algorithms and Data Structures, Discrete Mathematics and OOP; in the scheme feeds Artificial Intelligence Technologies and the diploma project"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "computer_graphics", "domain_label": "Computer Graphics and 3D Rendering", "score": 0.95 },
+    { "domain_id": "applied_mathematics", "domain_label": "Geometry and Linear Algebra for Graphics", "score": 0.6 },
+    { "domain_id": "mobile_development", "domain_label": "Mobile Graphics Applications (Android)", "score": 0.4 },
+    { "domain_id": "gpu_programming", "domain_label": "GPU and Shader Programming", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем', 3rd year spring. Detailed: 8 sections, 18 lectures with self-study tasks and 7 practicum works with goals. Distance course materials were not analysed."
+  },
+  "discipline_tags": [
+    "Computer Graphics",
+    "3D Rendering",
+    "OpenGL ES",
+    "Shaders",
+    "Geometric Modeling",
+    "Ray Tracing",
+    "Animation",
+    "Android"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "colour models",
+      "raster and vector graphics",
+      "graphics device context",
+      "vertex arrays and shaders",
+      "surface description models",
+      "coordinate systems and linear transformations",
+      "parallel and central projections",
+      "world, view and window coordinates",
+      "view volume and camera",
+      "diffuse and specular reflection",
+      "materials",
+      "texture coordinates",
+      "polygon meshes and normals",
+      "kinematic models",
+      "skeletal animation",
+      "forward and backward ray tracing",
+      "fixed and programmable graphics pipeline"
+    ],
+    "methods_models": [
+      "transformation matrices",
+      "Phong reflection model",
+      "Gouraud and Phong shading",
+      "multitexturing, light and shadow maps",
+      "texture atlases and skybox",
+      "terrain texturing",
+      "Whitted ray tracing model",
+      "ray tracing acceleration"
+    ],
+    "data_modalities": [
+      "3D scenes",
+      "polygon meshes",
+      "textures and images"
+    ],
+    "problem_types": [
+      "rendering realistic 3D scenes",
+      "modelling lighting and materials",
+      "animating moving objects",
+      "building graphics applications for mobile and embedded systems"
+    ],
+    "application_domains": [
+      "virtual reality",
+      "mobile graphics applications",
+      "games and visualization"
+    ],
+    "engineering_aspects": [
+      "rendering performance",
+      "texture memory limits",
+      "comparing graphics APIs across platforms"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["GLSL ES"],
+    "libraries_frameworks_tools_explicit": ["OpenGL", "OpenGL ES", "Windows GDI", "Android Canvas", "Android Studio", "Microsoft Visual Studio"],
+    "systems_platforms_explicit": ["Android", "Windows"],
+    "technologies_inferred_strong": ["Java or Kotlin for Android"],
+    "technologies_mentioned_in_resources_only": ["DirectX", "Vulkan", "Learn OpenGL", "Physically Based Rendering"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "matrix_algebra",
+      "skill_label": "Matrix algebra",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["лінійної алгебри та аналітичної геометрії"],
+      "evidence": ["Prerequisites section; transformations are described by matrices"]
+    },
+    {
+      "skill_id": "vector_algebra",
+      "skill_label": "Vector algebra",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["лінійної алгебри та аналітичної геометрії"],
+      "evidence": ["Prerequisites section; normals and lighting use vectors"]
+    },
+    {
+      "skill_id": "analytic_geometry",
+      "skill_label": "Analytic geometry",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["лінійної алгебри та аналітичної геометрії"],
+      "evidence": ["Prerequisites section; surfaces and projections"]
+    },
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["об'єктно-орієнтованого програмування"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["алгоритмів та структур даних"],
+      "evidence": ["Prerequisites section; scene and mesh data structures"]
+    },
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Discrete mathematics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["дискретної математики"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "android_app_basics",
+      "skill_label": "Android application basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Practicum builds Android OpenGL ES apps; Android basics were introduced in OOP"]
+    },
+    {
+      "skill_id": "win32_gdi_graphics",
+      "skill_label": "Win32 GDI graphics",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["GDI is reviewed in Topic 2.1"]
+    },
+    {
+      "skill_id": "ide_usage",
+      "skill_label": "Using IDEs",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Android Studio та Microsoft Visual Studio"],
+      "evidence": ["Methodology section"]
+    },
+    {
+      "skill_id": "optics",
+      "skill_label": "Physics of light (reflection, refraction)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Lighting models and ray tracing use laws of optics"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical documentation in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["OpenGL ES specifications and Android docs are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "graphics_fundamentals",
+      "skill_label": "Computer graphics fundamentals: colour models, raster and vector graphics",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Огляд основних понять комп’ютерної графіки", "Колірні моделі. Растрова та векторна графіка"],
+      "evidence": ["Lecture 1"]
+    },
+    {
+      "skill_id": "opengl_es_programming",
+      "skill_label": "Programming 3D graphics with OpenGL/OpenGL ES (vertex arrays, rendering setup), and comparing GDI and Android Canvas",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Інтерфейси OpenGL та OpenGL ES", "Поняття масиву вершин", "У якості базового обрано інтерфейс OpenGL"],
+      "evidence": ["Section 2", "Practicum works 1-2"]
+    },
+    {
+      "skill_id": "shader_programming",
+      "skill_label": "Writing vertex and fragment shaders for lighting, texturing and animation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Поняття шейдерів", "програмування шейдерів для реалізації типових моделей відбиття світла", "шейдерів скелетної анімації"],
+      "evidence": ["Lectures 2, 6, 14"]
+    },
+    {
+      "skill_id": "geometric_transformations_projections",
+      "skill_label": "Coordinate transformations, projections, camera and animation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Координатний метод", "Перетворення систем координат", "Проекції", "Поняття камери"],
+      "evidence": ["Lectures 4-5", "Practicum work 3"]
+    },
+    {
+      "skill_id": "lighting_shading_models",
+      "skill_label": "Lighting and shading: diffuse/specular reflection, Phong model, Gouraud and Phong shading, materials",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделювання освітлення", "Модель Фонга відбиття світла", "Методи Гуро і Фонга"],
+      "evidence": ["Lectures 6-7, 12", "Practicum work 4"]
+    },
+    {
+      "skill_id": "texture_mapping",
+      "skill_label": "Texture creation, loading and mapping, multitexturing, light and shadow maps",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Створення, зберігання, завантаження та прив’язування текстур", "Мультитекстурування", "Текстурування типових об’ємних форм"],
+      "evidence": ["Section 4", "Practicum work 5"]
+    },
+    {
+      "skill_id": "polygon_mesh_modeling",
+      "skill_label": "Polygon meshes: storage, normals, lighting and texturing, terrain modelling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Поняття полігональної сітки", "Обчислення та зберігання нормалей", "Моделювання ландшафтів"],
+      "evidence": ["Section 5"]
+    },
+    {
+      "skill_id": "kinematics_skeletal_animation",
+      "skill_label": "Kinematic models and skeletal animation of moving objects",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Основи кінематики рухомих об'єктів", "Скелетна анімація"],
+      "evidence": ["Section 6", "Practicum work 6"]
+    },
+    {
+      "skill_id": "ray_tracing",
+      "skill_label": "Ray tracing: physical basis, Whitted model, implementation and acceleration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Метод трасування променів", "Модель Уіттеда", "Засоби прискорення процесу трасування променів"],
+      "evidence": ["Section 7", "Practicum work 7"]
+    },
+    {
+      "skill_id": "gpu_architecture_basics",
+      "skill_label": "GPU architectures, graphics pipeline and modern APIs (DirectX, Vulkan)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Архітектури та основні можливості сучасних графічних процесорів", "Фіксований та програмований графічний конвейер"],
+      "evidence": ["Lecture 18"]
+    },
+    {
+      "skill_id": "android_graphics_development",
+      "skill_label": "Building Android applications with graphics and user menus",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Android OpenGL ES", "організація інтерфейсу користувача застосунку", "створення для мобільних та вбудованих систем застосунків"],
+      "evidence": ["Practicum works 1-2", "Learning outcomes"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain coordinate transformations and projections in matrix form",
+      "Explain physical models of light reflection and ray tracing",
+      "Describe GPU pipeline and shader-based rendering"
+    ],
+    "practical_implementation": [
+      "Build OpenGL ES applications on Android with shaders",
+      "Implement lighting, texturing and animation of 3D objects",
+      "Implement a ray tracer"
+    ],
+    "analysis_validation": [
+      "Compare graphics APIs across Windows and Android",
+      "Analyse rendering performance and acceleration options"
+    ],
+    "architecture_design": [
+      "Design data structures for scenes, meshes and materials"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "7 computer practicum works",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Android OpenGL ES applications for colours, transformations, lighting, textures, animation and ray tracing"
+    ],
+    "implementation_tasks": [
+      "Graphics on GDI, Android Canvas and OpenGL ES",
+      "Object colours and user menu",
+      "Transformations, projections and animation",
+      "Lighting",
+      "Textures",
+      "Geometric modelling and animation of moving objects",
+      "Ray tracing"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "matrix_algebra", "to_id": "geometric_transformations_projections", "from_label": "Matrix algebra", "to_label": "Transformations and projections", "relation": "enables", "reason": "Transformations are matrices" },
+    { "from_id": "analytic_geometry", "to_id": "geometric_transformations_projections", "from_label": "Analytic geometry", "to_label": "Transformations and projections", "relation": "enables", "reason": "Projections and coordinate systems are geometric" },
+    { "from_id": "vector_algebra", "to_id": "lighting_shading_models", "from_label": "Vector algebra", "to_label": "Lighting models", "relation": "enables", "reason": "Reflection uses normals and dot products" },
+    { "from_id": "optics", "to_id": "ray_tracing", "from_label": "Optics", "to_label": "Ray tracing", "relation": "supports", "reason": "Ray tracing follows laws of reflection and transparency" },
+    { "from_id": "opengl_es_programming", "to_id": "shader_programming", "from_label": "OpenGL ES", "to_label": "Shaders", "relation": "enables", "reason": "Shaders run in the OpenGL ES pipeline" },
+    { "from_id": "shader_programming", "to_id": "lighting_shading_models", "from_label": "Shaders", "to_label": "Lighting models", "relation": "applies_to", "reason": "Reflection models are implemented in shaders" },
+    { "from_id": "lighting_shading_models", "to_id": "polygon_mesh_modeling", "from_label": "Lighting models", "to_label": "Polygon meshes", "relation": "applies_to", "reason": "Meshes are shaded with Gouraud/Phong" },
+    { "from_id": "texture_mapping", "to_id": "polygon_mesh_modeling", "from_label": "Texture mapping", "to_label": "Polygon meshes", "relation": "applies_to", "reason": "Meshes are textured" },
+    { "from_id": "geometric_transformations_projections", "to_id": "kinematics_skeletal_animation", "from_label": "Transformations", "to_label": "Skeletal animation", "relation": "enables", "reason": "Bones are chains of transformations" },
+    { "from_id": "lighting_shading_models", "to_id": "ray_tracing", "from_label": "Lighting models", "to_label": "Ray tracing", "relation": "extends", "reason": "Ray tracing models global light transport" },
+    { "from_id": "android_app_basics", "to_id": "android_graphics_development", "from_label": "Android basics", "to_label": "Android graphics apps", "relation": "enables", "reason": "Graphics apps are Android applications" },
+    { "from_id": "oop_fundamentals", "to_id": "opengl_es_programming", "from_label": "OOP", "to_label": "OpenGL ES", "relation": "supports", "reason": "Graphics apps are structured as classes" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The mathematics and physics behind 3D rendering",
+      "How GPUs and shaders render scenes"
+    ],
+    "what_student_can_build": [
+      "Android OpenGL ES applications with lit, textured and animated 3D objects",
+      "A simple ray tracer"
+    ],
+    "what_student_can_apply": [
+      "Linear algebra for transformations and projections",
+      "Shader programming in graphics, games and VR projects"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course subject", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ", "evidence_text": "основи, математичні методи і алгоритми, засоби програмування сучасної комп’ютерної графіки" },
+    { "claim": "OpenGL as base API", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ", "evidence_text": "У якості базового обрано інтерфейс OpenGL" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ", "evidence_text": "алгоритмів та структур даних, лінійної алгебри та аналітичної геометрії, дискретної математики та об'єктно-орієнтованого програмування" },
+    { "claim": "Ray tracing", "source_type": "lecture", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ — лекція 15", "evidence_text": "Модель Уіттеда" },
+    { "claim": "Practicum on Android OpenGL ES", "source_type": "lab", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ — робота 1", "evidence_text": "GDI Windows; Android Graphics Canvas; Android OpenGL ES" }
+  ],
+  "confidence": "high"
+}

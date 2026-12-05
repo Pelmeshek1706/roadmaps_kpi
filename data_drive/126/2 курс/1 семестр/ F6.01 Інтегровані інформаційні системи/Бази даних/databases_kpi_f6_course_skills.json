@@ -1,0 +1,750 @@
+{
+  "status": "ok",
+  "course_name": "Databases",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Information Systems and Technologies covering relational database theory, end-to-end conceptual-to-physical database design, SQL querying, Oracle Database administration, transaction and concurrency control, query optimization, and an overview of data warehousing and NoSQL systems.",
+    "short_summary": "This course teaches bachelor's students the theoretical foundations and practical engineering methods for organizing, storing, administering, and querying data in relational database management systems. Progressing through 16 lectures and 7 hands-on computer labs, students analyze a domain, build conceptual ER diagrams, normalize logical relational schemas to 3NF/BCNF, deploy Oracle Database XE on a virtual machine, implement physical schemas and test datasets via SQL DDL/DML, configure Oracle users, roles, and tablespaces, write multi-table analytical SQL queries, inspect execution plans and indexes to optimize performance, and gain introductory awareness of Data Warehouses, ETL, OLAP, and NoSQL technologies.",
+    "discipline_positioning": [
+      "Core undergraduate course for Bachelor's in Information Systems and Technologies",
+      "Foundational relational database design, SQL development, and RDBMS administration",
+      "Preparatory foundation for Information Systems Design and capstone thesis projects"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases",
+      "score": 0.98
+    },
+    {
+      "domain_id": "data_engineering",
+      "domain_label": "Data Engineering",
+      "score": 0.45
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.4
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 1,
+    "coverage_comment": "Extracted from a complete 14-page official course syllabus PDF containing explicit prerequisites, competencies, program learning outcomes, 16 detailed lecture descriptions with self-study tasks, 7 computer lab task specifications, 18 self-study topics, resource lists, and an exam question appendix (7 thematic blocks). Standalone lecture slides and full step-by-step lab manuals were not provided."
+  },
+  "discipline_tags": [
+    "Databases",
+    "Relational Database Management Systems",
+    "Database Design",
+    "SQL",
+    "Data Modeling",
+    "Database Administration",
+    "Query Optimization",
+    "Data Warehousing",
+    "Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Relational data model",
+      "Entities, attributes, and relationships",
+      "Primary and foreign keys",
+      "Functional dependencies",
+      "Data integrity constraints",
+      "Transactions and ACID properties",
+      "Concurrency control, locking, and deadlocks",
+      "Transaction isolation levels and MVCC",
+      "Database indexes",
+      "Codd's rules",
+      "CAP theorem and BASE"
+    ],
+    "methods_models": [
+      "ER modeling (Chen notation)",
+      "Infological and datalogical modeling",
+      "Normalization (1NF-5NF, BCNF)",
+      "Denormalization",
+      "Physical schema design",
+      "SQL command subsets (DDL, DML, DQL, DCL, TCL)",
+      "Multi-table joins and subqueries",
+      "Aggregation and grouping (GROUP BY, HAVING)",
+      "Execution plan analysis",
+      "Star and Snowflake schemas",
+      "ETL processes"
+    ],
+    "data_modalities": [
+      "Structured relational data",
+      "Tabular datasets",
+      "Analytical multidimensional data",
+      "Non-relational (NoSQL) data"
+    ],
+    "problem_types": [
+      "Domain analysis and information needs specification",
+      "Relational schema design",
+      "Redundancy and modification anomaly elimination",
+      "Complex data retrieval and statistical reporting",
+      "DBMS deployment and access control",
+      "Concurrency and deadlock handling",
+      "SQL query performance optimization"
+    ],
+    "application_domains": [
+      "Enterprise information systems",
+      "Decision support and analytical reporting",
+      "Publishing house database case study"
+    ],
+    "engineering_aspects": [
+      "Virtual machine RDBMS deployment",
+      "Tablespace, user, role, profile, and privilege management",
+      "Database startup and shutdown lifecycle",
+      "Indexing strategy selection (B-tree, Bitmap, clustered, non-clustered)",
+      "Execution plan and optimizer statistics analysis",
+      "Test data population and integrity constraint verification"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Oracle Database",
+      "Oracle Database XE",
+      "Oracle SQL Developer"
+    ],
+    "systems_platforms_explicit": [
+      "Relational DBMS",
+      "Virtual Machines",
+      "Data Warehouse",
+      "OLAP",
+      "Data Lake",
+      "NoSQL",
+      "Blockchain"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "PostgreSQL",
+      "MySQL",
+      "Microsoft SQL Server",
+      "Transact-SQL",
+      "Azure SQL",
+      "PL/SQL",
+      "Oracle Live SQL",
+      "db<>fiddle"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "os_administration_basics",
+      "skill_label": "Operating System Administration Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вміти користуватися комп'ютером на рівні адміністратора"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly requires students to be able to use a computer at an administrator level."
+      ]
+    },
+    {
+      "skill_id": "virtual_machine_management",
+      "skill_label": "Virtual Machine Creation and Configuration",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вміти працювати з віртуальними машинами (створювати, налаштовувати, модифікувати)"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly requires creating, configuring, and modifying virtual machines, directly used in Lab 4 to deploy Oracle Database XE."
+      ]
+    },
+    {
+      "skill_id": "set_theory_basics",
+      "skill_label": "Set Theory Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання в області теорії множин"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly lists basic knowledge of set theory."
+      ]
+    },
+    {
+      "skill_id": "use_case_modeling",
+      "skill_label": "Use-Case Modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вміти будувати Use-Case моделі для подальшої можливості аналізувати та прогнозувати майбутній функціонал застосування"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly requires building Use-Case models to analyze and anticipate target application functionality prior to database design."
+      ]
+    },
+    {
+      "skill_id": "boolean_logic_basics",
+      "skill_label": "Boolean Logic and Predicate Evaluation",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Використання WHERE, ORDER BY",
+        "Оператори GROUP BY та HAVING"
+      ],
+      "evidence": [
+        "Inferred as a foundational prerequisite for constructing SQL filtering predicates (WHERE, HAVING) and join conditions in Lectures 7-9 and Lab 7."
+      ]
+    },
+    {
+      "skill_id": "technical_english_reading",
+      "skill_label": "Technical English Reading",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Oracle Database SQL Language Reference",
+        "Oracle Database Concepts",
+        "Database Design 2nd Edition (Open Textbook) відкритий англомовний підручник"
+      ],
+      "evidence": [
+        "Inferred from Section 4 (Supporting Literature) and Section 8 (Recommended Online Courses), where primary DBMS documentation and supplementary platforms are in English."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "relational_data_model_fundamentals",
+      "skill_label": "Relational Data Model Fundamentals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні поняття реляційної моделі даних: відношення, атрибут, кортеж, ключі та домени",
+        "правила Кодда; сучасне трактування реляційної моделі"
+      ],
+      "evidence": [
+        "Lecture 1 covers core relational model concepts (relation, attribute, tuple, keys, domains), and Appendix 1 Blocks 3 and 7 assess relational model fundamentals and Codd's rules."
+      ]
+    },
+    {
+      "skill_id": "domain_analysis_for_databases",
+      "skill_label": "Database Domain Analysis and Requirements Specification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз предметної області та визначення інформаційних потреб",
+        "Комп'ютерний практикум 1. Аналіз предметної області та формування вимог до бази даних"
+      ],
+      "evidence": [
+        "Lecture 2 and Lab 1 require analyzing a given domain, defining its boundaries, business processes, users, information needs, potential entities, and an initial domain glossary."
+      ]
+    },
+    {
+      "skill_id": "er_modeling",
+      "skill_label": "Entity-Relationship (ER) Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Побудова ER-діаграм і правила моделювання предметної області",
+        "Комп'ютерний практикум 2. Інфологічна модель бази даних",
+        "нотація Чена"
+      ],
+      "evidence": [
+        "Lecture 2, Lab 2, SRS 4, and Appendix 1 Block 2 cover defining entity attributes, relationship types, and constructing infological ER diagrams using Chen notation."
+      ]
+    },
+    {
+      "skill_id": "logical_relational_schema_design",
+      "skill_label": "Logical Relational Schema Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення інфологічної моделі у логічну реляційну модель",
+        "Комп'ютерний практикум 3. Даталогічна модель бази даних"
+      ],
+      "evidence": [
+        "Lecture 3, Lab 3, SRS 5, and Appendix 1 Block 3 require transforming an ER diagram into a datalogical relational model with defined primary/foreign keys and table relationships."
+      ]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Database Normalization and Denormalization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нормалізація даних та перші три нормальні форми (1NF-3NF)",
+        "Нормальна форма Бойса-Кодда (BCNF), четверта та п'ята нормальні форми",
+        "Денормалізація як спосіб підвищення продуктивності",
+        "Виконати нормалізацію створеної реляційної моделі до третьої нормальної форми або вище"
+      ],
+      "evidence": [
+        "Lectures 3-4, Lab 3, SRS 5-6, and Appendix 1 Block 3 cover functional dependencies, anomaly elimination, practical normalization to 3NF/BCNF, higher normal forms (4NF-5NF), and denormalization trade-offs."
+      ]
+    },
+    {
+      "skill_id": "physical_database_design",
+      "skill_label": "Physical Database Design and SQL DDL Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перехід від логічної до фізичної моделі бази даних",
+        "Комп'ютерний практикум 5. Фізичне проєктування реляційної бази даних",
+        "Розробити SQL-скрипти для створення таблиць, первинних і зовнішніх ключів, обмежень цілісності"
+      ],
+      "evidence": [
+        "Lecture 5, Lab 5, SRS 7, and Appendix 1 Blocks 4-5 require choosing data types and writing SQL DDL scripts for tables, primary/foreign keys, and integrity constraints."
+      ]
+    },
+    {
+      "skill_id": "rdbms_deployment_and_setup",
+      "skill_label": "RDBMS Deployment on Virtual Machines",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерний практикум 4. Розгортання реляційної СУБД на віртуальній машині",
+        "Встановити Oracle Database XE та Oracle SQL Developer"
+      ],
+      "evidence": [
+        "Lab 4 and Lecture 10 self-study require installing Oracle Database XE and Oracle SQL Developer on a virtual machine, creating a user, and preparing the environment."
+      ]
+    },
+    {
+      "skill_id": "sql_data_manipulation",
+      "skill_label": "SQL Data Manipulation (DML) and Integrity Verification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класифікація SQL-команд: DDL, DML, DQL, DCL, TCL",
+        "Розробити SQL-скрипти DML для наповнення таблиць тестовими даними. Забезпечити коректність даних та перевірити виконання обмежень цілісності."
+      ],
+      "evidence": [
+        "Lecture 6, Lab 6, and Appendix 1 Block 5 require writing SQL DML scripts to populate tables with test data while ensuring data correctness and verifying integrity constraints."
+      ]
+    },
+    {
+      "skill_id": "sql_querying_basic",
+      "skill_label": "SQL Data Querying and Filtering (DQL)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Конструкція оператора SELECT. Вибірка даних із таблиць. Використання WHERE, ORDER BY, DISTINCT, псевдонімів, арифметичних виразів та вбудованих функцій",
+        "Комп'ютерний практикум 7. Реалізація складних запитів в рамках SQL команд підмов DML та DQL"
+      ],
+      "evidence": [
+        "Lectures 6-7, Lab 7, SRS 8-9, and Appendix 1 Block 5 cover writing SQL SELECT queries with WHERE, ORDER BY, DISTINCT, aliases, expressions, and string/date functions."
+      ]
+    },
+    {
+      "skill_id": "sql_joins_and_aggregation",
+      "skill_label": "Multi-Table SQL Joins, Aggregation, and Subqueries",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Види JOIN: INNER, LEFT, RIGHT, FULL, CROSS та SELF JOIN",
+        "Агрегатні функції SQL. Оператори GROUP BY та HAVING. Використання вкладених запитів",
+        "Розробити SQL-запити з використанням різних типів JOIN, агрегатних функцій, GROUP BY, HAVING та вкладених запитів"
+      ],
+      "evidence": [
+        "Lectures 8-9, Lab 7, SRS 10, and Appendix 1 Block 5 require building multi-table SQL queries using all major JOIN types, aggregate functions, GROUP BY, HAVING, and subqueries."
+      ]
+    },
+    {
+      "skill_id": "oracle_database_architecture",
+      "skill_label": "Oracle Database Architecture Understanding",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура сервера Oracle, екземпляр бази даних та структура пам'яті. Процеси Startup та Shutdown",
+        "Дослідити компоненти SGA та PGA",
+        "словник даних Oracle"
+      ],
+      "evidence": [
+        "Lectures 10 and 15, SRS 11, and Appendix 1 Block 6 cover Oracle server architecture, database instances, SGA/PGA memory structures, Startup/Shutdown modes, and the Oracle data dictionary."
+      ]
+    },
+    {
+      "skill_id": "database_administration_and_access_control",
+      "skill_label": "Database Administration and Access Control (DCL)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Табличні простори, користувачі, профілі, ролі та привілеї. Команди GRANT і REVOKE",
+        "Створити табличні простори, користувачів, ролі, профілі та надати необхідні привілеї"
+      ],
+      "evidence": [
+        "Lecture 11, Lab 6, SRS 11, and Appendix 1 Block 6 require creating tablespaces, users, roles, and profiles, and managing access privileges with GRANT and REVOKE in Oracle Database."
+      ]
+    },
+    {
+      "skill_id": "transaction_management_and_concurrency",
+      "skill_label": "Transaction Management and Concurrency Control",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття транзакції та її життєвий цикл. Принципи ACID. Команди COMMIT, ROLLBACK та SAVEPOINT",
+        "Поняття блокувань, взаємних блокувань (Deadlock) та рівнів ізоляції транзакцій. Оптимістичне та песимістичне блокування. Основи MVCC"
+      ],
+      "evidence": [
+        "Lectures 12-13, SRS 12, and Appendix 1 Blocks 1 and 6 cover transaction lifecycle, ACID, TCL commands (COMMIT, ROLLBACK, SAVEPOINT), locks, deadlocks, isolation levels, and MVCC basics."
+      ]
+    },
+    {
+      "skill_id": "database_indexing_and_query_optimization",
+      "skill_label": "Database Indexing and SQL Query Optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні типи індексів: B-tree, Bitmap, кластеризовані та некластеризовані індекси",
+        "План виконання запиту (Execution Plan), статистика та словник даних Oracle",
+        "Проаналізувати продуктивність SQL-запитів за допомогою планів виконання, дослідити вплив індексів на швидкодію та виконати оптимізацію запитів"
+      ],
+      "evidence": [
+        "Lectures 14-15, Lab 7, SRS 13, and Appendix 1 Blocks 4 and 7 cover index types, execution plan inspection, statistics, and practical SQL query optimization."
+      ]
+    },
+    {
+      "skill_id": "data_warehousing_concepts",
+      "skill_label": "Data Warehousing and ETL Fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Концепція сховищ даних (Data Warehouse), архітектура та принципи побудови. Процеси ETL, моделі «зірка» та «сніжинка». Огляд технологій OLAP, Data Lake"
+      ],
+      "evidence": [
+        "Lecture 16, SRS 14, and Appendix 1 Block 4 introduce Data Warehouse architecture, Data Marts, ETL workflows, Star/Snowflake schemas, OLAP, and Data Lakes at a conceptual level."
+      ]
+    },
+    {
+      "skill_id": "nosql_and_modern_storage_awareness",
+      "skill_label": "NoSQL and Modern Data Storage Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класифікація сучасних баз даних: реляційні, нереляційні (NoSQL), централізовані та розподілені системи",
+        "ACID, BASE, CAP; Blockchain",
+        "порівняння сучасних СУБД"
+      ],
+      "evidence": [
+        "Lectures 1 and 16, SRS 2, and Appendix 1 Blocks 1 and 7 introduce NoSQL models, CAP/BASE properties, blockchain concepts, and comparisons of modern DBMS platforms."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain relational database fundamentals including relations, attributes, tuples, domains, keys, functional dependencies, and Codd's rules.",
+      "Compare relational and non-relational (NoSQL) paradigms along with ACID, BASE, and CAP properties.",
+      "Explain Oracle Database architecture, instance memory components (SGA, PGA), startup/shutdown processes, and the data dictionary.",
+      "Describe transaction lifecycle, isolation levels, locking mechanisms, deadlocks, and MVCC concurrency principles.",
+      "Explain foundational concepts of Data Warehousing, ETL, Data Marts, OLAP, Data Lakes, and Star/Snowflake schemas."
+    ],
+    "practical_implementation": [
+      "Install and configure Oracle Database XE and Oracle SQL Developer within a virtual machine environment.",
+      "Implement physical database schemas using SQL DDL scripts for tables, primary and foreign keys, and integrity constraints.",
+      "Administer Oracle Database environments by creating tablespaces, users, roles, and profiles and managing privileges via GRANT and REVOKE.",
+      "Populate relational tables with test data via SQL DML scripts while enforcing integrity constraints.",
+      "Author single-table and multi-table SQL DQL queries using SELECT, WHERE, ORDER BY, DISTINCT, built-in functions, JOIN variants, aggregate functions, GROUP BY, HAVING, and subqueries."
+    ],
+    "analysis_validation": [
+      "Analyze a target subject domain to establish system boundaries, business processes, user roles, information requirements, and a domain glossary.",
+      "Identify data redundancy and modification anomalies and validate logical schemas against normal forms (1NF-3NF, BCNF).",
+      "Verify data correctness and referential/domain integrity constraints on populated database tables.",
+      "Inspect SQL execution plans and empirically evaluate how indexes affect query performance."
+    ],
+    "architecture_design": [
+      "Design conceptual (infological) database models using ER diagrams in Chen notation.",
+      "Transform ER diagrams into normalized logical (datalogical) relational schemas and physical database models with justified data types.",
+      "Evaluate architectural trade-offs between normalized and denormalized relational models."
+    ],
+    "research_and_prototyping": [
+      "Prototype a complete relational database from domain specification through VM deployment, data population, and query tuning.",
+      "Compare modern RDBMS and NoSQL technologies and explore modern documentation and AI-assisted workflows for SQL optimization and database design."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "7 sequential computer lab works (28 classroom hours total) spanning the full database engineering lifecycle",
+      "Two-stage lab defense combining formal report review and practical task defense",
+      "Two-part modular control work written during lecture sessions (covering Lectures 1-6 and Lectures 8-12)",
+      "Final written examination consisting of theoretical questions, practical tasks, and test items"
+    ],
+    "expected_artifacts": [
+      "Domain analysis report and initial domain glossary",
+      "Conceptual ER diagram (infological model)",
+      "Normalized logical relational schema (3NF or higher)",
+      "Configured virtual machine with Oracle Database XE and Oracle SQL Developer",
+      "SQL DDL scripts creating tables, keys, and integrity constraints",
+      "Oracle administration scripts for tablespaces, users, roles, profiles, and privileges",
+      "SQL DML scripts for test data population",
+      "SQL DQL query scripts (SELECT, JOIN, GROUP BY, HAVING, subqueries) with execution plan analysis and indexing/optimization results",
+      "Structured lab reports with diagrams, outputs, explanations, and conclusions for all 7 labs"
+    ],
+    "implementation_tasks": [
+      "Analyze domain boundaries, business processes, users, and entities (Lab 1)",
+      "Construct an ER diagram with attributes and relationship types (Lab 2)",
+      "Map ER model to relational tables with keys and normalize to 3NF or higher (Lab 3)",
+      "Deploy Oracle Database XE and Oracle SQL Developer on a VM and create a working user (Lab 4)",
+      "Develop physical database creation scripts in SQL DDL (Lab 5)",
+      "Create Oracle tablespaces, users, roles, profiles, and privileges; populate tables with test data via DML and verify integrity constraints (Lab 6)",
+      "Develop basic, multi-table JOIN, grouped, and nested SQL queries; analyze execution plans, test index impact, and optimize queries (Lab 7)"
+    ],
+    "engineering_practices": [
+      "Staged database design lifecycle (domain analysis -> conceptual -> logical -> physical -> deployment)",
+      "Virtual machine environment provisioning",
+      "Role-based access control and privilege administration",
+      "Data integrity constraint enforcement and verification",
+      "Execution-plan-driven SQL performance analysis and indexing",
+      "Technical documentation and structured artifact defense"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "use_case_modeling",
+      "to_id": "domain_analysis_for_databases",
+      "from_label": "Use-Case Modeling",
+      "to_label": "Database Domain Analysis and Requirements Specification",
+      "relation": "supports",
+      "reason": "Use-case modeling helps analyze and forecast target application functionality when defining database domain requirements."
+    },
+    {
+      "from_id": "set_theory_basics",
+      "to_id": "relational_data_model_fundamentals",
+      "from_label": "Set Theory Basics",
+      "to_label": "Relational Data Model Fundamentals",
+      "relation": "enables",
+      "reason": "Set theory provides the mathematical foundation for relational model concepts such as relations, domains, and tuples."
+    },
+    {
+      "from_id": "virtual_machine_management",
+      "to_id": "rdbms_deployment_and_setup",
+      "from_label": "Virtual Machine Creation and Configuration",
+      "to_label": "RDBMS Deployment on Virtual Machines",
+      "relation": "enables",
+      "reason": "Creating and configuring virtual machines is directly required to install and configure Oracle Database XE in Lab 4."
+    },
+    {
+      "from_id": "os_administration_basics",
+      "to_id": "rdbms_deployment_and_setup",
+      "from_label": "Operating System Administration Basics",
+      "to_label": "RDBMS Deployment on Virtual Machines",
+      "relation": "supports",
+      "reason": "Administrator-level OS skills support installing and configuring DBMS software and client tools."
+    },
+    {
+      "from_id": "domain_analysis_for_databases",
+      "to_id": "er_modeling",
+      "from_label": "Database Domain Analysis and Requirements Specification",
+      "to_label": "Entity-Relationship (ER) Modeling",
+      "relation": "enables",
+      "reason": "Entities, business processes, and domain glossaries defined in Lab 1 serve as direct inputs for ER diagramming in Lab 2."
+    },
+    {
+      "from_id": "er_modeling",
+      "to_id": "logical_relational_schema_design",
+      "from_label": "Entity-Relationship (ER) Modeling",
+      "to_label": "Logical Relational Schema Design",
+      "relation": "enables",
+      "reason": "The infological ER diagram is systematically transformed into a datalogical relational schema with primary and foreign keys."
+    },
+    {
+      "from_id": "relational_data_model_fundamentals",
+      "to_id": "database_normalization",
+      "from_label": "Relational Data Model Fundamentals",
+      "to_label": "Database Normalization and Denormalization",
+      "relation": "supports",
+      "reason": "Understanding relations and keys underpins functional dependency analysis and relational normalization."
+    },
+    {
+      "from_id": "logical_relational_schema_design",
+      "to_id": "database_normalization",
+      "from_label": "Logical Relational Schema Design",
+      "to_label": "Database Normalization and Denormalization",
+      "relation": "applies_to",
+      "reason": "Normalization forms (1NF-3NF, BCNF) are applied to refine the logical relational schema and eliminate anomalies."
+    },
+    {
+      "from_id": "database_normalization",
+      "to_id": "physical_database_design",
+      "from_label": "Database Normalization and Denormalization",
+      "to_label": "Physical Database Design and SQL DDL Implementation",
+      "relation": "enables",
+      "reason": "A normalized logical schema is translated into physical table structures, data types, keys, and SQL DDL constraints."
+    },
+    {
+      "from_id": "physical_database_design",
+      "to_id": "sql_data_manipulation",
+      "from_label": "Physical Database Design and SQL DDL Implementation",
+      "to_label": "SQL Data Manipulation (DML) and Integrity Verification",
+      "relation": "enables",
+      "reason": "Physical tables and integrity constraints must be implemented before populating tables with test data via DML scripts."
+    },
+    {
+      "from_id": "rdbms_deployment_and_setup",
+      "to_id": "database_administration_and_access_control",
+      "from_label": "RDBMS Deployment on Virtual Machines",
+      "to_label": "Database Administration and Access Control (DCL)",
+      "relation": "enables",
+      "reason": "A deployed Oracle Database instance provides the runtime environment for creating tablespaces, users, roles, profiles, and privileges."
+    },
+    {
+      "from_id": "oracle_database_architecture",
+      "to_id": "database_administration_and_access_control",
+      "from_label": "Oracle Database Architecture Understanding",
+      "to_label": "Database Administration and Access Control (DCL)",
+      "relation": "supports",
+      "reason": "Understanding Oracle instances, storage components, and startup/shutdown processes supports practical database administration."
+    },
+    {
+      "from_id": "sql_joins_and_aggregation",
+      "to_id": "sql_querying_basic",
+      "from_label": "Multi-Table SQL Joins, Aggregation, and Subqueries",
+      "to_label": "SQL Data Querying and Filtering (DQL)",
+      "relation": "extends",
+      "reason": "Multi-table JOINs, GROUP BY/HAVING aggregations, and nested subqueries extend basic single-table SELECT filtering and sorting."
+    },
+    {
+      "from_id": "sql_joins_and_aggregation",
+      "to_id": "database_indexing_and_query_optimization",
+      "from_label": "Multi-Table SQL Joins, Aggregation, and Subqueries",
+      "to_label": "Database Indexing and SQL Query Optimization",
+      "relation": "culminates_in",
+      "reason": "Complex multi-table and aggregated SQL queries serve as the targets for execution plan inspection, indexing experiments, and query tuning in Lab 7."
+    },
+    {
+      "from_id": "database_normalization",
+      "to_id": "data_warehousing_concepts",
+      "from_label": "Database Normalization and Denormalization",
+      "to_label": "Data Warehousing and ETL Fundamentals",
+      "relation": "supports",
+      "reason": "Understanding normalization and denormalization trade-offs supports comprehending Star and Snowflake analytical warehouse schemas."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Relational database theory, functional dependencies, normalization (1NF-5NF/BCNF), and denormalization trade-offs.",
+      "How transactions, ACID guarantees, isolation levels, locks, deadlocks, and MVCC maintain consistency in multi-user databases.",
+      "Core Oracle Database server architecture (instances, SGA/PGA memory structures, startup/shutdown, tablespaces, and data dictionary).",
+      "Conceptual foundations of Data Warehousing, ETL, OLAP, Star/Snowflake schemas, NoSQL models, and CAP/BASE trade-offs."
+    ],
+    "what_student_can_build": [
+      "Conceptual ER diagrams (Chen notation) and normalized logical relational schemas (3NF or higher) from domain requirements.",
+      "Physical relational databases implemented via SQL DDL scripts and deployed in Oracle Database XE on a virtual machine.",
+      "Basic Oracle administrative configurations including tablespaces, users, roles, profiles, and privilege policies (GRANT/REVOKE).",
+      "Test datasets via SQL DML and multi-table reporting SQL queries using JOINs, aggregate functions, GROUP BY, HAVING, and subqueries."
+    ],
+    "what_student_can_apply": [
+      "End-to-end relational database design workflows from domain analysis to physical implementation and verification.",
+      "Systematic normalization techniques to prevent data redundancy and modification anomalies.",
+      "Execution plan analysis and indexing strategies (B-tree, Bitmap) to diagnose and improve SQL query performance."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers relational theory, infological/datalogical modeling, relational databases, and SQL in Oracle Database.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 1 (Course Subject)",
+      "evidence_text": "Предмет дисципліни принципи, моделі та технології організації, зберігання й опрацювання даних, що включають основні поняття реляційної теорії, інфологічну та даталогічну моделі даних, реляційну модель баз даних, а також мови та засоби роботи з реляційними СКБД, зокрема SQL у середовищі Oracle Database."
+    },
+    {
+      "claim": "Explicit prerequisites are OS administration basics, virtual machine management, set theory basics, and Use-Case modeling.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 2 (Prerequisites)",
+      "evidence_text": "Вміти користуватися комп'ютером на рівні адміністратора, вміти працювати з віртуальними машинами (створювати, налаштовувати, модифікувати), базові знання в області теорії множин, вміти будувати Use-Case моделі для подальшої можливості аналізувати та прогнозувати майбутній функціонал застосування."
+    },
+    {
+      "claim": "The course is structured into 7 sections covering fundamentals, relational design, SQL, Oracle Database, relational mechanisms, optimization, and modern database technologies.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 3 (Course Content)",
+      "evidence_text": "Розділ 1. Загальні положення; Розділ 2. Проєктування реляційних баз даних; Розділ 3. Мова SQL; Розділ 4. Oracle Database; Розділ 5. Механізми роботи реляційних БД; Розділ 6. Оптимізація реляційних баз даних; Розділ 7. Сучасні технології баз даних."
+    },
+    {
+      "claim": "Supporting literature and recommended online courses mention PostgreSQL, MySQL, Microsoft SQL Server, Transact-SQL, Azure SQL, PL/SQL, Oracle Live SQL, and db<>fiddle as auxiliary resources.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Sections 4 and 8 (Supporting Literature & Non-Formal Education)",
+      "evidence_text": "Допоміжна література: PostgreSQL Documentation, MySQL 8.4 Reference Manual, Microsoft SQL Server Documentation (Transact-SQL), Oracle Database SQL Language Reference, Oracle Live SQL, db<>fiddle; recommended online courses include Microsoft Learn (Azure SQL, PostgreSQL, SQL Server) and Oracle Dev Gym (SQL, PL/SQL)."
+    },
+    {
+      "claim": "Lectures 2-5 and Labs 1-3, 5 teach domain analysis, ER modeling, logical design, normalization (1NF-5NF, BCNF), denormalization, and physical DDL design.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 5 (Lectures 2-5, Labs 1-3, 5)",
+      "evidence_text": "Лекція 2. Аналіз предметної області. ER-моделювання; Лекція 3. Логічне проєктування. Нормалізація (1NF-3NF); Лекція 4. Поглиблена нормалізація (BCNF, 4NF, 5NF, денормалізація); Лекція 5. Фізичне проєктування; Комп'ютерні практикуми 1-3, 5: аналіз предметної області, ER-діаграма, нормалізація до 3НФ або вище, SQL-скрипти для створення таблиць, ключів та обмежень цілісності."
+    },
+    {
+      "claim": "Lectures 6-9 and Labs 6-7 teach SQL subsets (DDL, DML, DQL, DCL, TCL), SELECT filtering, multi-table JOINs, aggregation, GROUP BY, HAVING, and subqueries.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 5 (Lectures 6-9, Labs 6-7)",
+      "evidence_text": "Лекція 6. Вступ до SQL (DDL, DML, DQL, DCL, TCL); Лекція 7. Запити SELECT (WHERE, ORDER BY, DISTINCT); Лекція 8. Багатотабличні запити (INNER, LEFT, RIGHT, FULL, CROSS, SELF JOIN); Лекція 9. Групування даних (GROUP BY, HAVING, вкладені запити); Комп'ютерний практикум 7 реалізує складні запити DML та DQL."
+    },
+    {
+      "claim": "Lectures 10-15 and Labs 4, 6-7 cover Oracle Database XE/SQL Developer deployment, Oracle architecture, user/role/tablespace administration, transactions (ACID, TCL), concurrency (locks, deadlocks, MVCC), indexing, and execution-plan query optimization.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 5 (Lectures 10-15, Labs 4, 6-7)",
+      "evidence_text": "Комп'ютерний практикум 4: Встановити Oracle Database XE та Oracle SQL Developer на віртуальній машині; Лекція 10-11 і практикум 6: архітектура Oracle, SGA/PGA, табличні простори, користувачі, ролі, профілі, GRANT і REVOKE; Лекції 12-15 і практикум 7: ACID, COMMIT/ROLLBACK/SAVEPOINT, Deadlock, MVCC, B-tree/Bitmap індекси, Execution Plan та оптимізація запитів."
+    },
+    {
+      "claim": "Lecture 16 and Appendix 1 introduce Data Warehousing, ETL, Star/Snowflake schemas, OLAP, Data Lakes, NoSQL, CAP/BASE, and Blockchain concepts.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Section 5 (Lecture 16) and Appendix 1",
+      "evidence_text": "Лекція 16. Сховища даних і сучасні технології: Data Warehouse, ETL, моделі «зірка» та «сніжинка», OLAP, Data Lake, NoSQL; Додаток 1 включає ACID, BASE, CAP, Blockchain, Data Mart, Star Schema, Snowflake Schema та AI у проєктуванні БД."
+    },
+    {
+      "claim": "Practical assessment requires 7 computer labs defended in two stages (report check and practical defense), two modular control work parts, and a final exam.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf — Sections 7, 8, and 9",
+      "evidence_text": "Завдання комп'ютерних практикумів захищаються у два етапи — перевірка звіту та захист завдання; виконання та захист 7 завдань комп'ютерних практикумів; модульна контрольна робота з двох частин (лекції 1-6 та 8-12); семестровий контроль — екзамен."
+    }
+  ],
+  "confidence": "high"
+}

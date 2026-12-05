@@ -1,0 +1,524 @@
+{
+  "status": "ok",
+  "course_name": "Українська мова за професійним спрямуванням",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course in professional Ukrainian language covering linguistic norms, academic writing and integrity, scientific style, rhetoric, and professional communication for all bachelor-level students.",
+    "short_summary": "This mandatory first-year course develops students' competencies in professional Ukrainian communication across written and oral modalities. It covers the history and legislative basis of Ukrainian, functional styles (especially scientific and official-business), terminology, academic integrity and writing conventions (citation, plagiarism prevention), rhetoric and presentation skills, and anti-corruption awareness. Assessment includes practical sessions, express quizzes, and a module control paper testing both theoretical knowledge and applied language skills.",
+    "discipline_positioning": [
+      "Humanities component of technical/professional education",
+      "Paired with History of Science and Technology, Foreign Language, History of Ukrainian Culture",
+      "Builds on secondary-school Ukrainian language knowledge"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 0.9
+    },
+    {
+      "domain_id": "academic_writing",
+      "domain_label": "Academic Writing & Integrity",
+      "score": 0.8
+    },
+    {
+      "domain_id": "linguistics",
+      "domain_label": "Applied Linguistics / Sociolinguistics",
+      "score": 0.6
+    },
+    {
+      "domain_id": "rhetoric_public_speaking",
+      "domain_label": "Rhetoric & Public Speaking",
+      "score": 0.5
+    },
+    {
+      "domain_id": "legal_literacy",
+      "domain_label": "Legal Literacy (Language & Anti-Corruption Law)",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The source is a complete official syllabus (робоча програма / силабус) with 11 pages. It includes course objectives, learning outcomes, full lecture and practical session lists with topics, assessment criteria, exam questions, and a sample module control paper. No separate lab instructions or lecture slides were provided. Coverage is strong for topic scope and intended outcomes; practical task details are limited to titles and the sample MKR."
+  },
+  "discipline_tags": [
+    "Ukrainian Language",
+    "Professional Communication",
+    "Academic Writing",
+    "Academic Integrity",
+    "Scientific Style",
+    "Rhetoric",
+    "Terminology Studies",
+    "Sociolinguistics",
+    "Language Policy"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Ukrainian literary language norms",
+      "Functional styles of Ukrainian",
+      "Scientific style and substyles",
+      "Academic integrity and academic culture",
+      "Intellectual property and copyright",
+      "Communication laws and strategies",
+      "Language policy and legislation"
+    ],
+    "methods_models": [
+      "Citation and referencing standards",
+      "Plagiarism detection and prevention methods",
+      "Argumentation techniques",
+      "Brainstorming and decision tree discussion formats",
+      "Academic text structuring methodology"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Text editing and norm correction",
+      "Paronyme disambiguation",
+      "Document drafting",
+      "Academic text composition",
+      "Rhetorical speech preparation"
+    ],
+    "application_domains": [
+      "Professional discourse in technical fields",
+      "Academic and research communication",
+      "Official-business documentation",
+      "Anti-corruption awareness"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "MOODLE",
+      "Google Classroom"
+    ],
+    "systems_platforms_explicit": [
+      "Словники України online portal",
+      "Український лінгвістичний портал"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "ed-era.com online course platform",
+      "НАЗК online anti-corruption course platform"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "ukrainian_language_secondary_school",
+      "skill_label": "Secondary-school Ukrainian language proficiency",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях із сучасної української літературної мови"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly states secondary school Ukrainian as the prerequisite."
+      ]
+    },
+    {
+      "skill_id": "basic_text_comprehension_ukrainian",
+      "skill_label": "Basic reading comprehension of Ukrainian texts",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Course requires working with professional and academic texts from the first sessions, implying fluent reading ability."
+      ]
+    },
+    {
+      "skill_id": "basic_writing_ukrainian",
+      "skill_label": "Basic written Ukrainian (spelling, grammar)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Practical tasks and MKR include error-correction exercises and text composition, presupposing baseline writing competence."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "ukrainian_language_norms_application",
+      "skill_label": "Applying norms of modern Ukrainian literary language in professional texts",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "коригувати професійні тексти відповідно до норм української мови та норм правопису від 22 травня 2019 року",
+        "дотримуватися норм культури усного й писемного мовлення"
+      ],
+      "evidence": [
+        "Listed as explicit learning outcome; reinforced by MKR error-correction tasks and practical sessions 1-4."
+      ]
+    },
+    {
+      "skill_id": "scientific_style_writing",
+      "skill_label": "Writing in Ukrainian scientific style (academic texts, publications)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вільно володіти мовними засобами наукового та офіційно-ділового стилів",
+        "Мистецтво написання академічних текстів",
+        "Структурно-змістові особливості навчально-наукового твору"
+      ],
+      "evidence": [
+        "Lecture 6, Practical session 6, and exam question 20 all focus on academic text composition."
+      ]
+    },
+    {
+      "skill_id": "academic_integrity_awareness",
+      "skill_label": "Understanding and applying principles of academic integrity",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основних понять та фундаментальних цінностей академічної доброчесності",
+        "визначати та запобігати різним формам порушень академічної доброчесності"
+      ],
+      "evidence": [
+        "Lecture 5, Practical session 5, and several exam questions (11, 13, 14) address academic integrity."
+      ]
+    },
+    {
+      "skill_id": "citation_referencing",
+      "skill_label": "Correct citation and referencing in academic texts",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "правил оформлення покликань і цитувань в академічних роботах",
+        "Чинні стандарти й правила оформлення покликань і цитувань"
+      ],
+      "evidence": [
+        "Practical session 5 and exam question 21 explicitly cover citation standards."
+      ]
+    },
+    {
+      "skill_id": "functional_styles_differentiation",
+      "skill_label": "Identifying and using functional styles of Ukrainian (scientific, official-business, conversational)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мовні особливості функціональних стилів",
+        "Професійна сфера як інтеграція офіційно-ділового, наукового та розмовного стилів"
+      ],
+      "evidence": [
+        "Lecture 3, Practical session 3, and exam questions 7, 9, 10 cover functional styles."
+      ]
+    },
+    {
+      "skill_id": "professional_terminology_usage",
+      "skill_label": "Using professional terminology and working with specialized dictionaries",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Терміни, професіоналізми та їхні ознаки",
+        "працювати з фаховими текстами, послуговуватися словниками різних типів",
+        "Фахова термінологія та професіоналізми. Словотворення в царині термінології"
+      ],
+      "evidence": [
+        "Lecture 4, Practical session 4, and exam question 6 address terminology and lexicography."
+      ]
+    },
+    {
+      "skill_id": "official_document_drafting",
+      "skill_label": "Drafting official and business documents in Ukrainian",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "укладати документи",
+        "Ділові папери як засіб писемної професійної комунікації"
+      ],
+      "evidence": [
+        "Listed as learning outcome; Lecture 3 covers business papers but no dedicated practical session on document creation is visible."
+      ]
+    },
+    {
+      "skill_id": "public_speaking_rhetoric",
+      "skill_label": "Preparing and delivering a professional oral presentation / rhetorical speech",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Риторика й мистецтво презентації",
+        "Поняття про ораторську (риторичну) компетенцію",
+        "Риторичний виступ (промова)"
+      ],
+      "evidence": [
+        "Lecture 8, Practical session 8, and exam questions 25-30 all address rhetoric and oral presentation."
+      ]
+    },
+    {
+      "skill_id": "professional_communication_strategies",
+      "skill_label": "Applying verbal and nonverbal communication strategies in professional settings",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати різноманітні вербальні й невербальні засоби впливу на співрозмовника",
+        "Вербальні та невербальні компоненти комунікації",
+        "Комунікативні бар'єри під час спілкування"
+      ],
+      "evidence": [
+        "Lecture 7, Practical session 7, and exam questions 22-24 address communication strategies."
+      ]
+    },
+    {
+      "skill_id": "group_discussion_facilitation",
+      "skill_label": "Participating in structured group discussions (brainstorming, debates, decision tree)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Мозковий штурм», «дерево рішень», дебати, дискусія в стилі телевізійного ток-шоу"
+      ],
+      "evidence": [
+        "Lecture 8 lists these formats; exam questions 25-26 ask about brainstorming and decision tree. Practical depth unclear."
+      ]
+    },
+    {
+      "skill_id": "ukrainian_language_history_awareness",
+      "skill_label": "Understanding the formation and development of the Ukrainian language and its legislation",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основних етапів формування, становлення й розвитку української мови",
+        "Законодавчі основи функціонування української мови"
+      ],
+      "evidence": [
+        "Lecture 1, Practical session 1, exam questions 1-3 address language history and legislation."
+      ]
+    },
+    {
+      "skill_id": "anti_corruption_basic_literacy",
+      "skill_label": "Basic understanding of corruption concepts, consequences, and Ukrainian anti-corruption legislation",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Корупція: зміст, причини, наслідки",
+        "Антикорупційне законодавство"
+      ],
+      "evidence": [
+        "Lecture 9 is dedicated to anti-corruption topics. No matching practical session is visible for this topic."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the historical stages of Ukrainian language formation and its current legislative framework",
+      "Know the typology of Ukrainian literary language norms (orthoepic, lexical, grammatical, stylistic)",
+      "Understand functional styles of Ukrainian, especially scientific and official-business styles",
+      "Know the principles and values of academic integrity and intellectual property",
+      "Understand the laws and strategies of professional communication"
+    ],
+    "practical_implementation": [
+      "Edit professional texts to comply with modern Ukrainian norms and the 2019 orthography",
+      "Compose academic texts with correct structure and citation formatting",
+      "Draft official and business documents",
+      "Prepare and deliver a rhetorical oral presentation"
+    ],
+    "analysis_validation": [
+      "Identify and prevent forms of academic dishonesty including plagiarism",
+      "Differentiate functional styles and select appropriate register for professional context",
+      "Distinguish paronyms and correct common language errors in professional texts"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Weekly practical sessions (8 graded + 1 review session)",
+      "3 express quizzes during lectures",
+      "Module control paper (MKR) with theoretical and practical parts"
+    ],
+    "expected_artifacts": [
+      "Corrected professional texts (norm-compliance editing)",
+      "Academic text samples with proper citation formatting",
+      "Rhetorical speech (oral presentation)",
+      "Paronyme and error-correction exercises",
+      "Scientific style characterization"
+    ],
+    "implementation_tasks": [
+      "Error correction in Ukrainian professional texts per 2019 orthography norms",
+      "Composing word combinations with paronyms",
+      "Characterizing functional styles with examples",
+      "Formatting citations and references per Ukrainian academic standards",
+      "Preparing a professional oral presentation"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "ukrainian_language_norms_application",
+      "to_id": "scientific_style_writing",
+      "from_label": "Applying norms of modern Ukrainian literary language",
+      "to_label": "Writing in Ukrainian scientific style",
+      "relation": "enables",
+      "reason": "Mastery of general language norms is prerequisite for producing correct scientific prose."
+    },
+    {
+      "from_id": "functional_styles_differentiation",
+      "to_id": "scientific_style_writing",
+      "from_label": "Identifying and using functional styles",
+      "to_label": "Writing in Ukrainian scientific style",
+      "relation": "supports",
+      "reason": "Understanding the style system allows choosing the correct register for academic texts."
+    },
+    {
+      "from_id": "academic_integrity_awareness",
+      "to_id": "citation_referencing",
+      "from_label": "Academic integrity awareness",
+      "to_label": "Correct citation and referencing",
+      "relation": "enables",
+      "reason": "Understanding why academic integrity matters motivates proper citation practices."
+    },
+    {
+      "from_id": "citation_referencing",
+      "to_id": "scientific_style_writing",
+      "from_label": "Correct citation and referencing",
+      "to_label": "Writing in Ukrainian scientific style",
+      "relation": "supports",
+      "reason": "Academic texts require properly formatted references; citation skill feeds into academic writing."
+    },
+    {
+      "from_id": "professional_terminology_usage",
+      "to_id": "scientific_style_writing",
+      "from_label": "Professional terminology usage",
+      "to_label": "Writing in Ukrainian scientific style",
+      "relation": "supports",
+      "reason": "Terminology competence is essential for precise academic and professional prose."
+    },
+    {
+      "from_id": "professional_communication_strategies",
+      "to_id": "public_speaking_rhetoric",
+      "from_label": "Verbal and nonverbal communication strategies",
+      "to_label": "Public speaking and rhetoric",
+      "relation": "enables",
+      "reason": "Knowledge of communication strategies (verbal, nonverbal, barriers) feeds into effective oral presentations."
+    },
+    {
+      "from_id": "public_speaking_rhetoric",
+      "to_id": "group_discussion_facilitation",
+      "from_label": "Public speaking and rhetoric",
+      "to_label": "Group discussion facilitation",
+      "relation": "extends",
+      "reason": "Rhetorical competence extends to structured group discussion formats like brainstorming and debates."
+    },
+    {
+      "from_id": "ukrainian_language_history_awareness",
+      "to_id": "ukrainian_language_norms_application",
+      "from_label": "Ukrainian language history and legislation awareness",
+      "to_label": "Applying norms of modern Ukrainian literary language",
+      "relation": "supports",
+      "reason": "Historical and legislative context motivates and contextualizes adherence to contemporary norms."
+    },
+    {
+      "from_id": "functional_styles_differentiation",
+      "to_id": "official_document_drafting",
+      "from_label": "Identifying and using functional styles",
+      "to_label": "Drafting official documents",
+      "relation": "enables",
+      "reason": "Recognizing official-business style characteristics is necessary for proper document drafting."
+    },
+    {
+      "from_id": "scientific_style_writing",
+      "to_id": "official_document_drafting",
+      "from_label": "Writing in Ukrainian scientific style",
+      "to_label": "Drafting official documents",
+      "relation": "applies_to",
+      "reason": "Both skills share structural and normative foundations; scientific writing principles apply to business documentation."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The historical development and legislative framework of the Ukrainian language",
+      "The system of functional styles and their linguistic features",
+      "The principles of academic integrity, plagiarism forms, and intellectual property",
+      "Communication laws and strategies in professional contexts"
+    ],
+    "what_student_can_build": [
+      "Academic texts with correct structure, citation, and referencing",
+      "Corrected professional documents conforming to 2019 Ukrainian orthography",
+      "A structured rhetorical presentation or professional speech"
+    ],
+    "what_student_can_apply": [
+      "Modern Ukrainian language norms in professional writing and speech",
+      "Scientific and official-business style conventions in their field",
+      "Professional terminology using appropriate dictionaries and lexicographic resources",
+      "Verbal and nonverbal communication techniques in professional settings"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory for all specialties at bachelor level, 2 credits.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Рівень вищої освіти — Перший (бакалаврський); Галузь знань — Для всіх; Статус дисципліни — Нормативна; Обсяг дисципліни — 2 (60)"
+    },
+    {
+      "claim": "Prerequisites are limited to secondary-school Ukrainian language knowledge.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2. Пререквізити та постреквізити",
+      "evidence_text": "Дисципліна «Українська мова за професійним спрямуванням» ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях із сучасної української літературної мови."
+    },
+    {
+      "claim": "Academic integrity and plagiarism prevention are core topics with dedicated lecture and practical session.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2: Академічна доброчесність та основи академічного письма",
+      "evidence_text": "Лекція 5. Академічна культура, академічна доброчесність. Практичне заняття 5. Основні вияви академічної нечесності. Плагіат. Методи запобігання академічній нечесності."
+    },
+    {
+      "claim": "Rhetoric and presentation skills have both a lecture and a dedicated practical session for speech delivery.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Лекція 8 та Практичне заняття 8",
+      "evidence_text": "Лекція 8. Риторика й мистецтво презентації. Практичне заняття 8. Риторичний виступ (промова)"
+    },
+    {
+      "claim": "The MKR sample includes paronyme exercises and norm-correction tasks, confirming applied language competency assessment.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Додаток 2, Зразок МКР",
+      "evidence_text": "Утворити словосполучення з паронімами... Виправити помилки в поданих словосполученнях відповідно до норм сучасної української літературної мови."
+    },
+    {
+      "claim": "Anti-corruption module is included as a distinct lecture topic.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Лекція 9",
+      "evidence_text": "Лекція 9. Корупція: зміст, причини, наслідки. Сутність поняття «корупція» та його головні складові. Антикорупційне законодавство."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,312 @@
+{
+  "status": "ok",
+  "course_name": "Практичний курс іноземної мови професійного спрямування. Частина 1 (англійська)",
+  "course_profile": {
+    "one_sentence_summary": "The course aims to develop foreign language communicative competence at the B2 level for professional IT contexts. [cite: 120, 121]",
+    "short_summary": "This practical English course focuses on professional communication for software engineers. [cite: 115, 122] It covers essential IT topics like computer architecture, operating systems, networks, and the internet, while heavily emphasizing soft skills such as delivering effective presentations, describing graphs, and handling professional documentation. [cite: 124, 128, 137, 139]",
+    "discipline_positioning": [
+      "Humanities and Social Sciences",
+      "Professional Foreign Language",
+      "Soft Skills"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "professional_english",
+      "domain_label": "Professional English",
+      "score": 0.95
+    },
+    {
+      "domain_id": "professional_communication",
+      "domain_label": "Professional Communication",
+      "score": 0.85
+    },
+    {
+      "domain_id": "information_technology",
+      "domain_label": "Information Technology",
+      "score": 0.50
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 29,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The extraction is based on the provided syllabus for the practical English course. [cite: 114]"
+  },
+  "discipline_tags": [
+    "English for Specific Purposes",
+    "Professional Communication",
+    "Soft Skills"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "professional communication",
+      "presentation skills",
+      "IT terminology",
+      "business correspondence"
+    ],
+    "methods_models": [
+      "communicative-cognitive approach",
+      "interactive presentations",
+      "monologic and dialogic speech"
+    ],
+    "data_modalities": [
+      "technical texts",
+      "business documentation",
+      "graphs and charts",
+      "multimedia visuals"
+    ],
+    "problem_types": [
+      "public speaking nervousness",
+      "language barriers"
+    ],
+    "application_domains": [
+      "software engineering",
+      "computer applications",
+      "networks",
+      "the internet"
+    ],
+    "engineering_aspects": [
+      "computer architecture",
+      "operating systems",
+      "peripherals",
+      "graphical user interfaces"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "World Wide Web"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Zoom",
+      "Google Meet",
+      "Microsoft Teams",
+      "Blue Button",
+      "Discord"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "english_language_b1",
+      "skill_label": "English Language (B1+ Level)",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "рівень володіння іноземною мовою не нижче В1+"
+      ],
+      "evidence": [
+        "The course explicitly requires an English proficiency level of at least B1+. [cite: 131]"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "english_language_b2",
+      "skill_label": "English Language (B2 Level)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "рівень володіння іноземною мовою В2"
+      ],
+      "evidence": [
+        "The post-requisite is achieving a B2 level of foreign language proficiency. [cite: 133]"
+      ]
+    },
+    {
+      "skill_id": "professional_presentation",
+      "skill_label": "Professional Presentation Delivery",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Presentation skills",
+        "Виступи з презентаціями на професійні теми"
+      ],
+      "evidence": [
+        "Students are required to prepare and deliver professional presentations, focusing on body language, visuals, and structuring. [cite: 137, 164, 206]"
+      ]
+    },
+    {
+      "skill_id": "it_terminology_application",
+      "skill_label": "IT Terminology Application",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "спеціальну термінологію",
+        "англомовної термінології"
+      ],
+      "evidence": [
+        "Students will use English, including special terminology, for communicating with specialists. [cite: 122, 129]"
+      ]
+    },
+    {
+      "skill_id": "business_documentation",
+      "skill_label": "Business Documentation Preparation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "документообігу",
+        "ділової переписки"
+      ],
+      "evidence": [
+        "The discipline covers the basic needs of document management and business correspondence in a foreign language. [cite: 124]"
+      ]
+    },
+    {
+      "skill_id": "technical_reading_comprehension",
+      "skill_label": "Technical Reading Comprehension",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "читання текстів за технічною та фаховою тематикою",
+        "ефективне опрацювання іншомовних джерел інформації"
+      ],
+      "evidence": [
+        "Students will use English for literature searches and reading technical and professional texts. [cite: 129, 162]"
+      ]
+    },
+    {
+      "skill_id": "data_visualization_description",
+      "skill_label": "Describing Visual Data",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Describing graphs and charts",
+        "Interpreting visuals"
+      ],
+      "evidence": [
+        "Specific practical sessions are dedicated to describing graphs, charts, and interpreting visuals. [cite: 164]"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the vocabulary and structure related to key IT topics such as computer architecture, operating systems, and networks in English. [cite: 137, 139]",
+      "Comprehend the principles of creating effective presentation structures, visuals, and managing public speaking anxiety. [cite: 163, 164]"
+    ],
+    "practical_implementation": [
+      "Communicate fluently in spoken and written English at a B2 level for both general and professional purposes. [cite: 127, 133]",
+      "Deliver well-structured professional presentations using appropriate body language and presentation tools. [cite: 217, 218, 219]",
+      "Write and manage business documentation and correspondence in English. [cite: 124, 128]"
+    ],
+    "analysis_validation": [
+      "Read, analyze, and interpret authentic English technical texts and literature. [cite: 129, 162]",
+      "Analyze and describe statistical and visual data, including graphs and charts. [cite: 164]",
+      "Evaluate and discuss peers' presentations constructively. [cite: 164, 200]"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Conduct literature searches using foreign language sources for professional subjects. [cite: 129, 206]"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical language classes",
+      "Speaking and listening exercises",
+      "Interactive presentations",
+      "Peer review sessions"
+    ],
+    "expected_artifacts": [
+      "Professional presentations with visual slides",
+      "Written essays",
+      "Business documents",
+      "Interactive posters"
+    ],
+    "implementation_tasks": [
+      "Delivering presentations on professional IT topics",
+      "Describing graphs and visual charts in English",
+      "Completing reading and listening comprehension tests",
+      "Participating in dialogic and monologic speech exercises"
+    ],
+    "engineering_practices": [
+      "Peer evaluation",
+      "Source analysis"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "english_language_b1",
+      "to_id": "english_language_b2",
+      "from_label": "English Language (B1+ Level)",
+      "to_label": "English Language (B2 Level)",
+      "relation": "culminates_in",
+      "reason": "The course builds upon B1+ level English to help students achieve B2 level proficiency by the end of the program. [cite: 131, 133]"
+    },
+    {
+      "from_id": "english_language_b2",
+      "to_id": "professional_presentation",
+      "from_label": "English Language (B2 Level)",
+      "to_label": "Professional Presentation Delivery",
+      "relation": "enables",
+      "reason": "General B2 language proficiency enables students to structure and deliver confident professional presentations in English. [cite: 120, 217]"
+    },
+    {
+      "from_id": "technical_reading_comprehension",
+      "to_id": "it_terminology_application",
+      "from_label": "Technical Reading Comprehension",
+      "to_label": "IT Terminology Application",
+      "relation": "supports",
+      "reason": "Reading authentic technical texts supports the acquisition and correct application of professional IT terminology. [cite: 129, 162]"
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Professional communication norms and etiquette in an English-speaking IT environment. [cite: 121, 122]",
+      "Key English terminology related to software engineering and computer systems. [cite: 129]"
+    ],
+    "what_student_can_build": [
+      "Structured professional presentations with effective visual aids. [cite: 137, 219]",
+      "Business correspondence and standard professional documentation. [cite: 124]"
+    ],
+    "what_student_can_apply": [
+      "B2-level English language skills to collaborate with international specialists. [cite: 120, 122]",
+      "Presentation and public speaking skills to effectively convey technical information. [cite: 206]"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course explicitly aims for a B2 proficiency level.",
+      "source_type": "syllabus",
+      "source_title": "Опис навчальної дисципліни",
+      "evidence_text": "Мета курсу формування іншомовної комунікативної компетентності на рівні не нижчому ніж В2, який є стандартом для підготовки бакалаврів. [cite: 120]"
+    },
+    {
+      "claim": "The course has a strong focus on professional presentation skills.",
+      "source_type": "lecture",
+      "source_title": "Тематичний план освітнього компонента",
+      "evidence_text": "Тема 6. Presentation skills: welcoming your audience, introducing yourself and the topic. Тема 7. Presentation skills: body language, presentation tools. [cite: 137]"
+    },
+    {
+      "claim": "The course requires active practical assignments like presenting on a professional topic.",
+      "source_type": "lab",
+      "source_title": "Підготовка та виступ з професійною презентацією",
+      "evidence_text": "З метою вдосконалення навичок і умінь ефективного опрацювання автентичних професійно-орієнтованих джерел... здобувачам пропонується... підготувати презентацію та виступити з нею на практичному занятті. [cite: 206]"
+    }
+  ],
+  "confidence": "high"
+}

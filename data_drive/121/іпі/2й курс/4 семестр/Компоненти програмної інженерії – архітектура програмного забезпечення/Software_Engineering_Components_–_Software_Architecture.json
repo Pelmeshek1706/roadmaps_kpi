@@ -1,0 +1,466 @@
+{
+  "status": "ok",
+  "course_name": "Software Engineering Components – Software Architecture",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on software architecture, focusing on architectural patterns, documentation, quality attributes, and the transition from monolithic to distributed systems.",
+    "short_summary": "This course equips students with the skills to make, document, and implement architectural decisions in the software development lifecycle. It covers a wide range of architectural styles including Monolithic, SOA, Microservices, Event-Driven, and Serverless, along with crucial engineering aspects like scaling, fault tolerance, security, CI/CD strategies, and data storage selection.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Systems Architecture",
+      "Computer Science"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_architecture",
+      "domain_label": "Software Architecture",
+      "score": 1.0
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.9
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.85
+    },
+    {
+      "domain_id": "cloud_computing",
+      "domain_label": "Cloud Computing",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides a comprehensive overview of the course topics, labs, prerequisites, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Software Architecture",
+    "Software Engineering",
+    "System Design",
+    "Distributed Systems",
+    "Backend Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Quality Attributes",
+      "Functional Requirements",
+      "Non-functional Requirements",
+      "Monolithic Architecture",
+      "Service-Oriented Architecture (SOA)",
+      "Microservices",
+      "Event-Driven Architecture",
+      "Serverless Architecture",
+      "Space-Based Architecture",
+      "CAP Theorem",
+      "ACID vs BASE"
+    ],
+    "methods_models": [
+      "C4 Model",
+      "4+1 Architectural View Model",
+      "Architecture Decision Records (ADR)",
+      "UML",
+      "User Stories",
+      "Saga Pattern",
+      "Given-When-Then",
+      "EARS Template"
+    ],
+    "data_modalities": [
+      "Relational Data",
+      "NoSQL Data",
+      "Time-Series Data",
+      "Graph Data",
+      "Event Streams",
+      "In-Memory Data"
+    ],
+    "problem_types": [
+      "Architectural Decision Making",
+      "System Scaling",
+      "Fault Tolerance Planning",
+      "Database Selection",
+      "Security and Access Control"
+    ],
+    "application_domains": [
+      "Enterprise Systems",
+      "Cloud-Native Applications",
+      "SaaS (Software as a Service)",
+      "Distributed Applications"
+    ],
+    "engineering_aspects": [
+      "API Gateways",
+      "Service Discovery",
+      "Caching",
+      "Sharding and Replication",
+      "Authentication and Authorization",
+      "CI/CD Pipelines",
+      "Branching Strategies"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Apache Kafka",
+      "RabbitMQ",
+      "AWS EventBridge",
+      "Git",
+      "GitHub"
+    ],
+    "systems_platforms_explicit": [
+      "SaaS"
+    ],
+    "technologies_inferred_strong": [
+      "REST APIs",
+      "OAuth 2.0",
+      "OpenID Connect",
+      "SAML",
+      "JWT",
+      "SQL",
+      "Docker",
+      "Kubernetes"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 02 Основи програмування"
+      ]
+    },
+    {
+      "skill_id": "database_management",
+      "skill_label": "Database Management",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "ПО 05 Бази даних"
+      ]
+    },
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software Engineering Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вступ до програмної інженерії"
+      ],
+      "evidence": [
+        "ПО 08.1 Компоненти програмної інженерії. Частина 1. Вступ до програмної інженерії"
+      ]
+    },
+    {
+      "skill_id": "requirements_modeling",
+      "skill_label": "Requirements Modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання та аналіз вимог до програмного забезпечення"
+      ],
+      "evidence": [
+        "ПО 08.2 Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_architecture_design",
+      "skill_label": "Software Architecture Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "прийняття архітектурних рішень в процесі розробки програмного забезпечення",
+        "Здатність розробляти архітектури, модулі та компоненти програмних систем"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спрямовано на оволодіння компетентностями з прийняття архітектурних рішень"
+      ]
+    },
+    {
+      "skill_id": "architecture_documentation",
+      "skill_label": "Architecture Documentation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "документуванню архітектури",
+        "Модель С4",
+        "Записи архітектурних рішень (ADR)"
+      ],
+      "evidence": [
+        "Увага приділяється документуванню архітектури та архітектурним патернам."
+      ]
+    },
+    {
+      "skill_id": "microservices_architecture",
+      "skill_label": "Microservices Architecture",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Мікросервіси",
+        "Мікросервісна архітектура"
+      ],
+      "evidence": [
+        "Тема 7 Мікросервіси",
+        "Лабораторна робота 3. Мікросервісна архітектура."
+      ]
+    },
+    {
+      "skill_id": "event_driven_architecture",
+      "skill_label": "Event-Driven Architecture",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Подійно-орієнтована архітектура"
+      ],
+      "evidence": [
+        "Тема 9 Подійно-орієнтована архітектура",
+        "Лабораторна робота 4. Подійно-орієнтована та безсерверна архітектури."
+      ]
+    },
+    {
+      "skill_id": "system_scaling",
+      "skill_label": "System Scaling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Масштабування",
+        "Масштабованість як атрибут якості"
+      ],
+      "evidence": [
+        "Тема 12 Масштабування",
+        "Лабораторна робота 5. Масштабування."
+      ]
+    },
+    {
+      "skill_id": "fault_tolerance_design",
+      "skill_label": "Fault Tolerance Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Патерни відмовостійкості та надійності"
+      ],
+      "evidence": [
+        "Тема 13 Патерни відмовостійкості та надійності",
+        "Лабораторна робота 6. Забезпечення відмовостійкості та надійності системи."
+      ]
+    },
+    {
+      "skill_id": "database_selection",
+      "skill_label": "Database Selection",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Типи збереження даних",
+        "Вибір сховища даних"
+      ],
+      "evidence": [
+        "Тема 17 Типи збереження даних",
+        "Вибір сховища даних (самостійна робота)"
+      ]
+    },
+    {
+      "skill_id": "authentication_and_authorization",
+      "skill_label": "Authentication and Authorization Design",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Управління ідентифікацією та доступом",
+        "Автентифікація vs авторизація"
+      ],
+      "evidence": [
+        "Тема 14-15 Безпека (частина 1). Управління ідентифікацією та доступом."
+      ]
+    },
+    {
+      "skill_id": "ci_cd_strategies",
+      "skill_label": "CI/CD and Branching Strategies",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Стратегії випуску та розгалуження",
+        "Безперервна інтеграція (СІ), безперервна доставка (CD)"
+      ],
+      "evidence": [
+        "Тема 16 Стратегії випуску та розгалуження (release and branching strategies)"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the fundamental concepts of software architecture and the role of a software architect.",
+      "Comprehend various architectural styles including Monolithic, SOA, Microservices, Event-Driven, and Serverless.",
+      "Understand the CAP theorem and the trade-offs between ACID and BASE database models.",
+      "Understand quality attributes such as performance, security, availability, and scalability."
+    ],
+    "practical_implementation": [
+      "Document software architecture using the C4 model, 4+1 views, and Architecture Decision Records (ADRs).",
+      "Extract and specify both functional and non-functional requirements for a system.",
+      "Apply branching strategies (Git Flow, GitHub Flow) and understand CI/CD pipeline structures."
+    ],
+    "analysis_validation": [
+      "Evaluate when to choose monolith, SOA, or microservices based on system requirements.",
+      "Identify failure scenarios and select appropriate fault-tolerance patterns."
+    ],
+    "architecture_design": [
+      "Design microservice-based applications, incorporating API Gateways, Service Discovery, and distributed transactions (Saga).",
+      "Design event-driven messaging systems using brokers like Apache Kafka or RabbitMQ.",
+      "Design scaling strategies including vertical/horizontal scaling, replication, and sharding.",
+      "Select appropriate storage types (Relational, NoSQL, Graph, Time-series) based on system needs."
+    ],
+    "research_and_prototyping": [
+      "Independently research and select appropriate data stores and dynamic scaling solutions for cloud software."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Functional requirements formulation",
+      "Architectural requirement extraction and non-functional requirement formation",
+      "Architecture documentation and decision recording",
+      "Microservice architecture implementation tasks",
+      "Event-driven and serverless system design tasks",
+      "Scaling topology planning",
+      "Fault tolerance mechanism planning"
+    ],
+    "expected_artifacts": [
+      "Architecture Design Documents (ADRs)",
+      "C4 Model Diagrams",
+      "Functional/Non-functional requirement specifications",
+      "Microservices/Serverless architectural blueprints"
+    ],
+    "implementation_tasks": [
+      "Extracting architecturally significant requirements.",
+      "Documenting architectural decisions.",
+      "Designing a system using microservices.",
+      "Applying scaling techniques to a system architecture.",
+      "Implementing fault tolerance patterns in a system design."
+    ],
+    "engineering_practices": [
+      "Architecture Decision Records (ADR)",
+      "Visual documentation (UML, C4)",
+      "Branching strategies (Git Flow)",
+      "CI/CD methodology"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "requirements_modeling",
+      "to_id": "architecture_documentation",
+      "from_label": "Requirements Modeling",
+      "to_label": "Architecture Documentation",
+      "relation": "enables",
+      "reason": "Previous knowledge of requirement modeling enables proper extraction of architecturally significant requirements and formal documentation."
+    },
+    {
+      "from_id": "database_management",
+      "to_id": "database_selection",
+      "from_label": "Database Management",
+      "to_label": "Database Selection",
+      "relation": "supports",
+      "reason": "Basic database knowledge is required to understand the trade-offs between various NoSQL, Graph, and Time-series databases taught in the course."
+    },
+    {
+      "from_id": "software_architecture_design",
+      "to_id": "microservices_architecture",
+      "from_label": "Software Architecture Design",
+      "to_label": "Microservices Architecture",
+      "relation": "culminates_in",
+      "reason": "General architectural decision making skills are specifically applied to design complex microservices systems."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The trade-offs between different architectural styles (Monolith, Microservices, Event-Driven).",
+      "How non-functional requirements dictate architectural choices.",
+      "The CAP theorem and database consistency models."
+    ],
+    "what_student_can_build": [
+      "Comprehensive architectural documentation using standard models like C4 and ADRs.",
+      "System blueprints that incorporate scaling, caching, and fault-tolerance patterns."
+    ],
+    "what_student_can_apply": [
+      "Appropriate database selection based on data modality and access patterns.",
+      "Security standards (OAuth 2.0, JWT) to different architectural styles.",
+      "Event-driven patterns using message brokers."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The primary goal of the course is mastering architectural decision making.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Вивчення дисципліни спрямовано на оволодіння компетентностями з прийняття архітектурних рішень в процесі розробки програмного забезпечення."
+    },
+    {
+      "claim": "The course covers specific architectural styles like Microservices and EDA.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Тема 7 Мікросервіси. Тема 9 Подійно-орієнтована архітектура."
+    },
+    {
+      "claim": "Students learn to document architecture using specific frameworks.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Модель С4: контекст, контейнери, компоненти, код. Записи архітектурних рішень (ADR)."
+    },
+    {
+      "claim": "Course incorporates practical lab works on scaling and fault tolerance.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Лабораторна робота 5. Масштабування. Лабораторна робота 6. Забезпечення відмовостійкості та надійності системи."
+    },
+    {
+      "claim": "Pre-requisite knowledge includes Databases and Requirements Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ... ПО 05 Бази даних; ПО 08.2 Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення."
+    }
+  ],
+  "confidence": "high"
+}

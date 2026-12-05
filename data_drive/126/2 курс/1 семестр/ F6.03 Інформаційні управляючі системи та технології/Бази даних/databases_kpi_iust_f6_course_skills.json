@@ -1,0 +1,770 @@
+{
+  "status": "ok",
+  "course_name": "Databases",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering enterprise information systems context, conceptual ER modeling, relational theory and algebra, normalization, SQL querying and T-SQL procedural programming, DBMS storage internals, concurrency and query optimization, NoSQL (MongoDB), and blockchain fundamentals.",
+    "short_summary": "This course provides bachelor's students with theoretical foundations and hands-on engineering skills across relational and non-relational database systems. Across 16 lectures and 7 computer labs, students design UML-style ER models, transform them into normalized relational schemas (3NF, BCNF, 4NF), apply relational algebra, build physical schemas and complex analytical queries in Microsoft SQL Server or Oracle Database, implement triggers, cursors, and stored procedures in Transact-SQL, study physical file organization, B-tree indexing, transaction logs, concurrency control, distributed transactions, and query optimization, and gain practical introductory experience creating and querying a MongoDB NoSQL database alongside conceptual coverage of sharding, CAP theorem, OLAP, and blockchain.",
+    "discipline_positioning": [
+      "Core undergraduate course for Bachelor's in Information Control Systems and Technologies (Specialty F6)",
+      "Comprehensive relational database design, SQL/T-SQL programming, RDBMS internals, and introductory NoSQL development",
+      "Preparatory foundation for Systems Theory and Systems Analysis and Infrastructure of Information Control Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases",
+      "score": 0.98
+    },
+    {
+      "domain_id": "data_engineering",
+      "domain_label": "Data Engineering",
+      "score": 0.5
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.45
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.35
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 2,
+    "coverage_comment": "Extracted from a complete 17-page official course syllabus PDF containing explicit prerequisite courses, competencies, program learning outcomes, 16 detailed lecture entries across 9-10 thematic topics, 7 computer lab topics, self-study modules, Appendix A (5 independent study topics), and Appendix B (199 detailed exam questions). Standalone lecture slides, Moodle course materials, and step-by-step lab manuals were not provided."
+  },
+  "discipline_tags": [
+    "Databases",
+    "Relational Database Management Systems",
+    "Database Design",
+    "SQL",
+    "Database Programming",
+    "DBMS Internals",
+    "Query Optimization",
+    "NoSQL",
+    "Blockchain",
+    "Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Entity-relationship modeling and weak entity sets",
+      "Relational data model and relational algebra",
+      "Functional and multivalued dependencies",
+      "Three-valued logic (NULL and UNKNOWN)",
+      "Active database elements (constraints and triggers)",
+      "Transaction ACID properties and concurrency anomalies",
+      "Transaction isolation levels and locking",
+      "File organization and B-tree index structures",
+      "CAP theorem and weak ACID properties",
+      "Decentralized consensus and smart contracts"
+    ],
+    "methods_models": [
+      "UML-style ER diagramming and subclass modeling",
+      "ER-to-relational schema transformation",
+      "Armstrong's axioms and normalization (3NF, BCNF, 4NF)",
+      "Relational algebra query formulation",
+      "Multi-table joins (cross, theta, natural, outer) and correlated subqueries",
+      "Grouping, aggregation, and analytical SQL querying",
+      "Procedural T-SQL (cursors, stored procedures, dynamic SQL, TRY/CATCH)",
+      "Write-ahead logging (WAL), checkpoints, and deadlock resolution",
+      "Cost-based query optimization and query rewriting",
+      "Replication, sharding, and data partitioning",
+      "Online Analytical Processing (OLAP)"
+    ],
+    "data_modalities": [
+      "Structured relational data",
+      "Document-oriented NoSQL data (MongoDB)",
+      "Analytical aggregated data",
+      "Decentralized ledger (blockchain) data"
+    ],
+    "problem_types": [
+      "Subject domain modeling and conceptual schema design",
+      "Relational schema decomposition and anomaly elimination",
+      "Complex analytical SQL query formulation",
+      "Server-side database logic and trigger programming",
+      "Physical storage, indexing, and query cost optimization",
+      "Concurrency control and distributed transaction management",
+      "Document database creation and querying in MongoDB"
+    ],
+    "application_domains": [
+      "Enterprise information control systems",
+      "Decision support systems",
+      "ERP reporting",
+      "Business process management and workflow"
+    ],
+    "engineering_aspects": [
+      "Physical database schema implementation in MS SQL Server and Oracle",
+      "Referential integrity enforcement and trigger rules (ECA, INSTEAD OF)",
+      "Structured error handling in T-SQL and Oracle",
+      "SQL Server physical storage architecture (pages, extents, clustered/non-clustered indexes)",
+      "Transaction log management and recovery",
+      "Data partitioning, sharding, and system scaling",
+      "SQL and host programming language interfacing"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "SQL",
+      "Transact-SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Microsoft SQL Server",
+      "Oracle Database",
+      "MongoDB",
+      "UML",
+      "Microsoft Access"
+    ],
+    "systems_platforms_explicit": [
+      "Relational DBMS",
+      "NoSQL",
+      "OLAP",
+      "ERP",
+      "Blockchain"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПО 2.1 Програмування. Частина 1. Основи програмування",
+        "ПО 3 - Програмування. Курсова робота"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly requires prior completion of Programming Part 1 (Programming Fundamentals) and the Programming Coursework."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ПО 2.2 - Програмування. Частина 2. Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Section 2 (Prerequisites) explicitly requires Programming Part 2 (Data Structures and Algorithms), which underpins B-tree indexing, hashing, and physical file organization topics."
+      ]
+    },
+    {
+      "skill_id": "uml_basics",
+      "skill_label": "UML Diagramming Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Міждисциплінарний підхід реалізується в оперті на раніше засвоєні дисципліни, наприклад, широко використовується UML для ілюстрації матеріалу",
+        "Діаграми «Сутність-зв'язок» в стилі UML"
+      ],
+      "evidence": [
+        "Section 6 explicitly notes reliance on previously studied disciplines including UML for illustrating material, and Lecture 2 applies UML-style ER diagrams."
+      ]
+    },
+    {
+      "skill_id": "set_theory_basics",
+      "skill_label": "Set Theory Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Операції реляційної алгебри",
+        "Декартів добуток і з'єднання відношень у SQL"
+      ],
+      "evidence": [
+        "Inferred as a mathematical foundation for relational model definitions, Cartesian products, and relational algebra operations taught in Lectures 4-6."
+      ]
+    },
+    {
+      "skill_id": "boolean_logic_basics",
+      "skill_label": "Boolean Logic and Predicate Evaluation",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Значення NULL, UNKNOWN і операції з ними",
+        "Обмеження рівня атрибутів та кортежів"
+      ],
+      "evidence": [
+        "Inferred as a foundational prerequisite for SQL filtering predicates, CHECK constraints, and three-valued NULL/UNKNOWN logic in Lectures 6-8."
+      ]
+    },
+    {
+      "skill_id": "technical_english_reading",
+      "skill_label": "Technical English Reading",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Hector Garcia-Molina, Jeffrey D. Ullman, Jennifer Widom. Database Systems: The Complete Book",
+        "Oracle Database Documentation Help Center",
+        "MongoDB Documentation Release 3.0"
+      ],
+      "evidence": [
+        "Inferred from Section 4 (Additional Literature) and recommended online courses, which rely heavily on English textbooks and official Oracle, MS SQL Server, and MongoDB documentation."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "er_modeling",
+      "skill_label": "Conceptual Entity-Relationship (ER) Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 2. Концептуальне проєктування бази даних на основі ER-моделі предметної області",
+        "Побудова ER-моделі предметної області",
+        "Слабкі множини сутностей. Діаграми «Сутність-зв'язок» в стилі UML. Сурогатний ключ"
+      ],
+      "evidence": [
+        "Lecture 2, Lab 1 (4h), Section 2, and Appendix B (items 13-27) cover domain analysis and building conceptual UML-style ER diagrams with multiplicity, multi-way relationships, subclasses, weak entity sets, constraints, and surrogate keys."
+      ]
+    },
+    {
+      "skill_id": "relational_data_model_and_algebra",
+      "skill_label": "Relational Data Model Mapping and Relational Algebra",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення ER-моделі у реляційну модель даних",
+        "Операції реляційної алгебри. Найважливіші операції реляційної алгебри. Додаткові операції реляційної алгебри",
+        "Створення запитів мовами реляційної алгебри і SQL"
+      ],
+      "evidence": [
+        "Lectures 4, 5, and 8 and Appendix B (items 34-44, 56-60, 107) cover transforming ER models (including weak entities and subclasses) into relational schemas and formulating queries in relational algebra."
+      ]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Database Normalization and Dependency Theory",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення реляційної моделі на основі функціональних залежностей",
+        "Проєктування реляційних схем на основі форм нормалізації",
+        "Аксіоми Армстронга; Нормальна форма Бойса-Кодда; Третя нормальна форма; Четверта нормальна форма"
+      ],
+      "evidence": [
+        "Section 2, Lectures 4-5, and Appendix B (items 41, 46-55) cover functional and multivalued dependencies, Armstrong's axioms, anomaly removal, relation decomposition, 3NF, BCNF, and 4NF."
+      ]
+    },
+    {
+      "skill_id": "sql_ddl_and_schema_design",
+      "skill_label": "SQL Schema Definition (DDL) and Views",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Писати скрипти (розділ DDL мови SQL) для фізичної моделі даних під реляційну СУБД MS SQL Server або Oracle Database",
+        "Визначення схем відношень. Віртуальні таблиці (розрізи)",
+        "Знайомство з СУБД, створення і заповнення таблиць"
+      ],
+      "evidence": [
+        "Section 2, Lecture 7, Lab 2 (4h), and Appendix B (items 89-95) require creating and modifying physical relational schemas in MS SQL Server or Oracle Database, including default values, views, and materialized views."
+      ]
+    },
+    {
+      "skill_id": "sql_querying_and_filtering",
+      "skill_label": "SQL Querying, Filtering, and Three-Valued Logic",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Прості запити на мові SQL. Значення NULL, UNKNOWN і операції з ними",
+        "Прості запити, підзапити та з'єднання"
+      ],
+      "evidence": [
+        "Lecture 6, Lab 3, and Appendix B (items 61-68, 82) cover SQL data types, projection, selection, date/time handling, duplicate elimination, and three-valued NULL/UNKNOWN logic."
+      ]
+    },
+    {
+      "skill_id": "sql_joins_and_subqueries",
+      "skill_label": "Multi-Table SQL Joins and Subqueries",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Запити до декількох відношень. Підзапити та вирази з'єднання",
+        "Корельовані підзапити; Тета-з'єднання; Натуральне з'єднання; Зовнішнє тета-з'єднання",
+        "Прості запити, підзапити та з'єднання"
+      ],
+      "evidence": [
+        "Lecture 6, Lab 3, and Appendix B (items 69-81) cover Cartesian products, cross/theta/natural/outer joins, query unions, tuple variables, scalar subqueries, FROM-clause subqueries, and correlated subqueries."
+      ]
+    },
+    {
+      "skill_id": "sql_aggregation_and_analytics",
+      "skill_label": "SQL Grouping, Aggregation, and Analytical Querying",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Групування і агрегування в SQL",
+        "Запити для групової обробки даних",
+        "Аналітичні запити",
+        "написання SQL-запиту підвищеної складності"
+      ],
+      "evidence": [
+        "Lecture 7, Lab 4, Lab 5 (6h, highest-weighted lab), the SQL essay Control Work, and Appendix B (items 83-85) focus heavily on GROUP BY, HAVING, NULL behavior in aggregations, and complex analytical SQL queries."
+      ]
+    },
+    {
+      "skill_id": "sql_data_manipulation",
+      "skill_label": "SQL Data Manipulation (DML)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модифікація бази даних",
+        "Знайомство з СУБД, створення і заповнення таблиць",
+        "Запити на оновлення БД"
+      ],
+      "evidence": [
+        "Lecture 7, Lab 2, Lab 4, and Appendix B (items 86-88) cover inserting, updating, and deleting tuples in relational tables."
+      ]
+    },
+    {
+      "skill_id": "database_constraints_and_triggers",
+      "skill_label": "Database Integrity Constraints and SQL Triggers",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Активні елементи. Обмеження рівня атрибутів та кортежів. Тригери в SQL",
+        "Ключі, обмеження, тригери, збережені процедури",
+        "Тригери як правила «подія-умова-дія»; Тригери INSTEAD OF"
+      ],
+      "evidence": [
+        "Lecture 8, Lab 6 (4h), and Appendix B (items 96-106) require implementing keys, UNIQUE, NOT NULL, CHECK constraints, foreign key referential integrity strategies, and ECA / INSTEAD OF triggers."
+      ]
+    },
+    {
+      "skill_id": "tsql_procedural_programming",
+      "skill_label": "Transact-SQL Procedural Programming and Stored Procedures",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування в TSQL. Цикли, курсори",
+        "Процедури, динамічні запити та виключні ситуації",
+        "Ключі, обмеження, тригери, збережені процедури"
+      ],
+      "evidence": [
+        "Lecture 9, Lab 6 (4h), and Appendix B (items 108-131) cover T-SQL variables, conditional blocks, CASE, WHILE loops, cursors (DECLARE/OPEN/FETCH/CLOSE), stored procedures, dynamic SQL, and TRY/CATCH/Oracle exception handling."
+      ]
+    },
+    {
+      "skill_id": "rdbms_storage_and_indexing",
+      "skill_label": "RDBMS File Organization, Physical Storage, and B-Tree Indexing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Збереження файлів на диску. Послідовна, пряма, спискова, хеш організації даних",
+        "Щільний, розріджений, багаторівневий індекс. B-дерева. Кластерні та некластерні індекси",
+        "Фізична структура бази даних SQL Server. Екстенти і сторінки"
+      ],
+      "evidence": [
+        "Lectures 11-12, Appendix A (item 2), and Appendix B (items 140-159) cover disk storage, buffer managers, sequential/direct/list/hash organization, B-tree operations and efficiency, clustered/non-clustered indexes, and SQL Server pages/extents."
+      ]
+    },
+    {
+      "skill_id": "transaction_management_and_concurrency",
+      "skill_label": "Transaction Management, Concurrency Control, and Partitioning",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Паралельні транзакції у середовищі MS SQL Server. Архітектура журналу транзакцій. Проблеми паралелізму. Розподілені транзакції",
+        "Секціонування",
+        "ACID - властивості транзакцій; Випереджаюча реєстрація транзакцій; Рівні ізоляції транзакцій; Розв'язання взаємоблокувань"
+      ],
+      "evidence": [
+        "Lecture 13, SRS 1 (8h partitioning), Appendix A (item 3), and Appendix B (items 160-173, 192) cover ACID, WAL transaction logs, checkpoints, recovery, isolation levels, locks, lock escalation, deadlocks, distributed transactions, and data partitioning."
+      ]
+    },
+    {
+      "skill_id": "sql_query_optimization",
+      "skill_label": "SQL Query Processing and Optimization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обробка запитів процесором запитів. Фактори загальної вартості запиту. Виконання запитів в Oracle. Методи модифікації запитів",
+        "Оптимізатор. Його призначення. Етапи роботи; Шляхи доступу до даних у таблицях; Оптимізуючі стратегії індексування"
+      ],
+      "evidence": [
+        "Lecture 14 and Appendix B (items 174-182) cover query processing, cost factors, Oracle query execution and optimizer stages, Amdahl's law, identifying poor SQL code, query rewriting, table access paths, and indexing optimization strategies."
+      ]
+    },
+    {
+      "skill_id": "database_security_and_access_control",
+      "skill_label": "Database Security and Access Control",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Середовище SQL. Логічні компоненти бази даних. Безпека і доступ до бази даних",
+        "Користувачі, права і ролі в РСУБД",
+        "Доступ до MS SQL Server; Оператори авторизації Transact-SQL; Доступ до Oracle"
+      ],
+      "evidence": [
+        "Lecture 10, Appendix A (item 1), and Appendix B (items 132-139) introduce SQL environments, authorization statements in T-SQL, and user/role/privilege models in MS SQL Server and Oracle."
+      ]
+    },
+    {
+      "skill_id": "mongodb_nosql_basics",
+      "skill_label": "MongoDB NoSQL Database Creation and Querying",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "на початковому рівні MongoDB",
+        "Створення і заповнення бази даних MongoDB. Запити до бази MongoDB",
+        "Масштабування систем. CAP теорема. Сутність NoSQL. Реплікація, шардінг. Шардінг у MongoDB"
+      ],
+      "evidence": [
+        "Section 1, Lecture 15, Lab 7 (6h), and Appendix B (items 184-191) teach creating, populating, and querying MongoDB databases alongside CAP theorem, aggregate data modeling, weak ACID properties, replication, and sharding."
+      ]
+    },
+    {
+      "skill_id": "dbms_architectures_and_enterprise_context",
+      "skill_label": "DBMS Architectures, Enterprise IS Context, and OLAP Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тема 1. Інформаційні системи та бази даних",
+        "Тема 3. Архітектура СУБД. СУБД навігаційного типу ієрархічні та мережеві. СУБД реляційного типу. Об'єктно-орієнтовані БД",
+        "Online Analytical Processing"
+      ],
+      "evidence": [
+        "Lectures 1 and 3, SRS 3 (6h OLAP), and Appendix B (items 1-12, 28-33, 183) introduce enterprise IS integration, workflow, client-server/grid/cloud trends, navigational/relational/object-oriented DBMS architectures, ERP reporting, and OLAP."
+      ]
+    },
+    {
+      "skill_id": "blockchain_fundamentals",
+      "skill_label": "Blockchain Architecture and Smart Contracts Fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Блокчейн. Децентралізована мережева архітектура. Типи і ролі вузлів. Пули транзакцій. Структура даних блокчейн. Майнінг і консенсус. Форки блокчейну. Атаки на консенсус. Смарт-контракти"
+      ],
+      "evidence": [
+        "Lecture 16 and Appendix B (items 193-199) provide conceptual coverage of decentralized blockchain architecture, node roles, transaction pools, mining, consensus mechanisms, forks, consensus attacks, and smart contracts."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain enterprise information system integration, DBMS evolution, and navigational, relational, object-oriented, and object-relational architectures.",
+      "Apply relational model principles, relational algebra operations, Armstrong's axioms, and normal forms (3NF, BCNF, 4NF) to reason about schema correctness.",
+      "Describe RDBMS physical storage mechanisms including disk file organization (sequential, direct, list, hash), B-tree indexes, clustered/non-clustered indexes, and SQL Server pages and extents.",
+      "Explain transaction ACID properties, write-ahead logging, checkpoints, recovery, isolation levels, locking, deadlocks, distributed transactions, and data partitioning.",
+      "Explain query processor workflows, query cost factors, Oracle optimizer stages, CAP theorem, NoSQL scaling (replication and sharding), OLAP, and blockchain consensus and smart contract fundamentals."
+    ],
+    "practical_implementation": [
+      "Implement physical relational database schemas via SQL DDL scripts in Microsoft SQL Server or Oracle Database, including views and integrity constraints.",
+      "Populate and update relational tables using SQL DML statements and author basic, multi-table JOIN, subquery, grouped, and complex analytical SQL queries.",
+      "Implement active database logic including attribute/tuple CHECK constraints, referential integrity rules, ECA and INSTEAD OF triggers, cursors, stored procedures, dynamic SQL, and TRY/CATCH error handling in Transact-SQL.",
+      "Create, populate, and query a non-relational document database in MongoDB."
+    ],
+    "analysis_validation": [
+      "Analyze a subject domain to identify entities, weak entity sets, subclasses, relationships, and integrity constraints.",
+      "Identify functional and multivalued dependencies, detect data anomalies, and verify lossless decomposition into 3NF, BCNF, or 4NF.",
+      "Diagnose inefficient SQL query patterns and evaluate query modification methods, table access paths, and indexing strategies."
+    ],
+    "architecture_design": [
+      "Design conceptual UML-style ER diagrams incorporating multi-way relationships, subclasses, weak entity sets, and surrogate keys.",
+      "Transform conceptual ER models into normalized relational schemas and physical table structures.",
+      "Evaluate relational versus NoSQL (aggregate-oriented) storage trade-offs, partitioning, replication, and sharding strategies for scalable systems."
+    ],
+    "research_and_prototyping": [
+      "Prototype an end-to-end relational database with automated procedural logic (triggers and stored procedures) and analytical reporting queries.",
+      "Prototype a NoSQL document database in MongoDB and map SQL concepts to MongoDB query paradigms."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "7 computer lab works (28 classroom hours total) defended in person or via electronic lab protocols submitted and reviewed in Moodle",
+      "Post-lecture express quizzes (12 tests) and two automated 30-question modular control tests (MKR parts 1 and 2)",
+      "Written SQL essay control work requiring authoring an advanced-complexity SQL query",
+      "In-person written final examination consisting of two theoretical questions and one practical task"
+    ],
+    "expected_artifacts": [
+      "Conceptual UML-style ER diagram of a subject domain (Lab 1)",
+      "SQL DDL table creation and DML population scripts in MS SQL Server or Oracle Database (Lab 2)",
+      "SQL scripts for simple queries, joins, and subqueries (Lab 3)",
+      "SQL scripts for grouped aggregation and database update queries (Lab 4)",
+      "Complex analytical SQL query scripts (Lab 5 and Control Work)",
+      "SQL/T-SQL scripts implementing keys, constraints, triggers, and stored procedures (Lab 6)",
+      "MongoDB database creation, data population, and query scripts (Lab 7)",
+      "Formal electronic lab protocols/reports submitted in Moodle for all 7 labs"
+    ],
+    "implementation_tasks": [
+      "Build a conceptual ER model of a target subject domain (Lab 1)",
+      "Set up tables and populate initial records in MS SQL Server or Oracle Database (Lab 2)",
+      "Write single-table queries, multi-table joins, and nested subqueries (Lab 3)",
+      "Write GROUP BY/HAVING aggregation queries and DML update queries (Lab 4)",
+      "Develop complex analytical SQL queries (Lab 5)",
+      "Implement primary/foreign keys, integrity constraints, triggers, and stored procedures (Lab 6)",
+      "Create, populate, and query a NoSQL database in MongoDB (Lab 7)"
+    ],
+    "engineering_practices": [
+      "Conceptual-to-physical relational modeling and formal normalization",
+      "Declarative integrity enforcement via constraints and active trigger programming",
+      "Server-side procedural SQL development with structured exception handling",
+      "Iterative feedback-driven code/report refinement",
+      "Multi-paradigm database implementation across RDBMS (MS SQL Server/Oracle) and NoSQL (MongoDB)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "uml_basics",
+      "to_id": "er_modeling",
+      "from_label": "UML Diagramming Basics",
+      "to_label": "Conceptual Entity-Relationship (ER) Modeling",
+      "relation": "supports",
+      "reason": "Prior familiarity with UML notation supports constructing UML-style Entity-Relationship diagrams with subclasses and multiplicity."
+    },
+    {
+      "from_id": "set_theory_basics",
+      "to_id": "relational_data_model_and_algebra",
+      "from_label": "Set Theory Basics",
+      "to_label": "Relational Data Model Mapping and Relational Algebra",
+      "relation": "enables",
+      "reason": "Set theory operations underpin relational model tuples/relations and relational algebra operators."
+    },
+    {
+      "from_id": "er_modeling",
+      "to_id": "relational_data_model_and_algebra",
+      "from_label": "Conceptual Entity-Relationship (ER) Modeling",
+      "to_label": "Relational Data Model Mapping and Relational Algebra",
+      "relation": "enables",
+      "reason": "Conceptual ER diagrams (including weak entities and subclasses) are systematically transformed into relational schemas."
+    },
+    {
+      "from_id": "relational_data_model_and_algebra",
+      "to_id": "database_normalization",
+      "from_label": "Relational Data Model Mapping and Relational Algebra",
+      "to_label": "Database Normalization and Dependency Theory",
+      "relation": "enables",
+      "reason": "Relational schema definitions and keys enable functional dependency analysis and decomposition into 3NF, BCNF, and 4NF."
+    },
+    {
+      "from_id": "database_normalization",
+      "to_id": "sql_ddl_and_schema_design",
+      "from_label": "Database Normalization and Dependency Theory",
+      "to_label": "SQL Schema Definition (DDL) and Views",
+      "relation": "enables",
+      "reason": "Normalized relational schemas are implemented as physical tables, keys, and views via SQL DDL scripts."
+    },
+    {
+      "from_id": "sql_ddl_and_schema_design",
+      "to_id": "sql_data_manipulation",
+      "from_label": "SQL Schema Definition (DDL) and Views",
+      "to_label": "SQL Data Manipulation (DML)",
+      "relation": "enables",
+      "reason": "Physical database tables must be defined via DDL before populating and updating data with DML operations in Labs 2 and 4."
+    },
+    {
+      "from_id": "boolean_logic_basics",
+      "to_id": "sql_querying_and_filtering",
+      "from_label": "Boolean Logic and Predicate Evaluation",
+      "to_label": "SQL Querying, Filtering, and Three-Valued Logic",
+      "relation": "supports",
+      "reason": "Boolean logic supports learning SQL filtering predicates and three-valued NULL/UNKNOWN evaluation."
+    },
+    {
+      "from_id": "sql_joins_and_subqueries",
+      "to_id": "sql_querying_and_filtering",
+      "from_label": "Multi-Table SQL Joins and Subqueries",
+      "to_label": "SQL Querying, Filtering, and Three-Valued Logic",
+      "relation": "extends",
+      "reason": "Multi-table joins, unions, and correlated subqueries extend single-table SQL selection and projection."
+    },
+    {
+      "from_id": "sql_joins_and_subqueries",
+      "to_id": "sql_aggregation_and_analytics",
+      "from_label": "Multi-Table SQL Joins and Subqueries",
+      "to_label": "SQL Grouping, Aggregation, and Analytical Querying",
+      "relation": "culminates_in",
+      "reason": "Multi-table joins and subqueries combine with GROUP BY and HAVING to produce the complex analytical SQL queries in Lab 5 and the Control Work."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "tsql_procedural_programming",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Transact-SQL Procedural Programming and Stored Procedures",
+      "relation": "enables",
+      "reason": "Prior programming skills (variables, conditionals, loops, functions) enable writing T-SQL procedures, cursors, and TRY/CATCH blocks."
+    },
+    {
+      "from_id": "sql_ddl_and_schema_design",
+      "to_id": "database_constraints_and_triggers",
+      "from_label": "SQL Schema Definition (DDL) and Views",
+      "to_label": "Database Integrity Constraints and SQL Triggers",
+      "relation": "supports",
+      "reason": "Relational table schemas provide the structure upon which CHECK constraints, foreign keys, and triggers are attached in Lab 6."
+    },
+    {
+      "from_id": "database_constraints_and_triggers",
+      "to_id": "tsql_procedural_programming",
+      "from_label": "Database Integrity Constraints and SQL Triggers",
+      "to_label": "Transact-SQL Procedural Programming and Stored Procedures",
+      "relation": "supports",
+      "reason": "Active database trigger logic and procedural T-SQL stored procedures are developed together in Lab 6 to enforce business rules."
+    },
+    {
+      "from_id": "data_structures_and_algorithms",
+      "to_id": "rdbms_storage_and_indexing",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "RDBMS File Organization, Physical Storage, and B-Tree Indexing",
+      "relation": "enables",
+      "reason": "Knowledge of trees, lists, and hashing directly enables understanding B-tree indexes and sequential/direct/hash file organizations."
+    },
+    {
+      "from_id": "rdbms_storage_and_indexing",
+      "to_id": "sql_query_optimization",
+      "from_label": "RDBMS File Organization, Physical Storage, and B-Tree Indexing",
+      "to_label": "SQL Query Processing and Optimization",
+      "relation": "enables",
+      "reason": "Understanding physical storage, pages, access paths, and B-tree index structures enables evaluating query costs and optimization strategies."
+    },
+    {
+      "from_id": "transaction_management_and_concurrency",
+      "to_id": "mongodb_nosql_basics",
+      "from_label": "Transaction Management, Concurrency Control, and Partitioning",
+      "to_label": "MongoDB NoSQL Database Creation and Querying",
+      "relation": "supports",
+      "reason": "Understanding ACID, distributed transactions, and partitioning supports contrasting relational guarantees with CAP theorem, weak ACID, replication, and sharding in MongoDB."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Relational theory, relational algebra, Armstrong's axioms, and schema normalization up to 4NF/BCNF.",
+      "Internal RDBMS storage structures (file organizations, B-trees, clustered/non-clustered indexes, SQL Server pages/extents) and query optimizer cost factors.",
+      "Concurrency control, ACID transactions, WAL transaction logs, isolation levels, deadlocks, distributed transactions, and data partitioning.",
+      "NoSQL scaling concepts (CAP theorem, aggregate data models, replication, sharding), OLAP, and blockchain consensus and smart contract fundamentals."
+    ],
+    "what_student_can_build": [
+      "Conceptual UML-style ER models and normalized physical relational databases in Microsoft SQL Server or Oracle Database.",
+      "Simple, multi-table, grouped, nested, and complex analytical SQL queries.",
+      "Server-side database objects including views, integrity constraints, ECA/INSTEAD OF triggers, cursors, and stored procedures in Transact-SQL.",
+      "Basic document-oriented NoSQL databases and queries in MongoDB."
+    ],
+    "what_student_can_apply": [
+      "End-to-end relational database design from domain modeling to DDL/DML implementation and normalization.",
+      "Query rewriting and indexing strategies to diagnose and improve poorly performing SQL queries.",
+      "Criteria for selecting and scaling relational versus NoSQL database solutions."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers ER modeling, relational theory, normalization, SQL querying and programming in MS SQL Server or Oracle Database, and introductory NoSQL in MongoDB.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 1 (Description and Subject)",
+      "evidence_text": "На комп'ютерному практикумі опанують етапи проєктування реляційних баз даних і використання мови SQL, включаючи створення запитів та програмування, а також основи роботи з NoSQL базами даних. На рівні користувача з досвідом опанують системи управління базами даних Microsoft SQL Server 2008-2019 або Oracle Database 11g, на початковому рівні MongoDB."
+    },
+    {
+      "claim": "Explicit prerequisite courses are Programming Part 1 (Programming Fundamentals), Programming Part 2 (Data Structures and Algorithms), and Programming Coursework; UML is also referenced as prior knowledge.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Sections 2 and 6",
+      "evidence_text": "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 2 - Програмування (ПО 2.1 Програмування. Частина 1. Основи програмування; ПО 2.2 - Програмування. Частина 2. Структури даних та алгоритми); ПО 3 - Програмування. Курсова робота. ... Міждисциплінарний підхід реалізується в оперті на раніше засвоєні дисципліни, наприклад, широко використовується UML для ілюстрації матеріалу."
+    },
+    {
+      "claim": "Lectures 1-5 cover enterprise IS context, UML-style ER modeling, navigational/relational/object-oriented DBMS architectures, ER-to-relational mapping, normalization (3NF, BCNF, 4NF), and relational algebra.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 5 (Table 1, Lectures 1-5) and Appendix B",
+      "evidence_text": "Тема 1. Інформаційні системи та бази даних; Тема 2. Концептуальне проєктування бази даних на основі ER-моделі (слабкі множини сутностей, діаграми в стилі UML, сурогатний ключ); Тема 3. Архітектура СУБД (ієрархічні, мережеві, реляційні, об'єктно-орієнтовані); Тема 4. Реляційна модель даних, нормалізація (3НФ, BCNF, 4НФ) та операції реляційної алгебри."
+    },
+    {
+      "claim": "Lectures 6-9 cover SQL fundamentals (NULL/UNKNOWN, joins, subqueries, grouping, DML, DDL, views), active constraints and triggers, and procedural Transact-SQL programming (loops, cursors, stored procedures, dynamic SQL, exceptions).",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 5 (Table 1, Lectures 6-9) and Appendix B",
+      "evidence_text": "Тема 5. Основи SQL: Значення NULL, UNKNOWN, підзапити та вирази з'єднання, групування і агрегування, модифікація БД, розрізи, обмеження рівня атрибутів та кортежів, тригери в SQL; Програмування в TSQL: змінні, умовне виконання, цикли, курсори, збережені процедури, динамічні запити та виключні ситуації."
+    },
+    {
+      "claim": "Lectures 10-14 cover SQL environment and access security, physical file organization and B-tree indexing, SQL Server physical structures, concurrent/distributed transactions and WAL logs, and query optimization in Oracle.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 5 (Table 1, Lectures 10-14) and Appendix B",
+      "evidence_text": "Тема 6: Безпека і доступ до БД; Тема 7: Збереження файлів на диску, послідовна/пряма/спискова/хеш організації, B-дерева, кластерні та некластерні індекси, фізична структура SQL Server; Тема 8: Паралельні транзакції в MS SQL Server, журнал транзакцій, розподілені транзакції; Оптимізація в БД: процесор запитів, фактори вартості, виконання запитів в Oracle."
+    },
+    {
+      "claim": "Lectures 15-16 cover NoSQL databases (CAP theorem, replication, sharding in MongoDB) and Blockchain (decentralized networks, consensus, mining, forks, smart contracts).",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 5 (Table 1, Lectures 15-16) and Appendix B",
+      "evidence_text": "Лекція 15. NoSQL бази даних: Масштабування систем, CAP теорема, сутність NoSQL, реплікація, шардінг, шардінг у MongoDB. Лекція 16. Блокчейн: Децентралізована мережева архітектура, типи і ролі вузлів, пули транзакцій, майнінг і консенсус, форки, атаки на консенсус, смарт-контракти."
+    },
+    {
+      "claim": "7 computer labs (28 hours) cover ER modeling, table creation/population, joins/subqueries, grouped/update queries, analytical queries, constraints/triggers/stored procedures, and MongoDB creation and querying.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 5 (Table 2, Computer Labs)",
+      "evidence_text": "1. Побудова ER-моделі предметної області (4 год); 2. Знайомство з СУБД, створення і заповнення таблиць (4 год); 3. Прості запити, підзапити та з'єднання (2 год); 4. Запити для групової обробки даних. Запити на оновлення БД (2 год); 5. Аналітичні запити (6 год); 6. Ключі, обмеження, тригери, збережені процедури (4 год); 7. Створення і заповнення бази даних MongoDB. Запити до бази MongoDB (6 год)."
+    },
+    {
+      "claim": "Self-study modules and Appendix A cover data partitioning, SQL-to-programming-language interfaces, OLAP, RDBMS users/roles/privileges, and database index programming.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Section 6 (Table 3) and Appendix A",
+      "evidence_text": "Самостійна робота та Додаток А: Секціонування (8 год); Інтерфейс взаємодії SQL і мови програмування (6 год); Online Analytical Processing (6 год); Користувачі, права і ролі в РСУБД; Програмування індексу бази даних."
+    },
+    {
+      "claim": "Assessment combines 7 computer labs (with electronic protocols in Moodle), 12 express tests, 2 modular control tests, an SQL essay control work, and an in-person written exam.",
+      "source_type": "syllabus",
+      "source_title": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf — Sections 6, 7, and 8",
+      "evidence_text": "Під час Контрольної роботи студент отримує тестове питання в виді есе, яке передбачає написання SQL-запиту підвищеної складності; 7 завдань комп'ютерного практикуму з електронними протоколами в Moodle; експрес-тести після лекцій; 2 частини МКР; очний письмовий екзамен."
+    }
+  ],
+  "confidence": "high"
+}

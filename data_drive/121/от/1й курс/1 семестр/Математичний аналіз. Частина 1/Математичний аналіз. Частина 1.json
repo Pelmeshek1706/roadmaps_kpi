@@ -1,0 +1,229 @@
+{
+  "status": "ok",
+  "course_name": "Математичний аналіз. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної",
+  "course_profile": {
+    "one_sentence_summary": "First-semester calculus course on limits, continuity, differentiation, function investigation and indefinite integration of functions of one variable, with complex numbers and rational function decomposition.",
+    "short_summary": "Taught by the Department of Mathematical Analysis and Probability Theory for the ІМ stream. Topics: sets and numeric sets, Newton's binomial, sequences and their limits, limits of functions and remarkable limits, infinitesimals, continuity and discontinuities, derivatives and differentials, differentiation methods (implicit, parametric, logarithmic), mean value theorems, L'Hôpital's rule, Taylor/Maclaurin formulas, investigation of functions with first and second derivatives and graph construction, antiderivatives and indefinite integrals (substitution, by parts, rational, trigonometric and irrational functions), complex numbers. Assessed by two modular tests, a calculation assignment, Moodle tests and an exam.",
+    "discipline_positioning": [
+      "Mathematical foundation course in the first semester of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Prerequisite for 'Mathematical Analysis. Part 2'"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "calculus", "domain_label": "Calculus / Mathematical Analysis", "score": 0.95 },
+    { "domain_id": "applied_mathematics", "domain_label": "Applied Mathematics", "score": 0.35 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "2025 syllabus of the Department of Mathematical Analysis and Probability Theory specifically for the ФІОТ ІМ stream, OP 'Інженерія програмного забезпечення комп'ютерних систем', 1st year autumn. Contains 15 lectures and 15 practicals. The general description mentions functions of several variables, but the lecture plan covers only one-variable calculus; outputs follow the lecture plan."
+  },
+  "discipline_tags": [
+    "Mathematical Analysis",
+    "Calculus",
+    "Differential Calculus",
+    "Integral Calculus",
+    "Limits and Continuity"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "numeric sets and bounds",
+      "sequence limit",
+      "function limit",
+      "remarkable limits",
+      "infinitesimals",
+      "continuity and discontinuity points",
+      "derivative and differential",
+      "mean value theorems",
+      "Taylor and Maclaurin formulas",
+      "monotonicity, extrema, convexity, inflection points",
+      "asymptotes",
+      "antiderivative and indefinite integral",
+      "complex numbers"
+    ],
+    "methods_models": [
+      "L'Hôpital's rule",
+      "logarithmic differentiation",
+      "implicit and parametric differentiation",
+      "integration by substitution",
+      "integration by parts",
+      "partial fraction decomposition",
+      "universal trigonometric substitution"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "limit computation",
+      "function investigation and graphing",
+      "approximate calculations with differentials",
+      "indefinite integration"
+    ],
+    "application_domains": [
+      "engineering calculations"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Moodle (tests)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_mathematics",
+      "skill_label": "School-level algebra, geometry and elementary functions",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ґрунтується на знаннях студентів, набутих при вивченні шкільного курсу математики"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "limits_and_continuity",
+      "skill_label": "Limits of sequences and functions, infinitesimals, continuity and discontinuity classification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Границя функції", "Визначні границі", "Неперервність функції", "точки розриву"],
+      "evidence": ["Lectures 2-5", "Practicals 2-5", "Modular test 1"]
+    },
+    {
+      "skill_id": "differential_calculus_single_variable",
+      "skill_label": "Differentiation of one-variable functions (rules, implicit, parametric, logarithmic, higher orders, differentials)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Похідна функції", "Методи диференціювання", "Логарифмічне диференціювання", "Похідні старших порядків"],
+      "evidence": ["Lectures 6-7", "Practicals 7-9"]
+    },
+    {
+      "skill_id": "taylor_series_approximation",
+      "skill_label": "Taylor/Maclaurin formulas and L'Hôpital's rule for approximation and indeterminate forms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Правило Бернуллі — Лопіталя", "Формула Тейлора", "Використання формули Тейлора в наближених обчисленнях"],
+      "evidence": ["Lecture 8", "Practical 9"]
+    },
+    {
+      "skill_id": "function_investigation_graphing",
+      "skill_label": "Investigating functions (monotonicity, extrema, convexity, asymptotes) and plotting graphs",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Дослідження функції за допомогою першої похідної", "Загальна схема дослідження функції і побудова графіка"],
+      "evidence": ["Lectures 9-10", "Practicals 10-11"]
+    },
+    {
+      "skill_id": "indefinite_integration",
+      "skill_label": "Indefinite integration: substitution, by parts, rational, trigonometric and irrational functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Первісна та невизначений інтеграл", "Інтегрування частинами", "Інтегрування дробово-раціональних функцій", "Інтегрування тригонометричних виразів"],
+      "evidence": ["Lectures 11, 13-15", "Practicals 12-14", "Modular test 2"]
+    },
+    {
+      "skill_id": "complex_numbers",
+      "skill_label": "Operations with complex numbers in algebraic, trigonometric and exponential forms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Комплексні числа", "здійснювати операції над комплексними числами в алгебраїчній, тригонометричній та показниковій формах"],
+      "evidence": ["Lecture 12", "Learning outcomes"]
+    },
+    {
+      "skill_id": "polynomial_factorization",
+      "skill_label": "Factorizing polynomials and decomposing rational fractions into partial fractions",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["розкладати многочлени з дійсними коефіцієнтами на множники", "розклад в суму найпростіших дробів"],
+      "evidence": ["Learning outcomes", "Lecture 13"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain limits, continuity, derivatives and the main theorems of differential calculus (Fermat, Rolle, Lagrange, Cauchy)",
+      "Describe antiderivatives and properties of the indefinite integral"
+    ],
+    "practical_implementation": [
+      "Compute limits using remarkable limits, equivalent infinitesimals and L'Hôpital's rule",
+      "Differentiate explicit, implicit and parametric functions",
+      "Investigate a function and plot its graph",
+      "Compute indefinite integrals of rational, trigonometric and irrational functions",
+      "Perform operations on complex numbers"
+    ],
+    "analysis_validation": [
+      "Classify discontinuity points and find asymptotes",
+      "Use differentials and Taylor polynomials for approximate calculations"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Problem-solving practical sessions",
+      "Two modular tests",
+      "Moodle tests",
+      "Exam"
+    ],
+    "expected_artifacts": [
+      "Individual calculation assignment on differential and integral calculus of one variable"
+    ],
+    "implementation_tasks": [
+      "Limit computation",
+      "Differentiation and function investigation",
+      "Indefinite integration"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "limits_and_continuity", "to_id": "differential_calculus_single_variable", "from_label": "Limits and continuity", "to_label": "Differential calculus", "relation": "enables", "reason": "The derivative is defined as a limit" },
+    { "from_id": "differential_calculus_single_variable", "to_id": "taylor_series_approximation", "from_label": "Differential calculus", "to_label": "Taylor formulas and L'Hôpital's rule", "relation": "enables", "reason": "Both rely on higher-order derivatives" },
+    { "from_id": "differential_calculus_single_variable", "to_id": "function_investigation_graphing", "from_label": "Differential calculus", "to_label": "Function investigation", "relation": "applies_to", "reason": "First and second derivatives are used to investigate functions" },
+    { "from_id": "differential_calculus_single_variable", "to_id": "indefinite_integration", "from_label": "Differential calculus", "to_label": "Indefinite integration", "relation": "enables", "reason": "Integration is the inverse of differentiation" },
+    { "from_id": "polynomial_factorization", "to_id": "indefinite_integration", "from_label": "Polynomial factorization", "to_label": "Indefinite integration", "relation": "supports", "reason": "Rational functions are integrated via partial fractions" },
+    { "from_id": "complex_numbers", "to_id": "polynomial_factorization", "from_label": "Complex numbers", "to_label": "Polynomial factorization", "relation": "supports", "reason": "Complex roots determine the factorization of real polynomials" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Core concepts of single-variable calculus: limits, continuity, derivatives and integrals"
+    ],
+    "what_student_can_build": [
+      "Complete function investigations with graphs"
+    ],
+    "what_student_can_apply": [
+      "Differentiation and integration techniques in engineering and later mathematical courses",
+      "Approximate calculations with differentials and Taylor polynomials"
+    ]
+  },
+  "evidence": [
+    { "claim": "Syllabus is specific to the ІПЗКС programme", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "Освітня програма Інженерія програмного забезпечення комп’ютерних систем" },
+    { "claim": "Prerequisite is school mathematics", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "ґрунтується на знаннях студентів, набутих при вивченні шкільного курсу математики" },
+    { "claim": "Differential calculus theorems and Taylor formula are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "Теореми Ферма, Ролля, Лаґранжа, Коші. Правило Бернуллі — Лопіталя ... Формула Тейлора" },
+    { "claim": "Indefinite integration methods are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "Інтегрування дробово-раціональних функцій. ... Інтегрування тригонометричних функцій" }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,54 @@
+{
+  "status": "need_access",
+  "course_name": null,
+  "course_profile": null,
+  "domain_scores": [],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": false,
+    "syllabus_used": false,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "No syllabus found for 'Технології розгортання програмного забезпечення комп'ютерних систем' on the ОТ site or other KPI pages. Please provide readable course text or an accessible file."
+  },
+  "discipline_tags": [],
+  "topic_tags": {
+    "core_concepts": [],
+    "methods_models": [],
+    "data_modalities": [],
+    "problem_types": [],
+    "application_domains": [],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [],
+    "analysis_validation": [],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [],
+    "expected_artifacts": [],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [],
+  "student_takeaway": {
+    "what_student_can_understand": [],
+    "what_student_can_build": [],
+    "what_student_can_apply": []
+  },
+  "evidence": [],
+  "confidence": "low"
+}

@@ -1,0 +1,329 @@
+{
+  "status": "ok",
+  "course_name": "Бази даних",
+  "course_profile": {
+    "one_sentence_summary": "Introductory relational databases course covering database types, CAP and ACID, Codd's relational model, the full design cycle from domain analysis and ER modeling to normalized physical schemas, SQL DDL/DML, integrity constraints, indexes and transactions on Oracle Database.",
+    "short_summary": "Students learn what a database is, relational vs non-relational databases, the CAP theorem and ACID principles, relational theory terms, Codd's relational model and twelve rules, and the three-level metadata architecture. They go through the full relational design cycle: domain analysis, infological (conceptual) modeling with Chen ER diagrams, transformation to a datalogical model with formalized relationships, normalization (three mandatory normal forms and higher) and denormalization trade-offs. They study SQL statement classes (DDL, DML, DCL, TCL), Oracle Database server architecture, memory structures, instance management and tablespaces, integrity constraints and index types, the data dictionary, single- and multi-table SELECT queries, and transactions with COMMIT, ROLLBACK and SAVEPOINT. Physical schemas are implemented as SQL scripts on Oracle Database 11g/18c XE.",
+    "discipline_positioning": [
+      "Normative 2nd-year autumn course in the structural-logical scheme of OP 'Software Engineering of Computer Systems' (F2/121), together with its coursework",
+      "Foundation for any later course or project that stores data in relational databases"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "databases", "domain_label": "Databases and DBMS", "score": 0.95 },
+    { "domain_id": "data_modeling", "domain_label": "Data Modeling", "score": 0.6 },
+    { "domain_id": "system_administration", "domain_label": "DBMS Administration", "score": 0.25 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: no ОТ syllabus for 'Бази даних' was found. Used the syllabus page of department ІСТ (Information Systems and Technologies) titled 'Бази даних-3. Курсова робота', which lists OP 'Інженерія програмного забезпечення комп'ютерних систем', 2nd year autumn, but describes the full lecture course (18 lectures, labs, self-study). Lab work list and the ОТ version of the course may differ."
+  },
+  "discipline_tags": [
+    "Databases",
+    "Relational Model",
+    "Database Design",
+    "SQL",
+    "Data Modeling",
+    "Oracle Database",
+    "Transactions"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "database as an information model of a domain",
+      "database types",
+      "relational vs non-relational databases",
+      "CAP theorem",
+      "ACID principles",
+      "relational theory terminology",
+      "Codd's relational model and twelve rules",
+      "three-level metadata architecture",
+      "normal forms and denormalization",
+      "integrity constraints",
+      "indexes and index types",
+      "data dictionary",
+      "transactions"
+    ],
+    "methods_models": [
+      "domain analysis",
+      "infological (conceptual) design",
+      "ER diagrams in Chen notation",
+      "datalogical (logical) design",
+      "normalization",
+      "SQL DDL, DML, DCL and TCL",
+      "single-table and multi-table SELECT queries",
+      "COMMIT, ROLLBACK and SAVEPOINT"
+    ],
+    "data_modalities": [
+      "relational tables",
+      "database metadata"
+    ],
+    "problem_types": [
+      "designing a relational database for a domain",
+      "transforming a conceptual model into a physical schema",
+      "writing schema creation scripts and queries"
+    ],
+    "application_domains": [
+      "information systems (e.g. publishing house example)"
+    ],
+    "engineering_aspects": [
+      "Oracle server architecture, memory structures and instance management",
+      "tablespaces",
+      "schemas, user accounts and security parameters",
+      "installing a DBMS server"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["SQL"],
+    "libraries_frameworks_tools_explicit": ["Oracle Database 11g XE", "Oracle Database 18c"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["Microsoft SQL Server (T-SQL)", "IDEF0"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Set theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базові знання в області теорії множин", "Дискретна математика"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "binary_relations",
+      "skill_label": "Relations and their properties",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Relational model is based on mathematical relations"]
+    },
+    {
+      "skill_id": "os_installation_virtualization",
+      "skill_label": "Administering a computer and working with virtual machines",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["вміти користуватися комп’ютером на рівні адміністратора, вміти працювати з віртуальними машинами"],
+      "evidence": ["Prerequisites section; students install Oracle server themselves"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "Building use-case models",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["вміти будувати Use-Case моделі"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Програмування – 1. Основи програмування"],
+      "evidence": ["Interdisciplinary links"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Data structures (trees for indexes)",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["Програмування – 2. Структури даних та алгоритми"],
+      "evidence": ["Interdisciplinary links"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "database_concepts",
+      "skill_label": "Database types, relational vs non-relational databases, CAP theorem and ACID",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Типи баз даних", "Реляційні та нереляційні бази даних. Теорема CAP", "Принципи ACID"],
+      "evidence": ["Lectures 1-2"]
+    },
+    {
+      "skill_id": "relational_model_theory",
+      "skill_label": "Relational model theory: terms, Codd's rules and three-level metadata architecture",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Терміни реляційної теорії баз даних. Реляційна модель даних", "Дванадцять правил Кодда", "Трирівнева схема представлення метаданих"],
+      "evidence": ["Lectures 3, 8, 14"]
+    },
+    {
+      "skill_id": "er_data_modeling",
+      "skill_label": "Conceptual (infological) modeling with ER diagrams",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Побудова ER-діаграми за нотацією Чена", "будувати концептуальну модель даних по результатам аналізу предметної області"],
+      "evidence": ["Lecture 5", "Learning outcomes"]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Full relational database design cycle: conceptual to logical to physical schema",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Повний цикл проектування РБД", "перетворювати концептуальну модель даних в даталогічну модель фізичної структури бази даних"],
+      "evidence": ["Lectures 4-6", "Learning outcomes"]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Normalization and denormalization of relational schemas",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Нормалізація даталогічної моделі. Денормалізація", "Вісім нормальних форм (3 обов’язкові)"],
+      "evidence": ["Lecture 7"]
+    },
+    {
+      "skill_id": "sql_ddl",
+      "skill_label": "Defining database schemas with SQL DDL scripts",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["володіти мовою SQL в її розділах DDL", "Підмова DDL"],
+      "evidence": ["Lecture 16", "Learning outcomes"]
+    },
+    {
+      "skill_id": "sql_queries",
+      "skill_label": "SQL DML: single- and multi-table SELECT queries and data modification",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Запити по одній таблиці в конструкції SELECT", "Підмова DМL. Багатотабличні запити"],
+      "evidence": ["Lectures 14, 17"]
+    },
+    {
+      "skill_id": "integrity_constraints_indexes",
+      "skill_label": "Integrity constraints and index types in relational databases",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Обмеження цілісності в реляційних базах даних", "Індексація в реляційних базах даних. Види індексів"],
+      "evidence": ["Lecture 13"]
+    },
+    {
+      "skill_id": "database_transactions",
+      "skill_label": "Transactions with COMMIT, ROLLBACK, SAVEPOINT and locking basics",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Поняття транзакцій", "COMMIT та ROLLBACK", "блокування транзакцій, застосування конструкції SAVEPOINT"],
+      "evidence": ["Lecture 18"]
+    },
+    {
+      "skill_id": "dbms_administration_basics",
+      "skill_label": "Installing and administering an Oracle DBMS at experienced-user level: architecture, instance, tablespaces, schemas and accounts",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Архітектура сервера БД Oracle Database", "Управління екземпляром Oracle", "адмініструвати на рівні користувача з досвідом реляційну СУБД Oracle"],
+      "evidence": ["Lectures 10-12", "Learning outcomes"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain database types, CAP theorem and ACID",
+      "Describe the relational model, Codd's rules and normal forms",
+      "Describe the architecture of an Oracle database server"
+    ],
+    "practical_implementation": [
+      "Build an ER model of a domain and transform it into a physical schema",
+      "Write SQL DDL scripts and run them on Oracle Database XE",
+      "Write single- and multi-table SQL queries and transactions"
+    ],
+    "analysis_validation": [
+      "Analyse a domain within project scope",
+      "Check a schema against normal forms and decide on denormalization"
+    ],
+    "architecture_design": [
+      "Design a normalized relational schema with integrity constraints and indexes"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Labs on relational database design stages",
+      "Practical group exercises during lectures",
+      "Two modular tests and express tests"
+    ],
+    "expected_artifacts": [
+      "ER diagram and logical model of a domain",
+      "SQL scripts for the physical schema on Oracle"
+    ],
+    "implementation_tasks": [
+      "Install Oracle Database XE",
+      "Design and implement a relational database",
+      "Write DDL and DML queries"
+    ],
+    "engineering_practices": [
+      "Script-based schema creation"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "set_theory", "to_id": "relational_model_theory", "from_label": "Set theory", "to_label": "Relational model", "relation": "enables", "reason": "Relations and relational operations are set-based" },
+    { "from_id": "uml_modeling", "to_id": "er_data_modeling", "from_label": "Use-case modeling", "to_label": "ER modeling", "relation": "supports", "reason": "Use cases define what data the application needs" },
+    { "from_id": "er_data_modeling", "to_id": "relational_database_design", "from_label": "ER modeling", "to_label": "Relational database design", "relation": "enables", "reason": "The conceptual model is transformed into logical and physical models" },
+    { "from_id": "relational_model_theory", "to_id": "database_normalization", "from_label": "Relational model", "to_label": "Normalization", "relation": "enables", "reason": "Normal forms are defined on relations" },
+    { "from_id": "database_normalization", "to_id": "relational_database_design", "from_label": "Normalization", "to_label": "Relational database design", "relation": "supports", "reason": "Logical models are normalized" },
+    { "from_id": "relational_database_design", "to_id": "sql_ddl", "from_label": "Relational database design", "to_label": "SQL DDL", "relation": "applies_to", "reason": "Physical schemas are written as DDL scripts" },
+    { "from_id": "sql_ddl", "to_id": "sql_queries", "from_label": "SQL DDL", "to_label": "SQL queries", "relation": "enables", "reason": "Queries run on created tables" },
+    { "from_id": "sql_ddl", "to_id": "integrity_constraints_indexes", "from_label": "SQL DDL", "to_label": "Constraints and indexes", "relation": "extends", "reason": "Constraints and indexes are part of schema definition" },
+    { "from_id": "database_concepts", "to_id": "database_transactions", "from_label": "Database concepts (ACID)", "to_label": "Transactions", "relation": "enables", "reason": "Transactions implement ACID guarantees" },
+    { "from_id": "os_installation_virtualization", "to_id": "dbms_administration_basics", "from_label": "OS and VM administration", "to_label": "DBMS administration", "relation": "enables", "reason": "Students install and run the Oracle server themselves" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How relational databases are organized and why normalization matters",
+      "Trade-offs between relational and non-relational databases (CAP, ACID)"
+    ],
+    "what_student_can_build": [
+      "A normalized relational database for a domain, from ER diagram to SQL scripts"
+    ],
+    "what_student_can_apply": [
+      "SQL DDL and DML in Oracle",
+      "Transactions and constraints to keep data consistent"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course focuses on relational model and Oracle", "source_type": "syllabus", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник)", "evidence_text": "детальніше вивчатимуть реляційну модель даних" },
+    { "claim": "DBMS used", "source_type": "syllabus", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник)", "evidence_text": "Oracle Database 11g/18c" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник)", "evidence_text": "базові знання в області теорії множин, вміти будувати Use-Case моделі" },
+    { "claim": "Normalization", "source_type": "lecture", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник) — лекція 7", "evidence_text": "Вісім нормальних форм (3 обов’язкові)" },
+    { "claim": "Transactions", "source_type": "lecture", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник) — лекція 18", "evidence_text": "Поняття COMMIT та ROLLBACK" }
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,197 @@
+{
+  "status": "ok",
+  "course_name": "Дипломне проектування",
+  "course_profile": {
+    "one_sentence_summary": "Final bachelor's qualification project in which the student develops and defends a diploma project that integrates all disciplines of the programme before the examination commission.",
+    "short_summary": "During diploma design the student prepares the bachelor's diploma project, the final stage of bachelor studies; based on its preparation and defence the examination commission awards the qualification and degree. The project builds on all disciplines of the curriculum and covers programme learning outcomes ПРН2-ПРН21 of OP 'Software Engineering of Computer Systems'. Department guidelines for ІПЗКС diploma projects define the requirements. The available source gives no detailed stage list; typical stages (analysis, design, implementation, testing, documentation, defence) are inferred.",
+    "discipline_positioning": [
+      "Final normative component of 4th-year spring, OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering (6 credits)",
+      "Follows Pre-diploma Practice and Complex Systems Design; culminates the whole programme"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_engineering_process", "domain_label": "Full Software Project Life Cycle", "score": 0.9 },
+    { "domain_id": "technical_writing", "domain_label": "Diploma Documentation and Defence", "score": 0.5 },
+    { "domain_id": "research_methodology", "domain_label": "Applied Research", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": false,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The ОТ syllabus 'ПО21 Дипломне проєктування' (comsys.kpi.ua/upload/, supervisors V. P. Simonenko and A. V. Simonenko) could not be downloaded; only a search-engine excerpt of its first page was available (requisites, description, ПРН2-ПРН21, interdisciplinary links). Stages and skills beyond that are inferred from the general nature of a bachelor's diploma project. Low detail; the file is not on disk."
+  },
+  "discipline_tags": [
+    "Diploma Project",
+    "Software Engineering",
+    "Software Development",
+    "Technical Documentation",
+    "Project Defence"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "bachelor's qualification project",
+      "state attestation"
+    ],
+    "methods_models": [],
+    "data_modalities": [
+      "project documentation",
+      "source code"
+    ],
+    "problem_types": [
+      "solving a complex software engineering task end to end"
+    ],
+    "application_domains": [
+      "computer systems software"
+    ],
+    "engineering_aspects": [
+      "defence before the examination commission",
+      "department guidelines for diploma projects"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "pre_project_analysis",
+      "skill_label": "Pre-project analysis from the practice",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Pre-diploma practice precedes the diploma in the structural-logical scheme"]
+    },
+    {
+      "skill_id": "software_project_integration",
+      "skill_label": "Experience of full life-cycle projects",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Дипломне проєктування базується на всіх дисциплінах"],
+      "evidence": ["Interdisciplinary links"]
+    },
+    {
+      "skill_id": "architecture_decision_making",
+      "skill_label": "Architecture decisions",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Diploma projects require system design"]
+    },
+    {
+      "skill_id": "test_planning",
+      "skill_label": "Testing and quality assurance",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["ПРН range includes verification and quality outcomes"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Technical documentation",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Explanatory note of the diploma project"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "diploma_project_execution",
+      "skill_label": "Independently carrying out a bachelor-level software engineering project from analysis to implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["студент готує атестаційну роботу — бакалаврський дипломний проєкт", "завершальною стадією навчання"],
+      "evidence": ["Course description"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Writing the diploma explanatory note per department guidelines",
+      "result_level": 3,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Department guidelines for diploma projects are referenced"]
+    },
+    {
+      "skill_id": "design_decision_justification",
+      "skill_label": "Defending the project before the examination commission",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Державна атестація (захист бакалаврського дипломного проєкту)"],
+      "evidence": ["Requisites"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Develop a complete software solution for the diploma topic"
+    ],
+    "analysis_validation": [],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Apply knowledge from all programme disciplines to a qualification task"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual diploma project with supervision",
+      "Defence before the examination commission"
+    ],
+    "expected_artifacts": [
+      "Bachelor's diploma project (software and explanatory note)"
+    ],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "pre_project_analysis", "to_id": "diploma_project_execution", "from_label": "Pre-project analysis", "to_label": "Diploma project", "relation": "enables", "reason": "Practice results form the start of the diploma" },
+    { "from_id": "software_project_integration", "to_id": "diploma_project_execution", "from_label": "Project integration experience", "to_label": "Diploma project", "relation": "supports", "reason": "Coursework experience scales up to the diploma" },
+    { "from_id": "architecture_decision_making", "to_id": "diploma_project_execution", "from_label": "Architecture decisions", "to_label": "Diploma project", "relation": "supports", "reason": "The system must be designed" },
+    { "from_id": "diploma_project_execution", "to_id": "technical_documentation", "from_label": "Diploma project", "to_label": "Explanatory note", "relation": "culminates_in", "reason": "The project is documented in the note" },
+    { "from_id": "technical_documentation", "to_id": "design_decision_justification", "from_label": "Explanatory note", "to_label": "Defence", "relation": "supports", "reason": "The defence is based on the note" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How all programme skills combine in a qualification project"
+    ],
+    "what_student_can_build": [
+      "A bachelor's diploma software project"
+    ],
+    "what_student_can_apply": [
+      "End-to-end engineering and defence of own solutions"
+    ]
+  },
+  "evidence": [
+    { "claim": "Diploma is the final stage", "source_type": "syllabus", "source_title": "ПО21 Дипломне проєктування, силабус ОТ (уривок)", "evidence_text": "бакалаврський дипломний проєкт … що є завершальною стадією навчання" },
+    { "claim": "Based on all disciplines", "source_type": "syllabus", "source_title": "ПО21 Дипломне проєктування, силабус ОТ (уривок)", "evidence_text": "Дипломне проєктування базується на всіх дисциплінах" },
+    { "claim": "Form of control", "source_type": "syllabus", "source_title": "ПО21 Дипломне проєктування, силабус ОТ (уривок)", "evidence_text": "Державна атестація (захист бакалаврського дипломного проєкту)" }
+  ],
+  "confidence": "low"
+}

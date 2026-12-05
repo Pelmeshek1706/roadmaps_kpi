@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "course_name": "Цифрова схемотехніка",
+  "discipline_tags": [
+    "Digital Electronics",
+    "Digital Logic Design",
+    "Computer Architecture",
+    "FPGA Design",
+    "Hardware Description Languages",
+    "Combinational Logic",
+    "Sequential Logic",
+    "Memory Systems"
+  ],
+  "technology_tags_explicit": [
+    "Quartus II",
+    "Verilog",
+    "SystemVerilog",
+    "FPGA Cyclone II",
+    "Altera DE2",
+    "SRAM",
+    "DRAM",
+    "TTL",
+    "CMOS"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Computer Logic",
+    "Theory of Electrical Circuits",
+    "Signals and Systems",
+    "Computer Electronics",
+    "Computer Architecture Fundamentals"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers the design and functioning of computer hardware components, combinational and sequential logic devices, ALUs, memory, and ADCs/DACs. [cite: 13, 14, 15, 16]",
+    "The document explicitly mentions CAD Quartus II, Verilog HDL, SystemVerilog, FPGA Cyclone II, Altera DE2 Board, TTL, CMOS, SRAM, and DRAM as studied technologies and platforms. [cite: 14, 17, 18, 48, 49, 51]",
+    "Section 2 'Пререквізити' explicitly lists Computer Logic, Theory of Electrical Circuits and Signals, Computer Electronics, and Computer Architecture Part 1 as required prior coursework. [cite: 35, 36, 37]"
+  ]
+}

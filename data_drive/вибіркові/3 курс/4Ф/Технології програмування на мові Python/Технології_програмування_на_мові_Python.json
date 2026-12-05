@@ -1,0 +1,399 @@
+{
+"status": "ok",
+"course_name": "Технології програмування на мові Python",
+"course_profile": {
+"one_sentence_summary": "Дисципліна присвячена підготовці з технологій програмування на Python, включаючи розробку веб-додатків, розгортання через контейнеризацію та хмарні середовища, проєктування мікросервісів, а також забезпечення безпеки та моніторингу.",
+"short_summary": "Студенти вивчатимуть розробку додатків з використанням фреймворків Flask та Django, а також інтеграцію можливостей генеративного штучного інтелекту. Курс охоплює роботу з контейнерами (Docker, Kubernetes, OpenShift), проєктування мікросервісів та безсерверних архітектур, розгортання у хмарних середовищах, а також впровадження практик безпеки (OWASP) та моніторингу додатків.",
+"discipline_positioning": [
+"Інженерія програмного забезпечення",
+"Технології програмування"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "high"
+}
+},
+"domain_scores": [
+{
+"domain_id": "backend_development",
+"domain_label": "Backend-розробка",
+"score": 0.95
+},
+{
+"domain_id": "devops_and_cloud",
+"domain_label": "DevOps та Хмарні обчислення",
+"score": 0.90
+},
+{
+"domain_id": "software_engineering",
+"domain_label": "Інженерія програмного забезпечення",
+"score": 0.85
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 5,
+"lectures_used_count": 15,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Інженерія програмного забезпечення",
+"Backend-розробка",
+"DevOps та контейнеризація",
+"Хмарні обчислення",
+"Безпека додатків"
+],
+"topic_tags": {
+"core_concepts": [
+"Об'єктно-орієнтоване програмування",
+"Мікросервісна архітектура",
+"Безсерверні архітектури",
+"Хмарні обчислення (IaaS, PaaS, SaaS)",
+"Контейнеризація",
+"Безпека додатків (OWASP Top 10)"
+],
+"methods_models": [
+"REST API",
+"ORM (Об'єктно-реляційне відображення)",
+"Генеративний штучний інтелект",
+"Синтетичний моніторинг",
+"Веб-скрапінг"
+],
+"data_modalities": [
+"Реляційні бази даних",
+"Веб-дані",
+"Журнали додатків (logs)"
+],
+"problem_types": [
+"Розробка веб-додатків",
+"Розгортання рішень",
+"Захист додатків",
+"Моніторинг та спостереження"
+],
+"application_domains": [
+"Сучасна інженерія програмного забезпечення",
+"Хмарні середовища"
+],
+"engineering_aspects": [
+"Створення модулів Python",
+"Пакування додатків",
+"Запуск модульних тестів",
+"Документування та тестування API"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Python",
+"SQL"
+],
+"libraries_frameworks_tools_explicit": [
+"Flask",
+"Django",
+"Docker",
+"Kubernetes",
+"OpenShift",
+"Istio",
+"CURL",
+"Postman",
+"SwaggerUI"
+],
+"systems_platforms_explicit": [
+"AWS",
+"Azure",
+"Google Cloud",
+"IBM Cloud",
+"Alibaba Cloud",
+"IBM Code Engine"
+],
+"technologies_inferred_strong": [],
+"technologies_mentioned_in_resources_only": []
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Базові знання з програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Базові знання з програмування"
+],
+"evidence": [
+"Вимоги до початку вивчення: Базові знання з програмування."
+]
+},
+{
+"skill_id": "object_oriented_programming",
+"skill_label": "Об'єктно-орієнтоване програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"об'єктно-орієнтованого програмування"
+],
+"evidence": [
+"Вимоги до початку вивчення: Базові знання з ... об'єктно-орієнтованого програмування."
+]
+},
+{
+"skill_id": "algorithms_data_structures",
+"skill_label": "Алгоритми та структури даних",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"алгоритмів та методів обчислень",
+"алгоритмів і структур даних"
+],
+"evidence": [
+"Вимоги до початку вивчення: ... алгоритмів та методів обчислень, ... алгоритмів і структур даних."
+]
+},
+{
+"skill_id": "system_programming",
+"skill_label": "Системне програмування",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"системного програмування"
+],
+"evidence": [
+"Вимоги до початку вивчення: ... системного програмування."
+]
+},
+{
+"skill_id": "software_engineering_fundamentals",
+"skill_label": "Інженерія програмного забезпечення",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інженерії програмного забезпечення"
+],
+"evidence": [
+"Вимоги до початку вивчення: ... інженерії програмного забезпечення."
+]
+},
+{
+"skill_id": "parallel_programming",
+"skill_label": "Основи паралельного програмування",
+"min_level_required": 1,
+"importance": "recommended",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"основи паралельного програмування"
+],
+"evidence": [
+"Вимоги до початку вивчення: ... основи паралельного програмування."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "python_web_development",
+"skill_label": "Розробка веб-додатків (Flask, Django)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"ефективно використовувати Python для розробки додатків, включаючи веб-проєкти з Flask та Django"
+],
+"evidence": [
+"ефективно використовувати Python для розробки додатків, включаючи веб-проєкти з Flask та Django."
+]
+},
+{
+"skill_id": "container_orchestration",
+"skill_label": "Контейнеризація та оркестрація",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"застосовувати технології контейнеризації, такі як Docker, Kubernetes та OpenShift"
+],
+"evidence": [
+"застосовувати технології контейнеризації, такі як Docker, Kubernetes та OpenShift, для оптимізації процесів розгортання."
+]
+},
+{
+"skill_id": "microservices_architecture",
+"skill_label": "Проєктування мікросервісів та безсерверних архітектур",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"проєктувати та реалізовувати мікросервіси й безсерверні архітектури"
+],
+"evidence": [
+"проєктувати та реалізовувати мікросервіси й безсерверні архітектури для створення масштабованих і гнучких додатків."
+]
+},
+{
+"skill_id": "cloud_deployment",
+"skill_label": "Хмарні обчислення та розгортання",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"розгортати додатки на Python у хмарних середовищах"
+],
+"evidence": [
+"розгортати додатки на Python у хмарних середовищах."
+]
+},
+{
+"skill_id": "generative_ai_integration",
+"skill_label": "Інтеграція генеративного ШІ",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інтегрувати можливості генеративного штучного інтелекту у Python-додатки"
+],
+"evidence": [
+"інтегрувати можливості генеративного штучного інтелекту у Python-додатки."
+]
+},
+{
+"skill_id": "application_security",
+"skill_label": "Безпека веб-додатків (OWASP)",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"розуміти та впроваджувати заходи безпеки для захисту додатків"
+],
+"evidence": [
+"розуміти та впроваджувати заходи безпеки для захисту додатків протягом усього процесу розробки."
+]
+},
+{
+"skill_id": "application_monitoring",
+"skill_label": "Моніторинг та журналювання",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"застосовувати інструменти моніторингу, журналювання та спостереження"
+],
+"evidence": [
+"застосовувати інструменти моніторингу, журналювання та спостереження для забезпечення надійності та продуктивності додатків."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння архітектури Kubernetes та життєвого циклу контейнерів",
+"Знання основ хмарних обчислень (IaaS, PaaS, SaaS) та моделей розгортання",
+"Розуміння концепцій мікросервісів та їх відмінностей від монолітних архітектур",
+"Знання ризиків безпеки веб-додатків згідно з OWASP Top 10"
+],
+"practical_implementation": [
+"Створення веб-додатків на базі Flask та Django з використанням ORM для баз даних",
+"Написання SQL-запитів для маніпуляції даними (вставка, вибірка, оновлення, видалення)",
+"Розгортання додатків за допомогою Docker, Kubernetes та OpenShift",
+"Створення чат-ботів та додатків з інтеграцією генеративного штучного інтелекту"
+],
+"analysis_validation": [
+"Запуск модульних тестів для перевірки коду додатків",
+"Документування та тестування REST API за допомогою SwaggerUI, CURL та Postman",
+"Застосування синтетичного моніторингу та ведення журналів додатків"
+],
+"architecture_design": [
+"Проєктування мікросервісних та безсерверних архітектур для створення масштабованих рішень",
+"Моделювання даних та зв'язків між сутностями для реляційної бази даних"
+],
+"research_and_prototyping": [
+"Доступ до веб-даних за допомогою API та інструментів веб-скрапінгу з Python"
+]
+},
+"practical_components": {
+"lab_formats": [
+"Виконання завдань у комп'ютерній лабораторії",
+"Оформлення результатів у вигляді електронних звітів/протоколів"
+],
+"expected_artifacts": [
+"Файли звітів з результатами виконання лабораторних робіт",
+"Веб-додатки (на базі Flask та Django)",
+"Конфігурації контейнерів та мікросервісів"
+],
+"implementation_tasks": [
+"Розробка додатків з Flask (Лаб. 1)",
+"Розробка додатків з Django і базами даних (Лаб. 2)",
+"Робота з контейнерами: Docker, Kubernetes і OpenShift (Лаб. 3)",
+"Розробка додатків на основі мікросервісів і безсерверних архітектур (Лаб. 4)",
+"Налаштування хмарних обчислень для додатків (Лаб. 5)"
+],
+"engineering_practices": [
+"Створення модулів Python, пакування додатків та написання модульних тестів",
+"Дотримання найкращих практик безпечного написання коду",
+"Ведення журналу додатків та забезпечення спостереження"
+]
+},
+"curricular_relations": [
+{
+"from_id": "python_web_development",
+"to_id": "microservices_architecture",
+"from_label": "Розробка веб-додатків (Flask, Django)",
+"to_label": "Проєктування мікросервісів та безсерверних архітектур",
+"relation": "supports",
+"reason": "Навички розробки веб-додатків та створення REST API є базою для проєктування та розгортання мікросервісів."
+},
+{
+"from_id": "container_orchestration",
+"to_id": "cloud_deployment",
+"from_label": "Контейнеризація та оркестрація",
+"to_label": "Хмарні обчислення та розгортання",
+"relation": "enables",
+"reason": "Вміння працювати з Docker та Kubernetes дозволяє ефективно розгортати додатки у хмарних середовищах (AWS, Azure, Google Cloud)."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Життєвий цикл та архітектуру сучасних хмарних і мікросервісних додатків на Python",
+"Основи забезпечення кібербезпеки (OWASP) та важливості моніторингу додатків на етапі експлуатації"
+],
+"what_student_can_build": [
+"Веб-додатки на базі Flask та Django з підключенням до реляційних баз даних (через SQL та ORM)",
+"Контейнеризовані мікросервіси з налаштованими REST API та інтеграцією ШІ"
+],
+"what_student_can_apply": [
+"Інструменти Docker, Kubernetes, OpenShift та платформи хмарних обчислень (AWS, Azure) для масштабованого розгортання",
+"Найкращі практики безпечного кодування та ведення журналів спостереження"
+]
+},
+"evidence": [
+{
+"claim": "Курс охоплює повний цикл розробки, розгортання, забезпечення безпеки та моніторингу сучасних додатків на Python",
+"source_type": "syllabus",
+"source_title": "Технології_програмування_на_мові_Python.pdf",
+"evidence_text": "Метою навчальної дисципліни є надання студентам всебічної підготовки з технологій програмування на Python та їх застосування у сучасній інженерії програмного забезпечення. Це включає розробку додатків з використанням фреймворків Python, розгортання рішень за допомогою контейнеризації та хмарних обчислень, проєктування мікросервісів і безсерверних архітектур, а також забезпечення безпеки та моніторингу додатків."
+},
+{
+"claim": "Студенти отримають практичний досвід роботи з інструментами документування API та оркестрації",
+"source_type": "lecture",
+"source_title": "Технології_програмування_на_мові_Python.pdf",
+"evidence_text": "використання SwaggerUI для документування та тестування API, створення та розгортання мікросервісів за допомогою контейнерів Docker."
+}
+],
+"confidence": "high"
+}

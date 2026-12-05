@@ -1,0 +1,412 @@
+{
+  "status": "ok",
+  "course_name": "Сучасні технології розробки WEB-застосувань на платформі Java",
+  "course_profile": {
+    "one_sentence_summary": "Цей курс навчає створенню сучасних, безпечних та масштабованих веб-застосунків на платформі Java з використанням екосистеми Spring, мікросервісної архітектури та передових практик тестування.",
+    "short_summary": "Студенти вивчають принципи Domain Driven Design, API First та розробку RESTful сервісів за допомогою Spring Boot. Курс глибоко охоплює Spring AOP, інтеграцію з базами даних через Hibernate та Spring Data JPA, управління транзакціями, міграції баз даних за допомогою Liquibase, а також надійні практики забезпечення безпеки на базі Spring Security (OAuth 2.0, JWT). Важлива увага приділяється тестуванню за допомогою JUnit 5, Mockito та Testcontainers.",
+    "discipline_positioning": [
+      "Веб-розробка",
+      "Бекенд-розробка",
+      "Інженерія програмного забезпечення"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Бекенд-розробка",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Інженерія програмного забезпечення",
+      "score": 0.9
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Веб-розробка",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 4,
+    "lectures_used_count": 7,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано офіційний силабус дисципліни, що включає опис тем лекцій та чотирьох лабораторних робіт."
+  },
+  "discipline_tags": [
+    "Веб-програмування",
+    "Бекенд-розробка",
+    "Інженерія програмного забезпечення",
+    "Мікросервісна архітектура",
+    "Інформаційна безпека"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "мікросервісна архітектура",
+      "RESTful API",
+      "Domain Driven Design",
+      "Onion Architecture",
+      "інверсія управління (IoC)",
+      "аспектно-орієнтоване програмування (AOP)"
+    ],
+    "methods_models": [
+      "API First",
+      "Dependency Injection",
+      "JWT",
+      "OAuth 2.0"
+    ],
+    "data_modalities": [
+      "реляційні дані",
+      "JSON",
+      "JWT токени"
+    ],
+    "problem_types": [
+      "авторизація та автентифікація",
+      "управління транзакціями",
+      "міграція баз даних",
+      "тестування інтеграцій"
+    ],
+    "application_domains": [
+      "електронна комерція (e-commerce)",
+      "веб-сервіси",
+      "серверне програмне забезпечення"
+    ],
+    "engineering_aspects": [
+      "автоматизоване тестування",
+      "CI/CD",
+      "контейнеризація",
+      "управління залежностями"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Spring Framework",
+      "Spring Boot",
+      "Spring Data",
+      "Spring Security",
+      "Spring AOP",
+      "Hibernate",
+      "Liquibase",
+      "JUnit 5",
+      "Mockito",
+      "Testcontainers",
+      "Gradle",
+      "Maven",
+      "Docker",
+      "WireMock"
+    ],
+    "systems_platforms_explicit": [
+      "GitHub"
+    ],
+    "technologies_inferred_strong": [
+      "SQL",
+      "Git"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Основи програмування",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 02 Основи програмування."
+      ]
+    },
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Алгоритми та структури даних",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 02 Алгоритми та структури даних."
+      ]
+    },
+    {
+      "skill_id": "database_basics",
+      "skill_label": "Основи баз даних",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ПО 05 Бази даних."
+      ]
+    },
+    {
+      "skill_id": "java_programming",
+      "skill_label": "Програмування на Java",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування на мові Java"
+      ],
+      "evidence": [
+        "Мета вивчення дисципліни набуття студентами практичних і теоретичних навичок у сфері сучасного програмування на мові Java..."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "spring_framework_development",
+      "skill_label": "Розробка на Spring Framework",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки веб-додатків за допомогою Spring Framework",
+        "Spring Boot"
+      ],
+      "evidence": [
+        "Основи розробки веб-додатків за допомогою Spring Framework, принципи мікросервісної архітектури..."
+      ]
+    },
+    {
+      "skill_id": "backend_api_development",
+      "skill_label": "Розробка RESTful API",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "API First принцип",
+        "дизайну е-сommerce API",
+        "RESTful сервіси"
+      ],
+      "evidence": [
+        "Проектувати ефективні та безпечні веб-додатки з використанням Spring, реалізуючи RESTful сервіси..."
+      ]
+    },
+    {
+      "skill_id": "spring_security_implementation",
+      "skill_label": "Налаштування безпеки з Spring Security",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Spring Security",
+        "Основи авторизації та аутентифікації",
+        "OAuth 2.0",
+        "JWT токенів"
+      ],
+      "evidence": [
+        "Основні концепції безпеки в веб-додатках та практики забезпечення безпеки, зокрема використання Spring Security."
+      ]
+    },
+    {
+      "skill_id": "database_integration_jpa",
+      "skill_label": "Інтеграція з БД через JPA/Hibernate",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтеграції з базами даних",
+        "Spring Data",
+        "Hibernate",
+        "JPA"
+      ],
+      "evidence": [
+        "Основи інтеграції з базами даних, принципи роботи з JPA, Hibernate..."
+      ]
+    },
+    {
+      "skill_id": "software_testing_java",
+      "skill_label": "Тестування Java-застосунків",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Юніт-тестування",
+        "JUnit 5 та Mockito",
+        "Testcontainers"
+      ],
+      "evidence": [
+        "Володіти практичними навичками роботи з інструментами автоматизації та моніторингу для побудови та тестування веб-додатків (JUnit, Mockito, Testcontainers тощо)."
+      ]
+    },
+    {
+      "skill_id": "database_migration",
+      "skill_label": "Міграція баз даних (Liquibase)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання Liquibase для міграцій та версіонування даних"
+      ],
+      "evidence": [
+        "Розділ 3. Інтеграції з базами даних. 3.2.1. Використання Liquibase для міграцій та версіонування даних."
+      ]
+    },
+    {
+      "skill_id": "aspect_oriented_programming",
+      "skill_label": "Аспектно-орієнтоване програмування (AOP)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Spring AOP",
+        "Aspect oriented programming"
+      ],
+      "evidence": [
+        "Вступ до Spring AOP: концепції та основні компоненти. Принципи застосування Spring AOP в комерційних застосунках."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння принципів мікросервісної архітектури, Domain Driven Design, Onion Architecture та API First підходу.",
+      "Знання внутрішніх механізмів роботи Spring Framework, зокрема інверсії управління (IoC), життєвого циклу бінів та Spring AOP."
+    ],
+    "practical_implementation": [
+      "Створення веб-додатків та RESTful сервісів електронної комерції (e-commerce) за допомогою Spring Boot.",
+      "Інтеграція застосунків з базами даних з використанням Spring Data, Hibernate та налаштування міграцій за допомогою Liquibase.",
+      "Налаштування автентифікації та авторизації з використанням Spring Security, JWT токенів та OAuth 2.0."
+    ],
+    "analysis_validation": [
+      "Написання Unit та інтеграційних тестів за допомогою JUnit 5, Mockito та використання Testcontainers для тестування з реальними базами даних.",
+      "Організація обробки транзакцій та аналіз рівнів їх ізоляції у Spring Data."
+    ],
+    "architecture_design": [
+      "Проєктування архітектури комерційних веб-застосунків з урахуванням вимог безпеки, масштабованості та використання патернів проектування (напр. Feature Toggle)."
+    ],
+    "research_and_prototyping": [
+      "Розробка прототипів e-commerce сервісів (Cosmo Cats Intergalactic Marketplace) для апробації різних підходів до побудови API."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Розробка бекенду проєкту-стартапу (e-commerce)",
+      "Написання та рефакторинг коду",
+      "Покриття коду тестами (Unit, Integration)"
+    ],
+    "expected_artifacts": [
+      "Вихідний код RESTful API застосунку",
+      "Комплекс Unit та інтеграційних тестів",
+      "Конфігурації безпеки (Security Filters, Auth Server)",
+      "Сценарії міграції баз даних (Liquibase)"
+    ],
+    "implementation_tasks": [
+      "Створення API для CRUD операцій з версіонуванням та валідацією даних.",
+      "Реалізація патерну Feature Toggle за допомогою Spring AOP.",
+      "Інтеграція з базою даних та тестування через Docker та Testcontainers.",
+      "Створення системи авторизації за допомогою auth server, JWS та Filter chain, або OAuth 2.0 Login з Github."
+    ],
+    "engineering_practices": [
+      "Test-Driven Development (Unit, Integration testing)",
+      "API-first design",
+      "Database versioning (Liquibase)",
+      "Dependency management (Gradle/Maven)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "data_structures_algorithms",
+      "to_id": "backend_api_development",
+      "from_label": "Алгоритми та структури даних",
+      "to_label": "Розробка RESTful API",
+      "relation": "supports",
+      "reason": "Глибоке розуміння структур даних допомагає у проєктуванні ефективних моделей даних для API."
+    },
+    {
+      "from_id": "database_basics",
+      "to_id": "database_integration_jpa",
+      "from_label": "Основи баз даних",
+      "to_label": "Інтеграція з БД через JPA/Hibernate",
+      "relation": "enables",
+      "reason": "Знання реляційних баз даних є передумовою для використання ORM фреймворків, таких як Hibernate."
+    },
+    {
+      "from_id": "java_programming",
+      "to_id": "spring_framework_development",
+      "from_label": "Програмування на Java",
+      "to_label": "Розробка на Spring Framework",
+      "relation": "enables",
+      "reason": "Впевнене володіння мовою Java є необхідним для розробки за допомогою екосистеми Spring."
+    },
+    {
+      "from_id": "spring_framework_development",
+      "to_id": "spring_security_implementation",
+      "from_label": "Розробка на Spring Framework",
+      "to_label": "Налаштування безпеки з Spring Security",
+      "relation": "extends",
+      "reason": "Spring Security є спеціалізованим розширенням загальної архітектури Spring для забезпечення безпеки."
+    },
+    {
+      "from_id": "spring_framework_development",
+      "to_id": "software_testing_java",
+      "from_label": "Розробка на Spring Framework",
+      "to_label": "Тестування Java-застосунків",
+      "relation": "applies_to",
+      "reason": "Інструменти тестування (JUnit, Mockito) безпосередньо застосовуються для перевірки бізнес-логіки та компонентів Spring."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Принципи проєктування масштабованої мікросервісної архітектури, Domain Driven Design та API First підходу.",
+      "Внутрішні механізми роботи Spring Framework, включаючи Dependency Injection, Spring AOP та управління транзакціями."
+    ],
+    "what_student_can_build": [
+      "Захищені та надійні RESTful API для комерційних застосунків (наприклад, e-commerce) з використанням Spring Boot.",
+      "Шар доступу до даних з автоматизованими міграціями з використанням Hibernate, Spring Data JPA та Liquibase."
+    ],
+    "what_student_can_apply": [
+      "Сучасні стандарти безпеки (OAuth 2.0, JWT) за допомогою Spring Security.",
+      "Інструменти автоматизованого тестування (JUnit 5, Mockito, Testcontainers) для забезпечення високої якості коду."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс фокусується на створенні комерційних веб-застосунків з використанням Spring Boot, мікросервісів та Spring Security.",
+      "source_type": "syllabus",
+      "source_title": "Мета та результати навчання",
+      "evidence_text": "Мета вивчення дисципліни набуття студентами практичних і теоретичних навичок у сфері сучасного програмування на мові Java, зокрема у створенні веб-додатків, використанні мікросервісної архітектури, інтеграції з базами даних, а також забезпеченні безпеки програмних систем."
+    },
+    {
+      "claim": "Студенти активно застосовують інструменти тестування, такі як JUnit 5, Mockito та Testcontainers.",
+      "source_type": "syllabus",
+      "source_title": "Зміст навчальної дисципліни",
+      "evidence_text": "1.7. Використання JUnit 5 та Mockito для юніт-тестування... 3.4. Використання Testcontainers для тестування з реальними БД."
+    },
+    {
+      "claim": "Лабораторні роботи базуються на розробці спільного проєкту e-commerce застосунку.",
+      "source_type": "lab",
+      "source_title": "Тематика комп'ютерних практикумів/лабораторних робіт",
+      "evidence_text": "практ.1 / лаб. 1 Космічні Коти: Створення Інтергалактичного Ринку. Розробити бекенд для платформи Cosmo Cats Intergalactic Marketplace... Створити API для CRUD операцій з версіонуванням..."
+    }
+  ],
+  "confidence": "high"
+}

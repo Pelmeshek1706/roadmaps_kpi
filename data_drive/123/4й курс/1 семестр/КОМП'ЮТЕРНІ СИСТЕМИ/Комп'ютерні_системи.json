@@ -1,0 +1,557 @@
+{
+  "status": "ok",
+  "course_name": "Computer Systems",
+  "course_profile": {
+    "one_sentence_summary": "This course covers the architectural principles, classification, and performance optimization of high-performance parallel and distributed computer systems.",
+    "short_summary": "Students study the methods for building efficient parallel and distributed computer systems. The curriculum encompasses pipeline, superscalar, SMP, SIMD, and multicomputer architectures, along with specialized processors (GPU, FPGA). Practical labs focus on simulating various computing topologies and evaluating real system performance using benchmarks.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "High-Performance Computing",
+      "Computer Architecture"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.95
+    },
+    {
+      "domain_id": "high_performance_computing",
+      "domain_label": "High-Performance Computing (HPC)",
+      "score": 0.90
+    },
+    {
+      "domain_id": "parallel_computing",
+      "domain_label": "Parallel Computing",
+      "score": 0.85
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Systems",
+      "score": 0.70
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 4,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a complete course syllabus (Силабус) detailing topics, required prerequisites, laboratory work themes, and evaluation methods."
+  },
+  "discipline_tags": [
+    "Computer Architecture",
+    "High-Performance Computing",
+    "Parallel Systems",
+    "Distributed Systems",
+    "Hardware Acceleration"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Parallelism",
+      "Instruction Pipelining",
+      "Memory Hierarchy",
+      "Superscalar Architecture",
+      "SMP Systems",
+      "SIMD",
+      "VLIW",
+      "Dataflow Architecture"
+    ],
+    "methods_models": [
+      "Flynn's Taxonomy",
+      "Hockney's Classification",
+      "Performance Benchmarking",
+      "Topological Routing"
+    ],
+    "data_modalities": [
+      "Instruction Streams",
+      "Data Streams",
+      "Vectors",
+      "Matrices"
+    ],
+    "problem_types": [
+      "Performance Bottlenecks",
+      "Resource Allocation",
+      "Parallel Execution"
+    ],
+    "application_domains": [
+      "Supercomputing",
+      "Grid Computing",
+      "Cloud Computing"
+    ],
+    "engineering_aspects": [
+      "System Simulation",
+      "Topology Design",
+      "Hardware-Software Co-design",
+      "Performance Evaluation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Linux",
+      "Infiniband"
+    ],
+    "systems_platforms_explicit": [
+      "Intel Multicore Processors",
+      "AMD Multicore Processors",
+      "GPU",
+      "FPGA",
+      "DSP",
+      "Frontier Supercomputer",
+      "Fugaku Supercomputer",
+      "Aurora Supercomputer"
+    ],
+    "technologies_inferred_strong": [
+      "Hardware Description Languages",
+      "Software System Simulators"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "data_structures_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "Knowledge acquired from the prerequisite course 'Структури даних та алгоритми' is required for computational complexity and structures."
+      ]
+    },
+    {
+      "skill_id": "algorithms_computation_methods",
+      "skill_label": "Algorithms and Computation Methods",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та методи обчислень"
+      ],
+      "evidence": [
+        "Requires familiarity with basic computational numerical methods and analysis of algorithms."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "Familiarity with graph theory and boolean algebra is essential for structural network topologies."
+      ]
+    },
+    {
+      "skill_id": "computer_logic",
+      "skill_label": "Computer Logic",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна логіка. Частина 1. Комп’ютерна логіка"
+      ],
+      "evidence": [
+        "Core foundational logic gates and hardware structures analysis."
+      ]
+    },
+    {
+      "skill_id": "computer_arithmetic",
+      "skill_label": "Computer Arithmetic",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна логіка. Частина 2. Комп’ютерна арифметика"
+      ],
+      "evidence": [
+        "Provides direct context for pipelining floating-point operations and arithmetic pipelines."
+      ]
+    },
+    {
+      "skill_id": "computer_electronics",
+      "skill_label": "Computer Electronics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерна електроніка"
+      ],
+      "evidence": [
+        "Physical limitations and gate electronics of high performance systems."
+      ]
+    },
+    {
+      "skill_id": "digital_circuit_design",
+      "skill_label": "Digital Circuit Design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Цифрова схемотехніка"
+      ],
+      "evidence": [
+        "Designing logic circuits that form computer units and processors."
+      ]
+    },
+    {
+      "skill_id": "arithmetic_and_control_units",
+      "skill_label": "Computer Architecture: Arithmetic and Control Units",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп’ютера 1. Арифметичні та управляючі пристрої"
+      ],
+      "evidence": [
+        "Fundamentals of arithmetic-logic units (ALUs) and control units (CUs)."
+      ]
+    },
+    {
+      "skill_id": "processor_architecture",
+      "skill_label": "Computer Architecture: Processor Design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп’ютерів. Частина 2. Процесори"
+      ],
+      "evidence": [
+        "Classical CPU instruction execution, registers, and pipeline concepts."
+      ]
+    },
+    {
+      "skill_id": "microprocessor_systems",
+      "skill_label": "Computer Architecture: Microprocessors",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Архітектура комп'ютерів. Частина 3. Мікропроцесорні засоби"
+      ],
+      "evidence": [
+        "Advanced features of microprocessor controllers and embedded elements."
+      ]
+    },
+    {
+      "skill_id": "computer_networks",
+      "skill_label": "Computer Networks",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп’ютерні мережі"
+      ],
+      "evidence": [
+        "Fundamentals of networking, essential for understanding cluster architectures and Infiniband structures."
+      ]
+    },
+    {
+      "skill_id": "parallel_programming",
+      "skill_label": "Parallel Programming",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Паралельне програмування"
+      ],
+      "evidence": [
+        "Required to grasp high performance computation, shared memory thread management, and multi-node communications."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "parallel_architecture_evaluation",
+      "skill_label": "Parallel Architecture Evaluation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ідентифікувати, класифікувати та описувати роботу комп'ютерних систем та їх компонентів",
+        "Огляд відомих класифікацій КС"
+      ],
+      "evidence": [
+        "Students learn to identify, classify, and describe the operation of computer systems and their components."
+      ]
+    },
+    {
+      "skill_id": "performance_benchmarking",
+      "skill_label": "Performance Benchmarking",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вимірювання реальної продуктивності КС",
+        "бенчмарки",
+        "Виконувати розрахунки параметрів окремих блоків"
+      ],
+      "evidence": [
+        "The course covers primary benchmarks for measuring real performance of computer systems and requires students to calculate system parameters."
+      ]
+    },
+    {
+      "skill_id": "smp_system_configuration",
+      "skill_label": "SMP System Configuration and Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дослідження роботи симетричних мультипроцесорних (SMP) КС"
+      ],
+      "evidence": [
+        "Laboratory work 1 focuses on studying and researching symmetric multiprocessor (SMP) shared-memory systems."
+      ]
+    },
+    {
+      "skill_id": "pipeline_architecture_simulation",
+      "skill_label": "Pipeline Architecture Simulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дослідження конвеєрних КС зі статичним і динамічним тактами"
+      ],
+      "evidence": [
+        "Laboratory work 2 investigates pipelined systems with static and dynamic clocking."
+      ]
+    },
+    {
+      "skill_id": "multicomputer_topology_analysis",
+      "skill_label": "Multicomputer Topology Analysis",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "матричних (векторно-паралельних) КС з різними топологіями",
+        "Топологічні характеристики мультикомп'ютерних систем"
+      ],
+      "evidence": [
+        "Laboratory work 3 involves studying matrix systems with varying topologies, and theoretical modules cover topological calculations."
+      ]
+    },
+    {
+      "skill_id": "vliw_dataflow_modeling",
+      "skill_label": "VLIW and Dataflow Modeling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "роботи DATAFLOW та VLIW систем"
+      ],
+      "evidence": [
+        "Laboratory work 4 requires students to explore and research DATAFLOW and VLIW systems."
+      ]
+    },
+    {
+      "skill_id": "hardware_acceleration_concepts",
+      "skill_label": "Hardware Acceleration Concepts",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Графічні процесори (GPU)",
+        "ПЛІС (FPGA) процесори",
+        "Сигнальні процесори (DSP)"
+      ],
+      "evidence": [
+        "The course covers an overview of special processors like GPUs, DSPs, and FPGAs for parallel systems in theoretical Module 10."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the primary approaches, architectures, and performance metrics used to build modern supercomputers and parallel systems.",
+      "Classify computer architectures using classical and modern taxonomies (Flynn, Hockney, Feng).",
+      "Explain the evolution of memory hierarchies and pipelining within multicore processors."
+    ],
+    "practical_implementation": [
+      "Simulate various parallel computing architectures, including SMP, SIMD, VLIW, and Dataflow environments.",
+      "Measure and analyze system performance metrics using specialized software models.",
+      "Conduct basic Linux operating system assembly and configuration tasks tailored for high-performance computing contexts."
+    ],
+    "analysis_validation": [
+      "Evaluate topological characteristics and communication network bottlenecks in multicomputer environments.",
+      "Analyze benchmark results to assess the true computing efficiency of multi-processor systems."
+    ],
+    "architecture_design": [
+      "Determine appropriate routing and communication strategies, such as Infiniband configurations, for clustered systems.",
+      "Synthesize theoretical models of multi-node computer systems with static or dynamic topologies."
+    ],
+    "research_and_prototyping": [
+      "Compare the underlying hardware designs of top-ranking global supercomputers (e.g., Frontier, Aurora)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Software Simulation Sessions",
+      "Virtual System Modeling",
+      "Performance Benchmarking Labs"
+    ],
+    "expected_artifacts": [
+      "Laboratory Reports",
+      "Simulation Protocol Files",
+      "Performance Calculation Metrics"
+    ],
+    "implementation_tasks": [
+      "Execute software simulations of symmetric multiprocessor (SMP) setups",
+      "Model arithmetic and instruction pipelines",
+      "Design and evaluate matrix system topologies",
+      "Simulate non-traditional architectures like Data Flow and VLIW"
+    ],
+    "engineering_practices": [
+      "System Performance Benchmarking",
+      "Architecture Simulation",
+      "Topological Analysis"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "multicomputer_topology_analysis",
+      "from_label": "Discrete Mathematics",
+      "to_label": "Multicomputer Topology Analysis",
+      "relation": "supports",
+      "reason": "Graph theory foundations from Discrete Mathematics are directly used to analyze and calculate static and dynamic topology features (node degrees, diameters, routing) in multicomputer systems."
+    },
+    {
+      "from_id": "computer_arithmetic",
+      "to_id": "pipeline_architecture_simulation",
+      "from_label": "Computer Arithmetic",
+      "to_label": "Pipeline Architecture Simulation",
+      "relation": "supports",
+      "reason": "Knowledge of computer arithmetic (floating-point structures, fast adders/multipliers) is essential for design and simulation of Arithmetic Pipelines."
+    },
+    {
+      "from_id": "computer_logic",
+      "to_id": "pipeline_architecture_simulation",
+      "from_label": "Computer Logic",
+      "to_label": "Pipeline Architecture Simulation",
+      "relation": "supports",
+      "reason": "Basic logic design concepts allow modeling of registers, clock phases, and timing within instruction pipelines."
+    },
+    {
+      "from_id": "digital_circuit_design",
+      "to_id": "vliw_dataflow_modeling",
+      "from_label": "Digital Circuit Design",
+      "to_label": "VLIW and Dataflow Modeling",
+      "relation": "supports",
+      "reason": "Circuit design logic underlies functional block coordination, which maps into instructions orchestration and the hardware execution flows of VLIW."
+    },
+    {
+      "from_id": "processor_architecture",
+      "to_id": "pipeline_architecture_simulation",
+      "from_label": "Computer Architecture: Processor Design",
+      "to_label": "Pipeline Architecture Simulation",
+      "relation": "extends",
+      "reason": "Classic single CPU microarchitecture pipeline design concepts are extended to parallel multi-stage and superscalar architectures."
+    },
+    {
+      "from_id": "microprocessor_systems",
+      "to_id": "smp_system_configuration",
+      "from_label": "Computer Architecture: Microprocessors",
+      "to_label": "SMP System Configuration and Analysis",
+      "relation": "extends",
+      "reason": "Individual microprocessor controller systems serve as the basis for analyzing multi-processor, multi-core SMP and clustered system designs."
+    },
+    {
+      "from_id": "computer_networks",
+      "to_id": "multicomputer_topology_analysis",
+      "from_label": "Computer Networks",
+      "to_label": "Multicomputer Topology Analysis",
+      "relation": "applies_to",
+      "reason": "Traditional network layer topologies are mapped directly onto the high-speed system interconnect designs (static and dynamic ties, Infiniband routing)."
+    },
+    {
+      "from_id": "parallel_programming",
+      "to_id": "vliw_dataflow_modeling",
+      "from_label": "Parallel Programming",
+      "to_label": "VLIW and Dataflow Modeling",
+      "relation": "supports",
+      "reason": "Programming paradigms for shared/distributed execution support simulated data routing and instruction parallelism mapping under VLIW and Data Flow models."
+    },
+    {
+      "from_id": "data_structures_algorithms",
+      "to_id": "multicomputer_topology_analysis",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Multicomputer Topology Analysis",
+      "relation": "supports",
+      "reason": "Graph-based structures and search algorithms are used to optimize data-flow path lengths in multicomputer topological networks."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The architectural paradigms behind the world's most powerful supercomputers.",
+      "How different parallel systems manage memory, execute instructions, and distribute computing loads.",
+      "The impact of processor pipelines, VLIW execution, and network topologies on system efficiency."
+    ],
+    "what_student_can_build": [
+      "Software-based simulation environments for testing multiprocessor algorithms.",
+      "Topological maps of clustered systems and evaluating their theoretical data routing performance."
+    ],
+    "what_student_can_apply": [
+      "Systematic classification methods to new hardware platforms.",
+      "Benchmarking tools to measure real-world computational limitations of computer networks and processor arrays."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course prerequisites span hardware, algorithms, and networks.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерні_системи.pdf",
+      "evidence_text": "При вивченні дисципліни... доцільно використовувати знання... «Структури даних та алгоритми», «...Комп'ютерна логіка», «Цифрова схемотехніка», «Архітектура комп'ютерів...», «Комп'ютерні мережі», «Паралельне програмування»."
+    },
+    {
+      "claim": "Practical components involve software models of parallel architectures.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерні_системи.pdf",
+      "evidence_text": "Для виконання лабораторних робіт використовуються програмні моделі різних архітектур паралельних КС."
+    },
+    {
+      "claim": "Laboratory themes include SMP, Pipelines, Topologies, and Dataflow/VLIW architectures.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерні_системи.pdf",
+      "evidence_text": "Лабораторна робота 1... SMP... Лабораторна робота 2... конвеєрних КС... Лабораторна робота 3... матричних... з різними топологіями... Лабораторна робота 4... DATAFLOW та VLIW систем."
+    },
+    {
+      "claim": "Course heavily emphasizes real performance evaluation using benchmarks.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерні_системи.pdf",
+      "evidence_text": "Тема 1.6. Основні тести (бенчмарки) для вимірювання реальної продуктивності КС."
+    }
+  ],
+  "confidence": "high"
+}

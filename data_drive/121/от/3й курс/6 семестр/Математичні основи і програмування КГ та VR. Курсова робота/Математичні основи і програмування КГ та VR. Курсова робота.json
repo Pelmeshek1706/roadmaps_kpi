@@ -1,0 +1,251 @@
+{
+  "status": "ok",
+  "course_name": "Математичні основи і програмування комп'ютерної графіки та віртуальної реальності. Курсова робота",
+  "course_profile": {
+    "one_sentence_summary": "Individual coursework in which the student builds a graphics application that renders realistic 3D scenes, models spatial forms and kinematics of moving objects, and documents it per DSTU 3008:2015.",
+    "short_summary": "Over 30 hours of self-study the student agrees a topic and schedule, analyses functional requirements, studies the theory, mathematical methods, algorithms and data structures for the topic, designs the architecture and chooses tools, then constructs, debugs and tests the application. Requirements may be refined with the supervisor. The work ends with an explanatory note structured per DSTU 3008:2015 (title page, abstract, contents, introduction, main part, conclusions, references, appendices with code and diagrams), a presentation and a defence.",
+    "discipline_positioning": [
+      "Coursework of 'Mathematical Foundations and Programming of Computer Graphics and VR', 3rd year spring, OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Its results can be used in the diploma project"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "computer_graphics", "domain_label": "Computer Graphics Application Development", "score": 0.9 },
+    { "domain_id": "software_engineering_process", "domain_label": "Individual Project Life Cycle", "score": 0.4 },
+    { "domain_id": "technical_writing", "domain_label": "Technical Documentation", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ coursework syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем', 3rd year spring. Medium detail: goal, outcomes, work stages and explanatory note structure; no topic list."
+  },
+  "discipline_tags": [
+    "Computer Graphics",
+    "3D Rendering",
+    "Coursework Project",
+    "Geometric Modeling",
+    "Animation",
+    "Technical Documentation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "realistic 3D scene rendering",
+      "spatial form modelling",
+      "kinematics of moving objects",
+      "materials and spatial environments"
+    ],
+    "methods_models": [
+      "functional and non-functional requirements",
+      "geometric and kinematic modelling",
+      "DSTU 3008:2015 report structure"
+    ],
+    "data_modalities": [
+      "3D scenes",
+      "source code",
+      "project documentation"
+    ],
+    "problem_types": [
+      "building a graphics application for a chosen topic"
+    ],
+    "application_domains": [
+      "mobile and embedded graphics applications",
+      "virtual reality"
+    ],
+    "engineering_aspects": [
+      "architecture and tool selection",
+      "debugging and testing",
+      "presentation and defence"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": ["OpenGL ES"],
+    "technologies_mentioned_in_resources_only": ["Windows GDI", "Android Canvas", "OpenGL ES Shading Language"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "opengl_es_programming",
+      "skill_label": "OpenGL/OpenGL ES programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["необхідно вивчити курс \"Математичні основи і програмування комп’ютерної графіки та віртуальної реальності\""],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "geometric_transformations_projections",
+      "skill_label": "Transformations and projections",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Математичні основи і програмування комп’ютерної графіки"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "lighting_shading_models",
+      "skill_label": "Lighting and shading",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Realistic images require lighting and material models"]
+    },
+    {
+      "skill_id": "kinematics_skeletal_animation",
+      "skill_label": "Kinematics and animation",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Coursework goal includes kinematics of moving objects"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Technical documentation",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Explanatory note per DSTU; earlier coursework practice"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "graphics_application_development",
+      "skill_label": "Developing a complete 3D graphics application for realistic scenes and moving objects",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["навчитися створювати програмні застосунки для побудови реалістичних зображень тривимірних сцен", "виконує конструювання, налагодженнч, тестування програмних засобів"],
+      "evidence": ["Goal", "Stage 2"]
+    },
+    {
+      "skill_id": "geometric_transformations_projections",
+      "skill_label": "Applying geometric and kinematic modelling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["виконувати геометричне, кінематичне моделювання"],
+      "evidence": ["Learning outcomes"]
+    },
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Analysing and developing requirements for an individual project",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["аналізувати та розробляти вимоги", "функціональні та нефункціональні вимоги"],
+      "evidence": ["Learning outcomes", "Stage 2"]
+    },
+    {
+      "skill_id": "architecture_decision_making",
+      "skill_label": "Designing the application architecture and choosing tools",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["розробляє архітектуру, обирає інструментальні засоби"],
+      "evidence": ["Stage 2"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Explanatory note per DSTU 3008:2015",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Пояснювальна записка має бути оформленнч відповідно вимог стандарту ДСТУ 3008:2015"],
+      "evidence": ["Stage 3"]
+    },
+    {
+      "skill_id": "presentation_skills",
+      "skill_label": "Presenting and defending the coursework",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["підготувати презентацію для захисту"],
+      "evidence": ["Stage 3"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Build, debug and test a graphics application for a chosen topic"
+    ],
+    "analysis_validation": [
+      "Analyse functional requirements of the application"
+    ],
+    "architecture_design": [
+      "Design the architecture and data structures of a graphics application"
+    ],
+    "research_and_prototyping": [
+      "Study theory and algorithms needed for the chosen topic"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual coursework with consultations and defence"
+    ],
+    "expected_artifacts": [
+      "Graphics application and its software assets",
+      "Explanatory note per DSTU 3008:2015",
+      "Defence presentation"
+    ],
+    "implementation_tasks": [
+      "Requirements analysis",
+      "Algorithm and data structure selection",
+      "Architecture and tool selection",
+      "Construction, debugging and testing"
+    ],
+    "engineering_practices": [
+      "Documentation per national standard"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "opengl_es_programming", "to_id": "graphics_application_development", "from_label": "OpenGL ES", "to_label": "Graphics application", "relation": "enables", "reason": "The application is built on a graphics API" },
+    { "from_id": "lighting_shading_models", "to_id": "graphics_application_development", "from_label": "Lighting models", "to_label": "Graphics application", "relation": "supports", "reason": "Realistic images need lighting" },
+    { "from_id": "kinematics_skeletal_animation", "to_id": "geometric_transformations_projections", "from_label": "Kinematics", "to_label": "Geometric and kinematic modelling", "relation": "supports", "reason": "Moving objects are modelled kinematically" },
+    { "from_id": "requirements_specification", "to_id": "architecture_decision_making", "from_label": "Requirements", "to_label": "Architecture", "relation": "enables", "reason": "Architecture follows requirements" },
+    { "from_id": "architecture_decision_making", "to_id": "graphics_application_development", "from_label": "Architecture", "to_label": "Graphics application", "relation": "enables", "reason": "Implementation follows design" },
+    { "from_id": "graphics_application_development", "to_id": "technical_documentation", "from_label": "Graphics application", "to_label": "Documentation", "relation": "culminates_in", "reason": "The work ends with the explanatory note" },
+    { "from_id": "technical_documentation", "to_id": "presentation_skills", "from_label": "Documentation", "to_label": "Presentation", "relation": "supports", "reason": "Defence is based on the note" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How to turn graphics theory into a working application"
+    ],
+    "what_student_can_build": [
+      "A 3D graphics application with realistic rendering and animation"
+    ],
+    "what_student_can_apply": [
+      "Graphics skills and project documentation in the diploma project"
+    ]
+  },
+  "evidence": [
+    { "claim": "Coursework goal", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR. Курсова робота, силабус ОТ", "evidence_text": "навчитися створювати програмні застосунки для побудови реалістичних зображень тривимірних сцен" },
+    { "claim": "Prerequisite", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR. Курсова робота, силабус ОТ", "evidence_text": "необхідно вивчити курс \"Математичні основи і програмування комп’ютерної графіки та віртуальної реальності\"" },
+    { "claim": "Report standard", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR. Курсова робота, силабус ОТ", "evidence_text": "ДСТУ 3008:2015" }
+  ],
+  "confidence": "high"
+}

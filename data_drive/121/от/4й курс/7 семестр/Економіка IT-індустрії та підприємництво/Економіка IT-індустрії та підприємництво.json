@@ -1,0 +1,253 @@
+{
+  "status": "ok",
+  "course_name": "Економіка IT-індустрії та підприємництво",
+  "course_profile": {
+    "one_sentence_summary": "Fourth-year software economics course on the Ukrainian software industry, basic economic concepts, software size metrics (LOC, Halstead, McCabe, function, feature, use-case and object points) and non-algorithmic and algorithmic cost estimation methods with tools such as COCOMO, SLIM and SEER-SEM.",
+    "short_summary": "Students learn the economic state of the Ukrainian software industry and the history of size metrics, basic economics (micro- and macroeconomics, supply and demand) applied to software engineering, general principles of software measurement and types of size metrics including lines of code, Halstead and McCabe metrics, function points and their counting approaches (IFPUG), feature points, full function points, use-case points, object points, sprint points and data points. They study non-algorithmic cost estimation (expert judgement, estimation by analogy) and algorithmic methods and tools. Seven practicals cover LOC, function point analysis, other point types, estimation by analogy, SLIM, COCOMO and SEER-SEM.",
+    "discipline_positioning": [
+      "Normative 4th-year autumn course in the structural-logical scheme of OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Builds on Programming Fundamentals, Mathematical Analysis and Introduction to Software Engineering (Software Engineering Components part 1)"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_economics", "domain_label": "Software Economics and Cost Estimation", "score": 0.95 },
+    { "domain_id": "software_metrics", "domain_label": "Software Size Metrics", "score": 0.7 },
+    { "domain_id": "project_management", "domain_label": "Project Estimation", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: no ОТ syllabus found. Used the syllabus of department ІПІ for OP 'Інженерія програмного забезпечення інформаційних систем', 4th year, first semester (lecturer M. Sidorov). Medium detail: 8 lecture sections and 7 practicals. Despite the course title, the syllabus contains no entrepreneurship or startup topics; the ОТ version may differ."
+  },
+  "discipline_tags": [
+    "Software Economics",
+    "Software Metrics",
+    "Cost Estimation",
+    "Function Points",
+    "COCOMO",
+    "Project Estimation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "state of the Ukrainian software industry",
+      "micro- and macroeconomics",
+      "supply and demand in software",
+      "software measurement principles",
+      "software size metrics",
+      "software cost and effort"
+    ],
+    "methods_models": [
+      "lines of code (LOC, KLOC)",
+      "Halstead metrics",
+      "McCabe cyclomatic complexity",
+      "function points (IFPUG)",
+      "feature points and full function points",
+      "use-case points",
+      "object, sprint and data points",
+      "estimation by analogy",
+      "non-algorithmic estimation methods",
+      "COCOMO",
+      "SLIM",
+      "SEER-SEM"
+    ],
+    "data_modalities": [
+      "requirements and use cases",
+      "source code"
+    ],
+    "problem_types": [
+      "measuring software size",
+      "estimating development and maintenance cost"
+    ],
+    "application_domains": [
+      "software project planning",
+      "software business"
+    ],
+    "engineering_aspects": [
+      "cost estimation tools"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["COCOMO", "SLIM", "SEER-SEM"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["IFPUG Counting Practices Manual", "SWEBOK"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software engineering fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Вступ до інженерії програмного забезпечення»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "software_metrics",
+      "skill_label": "Basic software metrics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Metrics were introduced in Software Engineering Components part 1"]
+    },
+    {
+      "skill_id": "software_cost_estimation",
+      "skill_label": "Basic cost estimation",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Cost estimation was introduced in Software Engineering Components part 1 (same lecturer's material)"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "Use-case modeling",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Use-case points are computed from use-case models"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Основи програмування»"],
+      "evidence": ["Prerequisites section; LOC, Halstead and McCabe metrics on code"]
+    },
+    {
+      "skill_id": "function_investigation_graphing",
+      "skill_label": "Mathematical analysis",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Математичний аналіз»"],
+      "evidence": ["Prerequisites section; parametric cost models"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_industry_economics",
+      "skill_label": "Basic economics applied to the software industry (market, supply and demand, Ukrainian IT sector)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Економічний стан індустрії програмного забезпечення України", "Поняття економіки, мікроекономіки, макроекономіки", "попит, пропозиція"],
+      "evidence": ["Sections 1-2"]
+    },
+    {
+      "skill_id": "software_metrics",
+      "skill_label": "Measuring software size with LOC, Halstead and McCabe metrics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Метрики стрічок коду, Халстеда, Маккейба", "Метрика Lines of Code"],
+      "evidence": ["Section 3", "Practical 1"]
+    },
+    {
+      "skill_id": "function_point_analysis",
+      "skill_label": "Function point analysis and other point-based size metrics (feature, use-case, object, sprint, data points)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Теоретичні основи функціональних крапок", "Feature points, Full function points, Use-case points", "Object points, Sprint points, Data points"],
+      "evidence": ["Sections 4-5", "Practicals 2-3"]
+    },
+    {
+      "skill_id": "software_cost_estimation",
+      "skill_label": "Non-algorithmic and algorithmic cost estimation (analogy, COCOMO, SLIM, SEER-SEM)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Неалгоритмічні методи оцінки вартості", "Алгоритмічні методи оцінки вартості", "Конструктивна модель вартості COCOMO", "SLIM", "SEER-SEM"],
+      "evidence": ["Sections 6-8", "Practicals 4-7"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain economic principles of the software industry",
+      "Describe size metrics and the history of their use",
+      "Explain non-algorithmic and algorithmic cost estimation models"
+    ],
+    "practical_implementation": [
+      "Calculate software size with LOC, function points and use-case points",
+      "Estimate cost with analogy, COCOMO, SLIM and SEER-SEM"
+    ],
+    "analysis_validation": [
+      "Compare estimates obtained with different methods"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "7 practicals on metrics and cost estimation",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Size and cost estimates for software projects"
+    ],
+    "implementation_tasks": [
+      "LOC measurement",
+      "Function point analysis",
+      "Additional point types",
+      "Estimation by analogy",
+      "SLIM",
+      "COCOMO",
+      "SEER-SEM"
+    ],
+    "engineering_practices": [
+      "Project estimation"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "software_engineering_fundamentals", "to_id": "software_metrics", "from_label": "Software engineering fundamentals", "to_label": "Software metrics", "relation": "enables", "reason": "Metrics measure software engineering products" },
+    { "from_id": "structured_programming", "to_id": "software_metrics", "from_label": "Programming", "to_label": "Software metrics", "relation": "supports", "reason": "LOC, Halstead and McCabe are computed on code" },
+    { "from_id": "uml_modeling", "to_id": "function_point_analysis", "from_label": "Use-case modeling", "to_label": "Function and use-case points", "relation": "supports", "reason": "Use-case points come from use-case models" },
+    { "from_id": "software_metrics", "to_id": "function_point_analysis", "from_label": "Software metrics", "to_label": "Function point analysis", "relation": "extends", "reason": "Function points are functional size metrics" },
+    { "from_id": "function_point_analysis", "to_id": "software_cost_estimation", "from_label": "Function point analysis", "to_label": "Cost estimation", "relation": "enables", "reason": "Size is the main input of cost models" },
+    { "from_id": "software_industry_economics", "to_id": "software_cost_estimation", "from_label": "Software economics", "to_label": "Cost estimation", "relation": "supports", "reason": "Cost models apply economic concepts" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How software size and cost are measured and estimated",
+      "Economic context of the software industry"
+    ],
+    "what_student_can_build": [
+      "Size and cost estimates for a software project"
+    ],
+    "what_student_can_apply": [
+      "Function points and COCOMO in project planning and bids"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal", "source_type": "syllabus", "source_title": "Економіка IT-індустрії та підприємництво, силабус ІПІ (замінник)", "evidence_text": "Визначення розміру програмного забезпечення при його створенні і супроводженні" },
+    { "claim": "Size metrics", "source_type": "syllabus", "source_title": "Економіка IT-індустрії та підприємництво, силабус ІПІ (замінник)", "evidence_text": "Метрики стрічок коду, Халстеда, Маккейба" },
+    { "claim": "COCOMO practical", "source_type": "syllabus", "source_title": "Економіка IT-індустрії та підприємництво, силабус ІПІ (замінник)", "evidence_text": "Конструктивна модель вартості COCOMO" }
+  ],
+  "confidence": "medium"
+}

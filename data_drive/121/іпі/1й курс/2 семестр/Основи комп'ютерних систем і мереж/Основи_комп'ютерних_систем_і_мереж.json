@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "course_name": "Основи комп'ютерних систем і мереж",
+  "discipline_tags": [
+    "Computer Networks",
+    "Network Architecture",
+    "Network Protocols",
+    "IP Addressing",
+    "Routing",
+    "Ethernet",
+    "LAN Technologies"
+  ],
+  "technology_tags_explicit": [
+    "Cisco Packet Tracer",
+    "Cisco IOS",
+    "TCP/IP",
+    "DHCP",
+    "DNS",
+    "RIP",
+    "EIGRP",
+    "OSPF",
+    "NAT",
+    "Wi-Fi"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Graph Theory",
+    "Computer Architecture",
+    "Probability and Statistics",
+    "Algorithms"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers OSI model, TCP/IP stack, IP addressing (classful/classless, IPv6), routing algorithms, Ethernet/Fast Ethernet/Gigabit Ethernet, Token Ring, and FDDI.",
+    "Lab work uses Cisco Packet Tracer for network simulation, Cisco IOS CLI, and covers DHCP, DNS, RIP, EIGRP, OSPF, ACL, NAT, and wireless networks.",
+    "Prerequisites explicitly listed: 'Теорія графів', 'Архітектура комп'ютера', 'Теорія ймовірностей та математична статистика', 'Теорія алгоритмів'.",
+    "Cisco academy certifications (Introduction to Packet Tracer, Networking Essentials) can substitute for some lab work or the exam."
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "status": "ok",
+  "course_name": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
+  "course_profile": {
+    "one_sentence_summary": "A 4-credit first-semester course covering algorithm fundamentals (linear, branching, cyclic), integer and iterative algorithms, combinatorics, recursion, array processing, search and sorting algorithms with complexity analysis, and linear data structures (stack, queue, deque, linked lists), with emphasis on flowchart-based algorithm design.",
+    "short_summary": "This mandatory course for first-year Software Engineering students provides the theoretical and practical foundation for algorithms and data structures. It begins with algorithmization fundamentals (algorithm properties, correctness evaluation, O-notation, problem-solving stages) and progresses through fundamental algorithm types (linear, branching, cyclic). The mathematical algorithms section covers integer operations, number system conversions, bitwise algorithms, iterative/approximate computations, subroutines, combinatorial algorithms (enumeration by selection types), and recursion (including Tower of Hanoi). Array algorithms include typical operations, matrix traversal, and complexity analysis. The search section covers sequential, binary, interpolation, exponential, and Fibonacci search. Sorting covers elementary algorithms with classification and complexity comparison. The course concludes with linear data structures (stack, queue, deque) and linked lists with their impact on algorithm efficiency. Practical work uses flowchart tools (MS Visio, Draw.io) and includes pseudocode development, with assessment through 8 practical works, 4 defense tests, and a module control paper.",
+    "discipline_positioning": [
+      "Theoretical and practical foundation for software engineering profile",
+      "Concurrent with Fundamentals of Programming (C), Discrete Mathematics, and Mathematical Analysis",
+      "Prerequisite for Algorithm Design, Databases, Web Programming, Software Engineering Components"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms & Algorithmic Thinking",
+      "score": 0.95
+    },
+    {
+      "domain_id": "data_structures",
+      "domain_label": "Data Structures",
+      "score": 0.6
+    },
+    {
+      "domain_id": "computational_mathematics",
+      "domain_label": "Computational Mathematics (Introductory)",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (12 pages) with detailed lecture plan (15 lectures, 30 hours), practical work plan (8 works + MKR, 30 hours), extensive self-study topics with hours (18 items, 60 hours), assessment structure with grading criteria percentages, prerequisite/postrequisite chains, and competency mappings. The self-study topics list provides valuable additional insight into expected depth (bitwise algorithms, fast power, quicksort, dynamic programming, etc.)."
+  },
+  "discipline_tags": [
+    "Algorithm Design",
+    "Data Structures",
+    "Algorithmic Thinking",
+    "Computational Algorithms",
+    "Combinatorics (Algorithmic)",
+    "Recursion",
+    "Search Algorithms",
+    "Sorting Algorithms"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Algorithm definition, properties, and correctness",
+      "O-notation and algorithm complexity analysis",
+      "Linear, branching, and cyclic algorithm structures",
+      "Problem-solving stages (formulation, formalization, method selection, testing)",
+      "Flowchart and pseudocode representations (GOST 19.701-90)",
+      "Integer algorithms (digit processing, number properties, decomposition)",
+      "Number system conversions",
+      "Iterative algorithms and approximate computations",
+      "Subroutines (auxiliary algorithms)",
+      "Combinatorial algorithms and selection types",
+      "Recursive algorithms",
+      "Arrays (1D, 2D) and typical operations",
+      "Search algorithms (sequential, binary, interpolation, exponential, Fibonacci)",
+      "Sorting algorithms (elementary, classification, complexity)",
+      "Linear data structures (stack, queue, deque)",
+      "Linked lists (singly, doubly linked)"
+    ],
+    "methods_models": [
+      "Flowchart-based algorithm design",
+      "Pseudocode development",
+      "Big-O complexity analysis",
+      "Iteration stopping criteria (absolute/relative error)",
+      "Brute-force combinatorial enumeration",
+      "Recursion vs iteration comparison",
+      "Binary exponentiation (fast power)",
+      "Dynamic programming for combinatorial problems"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Integer number processing and property detection",
+      "Approximate computation via series and iterative methods",
+      "Combinatorial enumeration problems",
+      "Array search and sorting",
+      "Matrix traversal algorithms",
+      "Stack/queue-based processing",
+      "Linked list manipulation"
+    ],
+    "application_domains": [
+      "Software engineering algorithm foundations",
+      "Automated systems software development"
+    ],
+    "engineering_aspects": [
+      "Flowchart construction using MS Visio / Draw.io",
+      "Algorithm testing and result verification",
+      "Time and space complexity evaluation"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "MS Visio (flowchart design)",
+      "Draw.io (flowchart design)",
+      "Microsoft Teams (lectures)"
+    ],
+    "systems_platforms_explicit": [
+      "Google Classroom",
+      "Платформа дистанційного навчання Сікорський (Moodle)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "C++ algorithms library (cppreference.com, listed in resources)"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_mathematics",
+      "skill_label": "Secondary-school level mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з математики на рівні середньої школи"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly lists secondary-school math as prerequisite."
+      ]
+    },
+    {
+      "skill_id": "introductory_programming_concepts",
+      "skill_label": "Basic programming and algorithmic language concepts (secondary-school level)",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ програмування, алгоритмічних мов в обсязі, передбаченому програмою випускних класів середньої школи"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly requires secondary-school programming basics."
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics_basics",
+      "skill_label": "Computer Discrete Mathematics (concurrent prerequisite)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Комп'ютерна дискретна математика» (ЗО 1)"
+      ],
+      "evidence": [
+        "Listed as a co-requisite discipline. Combinatorics and recursion topics directly connect."
+      ]
+    },
+    {
+      "skill_id": "mathematical_analysis_basics",
+      "skill_label": "Mathematical Analysis (concurrent prerequisite)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Математичний аналіз» (ЗО 2)"
+      ],
+      "evidence": [
+        "Listed as co-requisite. Series convergence and approximation topics connect to MA."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "algorithm_concept_properties",
+      "skill_label": "Understanding algorithm definition, properties, correctness evaluation, and O-notation complexity",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття алгоритму та його властивості",
+        "Підходи до оцінювання правильності алгоритмів",
+        "Поняття О-нотації"
+      ],
+      "evidence": [
+        "Lectures 1-2, self-study topic 1 (O-notation). Foundation for all subsequent topics."
+      ]
+    },
+    {
+      "skill_id": "flowchart_pseudocode_design",
+      "skill_label": "Designing algorithms using flowcharts (GOST 19.701-90) and pseudocode",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інструментальні засоби розробки алгоритмів",
+        "Схеми та форми запису",
+        "Правила побудови алгоритмів. ГОСТ 19.701-90",
+        "Правила побудови псевдокоду"
+      ],
+      "evidence": [
+        "Self-study topics 2-4. All practical works require flowcharts (MS Visio/Draw.io). Grading: pseudocode 20% + flowchart 20% = 40% of practical work grade."
+      ]
+    },
+    {
+      "skill_id": "fundamental_algorithm_structures",
+      "skill_label": "Constructing linear, branching, and cyclic algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійні алгоритми",
+        "Розгалужені алгоритми",
+        "Циклічні алгоритми"
+      ],
+      "evidence": [
+        "Lectures 3-5, Practical works 1-3. Three dedicated lectures and three practical works."
+      ]
+    },
+    {
+      "skill_id": "integer_algorithms",
+      "skill_label": "Implementing integer algorithms (digit processing, number properties, decomposition, number system conversion, bitwise operations)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми обробки цифр числа",
+        "Алгоритми пошуку властивостей числа",
+        "Алгоритми розкладання числа",
+        "Перетворення чисел",
+        "Операції з бітами (побітові алгоритми)",
+        "Бінарне піднесення до ступеню (fast power)"
+      ],
+      "evidence": [
+        "Lecture 6, self-study topics 7-9 (18 hours total for number systems, fast power, bitwise)."
+      ]
+    },
+    {
+      "skill_id": "iterative_approximate_algorithms",
+      "skill_label": "Designing iterative algorithms for approximate computations (error criteria, series-based methods)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття наближених обчислень",
+        "Похибка обчислень: абсолютна та відносна",
+        "Критерії зупинки ітерацій",
+        "Наближені обчислення з допомогою рядів",
+        "Чисельні методи та алгоритми їх реалізації"
+      ],
+      "evidence": [
+        "Lecture 7, self-study topic 10 (numerical methods, 4 hours)."
+      ]
+    },
+    {
+      "skill_id": "subroutine_design",
+      "skill_label": "Designing and using auxiliary (sub)algorithms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття допоміжного алгоритму",
+        "Структура допоміжного алгоритму",
+        "Опис та виклик допоміжного алгоритму"
+      ],
+      "evidence": [
+        "Lecture 8, Practical work 4 (4 hours, extended)."
+      ]
+    },
+    {
+      "skill_id": "combinatorial_algorithms",
+      "skill_label": "Implementing combinatorial algorithms (enumeration by selection types, brute-force, dynamic programming basics)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття комбінаторики. Принцип комбінаторики",
+        "Типи вибірок",
+        "Алгоритми перебору всіх комбінацій в залежності від типу вибірок",
+        "Динамічне програмування для комбінаторних задач"
+      ],
+      "evidence": [
+        "Lecture 9, self-study topics 11-12 (combinatorial max search + DP, 4 hours)."
+      ]
+    },
+    {
+      "skill_id": "recursive_algorithms",
+      "skill_label": "Designing recursive algorithms and comparing them with iterative approaches",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття рекурсії",
+        "Структура рекурсивних алгоритмів",
+        "Порівняння рекурсивних та ітераційних алгоритмів",
+        "Алгоритм «Ханойська вежа»"
+      ],
+      "evidence": [
+        "Lecture 10, self-study topic 13 (Tower of Hanoi, 4 hours)."
+      ]
+    },
+    {
+      "skill_id": "array_algorithms",
+      "skill_label": "Implementing typical array algorithms (access, traversal, basic operations, matrix traversal) with complexity analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття масиву",
+        "Базові алгоритми",
+        "Часова та просторова складність",
+        "Алгоритми обходу матриць"
+      ],
+      "evidence": [
+        "Lecture 11, Practical works 7 (linear structures, 6 hours) and 8 (matrix traversal, 4 hours) — both double-weighted at 10 points."
+      ]
+    },
+    {
+      "skill_id": "search_algorithms",
+      "skill_label": "Understanding and applying search algorithms (sequential, binary, interpolation, exponential, Fibonacci) with complexity comparison",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Послідовний пошук",
+        "Бінарний пошук",
+        "Інтерполяційний пошук",
+        "Експоненційний пошук",
+        "Фібоначчі пошук",
+        "Складність алгоритмів пошуку"
+      ],
+      "evidence": [
+        "Lecture 12, Practical work 5 (4 hours), self-study topic 15 (substring search)."
+      ]
+    },
+    {
+      "skill_id": "sorting_algorithms_elementary",
+      "skill_label": "Understanding and applying elementary sorting algorithms with classification and complexity analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класифікація алгоритмів сортування",
+        "Опис та реалізація елементарних алгоритмів сортування",
+        "Складність алгоритмів сортування",
+        "Алгоритм швидкого сортування"
+      ],
+      "evidence": [
+        "Lecture 13, Practical work 6 (4 hours), self-study topic 16 (quicksort)."
+      ]
+    },
+    {
+      "skill_id": "stack_queue_deque",
+      "skill_label": "Understanding and using stack, queue, and deque data structures with their algorithms and memory models",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Прості спискові структури даних: стек, черга, дек",
+        "Основні алгоритми. Розподіл пам'яті"
+      ],
+      "evidence": [
+        "Lecture 14, part of Practical work 7 (6 hours, double-weighted), self-study topic 17 (linked representation, 4 hours)."
+      ]
+    },
+    {
+      "skill_id": "linked_list_operations",
+      "skill_label": "Understanding linked list types and performing basic operations (insertion, traversal) with linked representation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття структури список. Види списків",
+        "Основні алгоритми. Розподіл пам'яті",
+        "Вплив структур даних на ефективність алгоритмів",
+        "Вставка елементу в задану позицію списку в зв'язному поданні"
+      ],
+      "evidence": [
+        "Lecture 15, self-study topic 18 (linked list insertion, 4 hours)."
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Analyzing time and space complexity of algorithms using O-notation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Підходи до оцінювання алгоритмів",
+        "Поняття О-нотації",
+        "Часова складність ітераційних алгоритмів",
+        "Часова та просторова складність",
+        "Складність алгоритмів пошуку",
+        "Складність алгоритмів сортування"
+      ],
+      "evidence": [
+        "O-notation introduced in self-study 1, then applied across search (Lecture 12), sorting (Lecture 13), and data structures (Lectures 14-15). Cross-cutting skill."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand algorithm definition, properties, and correctness evaluation approaches",
+      "Know O-notation and complexity classes for algorithm analysis",
+      "Understand fundamental algorithm structures (linear, branching, cyclic) and their limitations",
+      "Know recursive algorithm structure and recursion vs iteration trade-offs",
+      "Understand linear data structures (stack, queue, deque, linked list) and their memory models",
+      "Know search algorithm classification and complexity comparison",
+      "Know sorting algorithm classification, grouping, and complexity comparison"
+    ],
+    "practical_implementation": [
+      "Design algorithms using flowcharts (GOST 19.701-90) and pseudocode",
+      "Implement integer algorithms (digit processing, number system conversion, bitwise operations)",
+      "Design iterative algorithms with appropriate stopping criteria",
+      "Construct combinatorial enumeration algorithms for different selection types",
+      "Implement search algorithms (sequential, binary, interpolation, exponential, Fibonacci)",
+      "Implement elementary sorting algorithms",
+      "Perform matrix traversal using various algorithmic patterns",
+      "Implement stack, queue, deque, and linked list operations"
+    ],
+    "analysis_validation": [
+      "Evaluate algorithm correctness through testing",
+      "Analyze time and space complexity of implemented algorithms",
+      "Compare advantages and disadvantages of different search and sorting algorithms",
+      "Assess impact of data structure choice on algorithm efficiency"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "8 practical works (6 at 5 points + 2 at 10 points = 50 points for execution/reports)",
+      "4 defense tests (10 points each = 40 points, 20 questions per test)",
+      "Module control paper (MKR: 5 practical + 5 theoretical = 10 points)",
+      "Залік (automatic at 60+, or full 100-point залік for <60)"
+    ],
+    "expected_artifacts": [
+      "Flowcharts (block diagrams) using MS Visio or Draw.io for each practical work",
+      "Pseudocode descriptions of algorithms",
+      "Working program code",
+      "Formal reports with problem formulation, mathematical model, pseudocode, flowchart, code, tests, and conclusions"
+    ],
+    "implementation_tasks": [
+      "PW1: Linear algorithms (2 hours)",
+      "PW2: Branching algorithms (2 hours)",
+      "PW3: Cyclic algorithms (2 hours)",
+      "PW4: Auxiliary algorithms / subroutines (4 hours)",
+      "PW5: Search algorithms in sequences (4 hours)",
+      "PW6: Sorting algorithms for sequences (4 hours)",
+      "PW7: Linear and nonlinear data structures (6 hours, double-weighted)",
+      "PW8: Matrix traversal algorithms (4 hours, double-weighted)"
+    ],
+    "engineering_practices": [
+      "Structured problem-solving: formulation (15%) → mathematical model (15%) → pseudocode (20%) → flowchart (20%) → code (20%) → testing (5%) → conclusions (5%)",
+      "Flowchart construction per GOST 19.701-90 standard",
+      "Algorithm testing and result verification",
+      "Anti-plagiarism: plagiarized works receive 0 points"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "algorithm_concept_properties",
+      "to_id": "fundamental_algorithm_structures",
+      "from_label": "Algorithm concepts and properties",
+      "to_label": "Fundamental algorithm structures",
+      "relation": "enables",
+      "reason": "Understanding algorithm definition and properties is prerequisite for constructing specific algorithm types."
+    },
+    {
+      "from_id": "fundamental_algorithm_structures",
+      "to_id": "integer_algorithms",
+      "from_label": "Fundamental algorithm structures",
+      "to_label": "Integer algorithms",
+      "relation": "enables",
+      "reason": "Linear, branching, and cyclic structures are the building blocks for integer processing algorithms."
+    },
+    {
+      "from_id": "fundamental_algorithm_structures",
+      "to_id": "iterative_approximate_algorithms",
+      "from_label": "Fundamental algorithm structures",
+      "to_label": "Iterative approximate algorithms",
+      "relation": "enables",
+      "reason": "Cyclic algorithm structures are essential for iterative computation."
+    },
+    {
+      "from_id": "subroutine_design",
+      "to_id": "recursive_algorithms",
+      "from_label": "Subroutine design",
+      "to_label": "Recursive algorithms",
+      "relation": "enables",
+      "reason": "Recursion is a special case of subroutine self-invocation; subroutine structure must be understood first."
+    },
+    {
+      "from_id": "subroutine_design",
+      "to_id": "combinatorial_algorithms",
+      "from_label": "Subroutine design",
+      "to_label": "Combinatorial algorithms",
+      "relation": "supports",
+      "reason": "Combinatorial enumeration often uses subroutines for modular algorithm construction."
+    },
+    {
+      "from_id": "fundamental_algorithm_structures",
+      "to_id": "array_algorithms",
+      "from_label": "Fundamental algorithm structures",
+      "to_label": "Array algorithms",
+      "relation": "enables",
+      "reason": "Array traversal and processing require loops and conditionals."
+    },
+    {
+      "from_id": "array_algorithms",
+      "to_id": "search_algorithms",
+      "from_label": "Array algorithms",
+      "to_label": "Search algorithms",
+      "relation": "enables",
+      "reason": "Search algorithms operate on arrays; basic array access and traversal are prerequisites."
+    },
+    {
+      "from_id": "array_algorithms",
+      "to_id": "sorting_algorithms_elementary",
+      "from_label": "Array algorithms",
+      "to_label": "Sorting algorithms",
+      "relation": "enables",
+      "reason": "Sorting algorithms manipulate array elements; basic array operations are prerequisites."
+    },
+    {
+      "from_id": "sorting_algorithms_elementary",
+      "to_id": "search_algorithms",
+      "from_label": "Sorting algorithms",
+      "to_label": "Search algorithms",
+      "relation": "supports",
+      "reason": "Binary and other efficient searches require sorted data; sorting enables advanced search."
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "search_algorithms",
+      "from_label": "Complexity analysis",
+      "to_label": "Search algorithms",
+      "relation": "applies_to",
+      "reason": "O-notation is applied to compare search algorithm efficiencies."
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "sorting_algorithms_elementary",
+      "from_label": "Complexity analysis",
+      "to_label": "Sorting algorithms",
+      "relation": "applies_to",
+      "reason": "O-notation is applied to compare sorting algorithm efficiencies."
+    },
+    {
+      "from_id": "array_algorithms",
+      "to_id": "stack_queue_deque",
+      "from_label": "Array algorithms",
+      "to_label": "Stack, queue, deque",
+      "relation": "enables",
+      "reason": "Linear data structures can be implemented with arrays; array knowledge is foundational."
+    },
+    {
+      "from_id": "stack_queue_deque",
+      "to_id": "linked_list_operations",
+      "from_label": "Stack, queue, deque",
+      "to_label": "Linked list operations",
+      "relation": "enables",
+      "reason": "Understanding abstract data types (stack, queue) prepares for their linked-list implementations."
+    },
+    {
+      "from_id": "flowchart_pseudocode_design",
+      "to_id": "fundamental_algorithm_structures",
+      "from_label": "Flowchart and pseudocode design",
+      "to_label": "Fundamental algorithm structures",
+      "relation": "supports",
+      "reason": "Flowcharts are the representation tool used to design all algorithm types throughout the course."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Algorithm properties, correctness, and complexity classification (O-notation)",
+      "Fundamental algorithmic structures and their composition rules",
+      "Recursion mechanics and comparison with iterative approaches",
+      "Search and sorting algorithm trade-offs (time/space complexity, stability, applicability)",
+      "Linear data structure abstractions (stack, queue, deque) and their linked-list implementations",
+      "Impact of data structure choice on algorithm efficiency"
+    ],
+    "what_student_can_build": [
+      "Flowchart-based algorithm designs (per GOST 19.701-90) with pseudocode for any computational task",
+      "Integer processing algorithms (digit extraction, number system conversion, bitwise operations)",
+      "Iterative approximate computation algorithms with error-bounded stopping criteria",
+      "Combinatorial enumeration algorithms for various selection types",
+      "Search implementations (sequential, binary, interpolation, exponential, Fibonacci)",
+      "Elementary sorting implementations with complexity awareness",
+      "Stack, queue, deque, and linked list implementations with basic operations"
+    ],
+    "what_student_can_apply": [
+      "Structured problem-solving methodology: formulation → formalization → method selection → algorithm → testing → results",
+      "Complexity analysis to evaluate and compare algorithm performance",
+      "Appropriate search algorithm selection based on data characteristics",
+      "Appropriate sorting algorithm selection based on data and constraints",
+      "Data structure selection based on algorithmic requirements"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 4 credits (120 hours: 30 lec + 30 prac + 60 SRS), first year autumn semester, for Software Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність F2 Інженерія програмного забезпечення; Статус дисципліни Нормативна; Обсяг дисципліни 4 кредити /120 годин (30 год – лекції, 30 год – практичні заняття, 60 год - СРС); 1 курс, осінній семестр"
+    },
+    {
+      "claim": "Prerequisites include secondary-school math and programming, plus concurrent Discrete Math and Mathematical Analysis.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "базові знання з математики на рівні середньої школи; основ програмування, алгоритмічних мов; таких дисциплін як «Комп'ютерна дискретна математика» (ЗО 1), «Математичний аналіз» (ЗО 2)"
+    },
+    {
+      "claim": "The course feeds into Algorithm Design, Databases, Web Programming, and Software Engineering Components.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Постреквізити",
+      "evidence_text": "готує студентів до вивчення: «Бази даних» (ПО 5), «Компоненти програмної інженерії» (ПО7), «Проектування алгоритмів» (ПО 12), «Програмування WEB-застосувань» (ПО 14)"
+    },
+    {
+      "claim": "Practical work grading criteria: problem formulation 15%, mathematical model 15%, pseudocode 20%, flowchart 20%, code 20%, testing 5%, conclusions 5%.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 Критерії оцінювання",
+      "evidence_text": "якість постановки задачі (15%), побудови математичної моделі (15%), розробки псевдокоду (20%) та блок схеми алгоритму (20%), безпомилковість виконання коду програми (20%), тестування програми (5%) та висновки (5%)"
+    },
+    {
+      "claim": "Self-study includes advanced topics: O-notation, bitwise algorithms, fast power, quicksort, dynamic programming, Tower of Hanoi, and linked list operations.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Таблиця 3 СРС",
+      "evidence_text": "Self-study topics: Аналіз алгоритмів. Поняття О-нотації (2 год); Операції з бітами (побітові алгоритми) (6 год); Бінарне піднесення до ступеню (fast power) (6 год); Алгоритм швидкого сортування (2 год); Динамічне програмування для комбінаторних задач (2 год); Алгоритм «Ханойська вежа» (4 год)."
+    },
+    {
+      "claim": "Assessment: 90 points for practical works (50 execution/reports + 40 defense tests) + 10 points for MKR. Залік at 60+.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 РСО",
+      "evidence_text": "Практичні роботи (1-6) 5 бал × 6 = 30; Практичні роботи (7-8) 10 бал × 2 = 20; Захист (4 тести) 10 × 4 = 40; МКР = 10. Разом = 100."
+    }
+  ],
+  "confidence": "high"
+}

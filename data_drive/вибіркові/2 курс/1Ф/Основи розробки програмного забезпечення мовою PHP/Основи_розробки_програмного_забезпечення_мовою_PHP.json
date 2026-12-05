@@ -1,0 +1,359 @@
+{
+  "status": "ok",
+  "course_name": "Основи розробки програмного забезпечення мовою програмування РНР",
+  "course_profile": {
+    "one_sentence_summary": "The course provides foundational knowledge and practical skills for developing dynamic web applications using the PHP programming language.",
+    "short_summary": "This course covers the fundamentals of web programming, including client-server architecture, UI design basics, and backend development with PHP. Students learn PHP syntax, object-oriented programming concepts, database integration (MySQL/MariaDB), and how to bridge frontend (JavaScript/HTML/CSS) and backend technologies.",
+    "discipline_positioning": [
+      "Backend Development",
+      "Web Development",
+      "Software Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.9
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.7
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 14,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Based on the official syllabus detailing 14 lecture topics, 5 computer practicums, and independent study topics."
+  },
+  "discipline_tags": [
+    "Backend Development",
+    "Web Technologies",
+    "Software Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Client-Server Architecture",
+      "Network Protocols",
+      "Object-Oriented Programming (OOP)",
+      "Web Application Lifecycle"
+    ],
+    "methods_models": [
+      "Modular System Design",
+      "API Integration",
+      "High-load Testing"
+    ],
+    "data_modalities": [
+      "Relational Databases",
+      "Local Browser Storage"
+    ],
+    "problem_types": [
+      "Frontend-Backend Interaction",
+      "Database Connectivity",
+      "User Interface Design"
+    ],
+    "application_domains": [
+      "Web Applications",
+      "Dynamic Websites",
+      "Single-page Applications (SPA)"
+    ],
+    "engineering_aspects": [
+      "Team Development",
+      "Automated Testing Basics",
+      "Performance and Load Management"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "PHP",
+      "JavaScript",
+      "HTML5",
+      "CSS"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Git",
+      "Apache",
+      "MySQL",
+      "MariaDB"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "Web Browsers"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Bootstrap",
+      "GWT"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з основ програмування"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з основ програмування..."
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмів та структур даних"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з... алгоритмів та структур даних"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "php_programming",
+      "skill_label": "PHP Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основи синтаксису мови програмування РНР",
+        "мовою програмування РНР"
+      ],
+      "evidence": [
+        "використовувати основи синтаксису мови програмування РНР для написання ефективних вебзастосунків"
+      ]
+    },
+    {
+      "skill_id": "backend_web_development",
+      "skill_label": "Backend Web Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки вебзастосунків",
+        "Організація бекенду"
+      ],
+      "evidence": [
+        "набуття навичок створення вебзастосувань мовою програмування РНР"
+      ]
+    },
+    {
+      "skill_id": "frontend_backend_integration",
+      "skill_label": "Frontend-Backend Integration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Взаємодія фронтенду та бекенду",
+        "клієнт-серверної взаємодії"
+      ],
+      "evidence": [
+        "Комп'ютерний практикум 4. Взаємодія фронтенду та бекенду... Організація бекенду і фронтенду за допомогою Javascript та PHP."
+      ]
+    },
+    {
+      "skill_id": "database_integration",
+      "skill_label": "Database Integration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання баз даних",
+        "Взаємодія вебзастосунку із базою даних"
+      ],
+      "evidence": [
+        "Комп'ютерний практикум 3. Взаємодія вебзастосунку із базою даних."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "об'єктно-орієнтованого програмування"
+      ],
+      "evidence": [
+        "застосовувати принципи об'єктно-орієнтованого програмування у розробці вебзастосунків"
+      ]
+    },
+    {
+      "skill_id": "api_development",
+      "skill_label": "API Development",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи побудови АРІ",
+        "Прикладний програмний інтерфейс"
+      ],
+      "evidence": [
+        "Тема 3.3. Найпростіший вебзастосунок... Основи побудови АРІ."
+      ]
+    },
+    {
+      "skill_id": "high_load_testing",
+      "skill_label": "High-Load Testing",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "підвищеним навантаженням"
+      ],
+      "evidence": [
+        "Комп'ютерний практикум 5. Експерименти із підвищеним навантаженням."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the mechanics of client-server interactions, web protocols, and networking concepts.",
+      "Comprehend PHP standards, specifications, and object-oriented programming principles within a web context."
+    ],
+    "practical_implementation": [
+      "Develop server-side logic and modular applications using PHP.",
+      "Integrate relational databases (MySQL/MariaDB) to store and retrieve structured data.",
+      "Manage frontend-backend communications linking PHP with JavaScript."
+    ],
+    "analysis_validation": [
+      "Observe and analyze web application behavior under high-load conditions."
+    ],
+    "architecture_design": [
+      "Design and structure dynamic web applications and basic APIs.",
+      "Distribute logic efficiently between client-side operations and server-side execution."
+    ],
+    "research_and_prototyping": [
+      "Prototype interactive components that leverage local browser storage alongside remote databases."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums utilizing local development environments (Apache server, PHP interpreter, MySQL/MariaDB).",
+      "Code testing across diverse devices (computers and smartphones).",
+      "Defense of executed tasks accompanied by electronic reports."
+    ],
+    "expected_artifacts": [
+      "Functional PHP scripts delivering dynamic HTML output.",
+      "Web forms featuring user interaction and local browser storage management.",
+      "Database-driven backend applications.",
+      "Integrated full-stack solutions combining frontend JS and backend PHP."
+    ],
+    "implementation_tasks": [
+      "Set up local web servers and configure PHP environments.",
+      "Write PHP code enforcing OOP patterns to process client requests.",
+      "Execute SQL queries from PHP to manipulate application data.",
+      "Apply Git version control for project tracking."
+    ],
+    "engineering_practices": [
+      "Collaborative role distribution (frontend vs. backend development).",
+      "Utilizing APIs and external modules.",
+      "Evaluating code for automation and load resilience."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "php_programming",
+      "from_label": "Programming Basics",
+      "to_label": "PHP Programming",
+      "relation": "supports",
+      "reason": "Foundational programming constructs are necessary to quickly grasp PHP syntax and flow control."
+    },
+    {
+      "from_id": "algorithms_and_data_structures",
+      "to_id": "database_integration",
+      "from_label": "Algorithms and Data Structures",
+      "to_label": "Database Integration",
+      "relation": "supports",
+      "reason": "Understanding how data is structured supports the logical design of relational database tables."
+    },
+    {
+      "from_id": "php_programming",
+      "to_id": "backend_web_development",
+      "from_label": "PHP Programming",
+      "to_label": "Backend Web Development",
+      "relation": "culminates_in",
+      "reason": "Acquiring PHP skills culminates directly in the ability to build functional web backend systems."
+    },
+    {
+      "from_id": "backend_web_development",
+      "to_id": "frontend_backend_integration",
+      "from_label": "Backend Web Development",
+      "to_label": "Frontend-Backend Integration",
+      "relation": "applies_to",
+      "reason": "Backend services are explicitly applied to interact seamlessly with frontend interfaces (JavaScript)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The role and lifecycle of backend technologies in handling HTTP requests and client-server interactions.",
+      "The architectural principles of routing, modularity, and database connectivity in modern PHP."
+    ],
+    "what_student_can_build": [
+      "Dynamic, data-driven web pages that interact with MySQL/MariaDB databases.",
+      "Basic RESTful APIs allowing frontend systems to exchange data via JSON/XML."
+    ],
+    "what_student_can_apply": [
+      "Object-oriented PHP structures to separate concerns within web applications.",
+      "Server configurations and testing methodologies for deploying robust web solutions."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is focused strictly on PHP-based web backend development.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування РНР",
+      "evidence_text": "оволодіння основами технології розробки веб-застосувань мовою програмування РНР"
+    },
+    {
+      "claim": "Basic programming and algorithms are prerequisite knowledge.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування РНР",
+      "evidence_text": "Вивчення дисципліни спирається на базові знання з основ програмування, алгоритмів та структур даних"
+    },
+    {
+      "claim": "Students are expected to configure a local development environment including Apache and databases.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування РНР",
+      "evidence_text": "на робочих станціях має бути встановлене наступне вільне програмне забезпечення: веб-сервер Apache, СУБД MySQL або MariaDB, інтерпретатор мови програмування РНР."
+    },
+    {
+      "claim": "Labs require integrating PHP with JavaScript for full-stack functionality.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування РНР",
+      "evidence_text": "Комп'ютерний практикум 4. Взаємодія фронтенду та бекенду... Організація бекенду і фронтенду за допомогою Javascript та PHP."
+    }
+  ],
+  "confidence": "high"
+}

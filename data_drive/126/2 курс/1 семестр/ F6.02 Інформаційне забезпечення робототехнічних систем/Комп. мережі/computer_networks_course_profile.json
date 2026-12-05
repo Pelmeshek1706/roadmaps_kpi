@@ -1,0 +1,664 @@
+{
+  "status": "ok",
+  "course_name": "Computer Networks (Комп'ютерні мережі)",
+  "course_profile": {
+    "one_sentence_summary": "A foundational bachelor's course covering computer network architecture, transmission media, addressing, routing, LAN and broadband/wireless access technologies, and hands-on Cisco Packet Tracer and Cisco IOS network configuration.",
+    "short_summary": "This mandatory undergraduate course introduces the principles of building computer networks and the technologies used in their technical implementation. Theoretical instruction spans two major sections: networking fundamentals (OSI architecture, switching, transmission media, signal coding and modulation, MAC/IPv4/IPv6 addressing, and routing) and the structural organization of LAN and access networks (Ethernet, Fast/Gigabit Ethernet, Token Ring, FDDI, 100VG-AnyLAN, xDSL, CaTV, PON/FTTx, and wireless technologies). Practical training consists of nine computer practicums in Cisco Packet Tracer covering Cisco IOS CLI administration, VLANs, DHCP, dynamic routing (RIP, EIGRP, OSPF), ACLs, NAT, and wireless network setup, complemented by independent study topics on network security and cryptography.",
+    "discipline_positioning": [
+      "Mandatory bachelor's core course for the Information Systems and Technologies specialty under the Information Support of Robotic Systems educational program",
+      "Foundational infrastructure course building on Operating Systems and supporting subsequent courses in IoT platforms, computer systems architecture, and robotic systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 0.95
+    },
+    {
+      "domain_id": "telecommunications",
+      "domain_label": "Telecommunications",
+      "score": 0.65
+    },
+    {
+      "domain_id": "network_administration",
+      "domain_label": "Network Administration",
+      "score": 0.6
+    },
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on a complete 12-page official university syllabus containing structured outlines for 16 lectures, 9 computer practicum labs with explicit objectives, 18 independent study topics, assessment criteria, and 59 exam questions. Full lecture slide decks, external lab manuals, and detailed lab task sheets were not provided, so skill mastery levels and engineering depth are assessed conservatively."
+  },
+  "discipline_tags": [
+    "Computer Networks",
+    "Telecommunications",
+    "Network Architecture",
+    "Network Administration",
+    "Data Communications",
+    "Information Systems and Technologies",
+    "Network Security"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "OSI reference model",
+      "TCP/IP protocol stack",
+      "network topologies",
+      "circuit and packet switching",
+      "MAC addressing",
+      "IPv4 and IPv6 addressing",
+      "classful and classless IP addressing",
+      "CSMA/CD",
+      "token passing",
+      "VLAN",
+      "DHCP",
+      "ACL",
+      "NAT"
+    ],
+    "methods_models": [
+      "distance-vector routing",
+      "link-state routing",
+      "signal modulation",
+      "LAN line coding",
+      "demand priority access",
+      "dynamic routing (RIP, EIGRP, OSPF)",
+      "static and dynamic NAT",
+      "dual-ring fault reconfiguration"
+    ],
+    "data_modalities": [
+      "network packets",
+      "data link frames",
+      "communication signals",
+      "CLI configuration and diagnostic outputs"
+    ],
+    "problem_types": [
+      "network topology modeling",
+      "network device configuration and diagnostics",
+      "dynamic route calculation and setup",
+      "network traffic filtering",
+      "network address translation",
+      "wireless network configuration and parameter analysis"
+    ],
+    "application_domains": [
+      "local area networks (LAN)",
+      "broadband access networks",
+      "optical access networks (PON/FTTx)",
+      "wireless and sensor networks",
+      "enterprise IT infrastructure",
+      "multiservice networks"
+    ],
+    "engineering_aspects": [
+      "network simulation",
+      "CLI-based switch and router administration",
+      "physical transmission media selection",
+      "fault tolerance",
+      "network diagnostics and monitoring",
+      "network security fundamentals"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Cisco Packet Tracer",
+      "Cisco IOS CLI"
+    ],
+    "systems_platforms_explicit": [
+      "Cisco IOS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційні системи"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Operating Systems as the supporting prerequisite discipline for this course."
+      ]
+    },
+    {
+      "skill_id": "ict_literacy",
+      "skill_label": "Information and Communication Technology Literacy",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "навички використання інформаційних і комунікаційних технологій"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists practical knowledge application and ICT usage skills as course prerequisites."
+      ]
+    },
+    {
+      "skill_id": "command_line_basics",
+      "skill_label": "Command-Line Interface Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Командний рядок управління пристроями CLI"
+      ],
+      "evidence": [
+        "Computer Practicum 3 introduces managing Cisco switches via a direct console command-line interface (CLI), which requires basic familiarity with terminal interaction."
+      ]
+    },
+    {
+      "skill_id": "binary_arithmetic_and_number_systems",
+      "skill_label": "Binary Arithmetic and Number Systems",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Класова IP-адресація",
+        "Безкласова IP-адресація",
+        "IP-адресація версії 6"
+      ],
+      "evidence": [
+        "Lecture 6 and exam questions cover classful/classless IPv4 and IPv6 addressing, which fundamentally depend on binary and hexadecimal notation."
+      ]
+    },
+    {
+      "skill_id": "computer_hardware_basics",
+      "skill_label": "Computer Hardware Basics",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [
+        "Термінальне устаткування",
+        "Узагальнена модель апаратурної реалізації функцій та об'єктів"
+      ],
+      "evidence": [
+        "Lectures 1, 3, and 4 discuss terminal equipment, hardware implementation models, and physical media interfaces."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "osi_and_tcp_ip_architecture",
+      "skill_label": "OSI and TCP/IP Network Architecture",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Еталонна модель OSI",
+        "Стек протоколів ТСР/ІР",
+        "Системний опис мережевої архітектури"
+      ],
+      "evidence": [
+        "Lecture 1, SRS Topic 1, and Exam Questions 1-13 and 41 cover the OSI reference model, layer functions, systemic network architecture models, and the TCP/IP stack."
+      ]
+    },
+    {
+      "skill_id": "network_switching_fundamentals",
+      "skill_label": "Network Switching Fundamentals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Види комутацій в мережах",
+        "Комутація каналів",
+        "Комутація пакетів",
+        "Комутація повідомлень"
+      ],
+      "evidence": [
+        "Lecture 2, SRS Topic 15, and Exam Questions 22-28 detail circuit, packet, message, hybrid, and fast switching as well as datagram vs. virtual circuit delivery."
+      ]
+    },
+    {
+      "skill_id": "physical_transmission_media_and_signaling",
+      "skill_label": "Physical Transmission Media, Coding, and Modulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінії зв'язку",
+        "Кодування і модуляція сигналів в комп'ютерних мережах",
+        "Стандарти кабелів"
+      ],
+      "evidence": [
+        "Lectures 3 and 5 and Exam Questions 14-16 and 19-21 cover UTP, STP, coaxial, and fiber-optic cables, signal modulation methods, and LAN line coding."
+      ]
+    },
+    {
+      "skill_id": "ip_and_mac_addressing",
+      "skill_label": "MAC, IPv4, and IPv6 Addressing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Адресація в сучасних комп'ютерних мережах",
+        "МАС-адреси",
+        "Класова IP-адресація",
+        "Безкласова IP-адресація",
+        "ІР-адресація версії 6"
+      ],
+      "evidence": [
+        "Lecture 6, SRS Topic 4, and Exam Questions 37-40 cover MAC addressing, classful and classless IPv4 addressing, and IPv6 addressing, reinforced in Labs 4-8."
+      ]
+    },
+    {
+      "skill_id": "lan_technologies_ethernet",
+      "skill_label": "Ethernet, Fast Ethernet, and Gigabit Ethernet LAN Technologies",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технологія Ethernet",
+        "Технологія Fast Ethernet та Gigabit Ethernet",
+        "Стандарт IEEE 802.3",
+        "Метод доступу CSMA/CD"
+      ],
+      "evidence": [
+        "Lectures 8 and 9 and Exam Questions 43, 45, 48, and 49 thoroughly cover IEEE 802.3, CSMA/CD, frame formats, 100Base-TX/FX/T4, and 1000Base-X/T specifications."
+      ]
+    },
+    {
+      "skill_id": "legacy_and_ring_lan_technologies",
+      "skill_label": "Token Ring, FDDI, and 100VG-AnyLAN Technologies",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології Token Ring",
+        "Технологія FDDI",
+        "Технологія 100VG - AnyLAN"
+      ],
+      "evidence": [
+        "Lectures 10-12 and Exam Questions 44, 46, and 47 present Token Ring (IEEE 802.5), FDDI ring fault-tolerance/reconfiguration, and 100VG-AnyLAN Demand Priority as lecture-only topics."
+      ]
+    },
+    {
+      "skill_id": "broadband_and_optical_access_networks",
+      "skill_label": "Broadband and Optical Access Networks (xDSL, CaTV, PON/FTTx)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технологія цифрової абонентської лінії (xDSL)",
+        "Технологія кабельного телебачення (CaTV)",
+        "Пасивні оптичні мережі доступу (PON, FTTx)"
+      ],
+      "evidence": [
+        "Lectures 13-15 and Exam Questions 50-54 and 58-59 examine xDSL/ADSL, DSLAM, BRAS, DOCSIS/Euro-DOCSIS cable networks, and PON/FTTB/FTTH architectures conceptually."
+      ]
+    },
+    {
+      "skill_id": "wireless_networking_configuration",
+      "skill_label": "Wireless Access Technologies and Network Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології безпроводового доступу",
+        "Стандарт IEEE 802.11",
+        "Створення та налаштування безпроводової мережі"
+      ],
+      "evidence": [
+        "Lecture 16 covers Wi-Fi (IEEE 802.11), WiMAX, Bluetooth, ZigBee, and WLL, while Lab 9 (4 hours) trains students to build, configure, and analyze wireless network parameters."
+      ]
+    },
+    {
+      "skill_id": "network_simulation_packet_tracer",
+      "skill_label": "Network Topology Modeling and Simulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Введення в програму Cisco Packet Tracer, режим симуляції",
+        "Моделювання мережі з топологією зірка на базі концентратора і комутатора"
+      ],
+      "evidence": [
+        "Computer Practicums 1 and 2 introduce Cisco Packet Tracer simulation mode and star-topology modeling with hubs and switches, which underpins all 9 practical labs."
+      ]
+    },
+    {
+      "skill_id": "cisco_ios_cli_administration",
+      "skill_label": "Cisco IOS CLI Switch and Router Administration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи роботи з мережною операційною системою cisco IOS",
+        "Командний рядок управління пристроями CLI"
+      ],
+      "evidence": [
+        "Computer Practicum 3 trains students to diagnose and configure managed Cisco switches via direct console CLI, and subsequent labs apply Cisco IOS CLI to routers and switches."
+      ]
+    },
+    {
+      "skill_id": "vlan_configuration",
+      "skill_label": "Virtual Local Area Network (VLAN) Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Побудова віртуальних локальних мереж (VLAN)"
+      ],
+      "evidence": [
+        "Computer Practicum 4 is dedicated to learning how to build virtual local area networks (VLANs) in practical tasks."
+      ]
+    },
+    {
+      "skill_id": "dhcp_server_configuration",
+      "skill_label": "DHCP Server Configuration and Diagnostics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налагодження та дослідження роботи протоколу динамічного конфігурування вузлів DHCP у мережі на базі обладнання CISCO"
+      ],
+      "evidence": [
+        "Computer Practicum 5 (4 hours) develops hands-on skills in configuring, monitoring, and diagnosing a DHCP server on a Cisco router and investigating DHCP traffic."
+      ]
+    },
+    {
+      "skill_id": "dynamic_routing_protocols",
+      "skill_label": "Dynamic Routing Configuration (RIP, EIGRP, OSPF)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи маршрутизації",
+        "Вивчення динамічної маршрутизації на протоколах RIP, EIGRP і OSPF"
+      ],
+      "evidence": [
+        "Lecture 7, Exam Questions 29-36, and Computer Practicum 6 (4 hours) cover routing algorithms, metrics, distance-vector vs. link-state principles, and practical RIP, EIGRP, and OSPF setup."
+      ]
+    },
+    {
+      "skill_id": "acl_traffic_filtering",
+      "skill_label": "Access Control List (ACL) Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення списків доступу ACL"
+      ],
+      "evidence": [
+        "Computer Practicum 7 (4 hours) teaches the principles of constructing Access Control Lists (ACLs) and applying them in practical network scenarios."
+      ]
+    },
+    {
+      "skill_id": "nat_configuration",
+      "skill_label": "Static and Dynamic NAT Configuration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Налаштування статичних та динамічних трансляцій мережних адрес (NAT)"
+      ],
+      "evidence": [
+        "Computer Practicum 8 (4 hours) focuses on configuring static and dynamic Network Address Translation (NAT) in practical tasks."
+      ]
+    },
+    {
+      "skill_id": "network_security_fundamentals",
+      "skill_label": "Network Security Fundamentals",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Концепції мережевої безпеки",
+        "Класифікація мережних атак",
+        "Сучасна криптографія",
+        "Особливості безпеки безпроводових мереж"
+      ],
+      "evidence": [
+        "Independent study topics 5-12 cover network security concepts, secure network services, information threats, network attack classification, cryptography, protection tools, and wireless security."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the seven layers of the OSI reference model, the TCP/IP protocol stack, and systemic models of network architecture.",
+      "Differentiate circuit, packet, message, and hybrid switching mechanisms as well as datagram and virtual-circuit transmission.",
+      "Describe physical cable media characteristics (UTP, STP, coaxial, fiber-optic), signal modulation methods, and LAN line coding schemes.",
+      "Compare LAN and access technologies including Ethernet/Fast/Gigabit Ethernet, Token Ring, FDDI, 100VG-AnyLAN, xDSL, DOCSIS CaTV, PON/FTTx, and IEEE 802.11/WiMAX/Bluetooth/ZigBee.",
+      "Explain MAC, classful/classless IPv4, and IPv6 addressing alongside distance-vector and link-state routing principles."
+    ],
+    "practical_implementation": [
+      "Model star-topology and segmented networks in Cisco Packet Tracer using hubs, switches, routers, and wireless equipment.",
+      "Configure managed Cisco switches and routers via console access using Cisco IOS CLI commands.",
+      "Implement VLAN segmentation, router-based DHCP services, and static/dynamic NAT in simulated networks.",
+      "Configure dynamic routing protocols (RIP, EIGRP, OSPF) and Access Control Lists (ACLs) on Cisco network devices.",
+      "Set up and configure wireless local area networks in practical lab scenarios."
+    ],
+    "analysis_validation": [
+      "Use Cisco Packet Tracer simulation mode to inspect packet transmission, switching behavior, and DHCP exchanges.",
+      "Diagnose and monitor operating parameters of managed Cisco switches, DHCP servers, and wireless networks.",
+      "Compare static vs. dynamic routing and evaluate routing metrics and physical media specifications against operational requirements."
+    ],
+    "architecture_design": [
+      "Justify the selection of network structures, transmission media, and LAN/access hardware based on technical characteristics and operating conditions.",
+      "Design logical network segmentation using VLANs, IP addressing schemes, routing protocols, NAT, and ACL filtering policies."
+    ],
+    "research_and_prototyping": [
+      "Prototype and verify multi-device wired and wireless network topologies in a virtual simulation environment prior to physical deployment."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Nine guided computer practicums conducted in Cisco Packet Tracer",
+      "Two-stage lab assessment consisting of an admission task followed by an oral/practical defense",
+      "Mandatory electronic lab report (protocol) submission for credit"
+    ],
+    "expected_artifacts": [
+      "Simulated network models in Cisco Packet Tracer",
+      "Cisco IOS CLI configurations for switches, routers, VLANs, DHCP, routing protocols, ACLs, and NAT",
+      "Structured electronic lab protocols containing screenshots, technical explanations, and conclusions",
+      "Two written modular control work (MKR) assessments covering lecture sections 1 and 2"
+    ],
+    "implementation_tasks": [
+      "Explore Cisco Packet Tracer workspace, devices, links, and simulation/animation modes (Lab 1)",
+      "Model a star-topology network comparing hub and switch behavior (Lab 2)",
+      "Manage and diagnose Cisco switches via console CLI in Cisco IOS (Lab 3)",
+      "Build and verify Virtual Local Area Networks (Lab 4)",
+      "Configure, monitor, and diagnose a DHCP server on a Cisco router (Lab 5)",
+      "Configure and examine dynamic routing with RIP, EIGRP, and OSPF (Lab 6)",
+      "Create and apply Access Control Lists for traffic control (Lab 7)",
+      "Configure static and dynamic Network Address Translation (Lab 8)",
+      "Create, configure, and analyze parameters of a wireless network (Lab 9)"
+    ],
+    "engineering_practices": [
+      "Packet-level network simulation and verification",
+      "CLI-based network device configuration and console diagnostics",
+      "Protocol monitoring and parameter analysis",
+      "Technical documentation with visual verification (screenshots and conclusions)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "operating_systems_basics",
+      "to_id": "cisco_ios_cli_administration",
+      "from_label": "Operating Systems Basics",
+      "to_label": "Cisco IOS CLI Switch and Router Administration",
+      "relation": "supports",
+      "reason": "Prior understanding of operating system concepts supports learning the Cisco IOS network operating system."
+    },
+    {
+      "from_id": "command_line_basics",
+      "to_id": "cisco_ios_cli_administration",
+      "from_label": "Command-Line Interface Basics",
+      "to_label": "Cisco IOS CLI Switch and Router Administration",
+      "relation": "enables",
+      "reason": "Basic terminal literacy enables managing and diagnosing Cisco switches through direct console CLI commands in Lab 3."
+    },
+    {
+      "from_id": "osi_and_tcp_ip_architecture",
+      "to_id": "ip_and_mac_addressing",
+      "from_label": "OSI and TCP/IP Network Architecture",
+      "to_label": "MAC, IPv4, and IPv6 Addressing",
+      "relation": "supports",
+      "reason": "Understanding data-link and network layer responsibilities frames how MAC and IP addresses operate across modern networks."
+    },
+    {
+      "from_id": "osi_and_tcp_ip_architecture",
+      "to_id": "lan_technologies_ethernet",
+      "from_label": "OSI and TCP/IP Network Architecture",
+      "to_label": "Ethernet, Fast Ethernet, and Gigabit Ethernet LAN Technologies",
+      "relation": "supports",
+      "reason": "Physical and data-link layer models underpin Ethernet frame formats, MAC-layer operation, and physical media specifications."
+    },
+    {
+      "from_id": "network_simulation_packet_tracer",
+      "to_id": "vlan_configuration",
+      "from_label": "Network Topology Modeling and Simulation",
+      "to_label": "Virtual Local Area Network (VLAN) Configuration",
+      "relation": "enables",
+      "reason": "Facility with Cisco Packet Tracer topology construction and simulation mode from Labs 1-2 enables building VLAN topologies in Lab 4."
+    },
+    {
+      "from_id": "cisco_ios_cli_administration",
+      "to_id": "vlan_configuration",
+      "from_label": "Cisco IOS CLI Switch and Router Administration",
+      "to_label": "Virtual Local Area Network (VLAN) Configuration",
+      "relation": "enables",
+      "reason": "Cisco IOS switch configuration skills introduced in Lab 3 directly enable configuring VLANs in Lab 4."
+    },
+    {
+      "from_id": "ip_and_mac_addressing",
+      "to_id": "dhcp_server_configuration",
+      "from_label": "MAC, IPv4, and IPv6 Addressing",
+      "to_label": "DHCP Server Configuration and Diagnostics",
+      "relation": "enables",
+      "reason": "Knowledge of IP addressing structures is required to configure and diagnose automated host address allocation via DHCP in Lab 5."
+    },
+    {
+      "from_id": "ip_and_mac_addressing",
+      "to_id": "dynamic_routing_protocols",
+      "from_label": "MAC, IPv4, and IPv6 Addressing",
+      "to_label": "Dynamic Routing Configuration (RIP, EIGRP, OSPF)",
+      "relation": "enables",
+      "reason": "IP subnetting and addressing concepts from Lecture 6 are foundational for configuring RIP, EIGRP, and OSPF routes in Lecture 7 and Lab 6."
+    },
+    {
+      "from_id": "ip_and_mac_addressing",
+      "to_id": "nat_configuration",
+      "from_label": "MAC, IPv4, and IPv6 Addressing",
+      "to_label": "Static and Dynamic NAT Configuration",
+      "relation": "enables",
+      "reason": "Understanding IPv4 addressing enables configuring static and dynamic network address translations in Lab 8."
+    },
+    {
+      "from_id": "cisco_ios_cli_administration",
+      "to_id": "acl_traffic_filtering",
+      "from_label": "Cisco IOS CLI Switch and Router Administration",
+      "to_label": "Access Control List (ACL) Configuration",
+      "relation": "enables",
+      "reason": "Cisco IOS device administration skills enable creating and applying ACL rules in Lab 7."
+    },
+    {
+      "from_id": "acl_traffic_filtering",
+      "to_id": "network_security_fundamentals",
+      "from_label": "Access Control List (ACL) Configuration",
+      "to_label": "Network Security Fundamentals",
+      "relation": "applies_to",
+      "reason": "Practical ACL construction applies core network access control and security principles studied in independent work."
+    },
+    {
+      "from_id": "physical_transmission_media_and_signaling",
+      "to_id": "broadband_and_optical_access_networks",
+      "from_label": "Physical Transmission Media, Coding, and Modulation",
+      "to_label": "Broadband and Optical Access Networks (xDSL, CaTV, PON/FTTx)",
+      "relation": "supports",
+      "reason": "Knowledge of copper, coaxial, and fiber-optic media and modulation techniques supports understanding xDSL, CaTV, and PON access architectures."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How computer networks are structured across OSI and TCP/IP layers, including switching methods, physical media, signal coding/modulation, addressing, and routing algorithms.",
+      "How standard LAN technologies (Ethernet, Fast/Gigabit Ethernet, Token Ring, FDDI, 100VG-AnyLAN) and access networks (xDSL, CaTV, PON/FTTx, Wi-Fi, WiMAX, Bluetooth, ZigBee) operate and differ.",
+      "Core concepts of network security, threat and attack classifications, cryptography basics, and wireless security."
+    ],
+    "what_student_can_build": [
+      "Simulated wired and wireless network topologies in Cisco Packet Tracer using hubs, managed switches, routers, and access points.",
+      "Configured Cisco IOS network setups incorporating VLANs, router-based DHCP servers, dynamic routing (RIP, EIGRP, OSPF), ACL traffic filters, and static/dynamic NAT."
+    ],
+    "what_student_can_apply": [
+      "Cisco IOS CLI commands and Packet Tracer simulation tools to configure, monitor, and diagnose basic enterprise and local networks.",
+      "Technical criteria for selecting appropriate cables, switching/routing approaches, and LAN or access network technologies for practical IT infrastructure scenarios."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course identity, mandatory status, and core scope in computer network construction principles and technologies.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "Дисципліна «Комп'ютерні мережі» є нормативною дисципліною навчального плану бакалаврів з спеціальності «Інформаційні системи та технології»... Предмет навчальної дисципліни принципи побудови ком'ютерних мереж, технології, які використовуються при їх технічній реалізації."
+    },
+    {
+      "claim": "Explicit prerequisites and downstream postrequisite positioning within the curriculum.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "Пререквізити: здатність застосовувати знання у практичних ситуаціях, навички використання інформаційних і комунікаційних технологій. Цей курс базується на таких забезпечуючих дисциплінах: операційні системи. Постреквізити: теорія ймовірності і математична статистика, платформи Інтернет речей, архітектура комп'ютерних систем, роботехнічні системи та комплекси. Частина 1."
+    },
+    {
+      "claim": "Theoretical curriculum covers networking fundamentals, LAN standards, broadband access, and wireless technologies across 16 lectures.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "Розділ 1. Основи комп'ютерних мереж (Теми 1.1-1.7: модель OSI, види комутацій, лінії зв'язку, компоненти, кодування і модуляція, адресація, основи маршрутизації); Розділ 2. Структурна організація локальних мереж і мереж доступу (Теми 2.1-2.9: Ethernet, Fast/Gigabit Ethernet, Token Ring, FDDI, 100VG-AnyLAN, xDSL, CaTV, PON/FTTx, безпроводовий доступ)."
+    },
+    {
+      "claim": "Hands-on technical stack centers on Cisco Packet Tracer and Cisco IOS CLI across 9 computer practicums.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "Комп'ютерний практикум 1-9: Введення в програму Cisco Packet Tracer; топологія зірка; основи роботи з Cisco IOS та CLI; VLAN; DHCP на базі обладнання CISCO; динамічна маршрутизація RIP, EIGRP і OSPF; списки доступу ACL; статичні та динамічні NAT; створення та налаштування безпроводової мережі."
+    },
+    {
+      "claim": "Independent study introduces foundational network security and cryptography topics.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "Самостійна робота студента включає теми: Концепції мережевої безпеки, Ключові елементи захищених мережних служб, Загрози інформації, Класифікація засобів захисту інформації, Класифікація мережних атак, Сучасна криптографія, Програмні засоби захисту інформації, Особливості безпеки безпроводових мереж."
+    },
+    {
+      "claim": "Practical assessment requires two-stage lab defenses and structured electronic reports with screenshots and conclusions.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+      "evidence_text": "завдання комп'ютерних практикумів захищаються у два етапи... бали за виконане завдання враховуються лише за наявності електронного звіту... протокол оформлено відповідно до вимог (структура, наявність скріншотів, пояснень, висновків)."
+    }
+  ],
+  "confidence": "medium"
+}

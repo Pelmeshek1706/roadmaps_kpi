@@ -1,0 +1,294 @@
+{
+  "status": "ok",
+  "course_name": "«Комп’ютерна логіка. Частина 2. Комп’ютерна арифметика»",
+  "course_profile": {
+    "one_sentence_summary": "A foundational hardware engineering course focusing on data representation, computer arithmetic, and the logical synthesis of arithmetic units.",
+    "short_summary": "This course covers the mathematical, algorithmic, and hardware methods for executing arithmetic operations in computers. Students learn to represent data in various numerical systems and formats (fixed and floating-point), design micro-algorithms for multiplication, division, and other operations, and explore hardware acceleration techniques such as matrix multipliers and adder trees.",
+    "discipline_positioning": [
+      "Computer Engineering",
+      "Digital Logic Design",
+      "Computer Architecture"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "digital_logic",
+      "domain_label": "Digital Logic and Hardware",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.85
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems & FPGAs",
+      "score": 0.6
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 15,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a comprehensive official syllabus containing detailed lecture topics, practical lab sessions, and evaluation criteria."
+  },
+  "discipline_tags": [
+    "Computer Arithmetic",
+    "Digital Circuit Design",
+    "Hardware Synthesis"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Numeral Systems",
+      "Machine Codes",
+      "Fixed-Point Numbers",
+      "Floating-Point Numbers",
+      "Binary-Coded Decimal (BCD)"
+    ],
+    "methods_models": [
+      "Two's Complement",
+      "Micro-algorithms",
+      "Matrix Multipliers",
+      "Adder Trees"
+    ],
+    "data_modalities": [
+      "Binary Data",
+      "Digital Signals"
+    ],
+    "problem_types": [
+      "Hardware Synthesis",
+      "Algorithm Optimization",
+      "Error Control"
+    ],
+    "application_domains": [
+      "Computer Systems",
+      "Digital Electronics",
+      "FPGA Design"
+    ],
+    "engineering_aspects": [
+      "Hardware Modeling",
+      "Operational Flowcharting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "FPGA"
+    ],
+    "technologies_inferred_strong": [
+      "Logic Simulators"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "digital_logic_basics",
+      "skill_label": "Digital Logic Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерна логіка. Частина 2"
+      ],
+      "evidence": [
+        "Освітній компонент «Комп'ютерна логіка. Частина 2» є другою складовою частиною дисципліни «Комп'ютерна логіка»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "numeral_system_conversion",
+      "skill_label": "Numeral System Conversion",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення систем числення",
+        "Перетворення чисел із однієї системи числення в іншу"
+      ],
+      "evidence": [
+        "Лекція 3. Перетворення чисел із однієї системи числення в іншу."
+      ]
+    },
+    {
+      "skill_id": "fixed_point_arithmetic_design",
+      "skill_label": "Fixed-Point Arithmetic Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції з фіксованою комою",
+        "додавання та віднімання чисел з фіксованою комою"
+      ],
+      "evidence": [
+        "Розділ 3. Операції з фіксованою комою. Алгоритми зсуву, додавання та віднімання чисел з фіксованою комою."
+      ]
+    },
+    {
+      "skill_id": "floating_point_arithmetic_design",
+      "skill_label": "Floating-Point Arithmetic Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операції з плаваючою комою"
+      ],
+      "evidence": [
+        "Розділ 4. Операції з плаваючою комою. Виконання операцій множення та ділення чисел з плаваючою комою."
+      ]
+    },
+    {
+      "skill_id": "hardware_acceleration_techniques",
+      "skill_label": "Hardware Acceleration Techniques",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Способи прискорення операцій",
+        "Матричні схеми множення",
+        "дерева суматорів"
+      ],
+      "evidence": [
+        "Лекція 10. Логічні та апаратні методи прискорення основних операцій. Одночасна обробка групи розрядів. Матричні схеми множення, дерева суматорів."
+      ]
+    },
+    {
+      "skill_id": "bcd_arithmetic",
+      "skill_label": "Binary-Coded Decimal (BCD) Arithmetic",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Двійково-десяткові коди (ДДК)",
+        "Операції у десятковій системі числення"
+      ],
+      "evidence": [
+        "Лекція 15... Арифметичні операції у десятковій системі числення. Двійково-десяткові коди."
+      ]
+    },
+    {
+      "skill_id": "digital_circuit_synthesis",
+      "skill_label": "Digital Circuit Synthesis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "синтезу арифметичних пристроїв",
+        "ПЛІС"
+      ],
+      "evidence": [
+        "застосуванні методів синтезу арифметичних пристроїв, освоїти сучасні технології їх розроблення, в тому числі, на базі програмованих логічних інтегральних схем (ПЛІС)."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the principles of positional and non-positional numeral systems.",
+      "Explain how computers represent fixed-point and floating-point data, including machine codes (direct, inverse, and two's complement).",
+      "Understand the algorithmic limitations and error generation (loss of significance, rounding errors) during arithmetic operations."
+    ],
+    "practical_implementation": [
+      "Convert numbers between different numerical bases and binary-coded formats.",
+      "Execute manual and emulated micro-algorithms for addition, subtraction, multiplication, and division."
+    ],
+    "analysis_validation": [
+      "Evaluate the precision and range limits of different hardware data formats.",
+      "Analyze methods for hardware error detection and operational control."
+    ],
+    "architecture_design": [
+      "Design operational schemas for arithmetic logic units.",
+      "Synthesize structural and functional schemas to accelerate operations (e.g., matrix multipliers)."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer-based modeling and emulation",
+      "Written colloquiums for lab admission",
+      "Defense of theoretical and practical results"
+    ],
+    "expected_artifacts": [
+      "Functional and operational schemas",
+      "Laboratory reports",
+      "Emulation result tables/graphs"
+    ],
+    "implementation_tasks": [
+      "Designing devices for multiplication and division",
+      "Investigating floating-point and fixed-point operations in software emulators",
+      "Building operational schemas for binary-coded decimal systems"
+    ],
+    "engineering_practices": [
+      "Micro-operation flowcharting",
+      "Hardware emulation and debugging",
+      "Circuit synthesis"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "numeral_system_conversion",
+      "to_id": "fixed_point_arithmetic_design",
+      "from_label": "Numeral System Conversion",
+      "to_label": "Fixed-Point Arithmetic Design",
+      "relation": "enables",
+      "reason": "Understanding how numbers are encoded into machine codes is a prerequisite for designing arithmetic units that process them."
+    },
+    {
+      "from_id": "fixed_point_arithmetic_design",
+      "to_id": "floating_point_arithmetic_design",
+      "from_label": "Fixed-Point Arithmetic Design",
+      "to_label": "Floating-Point Arithmetic Design",
+      "relation": "supports",
+      "reason": "Floating-point operations rely internally on fixed-point logic for processing the mantissa and exponent."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How central processing units represent and manipulate numbers internally."
+    ],
+    "what_student_can_build": [
+      "Operational algorithms and functional schemas for custom arithmetic hardware."
+    ],
+    "what_student_can_apply": [
+      "Optimization strategies, like parallel computation and specific encoding, to speed up digital hardware."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course covers fixed and floating-point arithmetic hardware design.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна логіка. Частина 2.pdf",
+      "evidence_text": "Розділ 3. Операції з фіксованою комою... Розділ 4. Операції з плаваючою комою... предмет вивчання є математичні, алгоритмічні та апаратні методи виконання арифметичних операцій"
+    },
+    {
+      "claim": "The course involves designing algorithms and schemas for arithmetic units and potentially deploying to FPGAs.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна логіка. Частина 2.pdf",
+      "evidence_text": "освоїти сучасні технології їх розроблення, в тому числі, на базі програмованих логічних інтегральних схем (ПЛІС)."
+    },
+    {
+      "claim": "Practical labs involve computer-based emulation and modeling.",
+      "source_type": "syllabus",
+      "source_title": "Комп’ютерна логіка. Частина 2.pdf",
+      "evidence_text": "Практичні заняття виконуються з використованням моделюючих систем на комп'ютерах... коректність функціонування розроблених моделей на програмному емуляторі"
+    }
+  ],
+  "confidence": "high"
+}

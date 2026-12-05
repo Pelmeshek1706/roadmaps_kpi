@@ -1,0 +1,37 @@
+{
+  "status": "ok",
+  "course_name": "Практична електроніка",
+  "discipline_tags": [
+    "Analog Electronics",
+    "Digital Electronics",
+    "Pulse Electronics",
+    "Circuit Design",
+    "Electronic Device Modeling",
+    "Signal Converters",
+    "Boolean Algebra"
+  ],
+  "technology_tags_explicit": [
+    "Arduino",
+    "FPGA",
+    "AD571",
+    "MAX154",
+    "AD7520",
+    "MAX506"
+  ],
+  "technology_tags_inferred": [
+    "MicroCap",
+    "Wokwi"
+  ],
+  "prerequisite_tags": [
+    "Computer Fundamentals",
+    "Computer Architecture"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers analog, pulse, and digital electronic devices, including operational amplifiers, transistors, logic gates, and ADC/DAC converters. [cite: 26, 68, 69]",
+    "Laboratory works explicitly mention 'Реалізація транзисторних ключів для Arduino' (Realization of transistor switches for Arduino) and 'Реалізація аналогового компаратора на базі Arduino' (Realization of an analog comparator based on Arduino). [cite: 78, 79]",
+    "The competencies section mentions designing on modern element bases like FPGA (ПЛІС). [cite: 16]",
+    "The syllabus names specific chips like AD571, MAX154, AD7520, and MAX506 for ADC/DAC calculations. [cite: 306, 307, 309]",
+    "Explicit prerequisites listed: ability to use a computer (Computer Fundamentals) and knowledge of computer architecture. [cite: 28]"
+  ]
+}

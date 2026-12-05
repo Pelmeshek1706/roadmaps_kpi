@@ -1,0 +1,429 @@
+{
+  "status": "ok",
+  "course_name": "Теорія ймовірностей",
+  "course_profile": {
+    "one_sentence_summary": "Second-year course on probability theory, mathematical statistics, random processes, queueing theory and information theory, applied to performance, reliability and data analysis tasks in computer systems and software.",
+    "short_summary": "Part 1 covers probability axioms and classical, geometric and statistical definitions, total probability and Bayes formula, Bernoulli trials with Poisson and Moivre-Laplace approximations, discrete and continuous random variables and their distributions and moments, the normal law and the central limit theorem, systems of random variables with covariance and correlation, functions of random variables, goodness-of-fit and homogeneity tests (Kolmogorov, Wilcoxon and others), linear and nonlinear regression, and statistical decision making with type I and II errors. Part 2 covers event flows (Poisson, Erlang), discrete and continuous Markov processes with transient and stationary characteristics, elements of queueing theory (queue length and delay, M/M/1), and information quantity, entropy and optimal data coding. Students also program the generation of random events and variables with given distributions.",
+    "discipline_positioning": [
+      "Normative 2nd-year autumn mathematics course taught by the department of Computer Engineering for the 121/F2 software engineering programme",
+      "Builds on Mathematical Analysis, Linear Algebra and Discrete Mathematics; supports Software Engineering Components (modeling, quality and testing), Software Security, Agile methods, Risk and Quality Management, Game Development, Complex Systems Design and Artificial Intelligence"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "probability_statistics", "domain_label": "Probability Theory and Mathematical Statistics", "score": 0.95 },
+    { "domain_id": "stochastic_processes", "domain_label": "Random Processes and Queueing Theory", "score": 0.6 },
+    { "domain_id": "information_theory", "domain_label": "Information Theory", "score": 0.25 },
+    { "domain_id": "performance_reliability", "domain_label": "Performance and Reliability Analysis of Computer Systems", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "ОТ department syllabus (lecturer O. P. Markovskyi), 2nd year autumn, header still names specialty 121 'Програмна інженерія' (older OP wording). Detailed: topic list, 18 lectures with self-study tasks and 9 practicals. Some long lines in the .doc conversion were cut; lecture presentations (amodm.pp.ua) were not analysed. An English version of the syllabus is also in the folder."
+  },
+  "discipline_tags": [
+    "Probability Theory",
+    "Mathematical Statistics",
+    "Random Processes",
+    "Markov Chains",
+    "Queueing Theory",
+    "Information Theory",
+    "Regression Analysis",
+    "Statistical Decision Making"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "probability axioms",
+      "classical, geometric and statistical probability",
+      "conditional probability",
+      "total probability and Bayes formula",
+      "Bernoulli trials",
+      "discrete and continuous random variables",
+      "distribution function and density",
+      "expectation and variance",
+      "normal, exponential, binomial and Poisson distributions",
+      "central limit theorem",
+      "systems of random variables",
+      "covariance and correlation",
+      "functions of random variables",
+      "event flows",
+      "Markov processes",
+      "stationary probabilities",
+      "ergodicity",
+      "entropy and information quantity"
+    ],
+    "methods_models": [
+      "combinatorics of selection and partition",
+      "Poisson and Moivre-Laplace approximations",
+      "Laplace function",
+      "Kolmogorov and Wilcoxon goodness-of-fit and homogeneity tests",
+      "linear and nonlinear regression",
+      "multivariate linear regression",
+      "type I and type II errors",
+      "Poisson and Erlang flows",
+      "M/M/1 queueing model",
+      "optimal data coding"
+    ],
+    "data_modalities": [
+      "measurement data",
+      "random samples",
+      "time series of events"
+    ],
+    "problem_types": [
+      "computing event probabilities",
+      "estimating parameters of distributions",
+      "testing distribution hypotheses",
+      "building prediction models",
+      "decision making under uncertainty",
+      "estimating queue length and delay",
+      "reliability estimation of components",
+      "random number generation with a given distribution"
+    ],
+    "application_domains": [
+      "performance analysis of software and computer systems",
+      "reliability of hardware components",
+      "hardware and software diagnostics",
+      "pattern recognition",
+      "data compression"
+    ],
+    "engineering_aspects": [
+      "programmatic generation of random events and variables",
+      "computer modeling of random processes"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["Mathcad"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "indefinite_integration",
+      "skill_label": "Integration techniques",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ЗО 10 “Математичний аналіз”"],
+      "evidence": ["Prerequisites section; densities and moments of continuous random variables need integrals"]
+    },
+    {
+      "skill_id": "definite_integration_applications",
+      "skill_label": "Definite integrals and their applications",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ЗО 10 “Математичний аналіз”"],
+      "evidence": ["Prerequisites section; distribution functions are definite integrals of densities"]
+    },
+    {
+      "skill_id": "multiple_integrals",
+      "skill_label": "Double integrals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Joint distributions of systems of random variables (Topic 1.6)"]
+    },
+    {
+      "skill_id": "differential_calculus_single_variable",
+      "skill_label": "Differential calculus of one variable",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ЗО 10 “Математичний аналіз”"],
+      "evidence": ["Prerequisites section; density as derivative of distribution function"]
+    },
+    {
+      "skill_id": "numeric_series_convergence",
+      "skill_label": "Numeric series",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Moments of discrete distributions are computed as series"]
+    },
+    {
+      "skill_id": "linear_systems_solving",
+      "skill_label": "Solving systems of linear equations",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ЗО 11 “Лінійна алгебра”", "з використанням еквівалентних систем л[інійних рівнянь]"],
+      "evidence": ["Prerequisites section; stationary probabilities of Markov processes (lecture 15)"]
+    },
+    {
+      "skill_id": "matrix_algebra",
+      "skill_label": "Matrix algebra",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ЗО 11 “Лінійна алгебра”"],
+      "evidence": ["Prerequisites section; transition matrices and multivariate regression"]
+    },
+    {
+      "skill_id": "set_theory",
+      "skill_label": "Set theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ЗО 13 “Компютерна дискретна математика”"],
+      "evidence": ["Prerequisites section; events are treated as sets"]
+    },
+    {
+      "skill_id": "combinatorics_basics",
+      "skill_label": "Basic combinatorics (permutations, combinations)",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Комбінаторика вибору та комбінаторика розбиття", "Використання комбінаторики для визначення кількості варіантів"],
+      "evidence": ["Lecture 1 self-study", "Practical 1"]
+    },
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "Basic programming skills",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Learning outcomes require writing programs for random-variable generation and stochastic calculations"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "probability_theory_basics",
+      "skill_label": "Probability of events: axioms, classical/geometric definitions, total probability, Bayes formula, Bernoulli trials",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Класичний, геометричний та статистичний способи визначення ймовірності", "формули Бейеса", "формула Бернуллі"],
+      "evidence": ["Topics 1.1-1.2", "Lectures 1-3", "Practicals 1-2"]
+    },
+    {
+      "skill_id": "random_variables_distributions",
+      "skill_label": "Discrete and continuous random variables, distribution laws and numerical characteristics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Дискретні випадкові величини", "Щільність розподілу, інтегральна функція розподілу. Числові характеристики"],
+      "evidence": ["Topics 1.3-1.4", "Lectures 4-5"]
+    },
+    {
+      "skill_id": "limit_theorems",
+      "skill_label": "Normal distribution, central limit theorem and Moivre-Laplace theorem",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Центральна гранична теорема", "Теорема Муавра-Лапласа"],
+      "evidence": ["Topic 1.5", "Lectures 6-7", "Practical 3"]
+    },
+    {
+      "skill_id": "multivariate_random_variables",
+      "skill_label": "Systems of random variables, dependence, covariance and correlation, functions of random variables",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Системи випадкових величин. Залежні та незалежні випадкові величини. Коваріація та кореляція", "Функції випадкових величин"],
+      "evidence": ["Topics 1.6-1.7", "Lectures 8-9", "Practical 4"]
+    },
+    {
+      "skill_id": "statistical_estimation",
+      "skill_label": "Processing measurement results: estimating characteristics of random variables and reliability of estimates",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["оброблювати результати вимірювань, отримувати оцінки характеристик випадкових величин", "визначати оцінки достовірності вимірювань"],
+      "evidence": ["Learning outcomes"]
+    },
+    {
+      "skill_id": "statistical_hypothesis_testing",
+      "skill_label": "Goodness-of-fit and homogeneity tests for distributions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Оцінка достовірності гіпотез щодо закону розподілу випадкової величини. Методики Колмогорова, Вількоксона"],
+      "evidence": ["Topic 1.8", "Lecture 10"]
+    },
+    {
+      "skill_id": "regression_correlation_analysis",
+      "skill_label": "Correlation and regression analysis, linear and nonlinear prediction models",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Кореляційний та регресійний аналіз", "Лінійна та нелінійна регресія"],
+      "evidence": ["Topic 1.9", "Lecture 11", "Practical 5"]
+    },
+    {
+      "skill_id": "statistical_decision_making",
+      "skill_label": "Statistical decision making under uncertainty, type I and II errors",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Методи прийняття рішення в умовах невизначеності. Похибки прийняття рішення першого та другого роду"],
+      "evidence": ["Topic 1.10", "Lectures 12-13", "Practical 6"]
+    },
+    {
+      "skill_id": "random_number_generation",
+      "skill_label": "Programmatic generation of random events and random variables with a given distribution",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["методи програмної генерації випадкових подій, дискретних та неперервних випадкових величин з заданим законом розподілу"],
+      "evidence": ["Course subject", "Learning outcomes", "Lecture 4 self-study"]
+    },
+    {
+      "skill_id": "markov_processes",
+      "skill_label": "Discrete and continuous Markov processes: transient behaviour and stationary probabilities",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Дискретні та неперервні випадкові процеси Маркова", "методики обчислення стаціонарних ймовірностей"],
+      "evidence": ["Topic 2.2", "Lectures 15-16"]
+    },
+    {
+      "skill_id": "queueing_theory",
+      "skill_label": "Event flows and queueing models (Poisson/Erlang flows, M/M/1 queue length and delay)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Потоки подій", "Елементи теорії масового обслуговування", "СМО типу ММ1"],
+      "evidence": ["Topics 2.1, 2.3", "Lectures 14, 17", "Practicals 7-8"]
+    },
+    {
+      "skill_id": "information_theory_entropy",
+      "skill_label": "Information quantity, entropy and optimal data coding",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Визначання кількості інформації та ентропії. Оптимізація кодування даних"],
+      "evidence": ["Topic 2.4", "Lecture 18", "Practical 9"]
+    },
+    {
+      "skill_id": "performance_reliability_estimation",
+      "skill_label": "Applying probabilistic models to estimate performance and reliability of software and hardware components",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["розрахунку характе­ристик швидкодії та надійності програмних компонент", "Експоненційний закон розподілу, його застосу­вання для оцінки надійності"],
+      "evidence": ["Learning outcomes", "Lecture 5 self-study"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "State probability axioms and the main theorems of probability theory",
+      "Describe discrete and continuous distributions and their characteristics",
+      "Explain the central limit theorem and its practical use",
+      "Explain Markov processes, event flows and basic queueing models",
+      "Define information quantity and entropy"
+    ],
+    "practical_implementation": [
+      "Compute probabilities of events using combinatorics, total probability and Bayes formula",
+      "Calculate characteristics of random variables and their systems",
+      "Write programs that generate random variables with given distributions"
+    ],
+    "analysis_validation": [
+      "Estimate characteristics from measurements and assess their reliability",
+      "Test whether data fit a theoretical distribution and whether samples are homogeneous",
+      "Build regression models and make statistical decisions with controlled error rates",
+      "Compute stationary probabilities of Markov processes and queue characteristics of program execution"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Build probabilistic models of components and processes of computer systems"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 practical sessions on problem solving",
+      "Two control works"
+    ],
+    "expected_artifacts": [
+      "Solved practical problem sets"
+    ],
+    "implementation_tasks": [
+      "Probability calculations with combinatorics",
+      "Bayes formula applications",
+      "Normal distribution calculations",
+      "Covariance and correlation of random variable systems",
+      "Linear and nonlinear prediction models",
+      "Statistical decision making",
+      "Poisson flow analysis",
+      "Queue length and delay calculation",
+      "Entropy calculation and optimal coding"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "set_theory", "to_id": "probability_theory_basics", "from_label": "Set theory", "to_label": "Probability basics", "relation": "enables", "reason": "Events are modelled as sets" },
+    { "from_id": "combinatorics_basics", "to_id": "probability_theory_basics", "from_label": "Combinatorics", "to_label": "Probability basics", "relation": "enables", "reason": "Classical probability counts outcomes" },
+    { "from_id": "definite_integration_applications", "to_id": "random_variables_distributions", "from_label": "Definite integrals", "to_label": "Random variables", "relation": "enables", "reason": "Distribution functions and moments of continuous variables are integrals" },
+    { "from_id": "multiple_integrals", "to_id": "multivariate_random_variables", "from_label": "Multiple integrals", "to_label": "Systems of random variables", "relation": "enables", "reason": "Joint densities are integrated over regions" },
+    { "from_id": "random_variables_distributions", "to_id": "limit_theorems", "from_label": "Random variables", "to_label": "Limit theorems", "relation": "enables", "reason": "Limit theorems describe sums of random variables" },
+    { "from_id": "random_variables_distributions", "to_id": "statistical_hypothesis_testing", "from_label": "Random variables", "to_label": "Hypothesis testing", "relation": "enables", "reason": "Data are tested against theoretical distributions" },
+    { "from_id": "multivariate_random_variables", "to_id": "regression_correlation_analysis", "from_label": "Systems of random variables", "to_label": "Regression analysis", "relation": "enables", "reason": "Regression builds on covariance and correlation" },
+    { "from_id": "statistical_hypothesis_testing", "to_id": "statistical_decision_making", "from_label": "Hypothesis testing", "to_label": "Statistical decision making", "relation": "supports", "reason": "Both use error probabilities of type I and II" },
+    { "from_id": "linear_systems_solving", "to_id": "markov_processes", "from_label": "Linear systems", "to_label": "Markov processes", "relation": "enables", "reason": "Stationary probabilities are found from linear equation systems" },
+    { "from_id": "markov_processes", "to_id": "queueing_theory", "from_label": "Markov processes", "to_label": "Queueing theory", "relation": "enables", "reason": "Queueing models are birth-death Markov processes" },
+    { "from_id": "random_variables_distributions", "to_id": "random_number_generation", "from_label": "Random variables", "to_label": "Random number generation", "relation": "applies_to", "reason": "Generators reproduce given distribution laws" },
+    { "from_id": "queueing_theory", "to_id": "performance_reliability_estimation", "from_label": "Queueing theory", "to_label": "Performance and reliability estimation", "relation": "applies_to", "reason": "Queue characteristics estimate delays in program execution" },
+    { "from_id": "probability_theory_basics", "to_id": "information_theory_entropy", "from_label": "Probability basics", "to_label": "Information theory", "relation": "enables", "reason": "Entropy is defined through probabilities" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How randomness is modelled with events, random variables and processes",
+      "How statistical tests and regression turn measurements into conclusions",
+      "How queues and Markov models describe computer system behaviour"
+    ],
+    "what_student_can_build": [
+      "Random-variable generators with a given distribution",
+      "Simple regression-based prediction models"
+    ],
+    "what_student_can_apply": [
+      "Probabilistic estimates of performance and reliability of software components",
+      "Statistical decision making in diagnostics and testing",
+      "Entropy-based reasoning about data coding and compression"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course has two parts: probability theory and random processes", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "1. Теорія ймовірностей. 2. Теорія випадкових процесів." },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "ЗО 10 “Математичний аналіз” ЗО 11 “Лінійна алгебра” ЗО 13 “Компютерна дискретна математика”" },
+    { "claim": "Postrequisites include software quality and testing", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "Компоненти програмної інженерії. Частина 4. Якість та тестування програмного забезпечення" },
+    { "claim": "Random variable generation", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "методи програмної генерації випадкових подій, дискретних та неперервних випадкових величин з заданим законом розподілу" },
+    { "claim": "Hypothesis tests", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "Методики Колмогорова, Вількоксона" },
+    { "claim": "Queueing theory", "source_type": "lecture", "source_title": "Теорія ймовірностей, силабус ОТ — лекція 17", "evidence_text": "середньої довжини черги, часу затримки в системі" }
+  ],
+  "confidence": "high"
+}

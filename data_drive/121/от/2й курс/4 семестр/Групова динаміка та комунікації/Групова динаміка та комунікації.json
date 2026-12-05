@@ -1,0 +1,315 @@
+{
+  "status": "ok",
+  "course_name": "Групова динаміка та комунікації",
+  "course_profile": {
+    "one_sentence_summary": "Second-year soft-skills course for software engineers on professional and team communication, career preparation, group dynamics and team formation, Agile/Scrum project management and planning, project documentation and public presentation of a team project.",
+    "short_summary": "Part 1 covers communication in a professional context: soft and hard skills and employer requirements, CV and portfolio, oral and written business communication, interviews with recruiters, communication in teams and organizations, interpersonal communication, emotions and conflicts, business meetings and ethics, and digital communication tools. Part 2 covers group dynamics: project management methodologies and Agile principles, Scrum and other team management tools, team formation models and task distribution, psychology of group development, short- and long-term planning and estimation, business models and product life-cycle risks, product and team analysis, and public product presentation. Eight practicals end with a team project, its technical specification, documentation and presentation.",
+    "discipline_positioning": [
+      "Normative 2nd-year spring course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "Basis for Risk and Quality Management of Projects, Agile methods, Pre-diploma Practice and Diploma Project"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "professional_communication", "domain_label": "Professional and Team Communication", "score": 0.85 },
+    { "domain_id": "project_management", "domain_label": "Agile Project Management", "score": 0.55 },
+    { "domain_id": "career_development", "domain_label": "Career Development", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus 2026 for OP 'Інженерія програмного забезпечення комп'ютерних систем' (F2), 2nd year spring. Medium detail: topic list in 2 sections, 8 practicals and self-study plan; no per-lecture breakdown."
+  },
+  "discipline_tags": [
+    "Team Communication",
+    "Group Dynamics",
+    "Agile",
+    "Scrum",
+    "Project Management",
+    "Soft Skills",
+    "Presentation Skills",
+    "Career Preparation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "soft and hard skills",
+      "oral and written business communication",
+      "group in social psychology",
+      "organizational communication types",
+      "interpersonal communication and conflicts",
+      "business ethics",
+      "Agile principles",
+      "team formation and evolution",
+      "group development",
+      "business model",
+      "product life cycle risks"
+    ],
+    "methods_models": [
+      "Scrum",
+      "task distribution in a team",
+      "short- and long-term planning",
+      "project duration estimation",
+      "team interaction models",
+      "presentation techniques"
+    ],
+    "data_modalities": [
+      "CVs and portfolios",
+      "project documentation",
+      "presentations"
+    ],
+    "problem_types": [
+      "preparing for job interviews",
+      "forming and organizing a project team",
+      "planning and presenting a software project"
+    ],
+    "application_domains": [
+      "IT companies"
+    ],
+    "engineering_aspects": [
+      "technical specification and project documentation",
+      "digital tools for team collaboration"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Microsoft Word", "Google Docs"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["Microsoft Imagine Academy"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "business_document_writing",
+      "skill_label": "Business document writing in Ukrainian",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Українська мова за професійним спрямуванням»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "presentation_skills",
+      "skill_label": "Basic presentation skills",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Українська мова за професійним спрямуванням»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "english_communication_b1plus",
+      "skill_label": "Communication in English",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Практичний курс іноземної мови. Частина 1»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "software_lifecycle_modeling",
+      "skill_label": "Software life-cycle and development approaches",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Компоненти програмної інженерії. Частина 1»"],
+      "evidence": ["Prerequisites section; Agile is placed among development methodologies"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Основи програмування. Частина 1»", "«Основи програмування. Частина 2»"],
+      "evidence": ["Prerequisites section; team project designs an application"]
+    },
+    {
+      "skill_id": "critical_thinking_argumentation",
+      "skill_label": "Argued discussion",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Філософські основи наукового пізнання»"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "professional_communication",
+      "skill_label": "Oral and written business communication with colleagues and business ethics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Усна та письмова ділові комунікації", "Ділові зустрічі. Етика ділових відносин", "ефективної усної та письмової комунікації з колегами"],
+      "evidence": ["Topics 1.4, 1.7", "Competences"]
+    },
+    {
+      "skill_id": "teamwork_and_group_dynamics",
+      "skill_label": "Working in a team: group roles, development stages, interpersonal communication and conflict handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Формування команди, її моделі, еволюція", "Психологічні аспекти та концепція групового розвитку", "Конфлікти у спілкуванні"],
+      "evidence": ["Topics 1.5-1.6, 2.3-2.4", "Practical 4"]
+    },
+    {
+      "skill_id": "agile_scrum",
+      "skill_label": "Agile principles and Scrum in team software projects",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Методології управління розробкою проекта. Принципи “Agile”", "Методологія “Scrum”", "взаємодіяти в команді, базуючись на методології Agile та Scrum"],
+      "evidence": ["Topics 2.1-2.2", "Practical 6"]
+    },
+    {
+      "skill_id": "project_planning_estimation",
+      "skill_label": "Planning a software project, distributing tasks and estimating duration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Коротко- та довгострокове планування. Оцінка терміну реалізації проекту", "Розподіл задач серед членів команди", "уміння планувати розробку програмного проєкту"],
+      "evidence": ["Topics 2.3, 2.5", "Learning outcomes"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Writing a technical specification and project documentation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Розробка технічного завдання та документації проєкту", "розробляти документацію"],
+      "evidence": ["Practical 5", "Learning outcomes"]
+    },
+    {
+      "skill_id": "presentation_skills",
+      "skill_label": "Public presentation and defence of a team project",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Публічне представлення продукту. Методи підвищення ефективності презентації", "досвід відстоювання власних рішень у професійній дискусії"],
+      "evidence": ["Topics 2.7-2.8", "Practical 8"]
+    },
+    {
+      "skill_id": "career_preparation",
+      "skill_label": "Preparing a CV and portfolio and passing job interviews",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Резюме та портфоліо", "Ведення бесіди з рекрутером. Очна та онлайн співбесіди"],
+      "evidence": ["Topics 1.2-1.4", "Practical 3"]
+    },
+    {
+      "skill_id": "digital_collaboration_tools",
+      "skill_label": "Choosing and using digital communication and collaboration tools",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Цифрові інструменти сучасної комунікації", "класифікація та призначення цифрових інструментів комунікації"],
+      "evidence": ["Topic 1.8", "Practicals 1-2"]
+    },
+    {
+      "skill_id": "business_model_basics",
+      "skill_label": "Basics of product business models and life-cycle risks",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Побудова бізнес моделі. Цикли реалізації продукту, їх ризики"],
+      "evidence": ["Topic 2.6"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain concepts of group dynamics and types of organizational communication",
+      "Describe Agile principles and the Scrum framework",
+      "Describe stages of team development and sources of conflict"
+    ],
+    "practical_implementation": [
+      "Prepare a CV, portfolio and an interview",
+      "Write a technical specification and documentation for a team project",
+      "Use digital tools for team communication"
+    ],
+    "analysis_validation": [
+      "Analyse a product and the team's work",
+      "Defend own decisions in a professional discussion"
+    ],
+    "architecture_design": [
+      "Plan development of a software project and distribute tasks in a team"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "8 practicals ending in a team project",
+      "Team presentation of the project"
+    ],
+    "expected_artifacts": [
+      "CV and portfolio",
+      "Technical specification and project documentation",
+      "Team project presentation"
+    ],
+    "implementation_tasks": [
+      "Team formation and interaction models",
+      "Agile-based application design",
+      "Group project preparation",
+      "Project presentation"
+    ],
+    "engineering_practices": [
+      "Scrum team process",
+      "Written project documentation"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "professional_communication", "to_id": "teamwork_and_group_dynamics", "from_label": "Professional communication", "to_label": "Teamwork and group dynamics", "relation": "enables", "reason": "Team interaction relies on communication skills" },
+    { "from_id": "teamwork_and_group_dynamics", "to_id": "agile_scrum", "from_label": "Teamwork", "to_label": "Agile and Scrum", "relation": "supports", "reason": "Scrum organizes a self-managing team" },
+    { "from_id": "software_lifecycle_modeling", "to_id": "agile_scrum", "from_label": "Software life cycle", "to_label": "Agile and Scrum", "relation": "enables", "reason": "Agile is one of the life-cycle approaches" },
+    { "from_id": "agile_scrum", "to_id": "project_planning_estimation", "from_label": "Agile and Scrum", "to_label": "Project planning", "relation": "supports", "reason": "Planning is done in iterations" },
+    { "from_id": "project_planning_estimation", "to_id": "technical_documentation", "from_label": "Project planning", "to_label": "Technical documentation", "relation": "supports", "reason": "Plan feeds the technical specification" },
+    { "from_id": "business_document_writing", "to_id": "technical_documentation", "from_label": "Business writing", "to_label": "Technical documentation", "relation": "supports", "reason": "Documents follow business writing norms" },
+    { "from_id": "technical_documentation", "to_id": "presentation_skills", "from_label": "Technical documentation", "to_label": "Presentation", "relation": "culminates_in", "reason": "The project ends with a public presentation" },
+    { "from_id": "professional_communication", "to_id": "career_preparation", "from_label": "Professional communication", "to_label": "Career preparation", "relation": "applies_to", "reason": "Interview and CV skills apply communication norms" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How teams form and develop and why conflicts appear",
+      "How Agile and Scrum organize team software work"
+    ],
+    "what_student_can_build": [
+      "A CV and portfolio",
+      "Documentation and a presentation of a team project"
+    ],
+    "what_student_can_apply": [
+      "Scrum practices and planning in student team projects",
+      "Professional communication with colleagues and recruiters"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "навичок комунікації та взаємодії в робочому колективі" },
+    { "claim": "Agile and Scrum", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "взаємодіяти в команді, базуючись на методології Agile та Scrum" },
+    { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "«Управління ризиками та якістю проектів», «Переддипломна практика», «Дипломне проєктування»" },
+    { "claim": "Practical on technical specification", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "Розробка технічного завдання та документації проєкту" }
+  ],
+  "confidence": "high"
+}

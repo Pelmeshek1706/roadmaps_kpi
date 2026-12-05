@@ -1,0 +1,342 @@
+{
+  "status": "ok",
+  "course_name": "Основи програмування. Частина 1. Базові конструкції",
+  "course_profile": {
+    "one_sentence_summary": "First-semester procedural programming course in C covering data types, control flow, character I/O, functions and recursion, pointers and arrays, strings, program organization, file I/O, dynamic memory and structures, practised in 12 labs.",
+    "short_summary": "The course teaches fundamentals of procedural programming in C with the GCC compiler: data types and expressions, loops and branching, character input/output with validation and menus, simple and user-defined functions including recursion (Towers of Hanoi), pointers and pointer arithmetic with arrays and multidimensional arrays, pointer-based sorting, function pointers, strings and string library functions, storage classes and scope, command-line arguments and text/binary file I/O, dynamic memory allocation with malloc/free and memory leaks, and structures, unions and enums. NOTE: this syllabus is from the Department of Software Engineering in Energy (ІПЗЕ), used as a substitute because the ОТ syllabus for this component was not available.",
+    "discipline_positioning": [
+      "First part of the two-part 'Programming Fundamentals' course in the first year of an F2 bachelor programme",
+      "Base for databases, software engineering components and the programming coursework"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "programming_fundamentals", "domain_label": "Programming Fundamentals", "score": 0.95 },
+    { "domain_id": "systems_programming", "domain_label": "Systems Programming (C)", "score": 0.6 },
+    { "domain_id": "algorithms_and_data_structures", "domain_label": "Algorithms and Data Structures", "score": 0.25 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: 2025 syllabus of the ІПЗЕ department for OP 'Інженерія програмного забезпечення інтелектуальних кібер-фізичних систем в енергетиці' (F2), not the ОТ syllabus for 'Інженерія програмного забезпечення комп'ютерних систем'. Course title, credits and semester match the ОТ programme component ПО 02.1, but content may differ; note that the ОТ Part 2 is taught in JavaScript/Node.js. Contains 15 lecture topics, 7 practicals and 12 lab titles."
+  },
+  "discipline_tags": [
+    "Programming Fundamentals",
+    "C Programming",
+    "Procedural Programming",
+    "Pointers and Memory",
+    "File I/O"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "data types",
+      "expressions and operators",
+      "loops and branching",
+      "functions and return values",
+      "recursion",
+      "pointers and addresses",
+      "pointer to pointer",
+      "function pointers",
+      "strings",
+      "storage classes and scope",
+      "dynamic memory",
+      "memory leaks",
+      "structures, unions, enums",
+      "Big O notation"
+    ],
+    "methods_models": [
+      "procedural decomposition",
+      "input validation",
+      "pseudocode",
+      "pointer-based sorting"
+    ],
+    "data_modalities": [
+      "text",
+      "arrays",
+      "text and binary files"
+    ],
+    "problem_types": [
+      "console menu programs",
+      "string processing",
+      "array sorting",
+      "file copying and searching"
+    ],
+    "application_domains": [
+      "general-purpose software"
+    ],
+    "engineering_aspects": [
+      "compiling with GCC",
+      "syntax vs semantic errors",
+      "segmentation faults and array bounds",
+      "command-line arguments",
+      "UTF-8 and Cyrillic text handling",
+      "program interface design"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["C"],
+    "libraries_frameworks_tools_explicit": ["GCC", "C standard library (ctype.h, string functions, fread/fwrite, malloc/free)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["C++"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_mathematics",
+      "skill_label": "School-level mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Course is taught in parallel with first-semester foundational courses; no explicit prerequisites"]
+    },
+    {
+      "skill_id": "school_informatics",
+      "skill_label": "School-level informatics and basic computer use",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Labs require compiling and running programs on a computer"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Basic English for reading technical documentation",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["більшість документації по мовам програмування написана саме англійською мовою"],
+      "evidence": ["Course description"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "C programming basics: types, variables, operators, expressions, program structure",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Вступ до мови С", "Дані мови: символьні рядки, оператори, вирази"],
+      "evidence": ["Lectures 1-2", "Practical 1"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming with branching and loop constructs",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Оператори управління: поняття «цикли»", "розгалуження та переходи", "вкладені цикли"],
+      "evidence": ["Lectures 3-4", "Labs 1-2"]
+    },
+    {
+      "skill_id": "console_io_and_input_validation",
+      "skill_label": "Console character I/O, input validation and simple program menus",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Символьне введення та виведення даних", "валідація вводу", "створення програмного меню"],
+      "evidence": ["Lecture 5", "Lab 3"]
+    },
+    {
+      "skill_id": "functions_and_parameter_passing",
+      "skill_label": "Writing functions in C and parameter passing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["створення простих функцій", "створення власних функцій для вирішення задач"],
+      "evidence": ["Lectures 6-7", "Labs 4-5"]
+    },
+    {
+      "skill_id": "recursion",
+      "skill_label": "Designing and implementing recursive algorithms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["рекурсія, розв’язання задачі «Ханойські вежі»"],
+      "evidence": ["Lecture 6", "Self-study 7"]
+    },
+    {
+      "skill_id": "c_pointers",
+      "skill_label": "Pointers in C: addresses, pointer arithmetic, pointers to arrays, pointer to pointer, function pointers",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Вказівники: основні поняття", "використання вказівників для роботи з масивами", "вказівник на вказівник", "вказівники на функції"],
+      "evidence": ["Lectures 8-11", "Labs 6.1-8.2"]
+    },
+    {
+      "skill_id": "arrays_and_matrices",
+      "skill_label": "One- and multi-dimensional arrays",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Функції та масиви", "вказівник на N-вимірний масив", "контроль границь масиву"],
+      "evidence": ["Lectures 9-11", "Labs 8.1-8.2"]
+    },
+    {
+      "skill_id": "sorting_algorithms",
+      "skill_label": "Basic sorting algorithms implemented with pointers",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["різні алгоритми сортування", "вказівники в алгоритмах сортувань"],
+      "evidence": ["Lectures 7, 10", "Lab 7"]
+    },
+    {
+      "skill_id": "string_processing_c",
+      "skill_label": "String processing in C with standard string functions and custom string functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Символьні рядки та рядкові функції", "strlen(), strcat()", "створення власних функцій для роботи з рядковими даними"],
+      "evidence": ["Lecture 12", "Lab 9"]
+    },
+    {
+      "skill_id": "program_organization_scope",
+      "skill_label": "Program organization: storage classes, scope, local/static/external variables, interfaces",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["п’ять класів зберігання", "область видимості", "Організація програми. Інтерфейс"],
+      "evidence": ["Lecture 13", "Lab 10"]
+    },
+    {
+      "skill_id": "file_io_c",
+      "skill_label": "Text and binary file I/O and command-line arguments in C",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Взаємодія з файлами", "аргументи командного рядка", "бінарний ввід/вивід: функції fread() і fwrite()"],
+      "evidence": ["Lecture 14", "Lab 11"]
+    },
+    {
+      "skill_id": "dynamic_memory_management_c",
+      "skill_label": "Dynamic memory allocation in C (malloc/free) and memory leaks",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["динамічне виділення пам’яті", "malloc(), free()", "витік пам’яті"],
+      "evidence": ["Lecture 15"]
+    },
+    {
+      "skill_id": "c_structures_unions",
+      "skill_label": "Structures, unions and enumerations in C, arrays of structures",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Структури даних, об’єднання та перелік", "Масиви структур"],
+      "evidence": ["Practical 7", "Lab 12", "Self-study 17"]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Big O notation (introductory)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["Big O нотація"],
+      "evidence": ["Lecture 15", "Self-study 11 on measuring sorting time"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how pointers, arrays and strings relate in C memory",
+      "Distinguish storage classes and variable scope",
+      "Describe dynamic memory allocation and causes of memory leaks"
+    ],
+    "practical_implementation": [
+      "Write C programs with loops, branching and functions compiled with GCC",
+      "Use pointers to process one- and multi-dimensional arrays",
+      "Implement custom string-processing functions",
+      "Read and write text and binary files and handle command-line arguments",
+      "Use structures, unions and enums to model data"
+    ],
+    "analysis_validation": [
+      "Diagnose compiler messages, segmentation faults and uninitialized pointers",
+      "Measure execution time of different sorting implementations"
+    ],
+    "architecture_design": [
+      "Organize a C program into functions with a clear interface"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "12 lab works (some in two parts) on a computer",
+      "7 computer practicals",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "C programs for each lab"
+    ],
+    "implementation_tasks": [
+      "Loop and nested loop programs",
+      "Character input/output programs",
+      "Programs with simple and user-defined functions",
+      "Pointer-based array processing and sorting",
+      "Custom string functions",
+      "File I/O programs",
+      "Programs using structures"
+    ],
+    "engineering_practices": [
+      "Compiling and debugging with GCC",
+      "Input validation"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "c_programming_basics", "to_id": "structured_programming", "from_label": "C programming basics", "to_label": "Structured programming", "relation": "enables", "reason": "Loops and branching are expressed with C operators" },
+    { "from_id": "structured_programming", "to_id": "functions_and_parameter_passing", "from_label": "Structured programming", "to_label": "Functions and parameter passing", "relation": "enables", "reason": "Functions encapsulate control logic" },
+    { "from_id": "functions_and_parameter_passing", "to_id": "recursion", "from_label": "Functions", "to_label": "Recursion", "relation": "enables", "reason": "Recursion is introduced within the functions topic" },
+    { "from_id": "c_pointers", "to_id": "arrays_and_matrices", "from_label": "Pointers", "to_label": "Arrays", "relation": "supports", "reason": "Arrays and multidimensional arrays are processed via pointers" },
+    { "from_id": "c_pointers", "to_id": "string_processing_c", "from_label": "Pointers", "to_label": "String processing", "relation": "enables", "reason": "C strings are manipulated through pointers" },
+    { "from_id": "c_pointers", "to_id": "dynamic_memory_management_c", "from_label": "Pointers", "to_label": "Dynamic memory management", "relation": "enables", "reason": "malloc/free return and release pointers" },
+    { "from_id": "c_pointers", "to_id": "sorting_algorithms", "from_label": "Pointers", "to_label": "Sorting algorithms", "relation": "applies_to", "reason": "Lab 7 applies pointers in different sorting algorithms" },
+    { "from_id": "string_processing_c", "to_id": "file_io_c", "from_label": "String processing", "to_label": "File I/O", "relation": "supports", "reason": "File handling uses string conversion and text processing" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How C programs use memory through pointers, arrays and dynamic allocation",
+      "How to structure a procedural program into functions with clear scope"
+    ],
+    "what_student_can_build": [
+      "Console C programs of moderate complexity with menus, string processing and file I/O"
+    ],
+    "what_student_can_apply": [
+      "Pointer-based techniques for arrays, strings and sorting",
+      "Basic debugging of compiler errors and memory faults"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course is based on the C language", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "фундаментальних принципів сучасного процедурного та об'єктно-орієнтованого програмування на базі мови системного програмування C" },
+    { "claim": "GCC is the compiler used", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "Знайомство з компілятором GCC" },
+    { "claim": "Pointers are a major block of labs", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "Лабораторна робота 7. Вказівники. Частина третя: використання вказівників у різних типах сортувань" },
+    { "claim": "File I/O including binary mode is covered", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "бінарний ввід/вивід: функції fread() і fwrite()" },
+    { "claim": "Dynamic memory and Big O are introduced", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "динамічне виділення пам’яті; Big O нотація: використання функції malloc(), free()" }
+  ],
+  "confidence": "medium"
+}

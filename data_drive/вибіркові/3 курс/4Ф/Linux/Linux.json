@@ -1,0 +1,340 @@
+{
+"status": "ok",
+"course_name": "Linux",
+"course_profile": {
+"one_sentence_summary": "Дисципліна спрямована на вивчення принципів роботи, адміністрування та конфігурування операційних систем Linux.",
+"short_summary": "Курс охоплює архітектуру ядра Linux, роботу з командним рядком Bash, управління файловою системою, процесами, користувачами та правами доступу. Студенти отримають практичні навички написання Shell-скриптів, налаштування мережевих параметрів, управління пакетами та розгортання віртуальних машин з ОС Ubuntu.",
+"discipline_positioning": [
+"Операційні системи",
+"Системне адміністрування",
+"Інформаційні технології"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "medium"
+}
+},
+"domain_scores": [
+{
+"domain_id": "system_administration",
+"domain_label": "Системне адміністрування",
+"score": 0.95
+},
+{
+"domain_id": "operating_systems",
+"domain_label": "Операційні системи",
+"score": 0.95
+},
+{
+"domain_id": "devops_fundamentals",
+"domain_label": "Основи DevOps",
+"score": 0.60
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 8,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Операційні системи",
+"Системне адміністрування",
+"IT Інфраструктура",
+"Мережеві технології"
+],
+"topic_tags": {
+"core_concepts": [
+"Ядро Linux",
+"Стандартні потоки (stdin, stdout, stderr)",
+"Файлова система",
+"Процеси",
+"Права доступу",
+"Жорсткі та символічні посилання",
+"Мережеві протоколи"
+],
+"methods_models": [
+"Командний рядок (CLI)",
+"Регулярні вирази",
+"File-globbing",
+"Журналювання операцій",
+"Планування задач"
+],
+"data_modalities": [
+"Текстові потоки",
+"Системні логи"
+],
+"problem_types": [
+"Адміністрування користувачів",
+"Управління апаратним забезпеченням",
+"Підтримка цілісності файлової системи",
+"Управління пакетами"
+],
+"application_domains": [
+"Серверна інфраструктура",
+"Розробка програмного забезпечення"
+],
+"engineering_aspects": [
+"Написання Shell-скриптів",
+"Налаштування мережі",
+"Управління дисками (LVM, MBR, GPT)",
+"Конфігурація графічної підсистеми"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Bash",
+"Shell"
+],
+"libraries_frameworks_tools_explicit": [
+"Vim",
+"VirtualBox",
+"LVM",
+"cron",
+"anacron",
+"at",
+"systemd-journald",
+"grep",
+"tar",
+"gzip",
+"bzip2",
+"cpio",
+"fsck"
+],
+"systems_platforms_explicit": [
+"Linux",
+"Ubuntu",
+"Debian",
+"Red Hat",
+"X11",
+"Gnome",
+"KDE"
+],
+"technologies_inferred_strong": [
+"TCP/IP",
+"DNS"
+],
+"technologies_mentioned_in_resources_only": [
+"Oracle VM VirtualBox"
+]
+},
+"input_skills_normalized": [
+{
+"skill_id": "operating_systems_fundamentals",
+"skill_label": "Базові знання з операційних систем",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"базові знання з операційних систем"
+],
+"evidence": [
+"Пререквізити: базові знання з операційних систем."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "linux_installation_configuration",
+"skill_label": "Інсталяція та конфігурація Linux",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"інсталювати операційні системи Linux",
+"Установка, налаштування Linux системи Ubuntu"
+],
+"evidence": [
+"Уміння: інсталювати операційні системи Linux."
+]
+},
+{
+"skill_id": "cli_navigation_and_management",
+"skill_label": "Робота в командному рядку (CLI)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"працювати в системі за допомогою командного рядка Linux",
+"Команди інтерпретатора"
+],
+"evidence": [
+"Уміння: працювати в системі за допомогою командного рядка Linux;"
+]
+},
+{
+"skill_id": "shell_scripting",
+"skill_label": "Написання скриптів на Shell",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"писати скрипти мовою Shell"
+],
+"evidence": [
+"Уміння: писати скрипти мовою Shell;"
+]
+},
+{
+"skill_id": "linux_permission_management",
+"skill_label": "Управління правами доступу",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"управляти правами доступу до файлів та каталогів",
+"Списки контроля доступу ACL"
+],
+"evidence": [
+"Уміння: управляти правами доступу до файлів та каталогів;"
+]
+},
+{
+"skill_id": "linux_process_management",
+"skill_label": "Управління процесами",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"управляти процесами в Linux"
+],
+"evidence": [
+"Уміння: управляти процесами в Linux;"
+]
+},
+{
+"skill_id": "filesystem_administration",
+"skill_label": "Адміністрування файлових систем",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"конфігурувати файлову систему",
+"Монтування і розмонтування файлових систем"
+],
+"evidence": [
+"Уміння: конфігурувати файлову систему в залежності від потреб застосування;"
+]
+},
+{
+"skill_id": "linux_networking_configuration",
+"skill_label": "Налаштування мережевих параметрів",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "medium",
+"raw_mentions": [
+"налаштовувати мережеві параметри в Linux"
+],
+"evidence": [
+"Уміння: налаштовувати мережеві параметри в Linux;"
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння архітектури ОС Linux та її ядра",
+"Знання принципів роботи файлових систем (ext2, ext3, ext4)",
+"Розуміння мережевих протоколів (TCP, UDP, ICMP, DNS)",
+"Основи управління процесами та планування задач"
+],
+"practical_implementation": [
+"Встановлення та налаштування дистрибутиву Ubuntu через VirtualBox",
+"Написання Bash-скриптів для автоматизації рутинних задач",
+"Налаштування мережевих інтерфейсів та підключень",
+"Управління архівами, правами доступу та користувачами"
+],
+"analysis_validation": [
+"Перевірка та відновлення цілісності файлової системи (fsck)",
+"Аналіз системних логів (журналювання)",
+"Моніторинг системних ресурсів та запущених процесів"
+],
+"architecture_design": [
+"Розбиття дисків на розділи з використанням MBR/GPT та LVM"
+],
+"research_and_prototyping": []
+},
+"practical_components": {
+"lab_formats": [
+"Робота з віртуальними машинами",
+"Практичні завдання в терміналі (CLI)",
+"Написання та тестування скриптів"
+],
+"expected_artifacts": [
+"Налаштована віртуальна машина з Ubuntu",
+"Shell-скрипти",
+"Звіти з лабораторних робіт (протоколи)"
+],
+"implementation_tasks": [
+"Створення користувачів та груп",
+"Налаштування прав доступу (SUID, SGID, sticky bit, ACL)",
+"Управління пакетами та бібліотеками",
+"Монтування файлових систем",
+"Автоматизація задач через cron/at"
+],
+"engineering_practices": [
+"Використання регулярних виразів для обробки тексту",
+"Перенаправлення стандартних потоків вводу/виводу",
+"Логування дій скриптів та системи"
+]
+},
+"curricular_relations": [
+{
+"from_id": "cli_navigation_and_management",
+"to_id": "shell_scripting",
+"from_label": "Робота в командному рядку (CLI)",
+"to_label": "Написання скриптів на Shell",
+"relation": "enables",
+"reason": "Базові навички роботи з командами оболонки необхідні для написання повноцінних скриптів."
+},
+{
+"from_id": "filesystem_administration",
+"to_id": "linux_permission_management",
+"from_label": "Адміністрування файлових систем",
+"to_label": "Управління правами доступу",
+"relation": "supports",
+"reason": "Розуміння структури файлової системи (inode, монтування) підтримує ефективне управління правами доступу."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Внутрішню структуру та принципи роботи UNIX-подібних операційних систем",
+"Механізми управління пам'яттю, процесами та файлами в Linux"
+],
+"what_student_can_build": [
+"Власні shell-скрипти для автоматизації адміністрування",
+"Готові до роботи середовища на базі віртуальних машин Linux"
+],
+"what_student_can_apply": [
+"Навички роботи з командним рядком для вирішення повсякденних інженерних задач",
+"Утиліти моніторингу та управління апаратними і програмними компонентами"
+]
+},
+"evidence": [
+{
+"claim": "Курс фокусується на практичному адмініструванні Linux",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Linux_очна(денна).pdf",
+"evidence_text": "Підготовка висококваліфікованих фахівців, які будуть володіти знаннями щодо принципів роботи операційних систем Linux та застосовувати знання при адмініструванні, конфігуруванні операційних систем Linux"
+},
+{
+"claim": "Широке використання терміналу та утиліт",
+"source_type": "syllabus",
+"source_title": "ІСТ_3курс_Linux_очна(денна).pdf",
+"evidence_text": "Опрацювати команди: env, export, who, path, alias, bind, cd, dirs, echo, enable, history, man, pwd, date, uname."
+}
+],
+"confidence": "high"
+}

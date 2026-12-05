@@ -1,0 +1,587 @@
+{
+  "status": "ok",
+  "course_name": "Математичний аналіз. Частина 1. Диференціальне числення",
+  "course_profile": {
+    "one_sentence_summary": "A foundational 5-credit first-semester course in mathematical analysis covering sets, limits of sequences and functions, continuity, differential calculus of single-variable functions (derivatives, Taylor formula, function investigation), complex numbers, and introduction to indefinite integrals with integration techniques.",
+    "short_summary": "This mandatory course for first-year Software Engineering students provides the mathematical analysis foundation essential for all subsequent mathematical and engineering disciplines. It begins with set theory and combinatorics, progresses through sequence and function limits, continuity and classification of discontinuities, then covers differential calculus comprehensively: derivatives, differentials, mean value theorems, L'Hôpital's rule, higher-order derivatives, Taylor/Maclaurin expansions, monotonicity, extrema, convexity, and full function investigation with graph construction. The course concludes with complex numbers and an introduction to indefinite integrals including integration of rational, trigonometric, and irrational functions. Assessment includes 3 modular control papers, a standard calculation assignment (ТРР), Moodle tests, and a written exam.",
+    "discipline_positioning": [
+      "Foundation of mathematical and engineering education",
+      "Part 1 of the full Mathematical Analysis sequence (ЗО2)",
+      "Prerequisite for Probability Theory, Probabilistic Models, Optimization Methods"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematical_analysis",
+      "domain_label": "Mathematical Analysis / Calculus",
+      "score": 0.95
+    },
+    {
+      "domain_id": "pure_mathematics",
+      "domain_label": "Pure Mathematics (Foundations)",
+      "score": 0.5
+    },
+    {
+      "domain_id": "applied_mathematics",
+      "domain_label": "Applied Mathematics",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (9 pages) with detailed hour breakdown per topic, full lecture plan (18 lectures), full practical session plan (18 sessions), assessment structure with weights, prerequisite/postrequisite chains, competency mappings, and grading criteria. No separate lecture notes or ТРР task sets were provided. Coverage is strong for topic scope, structure, and intended outcomes."
+  },
+  "discipline_tags": [
+    "Mathematical Analysis",
+    "Differential Calculus",
+    "Integral Calculus (Introduction)",
+    "Complex Numbers",
+    "Set Theory (Introductory)",
+    "Combinatorics (Introductory)"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Sets and operations on sets",
+      "Real number system and its properties",
+      "Supremum and infimum",
+      "Numerical sequences and their limits",
+      "Euler's number e",
+      "Function limits (at a point, at infinity, one-sided)",
+      "Infinitesimals and their comparison",
+      "Continuity and classification of discontinuities",
+      "Derivative and differential",
+      "Higher-order derivatives and differentials",
+      "Taylor and Maclaurin formulas",
+      "Function investigation (monotonicity, extrema, convexity, inflection, asymptotes)",
+      "Complex numbers (algebraic, trigonometric, exponential forms)",
+      "Indefinite integral and antiderivative"
+    ],
+    "methods_models": [
+      "Epsilon-delta limit definitions",
+      "L'Hôpital's rule for indeterminate forms",
+      "Differentiation rules (chain, inverse, implicit, logarithmic, parametric)",
+      "Leibniz formula for higher-order derivatives",
+      "Taylor expansion with Peano and Lagrange remainders",
+      "Integration by substitution",
+      "Integration by parts",
+      "Partial fraction decomposition for rational functions",
+      "Universal trigonometric substitutions",
+      "Mathematical induction"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Limit computation",
+      "Derivative computation",
+      "Indeterminate form resolution",
+      "Full function investigation and graph sketching",
+      "Approximate computation via Taylor series",
+      "Indefinite integral evaluation",
+      "Complex number arithmetic"
+    ],
+    "application_domains": [
+      "Mathematical modeling foundations for software engineering",
+      "Computational experiment foundations"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Moodle (testing platform)"
+    ],
+    "systems_platforms_explicit": [
+      "Електронний кампус (eCampus KPI)",
+      "Zoom (distance learning)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_algebra",
+      "skill_label": "Secondary-school algebra (equations, inequalities, functions, polynomials)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly states the course builds on secondary-school algebra and geometry."
+      ]
+    },
+    {
+      "skill_id": "secondary_school_geometry",
+      "skill_label": "Secondary-school geometry (coordinate geometry, trigonometry)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "шкільного курсу математики (алгебри та геометрії)"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly mentions geometry as a prerequisite."
+      ]
+    },
+    {
+      "skill_id": "elementary_functions",
+      "skill_label": "Knowledge of elementary functions (polynomial, trigonometric, exponential, logarithmic)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": [
+        "Lecture 4 reviews elementary functions, and differentiation/integration of these functions constitutes the majority of practical work, presupposing familiarity."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "limit_computation",
+      "skill_label": "Computing limits of sequences and functions (including indeterminate forms)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Границя числової послідовності",
+        "Границя функції",
+        "Перша та друга важлива границя",
+        "Еквівалентні нескінченно малі функції"
+      ],
+      "evidence": [
+        "Lectures 3-6, Practical sessions 2-4, and MKR-1 all cover limit theory and computation."
+      ]
+    },
+    {
+      "skill_id": "continuity_analysis",
+      "skill_label": "Analyzing function continuity and classifying discontinuities",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Означення неперервності функції в точці, в проміжку",
+        "Класифікація точок розриву"
+      ],
+      "evidence": [
+        "Lecture 7, Practical session 5, MKR-1 scope."
+      ]
+    },
+    {
+      "skill_id": "derivative_computation",
+      "skill_label": "Computing derivatives using differentiation rules (chain, implicit, parametric, logarithmic)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Похідні основних елементарних функцій",
+        "Похідна складеної функції",
+        "Похідна неявної функції",
+        "Логарифмічне диференціювання",
+        "Похідна оберненої функції та функції, заданої параметрично"
+      ],
+      "evidence": [
+        "Lectures 8-9, Practical sessions 6-7. Core skill with extensive practice."
+      ]
+    },
+    {
+      "skill_id": "differential_concept",
+      "skill_label": "Understanding and applying differentials (including geometric and physical interpretation)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Означення диференціала",
+        "Геометричний і фізичний зміст похідної і диференціала",
+        "Рівняння дотичної і нормалі"
+      ],
+      "evidence": [
+        "Lecture 8 covers differential definition, geometric/physical meaning, tangent/normal equations."
+      ]
+    },
+    {
+      "skill_id": "mean_value_theorems",
+      "skill_label": "Applying mean value theorems (Rolle, Lagrange, Cauchy) and L'Hôpital's rule",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорема Ролля. Теорема Лагранжа. Теорема Коші",
+        "Невизначеності, правило Лопіталя"
+      ],
+      "evidence": [
+        "Lecture 10, Practical session 8. L'Hôpital's rule has a dedicated practical session."
+      ]
+    },
+    {
+      "skill_id": "higher_order_derivatives",
+      "skill_label": "Computing higher-order derivatives and differentials (Leibniz formula)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Похідні вищих порядків",
+        "Диференціали вищих порядків",
+        "Формула Лейбніца"
+      ],
+      "evidence": [
+        "Lecture 11, Practical session 9."
+      ]
+    },
+    {
+      "skill_id": "taylor_expansion",
+      "skill_label": "Constructing Taylor/Maclaurin expansions and using them for approximations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Формула Тейлора з лишком в формі Пеано і Лагранжа",
+        "Розвинення основних елементарних функцій за формулою Маклорена",
+        "Використання формули Тейлора в наближених обчисленнях"
+      ],
+      "evidence": [
+        "Lecture 12, Practical session 10, MKR-2 scope."
+      ]
+    },
+    {
+      "skill_id": "function_investigation",
+      "skill_label": "Full investigation and graph construction of single-variable functions (monotonicity, extrema, convexity, inflection, asymptotes)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Повне дослідження та побудова графіка функції",
+        "Достатня умова монотонності функції",
+        "Перша та друга достатня умова екстремуму",
+        "Опуклість, вгнутість графіка функції",
+        "Точки перегину",
+        "Асимптоти графіка функції"
+      ],
+      "evidence": [
+        "Lectures 13-14, Practical session 11, MKR-2, and ТРР include function investigation tasks. This is a capstone application skill."
+      ]
+    },
+    {
+      "skill_id": "complex_number_arithmetic",
+      "skill_label": "Performing arithmetic with complex numbers in algebraic, trigonometric, and exponential forms",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комплексні числа",
+        "Алгебраїчна, тригонометрична та показникова форма комплексного числа",
+        "Формула Муавра"
+      ],
+      "evidence": [
+        "Lecture 15, Practical session 13."
+      ]
+    },
+    {
+      "skill_id": "indefinite_integral_basic",
+      "skill_label": "Computing indefinite integrals (substitution, by parts, table integrals)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Первісна функція і невизначений інтеграл",
+        "Безпосереднє інтегрування, метод заміни змінної, інтегрування частинами"
+      ],
+      "evidence": [
+        "Lectures 16-17, Practical sessions 14-15, MKR-3 scope."
+      ]
+    },
+    {
+      "skill_id": "integration_special_classes",
+      "skill_label": "Integrating rational, trigonometric, and irrational functions (partial fractions, trig substitutions)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтегрування раціональних функцій",
+        "Інтегрування найпростіших дробів",
+        "Універсальні тригонометричні підстановки",
+        "Інтегрування деяких ірраціональних виразів",
+        "Диференціальний біном"
+      ],
+      "evidence": [
+        "Lectures 17-18, Practical sessions 16-17, MKR-3."
+      ]
+    },
+    {
+      "skill_id": "set_theory_combinatorics_basics",
+      "skill_label": "Basic set theory and combinatorics (set operations, mathematical induction, binomial theorem)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Множини та дії над ними",
+        "Принцип математичної індукції",
+        "Біном Ньютона",
+        "Точна верхня та точна нижня межі числових множин"
+      ],
+      "evidence": [
+        "Lectures 1-2, Practical session 1."
+      ]
+    },
+    {
+      "skill_id": "infinitesimal_comparison",
+      "skill_label": "Comparing infinitesimals and using equivalence tables for limit computation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Порівняння нескінченно малих",
+        "Еквівалентні нескінченно малі функції"
+      ],
+      "evidence": [
+        "Lecture 6, Practical session 4 dedicated to infinitesimal comparison and equivalence tables."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the real number system, supremum/infimum, and foundational set theory",
+      "Know rigorous definitions of sequence limits, function limits, and continuity",
+      "Understand the derivative as a limit and its geometric/physical interpretations",
+      "Know mean value theorems (Rolle, Lagrange, Cauchy) and their implications",
+      "Understand Taylor's formula with Peano and Lagrange remainder forms",
+      "Know the structure of complex numbers and their representations"
+    ],
+    "practical_implementation": [
+      "Compute limits of sequences and functions using algebraic techniques, important limits, and equivalences",
+      "Differentiate functions using all standard rules including chain, implicit, parametric, and logarithmic differentiation",
+      "Resolve indeterminate forms using L'Hôpital's rule",
+      "Perform full function investigation and construct accurate graphs",
+      "Compute indefinite integrals using substitution, by parts, and special techniques for rational/trigonometric/irrational integrands",
+      "Perform arithmetic with complex numbers in all three forms"
+    ],
+    "analysis_validation": [
+      "Classify function discontinuities",
+      "Determine extrema sufficiency conditions (first and second derivative tests)",
+      "Estimate approximation accuracy using Taylor remainder terms"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "18 weekly practical (seminar) sessions with problem-solving",
+      "3 modular control papers (MKR-1, MKR-2, MKR-3) during practical sessions",
+      "Standard calculation assignment (ТРР) submitted in parts before each MKR",
+      "7 Moodle tests throughout the semester",
+      "Written exam (1 theoretical question + 4 practical problems)"
+    ],
+    "expected_artifacts": [
+      "Solutions to homework problem sets from textbooks",
+      "Standard calculation assignment (ТРР) with limit, derivative, integral, and function investigation problems",
+      "MKR solutions (in-class written work)"
+    ],
+    "implementation_tasks": [
+      "Set operations and combinatorial computations",
+      "Sequence and function limit calculations",
+      "Infinitesimal comparison and equivalence application",
+      "Continuity analysis",
+      "Derivative computation by various methods",
+      "L'Hôpital's rule applications",
+      "Higher-order derivative and Leibniz formula computations",
+      "Taylor expansion construction and approximate computations",
+      "Full function investigation with graph sketching",
+      "Complex number operations",
+      "Indefinite integral computation by multiple methods",
+      "Partial fraction decomposition and integration of special classes"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "set_theory_combinatorics_basics",
+      "to_id": "limit_computation",
+      "from_label": "Set theory and combinatorics basics",
+      "to_label": "Limit computation",
+      "relation": "enables",
+      "reason": "Real number properties (supremum, infimum, bounded sets) are foundational for rigorous limit definitions."
+    },
+    {
+      "from_id": "limit_computation",
+      "to_id": "continuity_analysis",
+      "from_label": "Limit computation",
+      "to_label": "Continuity analysis",
+      "relation": "enables",
+      "reason": "Continuity is defined via limits; limit-computation skills are prerequisite for continuity analysis."
+    },
+    {
+      "from_id": "continuity_analysis",
+      "to_id": "derivative_computation",
+      "from_label": "Continuity analysis",
+      "to_label": "Derivative computation",
+      "relation": "enables",
+      "reason": "The derivative is a limit; differentiability implies continuity."
+    },
+    {
+      "from_id": "derivative_computation",
+      "to_id": "differential_concept",
+      "from_label": "Derivative computation",
+      "to_label": "Differential concept",
+      "relation": "supports",
+      "reason": "The differential is defined through the derivative; both are covered together."
+    },
+    {
+      "from_id": "derivative_computation",
+      "to_id": "mean_value_theorems",
+      "from_label": "Derivative computation",
+      "to_label": "Mean value theorems and L'Hôpital's rule",
+      "relation": "enables",
+      "reason": "Mean value theorems and L'Hôpital's rule require understanding of derivatives."
+    },
+    {
+      "from_id": "derivative_computation",
+      "to_id": "higher_order_derivatives",
+      "from_label": "Derivative computation",
+      "to_label": "Higher-order derivatives",
+      "relation": "enables",
+      "reason": "Higher-order derivatives extend first-order differentiation skills."
+    },
+    {
+      "from_id": "higher_order_derivatives",
+      "to_id": "taylor_expansion",
+      "from_label": "Higher-order derivatives",
+      "to_label": "Taylor/Maclaurin expansions",
+      "relation": "enables",
+      "reason": "Taylor coefficients are computed from higher-order derivatives at the expansion point."
+    },
+    {
+      "from_id": "mean_value_theorems",
+      "to_id": "function_investigation",
+      "from_label": "Mean value theorems",
+      "to_label": "Full function investigation",
+      "relation": "enables",
+      "reason": "Monotonicity and extremum conditions derive from mean value theorems."
+    },
+    {
+      "from_id": "derivative_computation",
+      "to_id": "function_investigation",
+      "from_label": "Derivative computation",
+      "to_label": "Full function investigation",
+      "relation": "enables",
+      "reason": "Function investigation requires computing first and second derivatives for all analysis steps."
+    },
+    {
+      "from_id": "function_investigation",
+      "to_id": "function_investigation",
+      "from_label": "All differential calculus skills combined",
+      "to_label": "Full function investigation (capstone)",
+      "relation": "culminates_in",
+      "reason": "Full function investigation integrates limits, continuity, derivatives, extrema, convexity, and asymptotes into one comprehensive task."
+    },
+    {
+      "from_id": "complex_number_arithmetic",
+      "to_id": "integration_special_classes",
+      "from_label": "Complex number arithmetic",
+      "to_label": "Integration of special function classes",
+      "relation": "supports",
+      "reason": "Partial fraction decomposition of rational functions with irreducible quadratic factors uses complex roots."
+    },
+    {
+      "from_id": "indefinite_integral_basic",
+      "to_id": "integration_special_classes",
+      "from_label": "Basic indefinite integrals",
+      "to_label": "Integration of special classes",
+      "relation": "enables",
+      "reason": "Special integration techniques build on basic substitution and by-parts methods."
+    },
+    {
+      "from_id": "infinitesimal_comparison",
+      "to_id": "limit_computation",
+      "from_label": "Infinitesimal comparison",
+      "to_label": "Limit computation",
+      "relation": "extends",
+      "reason": "Equivalence tables for infinitesimals are an advanced technique for limit computation."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Rigorous foundations of limits, continuity, and differentiability for single-variable functions",
+      "Mean value theorems and their role in function analysis",
+      "Taylor approximation theory with error estimation",
+      "The complex number system and its algebraic structure",
+      "The concept of antiderivative and the structure of indefinite integrals"
+    ],
+    "what_student_can_build": [
+      "Complete function investigations with accurate graph constructions",
+      "Taylor/Maclaurin series expansions for elementary functions",
+      "Solutions to complex integration problems involving rational, trigonometric, and irrational integrands"
+    ],
+    "what_student_can_apply": [
+      "Limit computation techniques to sequences, functions, and indeterminate forms",
+      "All differentiation rules to compute derivatives of arbitrary single-variable functions",
+      "L'Hôpital's rule to resolve indeterminate forms",
+      "Taylor's formula for approximate numerical computations",
+      "Integration techniques (substitution, by parts, partial fractions, trig substitutions) to evaluate indefinite integrals"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 5 credits (150 hours: 36 lec + 36 prac + 78 SRS), first year autumn semester, for 121 Software Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність 121 Інженерія програмного забезпечення; Статус дисципліни Нормативна; Обсяг дисципліни 150 годин (36 годин – Лекції, 36 години – Практичні, 78 годин – СРС); 1 курс, осінній семестр"
+    },
+    {
+      "claim": "Prerequisites are limited to secondary-school algebra and geometry.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)"
+    },
+    {
+      "claim": "The course precedes Part 2 (Integral Calculus), Probability Theory, Probabilistic Models, and Optimization Methods.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Постреквізити",
+      "evidence_text": "передує кредитному модулю «Математичний аналіз. Частина 2. Інтегральне числення»; передує вивченню дисциплін «Теорія ймовірності» (ЗО9), «Ймовірнісні моделі та статистичне оцінювання в інформаційних системах» (ПО15), «Методи оптимізації та прийняття рішень» (ПО19)"
+    },
+    {
+      "claim": "Despite the title 'Differential Calculus', the course also includes introductory integral calculus (Section 3).",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 3 Зміст",
+      "evidence_text": "Розділ 3. Інтегральне числення функцій однієї змінної: Тема 3.1 Комплексні числа, Тема 3.2 Невизначений інтеграл, Тема 3.1 Інтегрування деяких класів функцій."
+    },
+    {
+      "claim": "Assessment: MKR weighted 28 points total (8+10+10), ТРР 15 points, Moodle tests 7 points, exam 50 points.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 РСО",
+      "evidence_text": "МКР-1 ваговий бал 8, МКР-2 ваговий бал 10, МКР-3 ваговий бал 10. Максимальний бал 28. ТРР ваговий бал 15. Тести максимальна кількість балів 7. Екзамен RE=50 балів."
+    },
+    {
+      "claim": "Exam consists of 1 theoretical question and 4 practical problems, each worth 10 points.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 Екзамен",
+      "evidence_text": "Білет складається з 1 теоретичного питання і 4 практичних завдань. Ваговий бал кожного завдання 10. Максимальний бал 10х5=50."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,478 @@
+{
+  "status": "ok",
+  "course_name": "Об'єктно-орієнтоване програмування",
+  "course_profile": {
+    "one_sentence_summary": "Second-year course on object-oriented programming and design in C++, covering classes, inheritance and polymorphism, operator overloading, templates and the STL, interfaces and callbacks, UML class diagrams, GoF design patterns, SOLID and refactoring, practiced by building a message-driven Win32 graphical editor.",
+    "short_summary": "Students learn C++ as the base OO language (preprocessor and modules, classes, encapsulation, single and multiple inheritance, virtual functions and abstract classes, nested and local classes, copy constructors and operator overloading, RTTI), generic programming with templates and the STL (containers, iterators, algorithms, function objects), callbacks, interface classes and static members. They document designs with UML use-case and class diagrams, apply patterns (Singleton, Simple Factory, Factory Method, Abstract Factory, Builder, Facade, Adapter, Bridge, Dependency Injection, Decorator, Observer, Visitor), SOLID, the Law of Demeter and refactoring, and compare OO with procedural style (Expression Problem). Windows API and Android API are used to show message-driven, OO-structured platforms. Six labs grow a Win32 graphical object editor with GUI, multi-window interface and component messaging; an individual software project (РГР) completes the course. Other languages (Java, C#, Kotlin, JavaScript) are compared and may be used in labs.",
+    "discipline_positioning": [
+      "Normative 2nd-year autumn course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "Builds on Programming Fundamentals and Algorithms and Data Structures; prerequisite for Software Engineering Components, Software Deployment Technologies and Computer Graphics and Virtual Reality"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "programming_paradigms", "domain_label": "Object-Oriented Programming", "score": 0.9 },
+    { "domain_id": "software_design", "domain_label": "Software Design and Patterns", "score": 0.75 },
+    { "domain_id": "gui_desktop_development", "domain_label": "GUI and Desktop Application Development", "score": 0.5 },
+    { "domain_id": "programming_languages", "domain_label": "C++ Language and Standard Library", "score": 0.6 },
+    { "domain_id": "software_modeling", "domain_label": "Software Modeling (UML)", "score": 0.3 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем' (F2), 2nd year autumn. Detailed: 7 sections with 15 lectures, 6 labs with goals, 20 example РГР topics, 81 МКР questions and self-study topics. Lecture notes and lab guide (ela.kpi.ua) and Google Drive materials were not analysed."
+  },
+  "discipline_tags": [
+    "Object-Oriented Programming",
+    "C++",
+    "Design Patterns",
+    "Software Design",
+    "UML",
+    "Generic Programming",
+    "GUI Programming",
+    "Refactoring"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "programming paradigms",
+      "encapsulation",
+      "inheritance and class hierarchies",
+      "polymorphism",
+      "virtual functions and abstract classes",
+      "multiple and diamond inheritance",
+      "virtual base classes",
+      "nested and local classes",
+      "copy constructor and object assignment",
+      "operator overloading",
+      "friend functions",
+      "RTTI",
+      "templates and template specialization",
+      "containers, iterators and algorithms",
+      "function objects",
+      "callback functions",
+      "interface classes",
+      "static members",
+      "message-driven applications",
+      "composition vs inheritance",
+      "Expression Problem"
+    ],
+    "methods_models": [
+      "UML use-case diagrams",
+      "UML class diagrams and class relationships (dependency, association, aggregation, composition, generalization)",
+      "Singleton, Simple Factory, Factory Method, Abstract Factory, Builder patterns",
+      "Facade, Adapter, Bridge, Decorator patterns",
+      "Dependency Injection",
+      "Observer and Visitor patterns",
+      "SOLID principles",
+      "Law of Demeter",
+      "refactoring techniques (e.g. replace switch with polymorphism)"
+    ],
+    "data_modalities": [
+      "graphical objects",
+      "tabular data",
+      "user input events and window messages"
+    ],
+    "problem_types": [
+      "designing class hierarchies",
+      "extending a system with new object types",
+      "building graphical user interfaces",
+      "organizing interaction between loosely coupled components"
+    ],
+    "application_domains": [
+      "desktop applications for Windows",
+      "graphical editors",
+      "mobile applications (Android)"
+    ],
+    "engineering_aspects": [
+      "multi-module C++ projects",
+      "header files and information hiding",
+      "loosely coupled modules with minimal interfaces",
+      "iterative code improvement",
+      "documenting programs with UML",
+      "anti-patterns (God object)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["C++"],
+    "libraries_frameworks_tools_explicit": ["C++ Standard Library (STL)", "Microsoft Visual Studio", "Qt", "Android Studio"],
+    "systems_platforms_explicit": ["Windows (Win32 API)", "Android"],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["Java", "C#", "Kotlin", "Python", "JavaScript", "Refactoring.Guru"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "C language basics (types, operators, control flow)",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["\"Основи програмування\""],
+      "evidence": ["Prerequisites section; C++ basics in Topic 2.1 build on C syntax"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming with branching and loops",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["\"Основи програмування\""],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "functions_and_parameter_passing",
+      "skill_label": "Writing functions and passing parameters",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Passing objects as function parameters and returning objects (Topic 3.3)"]
+    },
+    {
+      "skill_id": "c_pointers",
+      "skill_label": "Pointers and addresses in C",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Pointers, dynamic objects, callbacks via pointers (Topics 2.1, 5.1)"]
+    },
+    {
+      "skill_id": "c_structures_unions",
+      "skill_label": "Structures in C",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Arrays and structures revised in Topic 2.1 before classes"]
+    },
+    {
+      "skill_id": "dynamic_memory_management_c",
+      "skill_label": "Dynamic memory management",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Dynamic objects and arrays of objects (МКР questions 9, self-study 2.1)"]
+    },
+    {
+      "skill_id": "linked_lists",
+      "skill_label": "Linked lists and basic data structures",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["\"Алгоритми та структури даних\""],
+      "evidence": ["Prerequisites section; STL list/vector/map containers"]
+    },
+    {
+      "skill_id": "win32_gdi_graphics",
+      "skill_label": "Win32 window and GDI graphics programming",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Labs build Win32 API applications; Win32 GDI was used in Algorithms and Data Structures part 2"]
+    },
+    {
+      "skill_id": "design_patterns",
+      "skill_label": "Basic awareness of design patterns",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Patterns were introduced in Programming Fundamentals part 2; here they are studied systematically"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical documentation in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["English-language references (Microsoft Learn, Android docs, Fowler, Schildt, C++ standard)"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "cpp_programming",
+      "skill_label": "C++ programming: syntax, preprocessor, modules and multi-file projects",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Знайомство з мовою C++ об'єктно-орієнтованого програмування", "Препроцесор С++. Модульність програм", "складати багатомодульні проекти"],
+      "evidence": ["Section 2", "Lab 1"]
+    },
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming: classes, encapsulation, inheritance, polymorphism, virtual functions and abstract classes",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Класи С++. Інкапсуляція. Спадкування. Поліморфізм", "Віртуальні функції та абстрактні класи", "опанувати об’єктно-орієнтований підхід"],
+      "evidence": ["Topic 2.3", "Labs 2-4", "Course goals"]
+    },
+    {
+      "skill_id": "multiple_inheritance",
+      "skill_label": "Multiple and diamond inheritance, virtual base classes and alternatives",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Множинне спадкування", "Ромбічне спадкування. Віртуальні базові класи"],
+      "evidence": ["Topic 2.4", "Lab 5"]
+    },
+    {
+      "skill_id": "cpp_object_operations",
+      "skill_label": "Object copying, assignment, copy constructors, operator overloading and friend functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Конструктор копії. Перевантаження операторів", "Дружні функції"],
+      "evidence": ["Topic 3.3", "МКР questions 22-34"]
+    },
+    {
+      "skill_id": "generic_programming_cpp",
+      "skill_label": "Generic programming with C++ function and class templates",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Шаблонні функції та шаблонні класи. Спеціалізація шаблонів"],
+      "evidence": ["Topic 4.1"]
+    },
+    {
+      "skill_id": "cpp_stl",
+      "skill_label": "C++ standard library: string, containers (vector, list, map), iterators, algorithms and function objects",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Стандартна бібліотека шаблонів (STL)", "Класи vector, list, map", "Алгоритми count_if, find_if, for_each, remove. Функціональні об'єкти"],
+      "evidence": ["Topics 4.2-4.3"]
+    },
+    {
+      "skill_id": "interfaces_and_callbacks",
+      "skill_label": "Callbacks, interface classes and static members for organizing class interaction",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Callback-функції", "Інтерфейси", "Статичні члени"],
+      "evidence": ["Section 5"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML use-case and class diagrams with class relationships",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Діаграми UML", "Диаграми прецедентів та класів", "Залежність, асоціація, агрегація, композиція, узагальнення"],
+      "evidence": ["Topic 3.1", "Labs 3-4, 6"]
+    },
+    {
+      "skill_id": "design_patterns",
+      "skill_label": "Applying GoF design patterns (creational, structural, behavioral) and Dependency Injection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Патерни об'єктно-орієнтованого проектування", "Singleton", "Factory Method", "Abstract Factory", "Facade, Adapter, Dependency Injection, Bridge", "Decorator, Observer, Visitor"],
+      "evidence": ["Section 6", "Lab 5"]
+    },
+    {
+      "skill_id": "solid_principles",
+      "skill_label": "SOLID principles and the Law of Demeter",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Принципи SOLID", "Закон Деметри"],
+      "evidence": ["Topic 7.2", "МКР questions 79-80"]
+    },
+    {
+      "skill_id": "refactoring",
+      "skill_label": "Refactoring object-oriented code",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Рефакторинг", "виконувати рефакторинг програмного коду"],
+      "evidence": ["Topic 7.3", "Lab 4"]
+    },
+    {
+      "skill_id": "win32_gui_programming",
+      "skill_label": "Message-driven GUI programming with Win32 API: windows, modal and modeless dialogs, multi-window interfaces",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Особливості програмування для операційної платформи Windows", "Вікна діалогу – модальні та немодальні", "багатовіконний інтерфейс"],
+      "evidence": ["Topic 2.5", "Labs 1-5"]
+    },
+    {
+      "skill_id": "message_driven_architecture",
+      "skill_label": "Designing systems of loosely coupled components that interact through messages",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Побудування програмної системи з множини об’єктів, керованих повідомленнями", "взаємодію незалежно працюючих програмних компонентів"],
+      "evidence": ["Lab 6"]
+    },
+    {
+      "skill_id": "software_architecture_design_basics",
+      "skill_label": "Basic software architecture design and requirements analysis for an application",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["аналізувати вимоги до програмного забезпечення", "проектувати архітектуру програмного забезпечення"],
+      "evidence": ["Learning outcomes", "РГР project"]
+    },
+    {
+      "skill_id": "programming_paradigms",
+      "skill_label": "Comparing object-oriented and procedural/functional approaches",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Об'єктно-орієнтований підхід vs функціонально-процедурний", "Expression Problem"],
+      "evidence": ["Topic 7.1"]
+    },
+    {
+      "skill_id": "ide_usage",
+      "skill_label": "Using IDEs and development tools to build and debug projects",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Microsoft Visual Studio, Qt, Android Studio", "розробляти та налагоджувати програмне забезпечення"],
+      "evidence": ["Methodology section", "Lab 1"]
+    },
+    {
+      "skill_id": "android_app_basics",
+      "skill_label": "Basics of Android application structure (MainActivity, dialogs) in Java/Kotlin",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Основи побудови додатків для Android. Використання мов Java, Kotlin"],
+      "evidence": ["Topic 2.6"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain encapsulation, inheritance and polymorphism and how C++ implements them",
+      "Explain problems of multiple inheritance and ways to avoid it",
+      "Explain object copying semantics and when a copy constructor and overloaded assignment are needed",
+      "Describe the purpose and structure of common GoF patterns and SOLID principles",
+      "Compare object-oriented and procedural approaches using the Expression Problem"
+    ],
+    "practical_implementation": [
+      "Build multi-module C++ projects in Visual Studio",
+      "Implement class hierarchies with virtual functions for a graphical object editor",
+      "Program Win32 GUIs with menus, toolbars, modal and modeless dialogs and multiple windows",
+      "Use STL containers, iterators, algorithms and function objects",
+      "Implement Singleton, Factory, Observer, Decorator and other patterns in C++"
+    ],
+    "analysis_validation": [
+      "Detect bad design smells (e.g. God object) and refactor code",
+      "Analyse requirements for an individual software project"
+    ],
+    "architecture_design": [
+      "Design class structures that allow adding new object types without changing existing code",
+      "Document designs with UML class diagrams",
+      "Design message-based interaction between independent components"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 labs (computer practicum) in C++ on Win32 API; other languages and platforms allowed by agreement",
+      "Individual software project (РГР)",
+      "Modular test with theory questions"
+    ],
+    "expected_artifacts": [
+      "Win32 graphical object editor with GUI, multi-window interface and refactored class structure",
+      "System of message-driven interacting programs",
+      "Individual application developed as РГР (e.g. vector editor, calculator with expression parsing, game, function plotter)"
+    ],
+    "implementation_tasks": [
+      "Multi-module Win32 project",
+      "Graphical object editor with class hierarchy",
+      "GUI with UML class diagram documentation",
+      "Refactoring of the editor for extensibility",
+      "Multi-window interface using patterns",
+      "Message-driven component system"
+    ],
+    "engineering_practices": [
+      "Modular design with minimal interfaces",
+      "Iterative refactoring",
+      "UML documentation",
+      "Use of IDE debugging"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "c_programming_basics", "to_id": "cpp_programming", "from_label": "C programming basics", "to_label": "C++ programming", "relation": "enables", "reason": "C++ basics are introduced on top of C syntax" },
+    { "from_id": "cpp_programming", "to_id": "oop_fundamentals", "from_label": "C++ programming", "to_label": "OOP fundamentals", "relation": "enables", "reason": "OOP concepts are practiced through C++ classes" },
+    { "from_id": "oop_fundamentals", "to_id": "multiple_inheritance", "from_label": "OOP fundamentals", "to_label": "Multiple inheritance", "relation": "extends", "reason": "Multiple inheritance extends single inheritance" },
+    { "from_id": "oop_fundamentals", "to_id": "cpp_object_operations", "from_label": "OOP fundamentals", "to_label": "Object operations", "relation": "extends", "reason": "Copying and operators are defined for classes" },
+    { "from_id": "generic_programming_cpp", "to_id": "cpp_stl", "from_label": "C++ templates", "to_label": "STL", "relation": "enables", "reason": "STL is built on templates" },
+    { "from_id": "c_pointers", "to_id": "interfaces_and_callbacks", "from_label": "Pointers", "to_label": "Callbacks and interfaces", "relation": "supports", "reason": "Callbacks are implemented through function pointers and virtual functions" },
+    { "from_id": "interfaces_and_callbacks", "to_id": "design_patterns", "from_label": "Interfaces and callbacks", "to_label": "Design patterns", "relation": "enables", "reason": "Patterns rely on interface classes and polymorphism" },
+    { "from_id": "design_patterns", "to_id": "solid_principles", "from_label": "Design patterns", "to_label": "SOLID", "relation": "supports", "reason": "Patterns illustrate SOLID principles" },
+    { "from_id": "solid_principles", "to_id": "refactoring", "from_label": "SOLID", "to_label": "Refactoring", "relation": "supports", "reason": "Refactoring moves code toward SOLID design" },
+    { "from_id": "oop_fundamentals", "to_id": "win32_gui_programming", "from_label": "OOP fundamentals", "to_label": "Win32 GUI programming", "relation": "applies_to", "reason": "Windows and dialogs are wrapped into C++ classes" },
+    { "from_id": "win32_gui_programming", "to_id": "message_driven_architecture", "from_label": "Win32 GUI programming", "to_label": "Message-driven architecture", "relation": "enables", "reason": "Windows messaging is the base for component interaction in Lab 6" },
+    { "from_id": "uml_modeling", "to_id": "software_architecture_design_basics", "from_label": "UML modeling", "to_label": "Architecture design basics", "relation": "supports", "reason": "Class diagrams document the designed architecture" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Core OOP principles and how they are realized in C++ and other languages",
+      "Why and when to use design patterns, SOLID and refactoring",
+      "How message-driven desktop platforms work"
+    ],
+    "what_student_can_build": [
+      "Multi-module C++ desktop applications with Win32 GUI",
+      "An extensible graphical editor based on class hierarchies and patterns",
+      "A system of components interacting through messages"
+    ],
+    "what_student_can_apply": [
+      "STL containers and algorithms in everyday code",
+      "GoF patterns and SOLID in design decisions",
+      "UML class diagrams for documentation"
+    ]
+  },
+  "evidence": [
+    { "claim": "C++ is the base language; other languages are compared", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "У якості базової обрана мова програмування С++" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "необхідно попередньо вивчити дисципліни: \"Основи програмування\", \"Алгоритми та структури даних\"" },
+    { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "\"Компоненти інженерії програмного забезпечення\", \"Технології розгортання програмного забезпечення\"" },
+    { "claim": "Design patterns covered", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "Патерни Facade, Adapter, Dependency Injection, Bridge" },
+    { "claim": "SOLID and refactoring", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "Принципи SOLID" },
+    { "claim": "Lab on message-driven component system", "source_type": "lab", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ — Робота №6", "evidence_text": "Побудування програмної системи з множини об’єктів, керованих повідомленнями" },
+    { "claim": "Development environments", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "Microsoft Visual Studio, Qt, Android Studio" }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,381 @@
+{
+  "status": "ok",
+  "course_name": "Probabilistic Models and Statistical Estimation in Information Management Systems",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course teaching mathematical statistics, hypothesis testing, and stochastic processes for analyzing data in information management systems.",
+    "short_summary": "This course covers the theoretical and practical applications of mathematical statistics and probabilistic modeling. Students learn to process statistical data, estimate distribution parameters, perform hypothesis testing, build regression models, and analyze Markov chains and queuing systems.",
+    "discipline_positioning": [
+      "Applied Mathematics",
+      "Statistical Modeling",
+      "Data Science Foundations"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "mathematical_statistics",
+      "domain_label": "Mathematical Statistics",
+      "score": 0.9
+    },
+    {
+      "domain_id": "stochastic_processes",
+      "domain_label": "Stochastic Processes",
+      "score": 0.8
+    },
+    {
+      "domain_id": "data_analysis",
+      "domain_label": "Data Analysis",
+      "score": 0.7
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed from a comprehensive university syllabus document detailing topics, prerequisites, learning outcomes, and practical tasks."
+  },
+  "discipline_tags": [
+    "Mathematical Statistics",
+    "Probability Theory",
+    "Stochastic Processes",
+    "Queuing Theory",
+    "Time Series Analysis",
+    "Regression Analysis"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "random variables",
+      "sampling theory",
+      "confidence intervals",
+      "statistical hypotheses",
+      "Markov chains",
+      "random sequences"
+    ],
+    "methods_models": [
+      "maximum likelihood estimation",
+      "least squares method",
+      "Chi-square test",
+      "Bayesian estimation",
+      "ANOVA",
+      "autoregressive (AR) models",
+      "moving average (MA) models"
+    ],
+    "data_modalities": [
+      "tabular data",
+      "time series",
+      "probability distributions"
+    ],
+    "problem_types": [
+      "parameter estimation",
+      "hypothesis verification",
+      "regression modeling",
+      "queuing system modeling"
+    ],
+    "application_domains": [
+      "information management systems",
+      "software engineering",
+      "decision support systems"
+    ],
+    "engineering_aspects": [
+      "statistical data evaluation",
+      "mathematical modeling"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "r",
+      "python",
+      "scipy",
+      "statsmodels"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "probability_theory",
+      "skill_label": "Probability Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірностей"
+      ],
+      "evidence": [
+        "Пререквізити: Теорія ймовірностей."
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Inferred from the requirement to solve Kolmogorov differential equations and work with continuous probability distributions."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Inferred from the requirement to work with multidimensional linear regression and transition matrices for Markov chains."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "statistical_hypothesis_testing",
+      "skill_label": "Statistical Hypothesis Testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "перевірка статистичних гіпотез",
+        "критерій хі-квадрат",
+        "критерій знаків"
+      ],
+      "evidence": [
+        "За вибіркою з нормальної генеральної сукупності критерієм χ2 перевірити гіпотезу про нормальний розподіл"
+      ]
+    },
+    {
+      "skill_id": "statistical_parameter_estimation",
+      "skill_label": "Statistical Parameter Estimation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "статистичні оцінки параметрів розподілу",
+        "метод найбільшої правдоподібності",
+        "точкові та інтервальні оцінки"
+      ],
+      "evidence": [
+        "Побудувати довірчі інтервали для: математичного сподівання при відомій дисперсії; математичного сподівання при невідомій дисперсії; для дисперсії"
+      ]
+    },
+    {
+      "skill_id": "regression_analysis",
+      "skill_label": "Regression Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "кореляційний та регресійний аналіз",
+        "оцінки лінійної та квадратичної регресії",
+        "метод найменших квадратів"
+      ],
+      "evidence": [
+        "Задати структуру та параметри ідеальної багатовимірної лінійної регресії... методом найменших квадратів знайти оцінки її коефіцієнтів."
+      ]
+    },
+    {
+      "skill_id": "markov_chain_modeling",
+      "skill_label": "Markov Chain Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "марківські процеси",
+        "ланцюги Маркова",
+        "матриця переходів"
+      ],
+      "evidence": [
+        "Задати для однорідного ланцюга Маркова матрицю переходів... що гарантує існування граничних ймовірностей та знайти їх значення"
+      ]
+    },
+    {
+      "skill_id": "queuing_system_analysis",
+      "skill_label": "Queuing System Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "марківської однокольної СМО",
+        "марківської багатоканальної СМО з обмеженою чергою"
+      ],
+      "evidence": [
+        "Задати параметри марківської однокольної СМО з обмеженою чергою та по графу переходів знайти граничні ймовірності її станів"
+      ]
+    },
+    {
+      "skill_id": "time_series_modeling",
+      "skill_label": "Time Series Modeling",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "стаціонарної моделі авторегресії",
+        "моделі ковзуного середнього"
+      ],
+      "evidence": [
+        "Задати параметри стаціонарної моделі авторегресії порядку p та знайти значення коефіцієнтів кореляції",
+        "Задати параметри моделі ковзуного середнього порядку q"
+      ]
+    },
+    {
+      "skill_id": "variance_analysis",
+      "skill_label": "Variance Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "багатовимірний дисперсійний аналіз"
+      ],
+      "evidence": [
+        "Лекція 12. БАГАТОВИМІРНИЙ ДИСПЕРСІЙНИЙ АНАЛІЗ"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the theoretical foundations of statistical sampling, probability distributions, and random variables.",
+      "Understand the principles of maximum likelihood, least squares, and Bayesian approaches to parameter estimation.",
+      "Comprehend the mathematical definitions of homogeneous Markov chains and regular Markov processes."
+    ],
+    "practical_implementation": [
+      "Calculate point and interval estimates for distribution parameters.",
+      "Execute statistical hypothesis tests (e.g., Chi-square, sign test) to validate data distributions.",
+      "Construct multidimensional linear regression models and estimate coefficients using the least squares method.",
+      "Solve Kolmogorov differential equations to find limit probabilities for Markov states."
+    ],
+    "analysis_validation": [
+      "Analyze statistical data to determine its reliability and underlying distribution.",
+      "Evaluate the performance of single-channel and multi-channel queuing systems in stationary modes.",
+      "Calculate correlation coefficients for autoregressive and moving average time series models."
+    ],
+    "architecture_design": [
+      "Design transition matrices and transition graphs for probabilistic system modeling."
+    ],
+    "research_and_prototyping": [
+      "Formulate mathematical models representing stochastic processes and queuing systems within information management contexts."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical computing classes",
+      "Calculation and graphic assignments (RGR)",
+      "Control works (quizzes)"
+    ],
+    "expected_artifacts": [
+      "Hypothesis testing proofs and statistical reports",
+      "Calculated confidence intervals for mean and variance",
+      "Estimated linear regression coefficients",
+      "Markov chain transition graphs and computed limit probabilities",
+      "Queuing system operational characteristics"
+    ],
+    "implementation_tasks": [
+      "Test normal distribution hypotheses using the Chi-square criterion.",
+      "Build confidence intervals for mathematical expectation and variance.",
+      "Simulate a virtual active experiment to find linear regression estimates.",
+      "Calculate limit unconditional probabilities for Markov chains.",
+      "Model single and multi-channel queuing systems with limited queues."
+    ],
+    "engineering_practices": [
+      "Mathematical modeling of random phenomena",
+      "Statistical inference and data validation",
+      "Transition graph visualization"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "probability_theory",
+      "to_id": "course",
+      "from_label": "Probability Theory",
+      "to_label": "Probabilistic Models and Statistical Estimation",
+      "relation": "requires",
+      "reason": "Explicitly listed as a prerequisite (Пререквізити: Теорія ймовірностей)."
+    },
+    {
+      "from_id": "course",
+      "to_id": "optimization_methods",
+      "from_label": "Probabilistic Models and Statistical Estimation",
+      "to_label": "Optimization Methods and Decision Making",
+      "relation": "enables",
+      "reason": "Explicitly listed as a post-requisite (Постреквізити: Методи оптимізації та прийняття рішень)."
+    },
+    {
+      "from_id": "course",
+      "to_id": "data_analysis_systems",
+      "from_label": "Probabilistic Models and Statistical Estimation",
+      "to_label": "Data Analysis in Information Systems",
+      "relation": "enables",
+      "reason": "Explicitly listed as a post-requisite (Постреквізити: Аналіз даних в інформаційних системах)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The underlying behavior of random sequences and Markov chains.",
+      "How statistical hypotheses are formulated and rigorously tested.",
+      "The theory behind parameter estimation methods like least squares and maximum likelihood."
+    ],
+    "what_student_can_build": [
+      "Linear regression models from empirical data sets.",
+      "Mathematical representations (transition matrices, graphs) of queuing systems.",
+      "Basic autoregressive (AR) and moving average (MA) models."
+    ],
+    "what_student_can_apply": [
+      "Chi-square tests to determine if data fits a normal distribution.",
+      "Confidence intervals to quantify the uncertainty of statistical estimates.",
+      "Kolmogorov equations to analyze system stability and state probabilities over time."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course requires Probability Theory as a prerequisite.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Пререквізити: Теорія ймовірностей."
+    },
+    {
+      "claim": "Course prepares students for optimization methods and data analysis in information systems.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "Постреквізити: Методи оптимізації та прийняття рішень; Аналіз даних в інформаційних системах."
+    },
+    {
+      "claim": "Students must perform hypothesis testing and build confidence intervals.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "За вибіркою з нормальної генеральної сукупності критерієм χ2 перевірити гіпотезу про нормальний розподіл; Побудувати довірчі інтервали..."
+    },
+    {
+      "claim": "Students will apply the least squares method to linear regression.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "...багатовимірної лінійної регресії, реалізувати віртуальний активний ксперимент і за його результатами методом найменших квадратів знайти оцінки її коефіцієнтів."
+    },
+    {
+      "claim": "Students will analyze Markov chains and solve Kolmogorov equations.",
+      "source_type": "syllabus",
+      "source_title": "Силабус",
+      "evidence_text": "записати систему диференціальних рівнянь Колмогорова та знайти граничні безумовні ймовірності станів ОРΜΠ."
+    }
+  ],
+  "confidence": "high"
+}

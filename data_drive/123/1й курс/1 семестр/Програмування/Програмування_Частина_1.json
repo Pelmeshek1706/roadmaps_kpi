@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "course_name": "Програмування. Частина 1",
+  "discipline_tags": [
+    "Programming Fundamentals",
+    "Python Programming",
+    "Object-Oriented Programming",
+    "Data Structures",
+    "Regular Expressions",
+    "File Handling"
+  ],
+  "technology_tags_explicit": [
+    "Python",
+    "PyCharm",
+    "Anaconda",
+    "Jupyter Notebook",
+    "IDLE",
+    "Tkinter"
+  ],
+  "technology_tags_inferred": [
+    "re",
+    "socket"
+  ],
+  "prerequisite_tags": [
+    "Computer Logic",
+    "Algorithms and Data Structures",
+    "Higher Mathematics"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course explicitly covers Python programming fundamentals, OOP, data structures, file handling, GUI development using tkinter, regular expressions, and basic network programming.",
+    "Technologies explicitly named in the syllabus include Python, PyCharm, Anaconda, Jupyter Notebook, IDLE, and tkinter.",
+    "The document explicitly links the course material to prerequisites/co-requisites: Computer Logic, Algorithms and Data Structures, and Higher Mathematics (Section 2)."
+  ]
+}

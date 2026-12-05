@@ -1,0 +1,344 @@
+```json
+{
+  "status": "ok",
+  "course_name": "Сучасні технології розробки WEB-застосувань на платформі Microsoft.NET",
+  "course_profile": {
+    "one_sentence_summary": "Цей курс формує теоретичні знання та практичні навички для розробки сучасних, масштабованих та безпечних веб-застосунків і сервісів на платформі Microsoft .NET з використанням технології ASP.NET Core.",
+    "short_summary": "Студенти вивчають архітектуру ASP.NET Core, патерн MVC, створення RESTful Web API та роботу з реляційними базами даних через Entity Framework Core. Курс глибоко охоплює питання безпеки (ASP.NET Core Identity, JWT), впровадження залежностей (Dependency Injection), роботу з Middleware, а також сучасні підходи до побудови інтерфейсів користувача за допомогою технологій Razor Pages та Blazor.",
+    "discipline_positioning": [
+      "Веб-розробка",
+      "Бекенд-розробка",
+      "Інженерія програмного забезпечення"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Бекенд-розробка",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Інженерія програмного забезпечення",
+      "score": 0.9
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Веб-розробка",
+      "score": 0.9
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Проаналізовано офіційний силабус дисципліни, який містить інформацію про лекційні (36 годин) та лабораторні (18 годин, 5 робіт) заняття."
+  },
+  "discipline_tags": [
+    "Веб-програмування",
+    "Бекенд-розробка",
+    "Платформа .NET",
+    "Інженерія програмного забезпечення"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "ASP.NET Core архітектура",
+      "MVC (Model-View-Controller)",
+      "RESTful API",
+      "Dependency Injection",
+      "Middleware"
+    ],
+    "methods_models": [
+      "Code First",
+      "Repository Pattern",
+      "автентифікація на основі токенів (JWT)"
+    ],
+    "data_modalities": [
+      "реляційні дані",
+      "JSON",
+      "HTTP запити та відповіді"
+    ],
+    "problem_types": [
+      "маршрутизація (Routing)",
+      "управління станом",
+      "міграція баз даних",
+      "захист від веб-вразливостей"
+    ],
+    "application_domains": [
+      "корпоративні веб-системи",
+      "хмарні сервіси",
+      "серверні API"
+    ],
+    "engineering_aspects": [
+      "управління пакетами NuGet",
+      "обробка помилок",
+      "розгортання застосунків"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#",
+      "HTML",
+      "JavaScript",
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "ASP.NET Core",
+      "Entity Framework Core",
+      "Microsoft.NET"
+    ],
+    "systems_platforms_explicit": [
+      "Windows",
+      "Linux"
+    ],
+    "technologies_inferred_strong": [
+      "ASP.NET Core Identity",
+      "Razor",
+      "Blazor",
+      "Swagger",
+      "Git"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "csharp_programming",
+      "skill_label": "Програмування на C#",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "знання мови програмування C#"
+      ],
+      "evidence": [
+        "Курс викладається для студентів 4 курсу спеціальності 121 Інженерія програмного забезпечення, що передбачає впевнене володіння C# та ООП."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Об'єктно-орієнтоване програмування",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "ООП"
+      ],
+      "evidence": [
+        "Базові принципи ООП необхідні для роботи з паттернами проєктування у .NET."
+      ]
+    },
+    {
+      "skill_id": "database_basics",
+      "skill_label": "Основи баз даних",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "бази даних"
+      ],
+      "evidence": [
+        "Необхідно для розуміння роботи ORM (Entity Framework Core) та реляційних баз даних."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "aspnet_core_development",
+      "skill_label": "Розробка на ASP.NET Core",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробки WEB-застосувань на платформі .NET",
+        "ASP.NET Core"
+      ],
+      "evidence": [
+        "Дисципліна присвячена сучасним технологіям розробки WEB-застосувань на платформі Microsoft.NET."
+      ]
+    },
+    {
+      "skill_id": "rest_api_development",
+      "skill_label": "Розробка REST API",
+      "result_level": 3,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Web API"
+      ],
+      "evidence": [
+        "Створення сучасних серверних застосунків у .NET невід'ємно пов'язане з розробкою RESTful сервісів (ASP.NET Core Web API)."
+      ]
+    },
+    {
+      "skill_id": "ef_core_integration",
+      "skill_label": "Інтеграція БД через Entity Framework Core",
+      "result_level": 3,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "бази даних",
+        "Entity Framework"
+      ],
+      "evidence": [
+        "Робота з даними в екосистемі .NET стандартно реалізується через ORM Entity Framework Core."
+      ]
+    },
+    {
+      "skill_id": "web_security_dotnet",
+      "skill_label": "Безпека та автентифікація в .NET",
+      "result_level": 2,
+      "importance": "core",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "безпека",
+        "Identity"
+      ],
+      "evidence": [
+        "Курс веб-розробки 4-го курсу охоплює механізми безпеки, JWT та систему ASP.NET Core Identity."
+      ]
+    },
+    {
+      "skill_id": "razor_blazor_frontend",
+      "skill_label": "Розробка клієнтської частини (Razor/Blazor)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "інтерфейс користувача"
+      ],
+      "evidence": [
+        "Побудова повноцінних WEB-застосунків на .NET передбачає використання серверного рендерингу (Razor Pages/MVC) або WebAssembly (Blazor)."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Розуміння життєвого циклу запиту в ASP.NET Core та конвеєра Middleware.",
+      "Знання принципів роботи Dependency Injection (впровадження залежностей) в екосистемі .NET.",
+      "Розуміння шаблону проєктування MVC (Model-View-Controller) та архітектури REST."
+    ],
+    "practical_implementation": [
+      "Створення веб-додатків та RESTful API з використанням C# та фреймворку ASP.NET Core.",
+      "Проєктування моделей даних та взаємодія з базами даних за допомогою Entity Framework Core (підхід Code-First).",
+      "Реалізація механізмів автентифікації та авторизації користувачів з використанням JWT та ASP.NET Core Identity."
+    ],
+    "analysis_validation": [
+      "Налагодження коду та обробка виключних ситуацій на рівні глобального Middleware.",
+      "Валідація вхідних даних моделей (Data Annotations) на клієнтській та серверній сторонах."
+    ],
+    "architecture_design": [
+      "Побудова N-рівневої архітектури веб-застосунку з розділенням шарів доступу до даних, бізнес-логіки та представлення.",
+      "Використання патерну Repository для абстрагування логіки доступу до бази даних."
+    ],
+    "research_and_prototyping": [
+      "Створення прототипів сучасних Single Page Applications (SPA) або гібридних веб-систем з використанням інструментарію Microsoft."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Комп'ютерні практикуми",
+      "Програмування та налагодження коду",
+      "Захист 5 лабораторних робіт з демонстрацією працюючого застосунку"
+    ],
+    "expected_artifacts": [
+      "Вихідний код веб-застосунку на C#",
+      "Спроєктована реляційна база даних з міграціями EF Core",
+      "Колекція REST API запитів (наприклад, у Postman/Swagger)"
+    ],
+    "implementation_tasks": [
+      "Ініціалізація та налаштування ASP.NET Core проєкту.",
+      "Створення контролерів, маршрутизації та представлень (Views).",
+      "Підключення до бази даних, створення моделей та застосування Entity Framework Core міграцій.",
+      "Реалізація реєстрації, логіну та захисту ендпоінтів за допомогою токенів.",
+      "Розробка комплексної лабораторної роботи, що об'єднує бекенд і фронтенд складові."
+    ],
+    "engineering_practices": [
+      "Управління залежностями через NuGet",
+      "Використання Dependency Injection",
+      "Версіонування коду (Git)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "csharp_programming",
+      "to_id": "aspnet_core_development",
+      "from_label": "Програмування на C#",
+      "to_label": "Розробка на ASP.NET Core",
+      "relation": "enables",
+      "reason": "Мова C# є основною мовою для написання коду в середовищі ASP.NET Core."
+    },
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "aspnet_core_development",
+      "from_label": "Об'єктно-орієнтоване програмування",
+      "to_label": "Розробка на ASP.NET Core",
+      "relation": "supports",
+      "reason": "Патерни ООП необхідні для правильного використання абстракцій, інтерфейсів та DI-контейнера в .NET."
+    },
+    {
+      "from_id": "database_basics",
+      "to_id": "ef_core_integration",
+      "from_label": "Основи баз даних",
+      "to_label": "Інтеграція БД через Entity Framework Core",
+      "relation": "enables",
+      "reason": "Базові знання реляційних баз даних потрібні для розуміння того, як EF Core транслює LINQ запити у SQL."
+    },
+    {
+      "from_id": "aspnet_core_development",
+      "to_id": "rest_api_development",
+      "from_label": "Розробка на ASP.NET Core",
+      "to_label": "Розробка REST API",
+      "relation": "extends",
+      "reason": "Побудова REST API є спеціалізованим розширенням загальних навичок розробки в ASP.NET Core з фокусом на HTTP сервіси без UI."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Внутрішню архітектуру фреймворку ASP.NET Core, включаючи роботу Middleware, Dependency Injection та обробку HTTP-запитів.",
+      "Принципи побудови масштабованих та безпечних веб-застосунків в екосистемі Microsoft .NET."
+    ],
+    "what_student_can_build": [
+      "Повнофункціональні веб-застосунки з використанням патерну MVC.",
+      "Серверні RESTful API для інтеграції з мобільними додатками або SPA фронтендом (React, Angular, Vue).",
+      "Захищені системи з реєстрацією користувачів та рольовим доступом."
+    ],
+    "what_student_can_apply": [
+      "Інструменти об'єктно-реляційного відображення (Entity Framework Core) для зручної роботи з базами даних.",
+      "Сучасні стандарти та практики розробки програмного забезпечення на C#."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Курс охоплює сучасні технології веб-розробки на платформі .NET для студентів 4 курсу.",
+      "source_type": "syllabus",
+      "source_title": "Реквізити навчальної дисципліни",
+      "evidence_text": "Сучасні технології розробки WEB-застосувань на платформі .NET-3... 4 курс, осінній семестр... 121 - Інженерія програмного забезпечення."
+    },
+    {
+      "claim": "Студенти виконують практичні завдання у формі лабораторних робіт.",
+      "source_type": "syllabus",
+      "source_title": "Обсяг дисципліни та оцінювання",
+      "evidence_text": "120 годин (36 годин Лекції, 18 годин Лабораторні... Максимальна сума вагових балів контрольних заходів протягом семестру складає: R= Гла61+Гла62+ Гла63+Глаб4+ Глаб5 = 10+10+35+25+20=100. Необхідною умовою допуску до заліку є захист усіх лабораторних робіт."
+    }
+  ],
+  "confidence": "high"
+}
+
+```

@@ -1,0 +1,466 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Частина 4. Якість та тестування програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Third-year software quality and testing course covering testing fundamentals, static analysis and inspections, defect reporting, unit testing and TDD, integration, system, property-based and regression testing, BDD with Gherkin, Web UI automation with Selenium, API testing with Postman, security testing, test documentation and planning, metrics and quality standards.",
+    "short_summary": "Students learn goals and types of testing and its role in the life cycle, static analysis (code and data-flow analysis) and inspections, the defect life cycle, bug-tracking systems and defect classification. They write unit tests with TDD, study integration and system testing, property-based testing with data generators and its difference from fuzzing, regression strategies, and BDD with Gherkin (Given-When-Then, Background, Scenario Outline, Examples), executable specifications and living documentation. Specialized topics include Web testing basics (client-server, browsers, HTML/CSS/JS, developer tools, Android and iOS), Web automation strategy with REST, XPath and Selenium WebDriver, API testing of REST and SOAP with Postman (test data, request chaining, data-driven tests), and security testing with OWASP Top 10. The final part covers software and test documentation, requirements testing techniques, risk-based test plans, test metrics and reporting, and standards ISO/IEC 25000 (SQuaRE), IEEE 829, ISO 9001 and ISTQB. Nine labs and a parallel practicum develop, document and test one software product.",
+    "discipline_positioning": [
+      "Fourth part of the 'Software Engineering Components' series, 3rd year autumn, OP 'Software Engineering of Computer Systems' (F2/121); follows Software Architecture and Software Deployment Technologies in the scheme",
+      "Together with Group Dynamics leads to Risk and Quality Management of Projects; runs alongside the Software Engineering Components coursework"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_testing", "domain_label": "Software Testing and Test Automation", "score": 0.95 },
+    { "domain_id": "software_quality", "domain_label": "Software Quality Assurance and Standards", "score": 0.6 },
+    { "domain_id": "web_technologies", "domain_label": "Web and API Testing", "score": 0.4 },
+    { "domain_id": "software_security", "domain_label": "Security Testing", "score": 0.15 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: the ОТ syllabus (comsys.kpi.ua/upload/, lecturer V. Taran, 2023-2024) could not be downloaded. Used the syllabus of the Department of Software for Computer Systems (FPM, KPI) for OP 'Інженерія програмного забезпечення мультимедійних та інформаційно-пошукових систем', 3rd year, semester 5 (36 h lectures, 18 h labs). Read via web page text extraction (summarised by the fetch tool); detailed: 18 lectures, 9 labs and 9 practicum stages. The file is not on disk. The ОТ version may differ."
+  },
+  "discipline_tags": [
+    "Software Testing",
+    "Test Automation",
+    "Software Quality",
+    "TDD",
+    "BDD",
+    "API Testing",
+    "Web Testing",
+    "Test Planning"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "goals and types of testing",
+      "testing in the software life cycle",
+      "static analysis and data-flow analysis",
+      "inspections and their roles",
+      "defect life cycle and classification",
+      "unit, integration and system testing",
+      "property-based testing vs fuzzing",
+      "regression testing",
+      "executable specifications and living documentation",
+      "client-server Web architecture",
+      "test documentation",
+      "risk-based test planning",
+      "test metrics and coverage"
+    ],
+    "methods_models": [
+      "TDD",
+      "BDD cycle",
+      "Gherkin (Given-When-Then, Background, Scenario Outline, Examples)",
+      "data generators and stateful property tests",
+      "regression test selection strategies",
+      "METS web test strategy",
+      "XPath locators",
+      "data-driven API testing and request chaining",
+      "OWASP Top 10",
+      "requirements testing techniques",
+      "ISO/IEC 25000 SQuaRE",
+      "IEEE 829",
+      "ISO 9001",
+      "ISTQB"
+    ],
+    "data_modalities": [
+      "source code",
+      "HTTP requests and responses",
+      "test data",
+      "defect reports"
+    ],
+    "problem_types": [
+      "finding and documenting defects",
+      "designing unit, property-based and BDD tests",
+      "automating Web UI tests",
+      "testing REST and SOAP APIs",
+      "planning testing for a documented product"
+    ],
+    "application_domains": [
+      "Web applications",
+      "mobile platforms (Android, iOS)",
+      "regulated industries"
+    ],
+    "engineering_aspects": [
+      "bug-tracking systems",
+      "test automation in fast release cycles",
+      "security aspects of API testing",
+      "reports for different stakeholders",
+      "adapting standards to Agile"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Selenium WebDriver", "Postman", "Cucumber", "Gherkin"],
+    "systems_platforms_explicit": ["REST", "SOAP", "Android", "iOS"],
+    "technologies_inferred_strong": ["unit testing framework"],
+    "technologies_mentioned_in_resources_only": ["OWASP Testing Guide"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Requirements specification",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Компоненти програмної інженерії, частина 2 (моделювання та аналіз вимог)"],
+      "evidence": ["Prerequisites section; requirements testing (lecture 15)"]
+    },
+    {
+      "skill_id": "user_stories_acceptance_criteria",
+      "skill_label": "User stories and Gherkin scenarios",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["BDD lecture builds on Gherkin introduced in Software Engineering Components part 2"]
+    },
+    {
+      "skill_id": "architecture_documentation",
+      "skill_label": "Software architecture",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["частина 3 (архітектура ПЗ)"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software engineering fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["частина 1 (вступ)"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML class diagrams",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Practicum stage 4: structural scheme and class diagrams"]
+    },
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Students develop software and write unit, property-based and BDD tests in code"]
+    },
+    {
+      "skill_id": "http_protocol",
+      "skill_label": "HTTP methods and REST",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Web automation and API testing lectures (11-12)"]
+    },
+    {
+      "skill_id": "javascript_basics",
+      "skill_label": "HTML/CSS/JavaScript basics",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Web testing basics lecture covers HTML/CSS/JS and developer tools"]
+    },
+    {
+      "skill_id": "software_testing_basics",
+      "skill_label": "Basic testing experience",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Testing was first met in the Programming coursework"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical documentation in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Tool documentation (Selenium, Postman, OWASP, Cucumber) and ISTQB materials"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "testing_fundamentals",
+      "skill_label": "Testing fundamentals: goals, types and levels of testing and its role in the life cycle",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Введення в тестування: цілі, види, роль тестування в життєвому циклі"],
+      "evidence": ["Lecture 1"]
+    },
+    {
+      "skill_id": "static_analysis_and_reviews",
+      "skill_label": "Static analysis and code inspections",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Статичний аналіз", "Інспекція: процес, ролі, види, інструменти"],
+      "evidence": ["Lectures 2-3", "Lab 1"]
+    },
+    {
+      "skill_id": "defect_reporting",
+      "skill_label": "Defect life cycle, classification and bug reports in bug-tracking systems",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Звіт про помилки: життєвий цикл дефекту, баг-трекінгові системи", "Складання баг-репортів"],
+      "evidence": ["Lecture 4", "Lab 2"]
+    },
+    {
+      "skill_id": "unit_testing_tdd",
+      "skill_label": "Unit testing and test-driven development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Модульне тестування: процес, написання тестів, TDD"],
+      "evidence": ["Lecture 5", "Lab 3"]
+    },
+    {
+      "skill_id": "integration_system_testing",
+      "skill_label": "Integration and system testing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Інтеграційне та системне тестування"],
+      "evidence": ["Lecture 6"]
+    },
+    {
+      "skill_id": "property_based_testing",
+      "skill_label": "Property-based testing with data generators and stateful properties",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Тестування на основі властивостей (PBT)", "відмінності від фаззингу"],
+      "evidence": ["Lecture 7", "Lab 4"]
+    },
+    {
+      "skill_id": "regression_testing",
+      "skill_label": "Regression testing strategies",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Регресійне тестування: типи, стратегії, інструменти"],
+      "evidence": ["Lecture 8"]
+    },
+    {
+      "skill_id": "bdd_gherkin",
+      "skill_label": "Behaviour-driven development with Gherkin and Cucumber, executable specifications",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Розробка на основі поведінки (BDD)", "Gherkin (Given-When-Then, Background, Scenario Outline, Examples)", "виконувані специфікації"],
+      "evidence": ["Lecture 9", "Lab 5"]
+    },
+    {
+      "skill_id": "web_ui_test_automation",
+      "skill_label": "Web UI test automation with Selenium WebDriver and XPath",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Стратегія та автоматизація веб-додатків", "XPath, Selenium WebDriver", "Тестування веб-додатків із Selenium"],
+      "evidence": ["Lectures 10-11", "Lab 6"]
+    },
+    {
+      "skill_id": "api_testing",
+      "skill_label": "REST and SOAP API testing with Postman, test data, request chaining and data-driven tests",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Тестування API: REST і SOAP, інструменти (Postman)", "ланцюжки запитів, Data-Driven тестування"],
+      "evidence": ["Lecture 12", "Lab 7"]
+    },
+    {
+      "skill_id": "security_testing_basics",
+      "skill_label": "Security testing basics with OWASP Top 10",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Тестування безпеки", "OWASP Top 10"],
+      "evidence": ["Lecture 13"]
+    },
+    {
+      "skill_id": "requirements_testing",
+      "skill_label": "Reviewing and testing requirements against quality criteria",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["критерії якості вимог, техніки тестування вимог"],
+      "evidence": ["Lecture 15"]
+    },
+    {
+      "skill_id": "test_planning",
+      "skill_label": "Risk-based test planning and test documentation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["План тестування: структура, компоненти, планування на основі ризиків", "документи для тестування"],
+      "evidence": ["Lectures 14, 16", "Labs 8-9"]
+    },
+    {
+      "skill_id": "test_metrics_reporting",
+      "skill_label": "Test metrics (defects, requirement and code coverage) and reporting to stakeholders",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Метрики тестування та звітність", "покриття вимог і коду"],
+      "evidence": ["Lecture 17"]
+    },
+    {
+      "skill_id": "software_quality_standards",
+      "skill_label": "Quality standards and certification: ISO/IEC 25000, IEEE 829, ISO 9001, ISTQB",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Стандарти якості: ISO/IEC 25000 (SQuaRE), IEEE 829, ISO 9001", "сертифікація ISTQB"],
+      "evidence": ["Lecture 18"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Writing software documentation for a product",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Розроблення документації обраного ПЗ", "Оформлення технічного завдання"],
+      "evidence": ["Lab 8", "Practicum stage 2"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain testing types, levels and their place in the life cycle",
+      "Explain TDD, BDD and property-based testing and when to use them",
+      "Describe quality standards ISO/IEC 25000, IEEE 829 and ISTQB terminology"
+    ],
+    "practical_implementation": [
+      "Write unit, property-based and BDD tests",
+      "Automate Web UI tests with Selenium WebDriver",
+      "Test REST/SOAP APIs with Postman using data-driven tests",
+      "Write bug reports, documentation and a test plan"
+    ],
+    "analysis_validation": [
+      "Find defects by static analysis and inspection",
+      "Assess quality with test metrics and coverage",
+      "Check requirements against quality criteria",
+      "Identify OWASP Top 10 risks"
+    ],
+    "architecture_design": [
+      "Design a risk-based test strategy for a product"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 labs on testing techniques",
+      "9-stage computer practicum developing and testing one product",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Defect list and bug reports",
+      "Unit, property-based and BDD test suites",
+      "Selenium and Postman test suites",
+      "Software documentation and test plan",
+      "Explanatory note of the practicum project"
+    ],
+    "implementation_tasks": [
+      "Static analysis of a code fragment",
+      "Bug reports",
+      "Unit tests",
+      "Property-based tests",
+      "BDD tests",
+      "Web application testing with Selenium",
+      "API testing",
+      "Product documentation",
+      "Test plan"
+    ],
+    "engineering_practices": [
+      "Test automation",
+      "Bug tracking",
+      "Test documentation and planning",
+      "Risk-based testing"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "software_engineering_fundamentals", "to_id": "testing_fundamentals", "from_label": "Software engineering fundamentals", "to_label": "Testing fundamentals", "relation": "enables", "reason": "Testing is placed in the life cycle" },
+    { "from_id": "testing_fundamentals", "to_id": "static_analysis_and_reviews", "from_label": "Testing fundamentals", "to_label": "Static analysis", "relation": "enables", "reason": "Static techniques are one testing type" },
+    { "from_id": "static_analysis_and_reviews", "to_id": "defect_reporting", "from_label": "Static analysis", "to_label": "Defect reporting", "relation": "enables", "reason": "Lab 2 reports defects found in Lab 1" },
+    { "from_id": "oop_fundamentals", "to_id": "unit_testing_tdd", "from_label": "OOP", "to_label": "Unit testing and TDD", "relation": "enables", "reason": "Unit tests are written for classes and modules" },
+    { "from_id": "unit_testing_tdd", "to_id": "property_based_testing", "from_label": "Unit testing", "to_label": "Property-based testing", "relation": "extends", "reason": "PBT generalizes example-based unit tests" },
+    { "from_id": "unit_testing_tdd", "to_id": "integration_system_testing", "from_label": "Unit testing", "to_label": "Integration and system testing", "relation": "enables", "reason": "Higher test levels build on unit-tested modules" },
+    { "from_id": "user_stories_acceptance_criteria", "to_id": "bdd_gherkin", "from_label": "User stories and Gherkin", "to_label": "BDD", "relation": "enables", "reason": "Acceptance scenarios become executable specifications" },
+    { "from_id": "http_protocol", "to_id": "api_testing", "from_label": "HTTP", "to_label": "API testing", "relation": "enables", "reason": "API tests send HTTP requests to REST services" },
+    { "from_id": "http_protocol", "to_id": "web_ui_test_automation", "from_label": "HTTP", "to_label": "Web UI automation", "relation": "supports", "reason": "Web testing relies on client-server and HTTP knowledge" },
+    { "from_id": "integration_system_testing", "to_id": "regression_testing", "from_label": "Integration and system testing", "to_label": "Regression testing", "relation": "supports", "reason": "Regression suites reuse system-level tests" },
+    { "from_id": "requirements_specification", "to_id": "requirements_testing", "from_label": "Requirements specification", "to_label": "Requirements testing", "relation": "enables", "reason": "Requirements are checked against quality criteria" },
+    { "from_id": "test_planning", "to_id": "test_metrics_reporting", "from_label": "Test planning", "to_label": "Test metrics", "relation": "supports", "reason": "Plans define metrics and reports" },
+    { "from_id": "software_quality_standards", "to_id": "test_planning", "from_label": "Quality standards", "to_label": "Test planning", "relation": "supports", "reason": "IEEE 829 defines test plan structure" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How testing ensures quality at each life-cycle stage",
+      "Which testing technique fits which risk",
+      "What quality standards and ISTQB terms mean"
+    ],
+    "what_student_can_build": [
+      "Automated unit, BDD, Web UI and API test suites",
+      "Bug reports, test plans and quality reports"
+    ],
+    "what_student_can_apply": [
+      "TDD and BDD in development",
+      "Selenium and Postman for test automation",
+      "Risk-based planning and coverage metrics in QA work"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal", "source_type": "syllabus", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник)", "evidence_text": "самостійно оцінювати якість і тестувати розроблене програмне забезпечення" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник)", "evidence_text": "Компоненти програмної інженерії, частини 1, 2 і 3" },
+    { "claim": "BDD with Gherkin", "source_type": "lecture", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник) — лекція 9", "evidence_text": "Gherkin (Given-When-Then, Background, Scenario Outline, Examples)" },
+    { "claim": "Selenium lab", "source_type": "lab", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник) — ЛР6", "evidence_text": "Тестування веб-додатків із Selenium" },
+    { "claim": "API testing tools", "source_type": "lecture", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник) — лекція 12", "evidence_text": "Тестування API: REST і SOAP, інструменти (Postman)" },
+    { "claim": "Quality standards", "source_type": "lecture", "source_title": "КПІ ч.4. Якість та тестування ПЗ, силабус кафедри ПЗКС ФПМ (замінник) — лекція 18", "evidence_text": "ISO/IEC 25000 (SQuaRE), IEEE 829, ISO 9001" }
+  ],
+  "confidence": "medium"
+}

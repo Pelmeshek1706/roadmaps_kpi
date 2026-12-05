@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "course_name": "Основи програмування. Частина 2. Методології програмування",
+  "discipline_tags": [
+    "Object-Oriented Programming",
+    "C# Programming",
+    "Data Structures",
+    "Inheritance and Polymorphism",
+    "Exception Handling",
+    "LINQ",
+    "Delegates and Events"
+  ],
+  "technology_tags_explicit": [
+    "C#",
+    ".NET",
+    "LINQ",
+    "Visual Studio",
+    "Git"
+  ],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "Programming Fundamentals",
+    "Algorithms and Data Structures"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course focuses on OOP paradigm using C#: classes, objects, inheritance, polymorphism, interfaces, delegates, events, lambda expressions, and LINQ.",
+    "Data structures covered include stacks, queues, linked lists, binary search trees, and .NET Collections/Collections.Generic.",
+    "Prerequisites explicitly listed: 'Основи програмування - 1. Базові конструкції' and 'Алгоритми і структури даних - 1. Основи алгоритмізації'.",
+    "Tools explicitly mentioned: EPAM Learn platform, Autocode for automated code checking, global repository at autocode.git.epam.com, MS Visual Studio, MSDN.",
+    "Literature includes Herbert Schildt's C# 4.0 Complete Reference and EPAM .NET Fundamentals course."
+  ]
+}

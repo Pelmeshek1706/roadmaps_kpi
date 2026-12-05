@@ -1,0 +1,417 @@
+{
+  "status": "ok",
+  "course_name": "Безпека програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "This course provides foundational and practical knowledge in software security, covering access control models, symmetric and asymmetric cryptography, and secure electronic payment systems.",
+    "short_summary": "Designed for Software Engineering students, this course focuses on information security mechanisms, access control in operating systems, and cryptographic protections. Students will implement password systems, anomaly detection monitors, and major cryptographic algorithms like DES and RSA.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Cybersecurity",
+      "Information Technology"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "cybersecurity",
+      "domain_label": "Cybersecurity",
+      "score": 0.95
+    },
+    {
+      "domain_id": "cryptography",
+      "domain_label": "Cryptography",
+      "score": 0.9
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed a comprehensive course syllabus detailing theoretical lectures, practical labs, and evaluation criteria."
+  },
+  "discipline_tags": [
+    "Information Security",
+    "Cryptography",
+    "Software Security",
+    "Access Control"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Information Security",
+      "Access Control",
+      "Authentication",
+      "Confidentiality",
+      "Integrity",
+      "Digital Signatures"
+    ],
+    "methods_models": [
+      "Bell-LaPadula Model",
+      "Adept Model",
+      "Denning Model",
+      "Mandatory Access Control (MAC)",
+      "Discretionary Access Control (DAC)",
+      "Symmetric Cryptography",
+      "Asymmetric Cryptography"
+    ],
+    "data_modalities": [
+      "Passwords",
+      "Cryptographic Keys",
+      "Log Files",
+      "Digital Certificates"
+    ],
+    "problem_types": [
+      "Unauthorized Access",
+      "Intrusion Detection",
+      "Data Encryption",
+      "Secure Communication"
+    ],
+    "application_domains": [
+      "Operating Systems",
+      "Computer Networks",
+      "Electronic Payment Systems"
+    ],
+    "engineering_aspects": [
+      "Security Subsystem Design",
+      "Cryptography Implementation",
+      "Security Monitoring",
+      "Algorithm Optimization"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Unix",
+      "Windows"
+    ],
+    "systems_platforms_explicit": [
+      "POS terminals"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Git"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студенту бажано володіти освітніми компонентами: «Основи програмування»"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Дискретна математика"
+      ],
+      "evidence": [
+        "бажано володіти освітніми компонентами: ..., «Дискретна математика»"
+      ]
+    },
+    {
+      "skill_id": "system_programming",
+      "skill_label": "System Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системне програмування"
+      ],
+      "evidence": [
+        "бажано володіти освітніми компонентами: ..., «Системне програмування»"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури даних та алгоритми"
+      ],
+      "evidence": [
+        "бажано володіти освітніми компонентами: ..., «Структури даних та алгоритми»"
+      ]
+    },
+    {
+      "skill_id": "operating_systems_fundamentals",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операційні системи"
+      ],
+      "evidence": [
+        "бажано володіти освітніми компонентами: ..., «Операційні системи»"
+      ]
+    },
+    {
+      "skill_id": "computer_networks_fundamentals",
+      "skill_label": "Computer Networks Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Комп'ютерні мережі"
+      ],
+      "evidence": [
+        "бажано володіти освітніми компонентами: ..., «Комп'ютерні мережі»"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "access_control_system_design",
+      "skill_label": "Access Control System Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретного управління доступом",
+        "управління доступом для розмежування прав користувачів"
+      ],
+      "evidence": [
+        "написати комплекс програм дискретного управління доступом до інформації на носіях чи сайті",
+        "Лабораторна робота 1. Розробка та дослідження програмної підсистеми дискретного управління доступом"
+      ]
+    },
+    {
+      "skill_id": "authentication_system_development",
+      "skill_label": "Authentication System Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "системи паролів",
+        "аутентифікації користувачів"
+      ],
+      "evidence": [
+        "Лабораторна робота 2.1. Програмування та дослідження підсистеми ідентифікації користувачів на основі простих паролів"
+      ]
+    },
+    {
+      "skill_id": "symmetric_encryption_implementation",
+      "skill_label": "Symmetric Encryption Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "DES",
+        "симетричних систем шифрування"
+      ],
+      "evidence": [
+        "Лабораторна робота 6. Розробка програмного макету для дослідження та покрокової верифікації DES - підсистеми формування сигнатур, шифрування та дешифрування повідомлень."
+      ]
+    },
+    {
+      "skill_id": "asymmetric_encryption_implementation",
+      "skill_label": "Asymmetric Encryption Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "RSA",
+        "асиметричних систем шифрування"
+      ],
+      "evidence": [
+        "Лабораторна робота 5. Розробка програмного макету для дослідження та покрокової верифікації RSA підсистеми управління ключами, шифрування та дешифрування повідомлень."
+      ]
+    },
+    {
+      "skill_id": "cryptographic_key_generation",
+      "skill_label": "Cryptographic Key Generation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "генерація великих простих чисел",
+        "ВПЧ"
+      ],
+      "evidence": [
+        "Лабораторна робота 4. Розробка програмного макету для дослідження та покрокової верифікації алгоритмів генерації великих простих чисел з формуванням бази даних ВПЧ."
+      ]
+    },
+    {
+      "skill_id": "security_anomaly_detection",
+      "skill_label": "Security Anomaly Detection",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "моніторингу для виявлення аномалій"
+      ],
+      "evidence": [
+        "Лабораторна робота 3.1. Програмування та дослідження підсистеми моніторингу для виявлення аномалій та небезпечних подій"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand formal security models such as Bell-LaPadula, Adept, and Denning.",
+      "Comprehend the mathematics and protocols behind symmetric and asymmetric cryptography (DES, RSA, ElGamal).",
+      "Understand digital signatures, public key certificates, and electronic payment protocols (SET, SSL)."
+    ],
+    "practical_implementation": [
+      "Develop discretionary access control (DAC) software components.",
+      "Implement robust password authentication systems with logging mechanisms.",
+      "Code software prototypes for DES encryption and RSA key management/encryption.",
+      "Implement algorithms for generating large prime numbers."
+    ],
+    "analysis_validation": [
+      "Evaluate cryptographic strength and computational complexity of encryption algorithms.",
+      "Monitor and analyze operating system logs for anomaly detection and security threats."
+    ],
+    "architecture_design": [
+      "Design and structure software subsystems for information protection against unauthorized access.",
+      "Design graphical user interfaces for security administration."
+    ],
+    "research_and_prototyping": [
+      "Prototype and step-by-step verify fast discrete exponentiation algorithms.",
+      "Utilize AI tools to refine and improve software components developed in laboratory works."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Software development",
+      "Algorithm verification",
+      "Model experiments",
+      "Calculation and graphic work (RGR)"
+    ],
+    "expected_artifacts": [
+      "Access control subsystem software",
+      "Password authentication component",
+      "Anomaly monitoring software",
+      "Cryptographic implementations (DES, RSA)",
+      "Database of large prime numbers",
+      "Git repository containing source code"
+    ],
+    "implementation_tasks": [
+      "Program a discretionary access control system for directories.",
+      "Develop a password-based identity verification system with Unix-like log tracking.",
+      "Create an anomaly detection monitor.",
+      "Program large prime number generation using algorithms like Fermat and Rabin tests.",
+      "Implement RSA and DES encryption/decryption routines step-by-step."
+    ],
+    "engineering_practices": [
+      "Step-by-step algorithmic verification",
+      "Version control using Git",
+      "Experimental model research",
+      "Using AI tools for code improvement"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "access_control_system_design",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Access Control System Design",
+      "relation": "enables",
+      "reason": "Basic programming skills are necessary to implement directory and access control scripts/programs."
+    },
+    {
+      "from_id": "discrete_mathematics",
+      "to_id": "asymmetric_encryption_implementation",
+      "from_label": "Discrete Mathematics",
+      "to_label": "Asymmetric Encryption Implementation",
+      "relation": "supports",
+      "reason": "Discrete mathematics provides the foundation for modular arithmetic and prime numbers needed in RSA."
+    },
+    {
+      "from_id": "operating_systems_fundamentals",
+      "to_id": "authentication_system_development",
+      "from_label": "Operating Systems Fundamentals",
+      "to_label": "Authentication System Development",
+      "relation": "applies_to",
+      "reason": "Authentication concepts are modeled around OS principles like Unix password schemes."
+    },
+    {
+      "from_id": "data_structures_and_algorithms",
+      "to_id": "cryptographic_key_generation",
+      "from_label": "Data Structures and Algorithms",
+      "to_label": "Cryptographic Key Generation",
+      "relation": "supports",
+      "reason": "Algorithm optimization knowledge is required for fast discrete exponentiation and prime checks."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Formal information security models (Bell-LaPadula, MAC, DAC).",
+      "Mathematical foundations of cryptography (Shannon entropy, prime number generation).",
+      "Secure network communication and electronic payment structures."
+    ],
+    "what_student_can_build": [
+      "Custom authentication and access control applications.",
+      "Software implementations of standard encryption algorithms like DES and RSA.",
+      "System logs analyzers for detecting malicious anomalies."
+    ],
+    "what_student_can_apply": [
+      "Cryptographic protection methods to secure software systems.",
+      "Password hashing and management protocols.",
+      "Digital signatures for verifying data integrity."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course requires knowledge of programming, algorithms, and operating systems.",
+      "source_type": "syllabus",
+      "source_title": "БЕЗПЕКА ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ.pdf",
+      "evidence_text": "Для успішного засвоєння дисципліни студенту бажано володіти освітніми компонентами: «Основи програмування», «Дискретна математика», «Системне програмування», «Структури даних та алгоритми», «Компоненти інженерії програмного забезпечення», «Операційні системи», «Комп'ютерні мережі»."
+    },
+    {
+      "claim": "Students will implement RSA and DES algorithms practically.",
+      "source_type": "lab",
+      "source_title": "БЕЗПЕКА ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ.pdf",
+      "evidence_text": "Лабораторна робота 5. Розробка програмного макету для дослідження та покрокової верифікації RSA... Лабораторна робота 6. Розробка програмного макету для дослідження та покрокової верифікації DES..."
+    },
+    {
+      "claim": "Students must develop access control subsystems.",
+      "source_type": "lab",
+      "source_title": "БЕЗПЕКА ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ.pdf",
+      "evidence_text": "Лабораторна робота 1. Розробка та дослідження програмної підсистеми дискретного управління доступом до окремого носія інформації з складною структурою каталогів."
+    },
+    {
+      "claim": "Students are expected to use version control systems like Git.",
+      "source_type": "syllabus",
+      "source_title": "БЕЗПЕКА ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ.pdf",
+      "evidence_text": "...і список літератури з посиланням на власний репозиторій git."
+    }
+  ],
+  "confidence": "high"
+}

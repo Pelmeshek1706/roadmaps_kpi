@@ -1,0 +1,346 @@
+{
+  "status": "ok",
+  "course_name": "Інженерна комп'ютерна графіка",
+  "course_profile": {
+    "one_sentence_summary": "The course focuses on the fundamentals of technical documentation and the use of computer graphics software packages, such as AutoCAD and Autodesk Inventor, for engineering tasks in computerized and robotic systems[cite: 1].",
+    "short_summary": "Students learn to create 2D drawings and 3D models, manage CAD environments, and apply ESKD standards for technical documentation[cite: 1]. The curriculum also covers the conversion of raster images to vector formats using hybrid editors like SpotLight PRO[cite: 1].",
+    "discipline_positioning": [
+      "Software Engineering[cite: 1]",
+      "Computer Engineering[cite: 1]",
+      "Information Systems and Technologies[cite: 1]"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_aided_design",
+      "domain_label": "Computer-Aided Design",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_graphics",
+      "domain_label": "Computer Graphics",
+      "score": 0.85
+    },
+    {
+      "domain_id": "mechanical_engineering",
+      "domain_label": "Mechanical & Industrial Engineering",
+      "score": 0.65
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 15,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The provided document is a comprehensive syllabus detailing course goals, topics across 18 lectures, 15 laboratory works, and grading criteria[cite: 1]."
+  },
+  "discipline_tags": [
+    "computer_graphics",
+    "cad_systems",
+    "engineering_drawing",
+    "technical_documentation",
+    "3d_modeling"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "raster_and_vector_graphics",
+      "parametric_modeling",
+      "design_documentation_standards",
+      "geometric_objects"
+    ],
+    "methods_models": [
+      "vectorization",
+      "image_tracing",
+      "3d_extrusion",
+      "kinematic_operations"
+    ],
+    "data_modalities": [
+      "2d_drawings",
+      "3d_models",
+      "raster_images",
+      "vector_graphics"
+    ],
+    "problem_types": [
+      "technical_drafting",
+      "raster_to_vector_conversion",
+      "schematic_design"
+    ],
+    "application_domains": [
+      "robotic_systems",
+      "computerized_systems",
+      "automated_design"
+    ],
+    "engineering_aspects": [
+      "layer_management",
+      "dimension_styling",
+      "cad_environment_configuration",
+      "hardware_calibration"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "AutoCAD",
+      "Autodesk Inventor",
+      "SpotLight PRO",
+      "Photoshop",
+      "Vektory",
+      "ESK 5.05",
+      "Kinem.rtw"
+    ],
+    "systems_platforms_explicit": [
+      "CAD",
+      "CAE"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_computer_literacy",
+      "skill_label": "Basic Computer Literacy",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вміти користуватися комп'ютером на рівні спеціалізованого користувача"
+      ],
+      "evidence": [
+        "Пререквізити: вміти користуватися комп'ютером на рівні спеціалізованого користувача...[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "basic_computer_graphics",
+      "skill_label": "Basic Computer Graphics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання в області комп'ютерної графіки"
+      ],
+      "evidence": [
+        "Пререквізити: ... базові знання в області комп'ютерної графіки...[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "raster_vector_editing_basics",
+      "skill_label": "Raster and Vector Editing Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вміти працювати з растровими та векторними документами",
+        "налагодження інтерфейсу користувача в межах стандартних функцій, наданих розробником типових програм з обробки графічних зображень"
+      ],
+      "evidence": [
+        "Пререквізити: ... вміти працювати з растровими та векторними документами...[cite: 1]"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "autocad_drafting",
+      "skill_label": "AutoCAD Drafting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "виконувати різноманітні схеми та креслення",
+        "Креслярсько-конструкторський редактор AutoCAD"
+      ],
+      "evidence": [
+        "Завдання дисципліни полягає в засвоєнні студентами умінь та навичок використання методів інженерної графіки...[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "autodesk_inventor_3d_modeling",
+      "skill_label": "Autodesk Inventor 3D Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "3D моделювання",
+        "Введення в креслярсько-конструкторський редактор Autodesk Inventor"
+      ],
+      "evidence": [
+        "Розділ 6. Введення в креслярсько-конструкторський редактор Autodesk Inventor.[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "technical_documentation_design",
+      "skill_label": "Technical Documentation Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "оформлення креслярських документів",
+        "Єдина система конструкторської документації (ЄСКД)"
+      ],
+      "evidence": [
+        "Розділ 5. Єдина система конструкторської документації (ЄСКД).[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "raster_to_vector_conversion",
+      "skill_label": "Raster-to-Vector Conversion",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "автоматичної векторизації графічних зображень",
+        "Трасіровка зображень"
+      ],
+      "evidence": [
+        "Розділ 9. Системи автоматичної векторизації графічних зображень.[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "cad_environment_configuration",
+      "skill_label": "CAD Environment Configuration",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "налагодження графічного середовища AutoCAD",
+        "налагоджувати периферійне обладнання"
+      ],
+      "evidence": [
+        "вміння: виконувати налагодження графічного середовища AutoCAD; налагоджувати периферійне обладнання...[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "kinematic_pneumatic_schematic_design",
+      "skill_label": "Kinematic and Pneumatic Schematic Design",
+      "result_level": 2,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "креслень кінематичних схем на базі бібліотеки Kinem.rtw",
+        "пневматичної схеми приводу промислового робота"
+      ],
+      "evidence": [
+        "Л11. Виконання креслень кінематичних схем... Л12. Побудова пневматичної схеми приводу промислового робота.[cite: 1]"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the differences between raster and vector representations of geometric objects[cite: 1].",
+      "Comprehend the requirements of the Unified System of Design Documentation (ESKD) for drafting[cite: 1]."
+    ],
+    "practical_implementation": [
+      "Draw complex 2D schemes and parametric 3D models using AutoCAD and Autodesk Inventor[cite: 1].",
+      "Convert digitized raster documents into vector formats using Spotlight PRO[cite: 1]."
+    ],
+    "analysis_validation": [
+      "Assess and configure CAD environment settings, tool palettes, and layer properties for specific drafting tasks[cite: 1]."
+    ],
+    "architecture_design": [
+      "Develop templates, title blocks, and parametric component libraries for automated engineering documentation[cite: 1]."
+    ],
+    "research_and_prototyping": [
+      "Design drawing fragments for functional modules of computerized robotic devices[cite: 1]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "computer_practicums[cite: 1]",
+      "individual_semester_assignments[cite: 1]"
+    ],
+    "expected_artifacts": [
+      "2D technical drawings[cite: 1]",
+      "3D volumetric models[cite: 1]",
+      "electrical, kinematic, and pneumatic schemes[cite: 1]",
+      "vectorized technical drawings[cite: 1]"
+    ],
+    "implementation_tasks": [
+      "layer and block management[cite: 1]",
+      "dimensioning and documentation styling[cite: 1]",
+      "raster image tracing and editing[cite: 1]",
+      "software template creation[cite: 1]"
+    ],
+    "engineering_practices": [
+      "parametric CAD modeling[cite: 1]",
+      "strict compliance with ESKD documentation standards[cite: 1]",
+      "hardware calibration for digitizers and plotters[cite: 1]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "basic_computer_graphics",
+      "to_id": "autocad_drafting",
+      "from_label": "Basic Computer Graphics",
+      "to_label": "AutoCAD Drafting",
+      "relation": "supports",
+      "reason": "Foundational knowledge of computer graphics theory helps students grasp 2D drafting mechanics in AutoCAD[cite: 1]."
+    },
+    {
+      "from_id": "autocad_drafting",
+      "to_id": "technical_documentation_design",
+      "from_label": "AutoCAD Drafting",
+      "to_label": "Technical Documentation Design",
+      "relation": "enables",
+      "reason": "Proficiency in AutoCAD commands is necessary to format drawings correctly according to technical documentation standards[cite: 1]."
+    },
+    {
+      "from_id": "autocad_drafting",
+      "to_id": "autodesk_inventor_3d_modeling",
+      "from_label": "AutoCAD Drafting",
+      "to_label": "Autodesk Inventor 3D Modeling",
+      "relation": "supports",
+      "reason": "Familiarity with 2D coordinate spaces and graphic primitives in CAD software facilitates learning parametric 3D modeling[cite: 1]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The differences in resolution, mathematical models, and applications of raster vs. vector graphics[cite: 1].",
+      "The structure and standards of technical engineering documentation (ESKD)[cite: 1]."
+    ],
+    "what_student_can_build": [
+      "Detailed 2D engineering drawings, including mechanical, electrical, and pneumatic schematics[cite: 1].",
+      "Parametric 3D solid models for computer-aided engineering contexts[cite: 1]."
+    ],
+    "what_student_can_apply": [
+      "Standard CAD software (AutoCAD, Autodesk Inventor) to solve practical engineering and design tasks[cite: 1].",
+      "Hybrid graphics editors to vectorize and update legacy raster blueprints[cite: 1]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is focused heavily on practical CAD modeling and technical documentation using AutoCAD and Autodesk Inventor.",
+      "source_type": "syllabus",
+      "source_title": "ІНЖЕНЕРНА КОМП`ЮТЕРНА ГРАФІКА Робоча програма навчальної дисципліни",
+      "evidence_text": "Розділ 2. Креслярсько-конструкторський редактор AutoCAD... Розділ 6. Введення в креслярсько-конструкторський редактор Autodesk Inventor... Розділ 5. Єдина система конструкторської документації (ЄСКД)."
+    },
+    {
+      "claim": "Students learn to convert raster engineering drawings into vector equivalents using Spotlight Pro.",
+      "source_type": "syllabus",
+      "source_title": "ІНЖЕНЕРНА КОМП`ЮТЕРНА ГРАФІКА Робоча програма навчальної дисципліни",
+      "evidence_text": "Розділ 9. Системи автоматичної векторизації графічних зображень... 9.2. Гібридні (растрово-векторні) графічні редактори: Vektory та SpotLight PRO."
+    },
+    {
+      "claim": "Prerequisites encompass essential graphic and computing fundamentals.",
+      "source_type": "syllabus",
+      "source_title": "ІНЖЕНЕРНА КОМП`ЮТЕРНА ГРАФІКА Робоча програма навчальної дисципліни",
+      "evidence_text": "Пререквізити: вміти користуватися комп'ютером на рівні спеціалізованого користувача, вміти працювати з растровими та векторними документами, базові знання в області комп'ютерної графіки..."
+    }
+  ],
+  "confidence": "high"
+}

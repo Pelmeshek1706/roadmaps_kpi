@@ -1,0 +1,356 @@
+{
+  "status": "ok",
+  "course_name": "System Software",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on low-level system programming and computer architecture using x86 Assembly language.",
+    "short_summary": "This course introduces students to the architecture of 8086/8088 microprocessors and low-level programming. Students learn to translate mathematical algorithms into Assembly code, manage memory segments, utilize DOS/BIOS interrupts for I/O operations, and debug executables step-by-step using TASM and Turbo Debugger.",
+    "discipline_positioning": [
+      "Computer Architecture",
+      "System Programming",
+      "Low-Level Programming"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "system_programming",
+      "domain_label": "System Programming",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.85
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "multi_source",
+    "single_document_used": false,
+    "syllabus_used": true,
+    "lab_works_used_count": 5,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the official syllabus and the comprehensive laboratory manual covering 5 core practical assignments."
+  },
+  "discipline_tags": [
+    "System Programming",
+    "Computer Architecture",
+    "Low-Level Programming",
+    "Assembly Language",
+    "Microprocessors"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "x86 Architecture",
+      "Memory Segmentation",
+      "CPU Registers",
+      "Hardware and Software Interrupts",
+      "Addressing Modes",
+      "Stack Memory"
+    ],
+    "methods_models": [
+      "Algorithm Formalization",
+      "Flowcharting",
+      "Low-Level Debugging",
+      "Macro Expansion",
+      "Procedural Programming"
+    ],
+    "data_modalities": [
+      "Binary and Hexadecimal Data",
+      "Strings",
+      "Signed and Unsigned Integers"
+    ],
+    "problem_types": [
+      "Array Sorting",
+      "Mathematical Function Evaluation",
+      "Data Type Conversion",
+      "Hardware Interfacing"
+    ],
+    "application_domains": [
+      "System Software",
+      "Embedded Systems Foundation",
+      "Operating System Fundamentals"
+    ],
+    "engineering_aspects": [
+      "Compilation and Linking",
+      "Step-by-Step Debugging",
+      "Memory Management",
+      "Executable Formats (.COM, .EXE)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Assembly (x86)"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "TASM (Turbo Assembler)",
+      "TLINK (Turbo Linker)",
+      "Turbo Debugger (TD)"
+    ],
+    "systems_platforms_explicit": [
+      "DOS",
+      "BIOS"
+    ],
+    "technologies_inferred_strong": [
+      "x86 Instruction Set Architecture (ISA)"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Delphi",
+      "Win32 API"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "computer_systems_fundamentals",
+      "skill_label": "Computer Systems Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи компютерних систем і мереж"
+      ],
+      "evidence": [
+        "Syllabus explicitly lists 'Fundamentals of computer systems and networks' as a prerequisite discipline."
+      ]
+    },
+    {
+      "skill_id": "algorithmic_thinking",
+      "skill_label": "Algorithmic Thinking",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "блок-схема алгоритму вирішення задачі",
+        "формалізувати математичну задачу"
+      ],
+      "evidence": [
+        "Students are expected to formalize math problems and create algorithm flowcharts before writing Assembly code."
+      ]
+    },
+    {
+      "skill_id": "binary_hexadecimal_arithmetic",
+      "skill_label": "Binary and Hexadecimal Arithmetic",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "шістнадцятковій системі",
+        "двійковий код"
+      ],
+      "evidence": [
+        "Lab 5 requires converting hexadecimal digits into binary equivalents."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "x86_assembly_programming",
+      "skill_label": "x86 Assembly Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "написати програму (код програми на машино-орієнтованій мові програмування низького рівня Assembler)",
+        "створення програм на асемблері"
+      ],
+      "evidence": [
+        "The primary goal of the course is writing code in low-level Assembly language for 8086/88 microprocessors."
+      ]
+    },
+    {
+      "skill_id": "low_level_debugging",
+      "skill_label": "Low-Level Debugging",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "налагодження програми можна здійснювати за допомогою універсального налагоджувача td.exe",
+        "вікні CPU у полі DUMP"
+      ],
+      "evidence": [
+        "Labs require using Turbo Debugger to step through code, inspect CPU registers, and examine memory dumps."
+      ]
+    },
+    {
+      "skill_id": "interrupt_handling",
+      "skill_label": "Interrupt Handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Переривання BIOS",
+        "Переривання DOS",
+        "int 21h"
+      ],
+      "evidence": [
+        "Lab 2 extensively covers utilizing DOS (int 21h) and BIOS (int 10h) interrupts for screen I/O and hardware interaction."
+      ]
+    },
+    {
+      "skill_id": "memory_segmentation_management",
+      "skill_label": "Memory Segmentation Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "сегменту коду, стеку і даних",
+        "адреса початку сегменту"
+      ],
+      "evidence": [
+        "Students must define stack, data, and code segments, and initialize segment registers properly."
+      ]
+    },
+    {
+      "skill_id": "assembly_macro_programming",
+      "skill_label": "Assembly Macro Programming",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "макрозасоби мови асемблер",
+        "макрокоманди"
+      ],
+      "evidence": [
+        "Lab 5 focuses on defining and invoking macros, and passing parameters to them in TASM."
+      ]
+    },
+    {
+      "skill_id": "algorithm_translation",
+      "skill_label": "Algorithm Translation to Machine Code",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "перетворення алгоритму в код",
+        "програмування розгалужених алгоритмів"
+      ],
+      "evidence": [
+        "Lab 3 requires translating complex mathematical branching functions into assembly jump logic."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand x86 microprocessor architecture, memory segmentation, and instruction execution.",
+      "Comprehend the mechanics of hardware and software interrupts (DOS/BIOS)."
+    ],
+    "practical_implementation": [
+      "Write, compile, and link multi-module Assembly programs using TASM and TLINK.",
+      "Implement branching, loops, array manipulations, and string processing at the machine-code level.",
+      "Perform console I/O operations and numeric conversions using DOS interrupts."
+    ],
+    "analysis_validation": [
+      "Debug executables step-by-step using Turbo Debugger, analyzing register states and memory dumps."
+    ],
+    "architecture_design": [
+      "Design segmented program structures (.COM and .EXE) and reusable macro libraries."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Code implementation",
+      "Step-by-step debugging",
+      "Algorithm flowcharting",
+      "Technical reporting"
+    ],
+    "expected_artifacts": [
+      ".ASM source files",
+      ".OBJ object files",
+      ".EXE / .COM executables",
+      ".MAP memory maps",
+      ".LST listing files",
+      "Execution protocols and formal reports"
+    ],
+    "implementation_tasks": [
+      "Array sorting and finding min/max elements.",
+      "Evaluating complex mathematical branching functions.",
+      "Converting integers to strings and strings to integers for console I/O.",
+      "Defining and utilizing macros for repetitive tasks.",
+      "Implementing subroutines with parameter passing."
+    ],
+    "engineering_practices": [
+      "Register allocation and preservation",
+      "Memory layout inspection",
+      "Low-level error handling (e.g., division by zero, overflow)",
+      "Code modularization via procedures and macros"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_systems_fundamentals",
+      "to_id": "x86_assembly_programming",
+      "from_label": "Computer Systems Fundamentals",
+      "to_label": "x86 Assembly Programming",
+      "relation": "enables",
+      "reason": "Understanding basic computer architecture is required before programming at the register and memory level."
+    },
+    {
+      "from_id": "algorithmic_thinking",
+      "to_id": "algorithm_translation",
+      "from_label": "Algorithmic Thinking",
+      "to_label": "Algorithm Translation to Machine Code",
+      "relation": "supports",
+      "reason": "Students must create flowcharts to logically structure their low-level assembly loops and branches."
+    },
+    {
+      "from_id": "x86_assembly_programming",
+      "to_id": "low_level_debugging",
+      "from_label": "x86 Assembly Programming",
+      "to_label": "Low-Level Debugging",
+      "relation": "requires",
+      "reason": "Writing Assembly requires debugging tools to inspect register states and verify logical operations directly in memory."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How CPUs execute instructions, manage memory segments, and interact with hardware via interrupts."
+    ],
+    "what_student_can_build": [
+      "Executable programs in Assembly language from scratch, including memory initialization, calculation routines, and console I/O."
+    ],
+    "what_student_can_apply": [
+      "Low-level debugging techniques to systematically inspect CPU registers, stack frames, and memory states during runtime."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course requires fundamental knowledge of computer systems.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Системне програмне забезпечення",
+      "evidence_text": "Перелік дисциплін, що передують: Основи компютерних систем і мереж (ПО 4)"
+    },
+    {
+      "claim": "Debugging is a core required skill.",
+      "source_type": "lab",
+      "source_title": "Методичка СПЗ 2025",
+      "evidence_text": "Налагодження програми можна здійснювати за допомогою універсального налагоджувача td.exe... У покроковому режимі за допомогою клавіші F7 виконати програму."
+    },
+    {
+      "claim": "Students learn to use DOS/BIOS interrupts.",
+      "source_type": "lab",
+      "source_title": "Методичка СПЗ 2025",
+      "evidence_text": "Ці процедури викликаються за допомогою команди int (interrupt) із зазначенням вектора... DOS 21h... Процедури ВIOS пов'язані з вектором переривання 10h."
+    }
+  ],
+  "confidence": "high"
+}

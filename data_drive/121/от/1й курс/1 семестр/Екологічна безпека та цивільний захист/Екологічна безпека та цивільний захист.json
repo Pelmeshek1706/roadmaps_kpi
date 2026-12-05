@@ -1,0 +1,222 @@
+{
+  "status": "ok",
+  "course_name": "Екологічна безпека та цивільний захист",
+  "course_profile": {
+    "one_sentence_summary": "General-education course on environmental safety and civil protection: ecological safety law and ISO management standards, risk assessment, safety of equipment and IT workplaces, electromagnetic and laser safety, emergency response, fire safety, evacuation and first aid.",
+    "short_summary": "The course introduces the legal and organizational basis of ecological safety, ISO 9001/14001/45001 management systems with the PDCA approach, risk as a quantitative measure of hazards, hazardous facilities and radiation safety, EU directives and technical regulations for electronic equipment (RoHS, WEEE, REACH), electromagnetic and laser radiation safety (including WiFi), ergonomic and environmental requirements for computer workplaces (ISO 9241-6), state ecological supervision, the civil protection system in emergencies and wartime, fire protection and choice of fire extinguishers, emergency response, warning and evacuation, and first aid. NOTE: substitute syllabus of the occupational and civil safety department issued for the ІПЗЕ programme (part-time form); the course is university-wide and content is expected to be the same.",
+    "discipline_positioning": [
+      "General-education (ЗО) component in the first semester of the F2/121 programme",
+      "Not a technical prerequisite for professional courses"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "occupational_and_civil_safety", "domain_label": "Occupational and Civil Safety", "score": 0.9 },
+    { "domain_id": "environmental_safety", "domain_label": "Environmental Safety", "score": 0.8 },
+    { "domain_id": "regulatory_compliance", "domain_label": "Regulatory Compliance and Standards", "score": 0.45 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: syllabus of the Department of Occupational, Industrial and Civil Safety (ОППЦБ) for 121 OP 'Інженерія програмного забезпечення інтелектуальних кібер-фізичних систем в енергетиці', part-time form (6 h lectures, 4 h practicals, 50 h self-study). Full-time hours for ІМ may differ; topic list is expected to be the same. Most topics are delivered as self-study."
+  },
+  "discipline_tags": [
+    "Environmental Safety",
+    "Civil Protection",
+    "Risk Assessment",
+    "Fire Safety",
+    "Workplace Ergonomics",
+    "Safety Regulations"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "ecological safety",
+      "technogenic hazard",
+      "individual and group risk",
+      "acceptable risk",
+      "hazardous facilities",
+      "radiation safety",
+      "electromagnetic radiation exposure",
+      "laser radiation classes",
+      "emergency situation classification",
+      "civil protection system"
+    ],
+    "methods_models": [
+      "ISO 9001, ISO 14001, ISO 45001 management systems",
+      "PDCA cycle",
+      "risk-oriented approach",
+      "conformity assessment procedures (modules A-H)",
+      "fire extinguisher selection"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "workplace environment compliance",
+      "fire safety provisioning",
+      "evacuation and warning",
+      "first aid"
+    ],
+    "application_domains": [
+      "IT workplaces and offices",
+      "electronic and telecommunication equipment",
+      "energy sector facilities"
+    ],
+    "engineering_aspects": [
+      "RoHS, WEEE, REACH requirements",
+      "ergonomics of display screen workplaces (ISO 9241-6)",
+      "functional safety of software-controlled systems (IEC 61508, IEC 62061)"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [],
+  "output_skills_normalized": [
+    {
+      "skill_id": "ecological_safety_regulations",
+      "skill_label": "Knowledge of ecological safety legislation, state supervision and liability",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Правові та організаційні основи національної системи екологічної безпеки", "Державний нагляд у сфері екологічної безпеки"],
+      "evidence": ["Topics 1.1 and 1.7"]
+    },
+    {
+      "skill_id": "iso_management_systems_awareness",
+      "skill_label": "Awareness of ISO 9001/14001/45001 management systems and the PDCA approach",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ISO 9001", "ISO 14001", "ISO 45001", "plan-do-check-act – «PDCA»"],
+      "evidence": ["Lecture 2"]
+    },
+    {
+      "skill_id": "safety_risk_assessment",
+      "skill_label": "Risk as a quantitative measure of hazards: identification, classification and acceptable risk",
+      "result_level": 1,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Ризик як кількісна оцінка небезпек", "Концепція прийнятного ризику"],
+      "evidence": ["Topic 1.2"]
+    },
+    {
+      "skill_id": "electronics_product_compliance",
+      "skill_label": "Awareness of EU directives and technical regulations for electronic equipment (RoHS, WEEE, REACH, conformity assessment)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Директиви ЄС, Технічні Регламенти та Процедура оцінки відповідності", "системи REACH"],
+      "evidence": ["Topic 1.4 (self-study)"]
+    },
+    {
+      "skill_id": "it_workplace_ergonomics",
+      "skill_label": "Environmental and ergonomic requirements for computer workplaces (ISO 9241-6), EMF and laser safety",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["організації робочих місць користувачів ВДТ ПЕОМ", "ISO 9241-6", "застосуванні WiFi та лазерних технологій"],
+      "evidence": ["Topics 1.5-1.6 (self-study)"]
+    },
+    {
+      "skill_id": "civil_protection_emergency_response",
+      "skill_label": "Civil protection in emergencies and wartime: warning, evacuation, shelter, liquidation of consequences",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Системи захисту у надзвичайних ситуаціях та у військовий період", "Оповіщення, евакуація та захист персоналу"],
+      "evidence": ["Topics 2.1-2.4"]
+    },
+    {
+      "skill_id": "fire_safety",
+      "skill_label": "Fire protection: fire classes, primary extinguishing means and selection of fire extinguishers",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Протипожежний захист", "Вибір виду і типу вогнегасників"],
+      "evidence": ["Topic 2.2.2", "Practical 7"]
+    },
+    {
+      "skill_id": "first_aid_basics",
+      "skill_label": "Providing first pre-medical aid in emergencies",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Надання першої долікарської допомоги постраждалим"],
+      "evidence": ["Topic 2.5 (self-study)"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe the national system of ecological safety and civil protection",
+      "Explain risk-based assessment of hazards and the concept of acceptable risk",
+      "Explain EMF, laser and ergonomic requirements for IT workplaces"
+    ],
+    "practical_implementation": [
+      "Select type and number of fire extinguishers for an object",
+      "Act according to warning and evacuation procedures and provide basic first aid"
+    ],
+    "analysis_validation": [
+      "Check a computer workplace against environmental and ergonomic requirements"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical session with variant-based fire safety task",
+      "Tests and control tasks",
+      "Credit test"
+    ],
+    "expected_artifacts": [
+      "Practical task solution with conclusions"
+    ],
+    "implementation_tasks": [
+      "Choosing primary fire extinguishing means"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "ecological_safety_regulations", "to_id": "iso_management_systems_awareness", "from_label": "Ecological safety regulations", "to_label": "ISO management systems", "relation": "supports", "reason": "Organizations implement legal ecological requirements through ISO management systems" },
+    { "from_id": "safety_risk_assessment", "to_id": "it_workplace_ergonomics", "from_label": "Risk assessment", "to_label": "IT workplace ergonomics", "relation": "applies_to", "reason": "Workplace hazards such as EMF and lasers are assessed by risk" },
+    { "from_id": "safety_risk_assessment", "to_id": "civil_protection_emergency_response", "from_label": "Risk assessment", "to_label": "Civil protection", "relation": "supports", "reason": "Emergency planning relies on hazard and risk classification" },
+    { "from_id": "civil_protection_emergency_response", "to_id": "fire_safety", "from_label": "Civil protection", "to_label": "Fire safety", "relation": "extends", "reason": "Fire protection is a subtopic of the civil protection system" },
+    { "from_id": "civil_protection_emergency_response", "to_id": "first_aid_basics", "from_label": "Civil protection", "to_label": "First aid", "relation": "extends", "reason": "First aid is part of emergency response" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Main ecological and civil protection requirements relevant to IT and electronics work"
+    ],
+    "what_student_can_build": [],
+    "what_student_can_apply": [
+      "Safe organization of a computer workplace",
+      "Correct actions in emergencies, fires and evacuation, and basic first aid"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal combines ecological safety and civil protection", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "дотриманням основних принципів екологічної безпеки та цивільного захисту в надзвичайних ситуаціях та у військовий період" },
+    { "claim": "ISO management standards are covered", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "ISO 9001 – «Системи менеджменту якості»; ISO 14001 – «Системи екологічного менеджменту»" },
+    { "claim": "IT workplace requirements are covered", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "при організації робочих місць користувачів ВДТ ПЕОМ в офісі" },
+    { "claim": "Practical work on fire extinguishers", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "Вибір виду і типу вогнегасників та визначення їх кількості та ємності" }
+  ],
+  "confidence": "medium"
+}

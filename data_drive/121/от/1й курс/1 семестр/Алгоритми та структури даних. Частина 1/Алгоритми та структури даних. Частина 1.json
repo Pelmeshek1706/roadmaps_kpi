@@ -1,0 +1,350 @@
+{
+  "status": "ok",
+  "course_name": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
+  "course_profile": {
+    "one_sentence_summary": "Introductory algorithms course taught in C covering the C language model, control structures, algorithm complexity, functions, arrays and matrices, and classic searching and sorting algorithms, practised in five programming labs.",
+    "short_summary": "Students learn the C language model and operators, structured programming and algorithm representation (flowcharts, activity diagrams), estimation of time and space complexity, simple algorithm optimization techniques and an introduction to dynamic programming, subroutines and parameter passing in C, static data structures and arrays (shifts, 2D traversal, square matrices, console output via the Windows console API), linear/binary/string search (KMP, Rabin-Karp, hashing) and a wide set of sorting algorithms including sorting networks. Five labs require programming and testing algorithms in C on the student's own computer, with reports and Git usage.",
+    "discipline_positioning": [
+      "First-semester core programming and algorithms course of the OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Direct prerequisite for 'Algorithms and Data Structures. Part 2' and listed as a base for databases, system software, networks and AI courses"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "algorithms_and_data_structures", "domain_label": "Algorithms and Data Structures", "score": 0.95 },
+    { "domain_id": "systems_programming", "domain_label": "Systems Programming (C)", "score": 0.55 },
+    { "domain_id": "computer_architecture", "domain_label": "Computer Architecture", "score": 0.2 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official 2026 syllabus of the Department of Computer Engineering for OP 'Інженерія програмного забезпечення комп'ютерних систем', 1st year autumn. Includes a 15-lecture plan, titles of 5 labs and self-study topics. Lab guides and slides were not analysed, so lab-level details are inferred from lab titles."
+  },
+  "discipline_tags": [
+    "Algorithms",
+    "Data Structures",
+    "C Programming",
+    "Structured Programming",
+    "Algorithm Complexity",
+    "Searching and Sorting"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "algorithm",
+      "von Neumann model",
+      "C language object model",
+      "type conversion",
+      "control structures",
+      "time complexity",
+      "space complexity",
+      "NP-completeness",
+      "subroutine context and interface",
+      "parameter passing by value and by reference",
+      "abstract data type",
+      "static vs dynamic data structures",
+      "multidimensional arrays"
+    ],
+    "methods_models": [
+      "flowcharts",
+      "activity diagrams",
+      "structured programming",
+      "loop unrolling",
+      "dynamic programming",
+      "linear search with sentinel",
+      "binary search",
+      "KMP string search",
+      "Rabin-Karp algorithm",
+      "insertion sort",
+      "selection sort",
+      "bubble and shaker sort",
+      "Shell sort",
+      "quicksort",
+      "merge sort",
+      "counting sort",
+      "sorting networks"
+    ],
+    "data_modalities": [
+      "arrays",
+      "matrices",
+      "strings"
+    ],
+    "problem_types": [
+      "branching algorithms",
+      "iterative algorithms",
+      "matrix traversal",
+      "array shifting",
+      "searching",
+      "sorting"
+    ],
+    "application_domains": [
+      "general-purpose software",
+      "embedded and specialized systems"
+    ],
+    "engineering_aspects": [
+      "compiling and debugging C programs",
+      "measuring algorithm complexity in code",
+      "console output programming",
+      "version control with Git",
+      "lab reporting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": ["C"],
+    "libraries_frameworks_tools_explicit": ["Git", "Windows console API (windows.h)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": ["C compiler", "IDE"],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "school_mathematics",
+      "skill_label": "School-level mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базовий рівень шкільної освіти за напрямками математики, інформатики"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "school_informatics",
+      "skill_label": "School-level informatics and basic computer use",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базовий рівень шкільної освіти за напрямками ... інформатики"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Basic English (A1) for reading technical sources",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базовий рівень володіння англійською мовою не нижче A1"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "C programming basics: types, variables, operators, expressions, program structure",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Модель мови С", "Операції та оператори", "Перетворення типів у виразах", "Структура програми C"],
+      "evidence": ["Lectures 2-3, 9", "All labs are programmed in C"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming with branching and loop constructs",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Конструкції управління: конструкції розгалуження, повторення, перехід", "Основи структурного програмування"],
+      "evidence": ["Lectures 4-5", "Labs 1-2 on branching and cyclic algorithms"]
+    },
+    {
+      "skill_id": "algorithm_representation",
+      "skill_label": "Representing algorithms with flowcharts and activity diagrams",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Діаграми діяльності", "Блок-схеми алгоритмів"],
+      "evidence": ["Lecture 5"]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Time and space complexity estimation of algorithms (Big-O order)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Часова складність", "Просторова складність", "Оцінка порядку складності", "Вимірювання складності в програмі"],
+      "evidence": ["Lectures 6-7", "Analysis of sorting algorithms in lectures 14-15"]
+    },
+    {
+      "skill_id": "algorithm_optimization_basics",
+      "skill_label": "Simple algorithm optimization techniques (loop unrolling, branch minimization, strength reduction)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Оптимізація алгоритму", "Розгортання циклів", "Заміна множення на додавання", "Мінімізація умовних гілок"],
+      "evidence": ["Lecture 8"]
+    },
+    {
+      "skill_id": "dynamic_programming",
+      "skill_label": "Dynamic programming (introductory level)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Метод динамічного програмування", "Циклічні алгоритми та динамічне програмування"],
+      "evidence": ["Lecture 8", "Lab 2"]
+    },
+    {
+      "skill_id": "functions_and_parameter_passing",
+      "skill_label": "Writing functions in C and parameter passing (by value, by reference, const, static)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Програмування функцій у C", "Передача параметрів за значенням", "Параметр, що передається за посиланням", "Ключове слово static"],
+      "evidence": ["Lecture 9"]
+    },
+    {
+      "skill_id": "arrays_and_matrices",
+      "skill_label": "One- and two-dimensional arrays: storage, shifting and traversal algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алгоритми зсуву масиву", "Алгоритми обходу двовимірного масиву", "Особливості роботи з квадратними матрицями"],
+      "evidence": ["Lectures 10-12", "Lab 3 on 2D matrix traversal"]
+    },
+    {
+      "skill_id": "searching_algorithms",
+      "skill_label": "Searching algorithms: linear search with sentinel, binary search",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Лінійний пошук з бар’єром", "Двійковий пошук та його дві варіації"],
+      "evidence": ["Lecture 13", "Lab 4 on binary search"]
+    },
+    {
+      "skill_id": "string_search_algorithms",
+      "skill_label": "String search algorithms: naive search, KMP, Rabin-Karp, hash-based search",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Прямий пошук рядків", "KMП-пошук", "Алгоритм Рабіна-Карпа"],
+      "evidence": ["Lecture 13"]
+    },
+    {
+      "skill_id": "sorting_algorithms",
+      "skill_label": "Sorting algorithms and their analysis (insertion, selection, exchange, Shell, quicksort, merge, counting)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алгоритми сортування", "Алгоритм Шела", "Алгоритм швидкої сортування", "Сортування злиттям", "Сортування з підрахунком"],
+      "evidence": ["Lectures 14-15", "Lab 5 on sorting algorithms"]
+    },
+    {
+      "skill_id": "sorting_networks",
+      "skill_label": "Hardware sorting networks (bitonic, odd-even merge)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Апаратне сортування", "Мережа бітонного сортування", "Мережа сортування парно-непарним злиттям"],
+      "evidence": ["Lecture 15"]
+    },
+    {
+      "skill_id": "git_basics",
+      "skill_label": "Basic use of Git for lab code",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["робота з системою контролю версій Git", "Введення в систему керування версіями Git"],
+      "evidence": ["Self-study section"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the C language model and how C programs map to computer architecture",
+      "Estimate time and space complexity of iterative algorithms and distinguish polynomial and NP-complete problems",
+      "Compare sorting and searching algorithms by complexity"
+    ],
+    "practical_implementation": [
+      "Implement branching and loop-based algorithms in C",
+      "Write C functions with different parameter passing modes",
+      "Implement shifting and traversal algorithms on 1D and 2D arrays",
+      "Implement linear and binary search",
+      "Implement classic sorting algorithms such as insertion, selection, quicksort and merge sort"
+    ],
+    "analysis_validation": [
+      "Measure algorithm complexity experimentally in a C program",
+      "Test and debug lab programs and document results in a report"
+    ],
+    "architecture_design": [
+      "Represent an algorithm as a flowchart or activity diagram before coding"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 programming labs in C performed on the student's computer",
+      "Modular test"
+    ],
+    "expected_artifacts": [
+      "C source code for each lab",
+      "Lab reports",
+      "Code kept under Git"
+    ],
+    "implementation_tasks": [
+      "Branching algorithms",
+      "Cyclic algorithms and dynamic programming",
+      "Traversal algorithms for 2D matrices",
+      "Binary search algorithms",
+      "Sorting algorithms"
+    ],
+    "engineering_practices": [
+      "Compiling and debugging",
+      "Version control with Git",
+      "Technical reporting"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "c_programming_basics", "to_id": "structured_programming", "from_label": "C programming basics", "to_label": "Structured programming", "relation": "enables", "reason": "Control structures are implemented with C operators" },
+    { "from_id": "structured_programming", "to_id": "arrays_and_matrices", "from_label": "Structured programming", "to_label": "Arrays and matrices", "relation": "enables", "reason": "Array traversal relies on loops" },
+    { "from_id": "functions_and_parameter_passing", "to_id": "arrays_and_matrices", "from_label": "Functions and parameter passing", "to_label": "Arrays and matrices", "relation": "supports", "reason": "Array algorithms are organized as C functions" },
+    { "from_id": "arrays_and_matrices", "to_id": "searching_algorithms", "from_label": "Arrays and matrices", "to_label": "Searching algorithms", "relation": "enables", "reason": "Searching is studied on arrays" },
+    { "from_id": "arrays_and_matrices", "to_id": "sorting_algorithms", "from_label": "Arrays and matrices", "to_label": "Sorting algorithms", "relation": "enables", "reason": "Sorting algorithms operate on arrays" },
+    { "from_id": "algorithm_complexity_analysis", "to_id": "sorting_algorithms", "from_label": "Algorithm complexity analysis", "to_label": "Sorting algorithms", "relation": "supports", "reason": "Sorting algorithms are evaluated and compared by complexity" },
+    { "from_id": "searching_algorithms", "to_id": "sorting_algorithms", "from_label": "Searching algorithms", "to_label": "Sorting algorithms", "relation": "supports", "reason": "Insertion sort variants use linear and binary search" },
+    { "from_id": "sorting_algorithms", "to_id": "sorting_networks", "from_label": "Sorting algorithms", "to_label": "Sorting networks", "relation": "extends", "reason": "Hardware sorting networks extend software sorting methods" },
+    { "from_id": "algorithm_complexity_analysis", "to_id": "algorithm_optimization_basics", "from_label": "Algorithm complexity analysis", "to_label": "Algorithm optimization basics", "relation": "supports", "reason": "Optimization is motivated by complexity estimates" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How a C program is structured and executed",
+      "How to estimate and compare algorithm complexity",
+      "How classic searching and sorting algorithms work"
+    ],
+    "what_student_can_build": [
+      "Small C programs with functions, loops and arrays",
+      "Working implementations of binary search and several sorting algorithms"
+    ],
+    "what_student_can_apply": [
+      "Choosing an appropriate search or sort algorithm for a data size",
+      "Using Git and reports to manage and document lab code"
+    ]
+  },
+  "evidence": [
+    { "claim": "C is the course programming language", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "сформувати навички використання мови С для програмування базових алгоритмів" },
+    { "claim": "Complexity estimation is taught", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "Часова складність. Просторова складність. Оцінка порядку складності." },
+    { "claim": "Five programming labs on algorithms", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "Розгалужені алгоритми; Циклічні алгоритми та динамічне програмування; Алгоритми обходу двовимірних матриць; Двійкові алгоритми пошуку; Алгоритми сортування" },
+    { "claim": "Git is used for lab work", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "робота з системою контролю версій Git, а також оформлення звіту" },
+    { "claim": "Windows console API is used for console output", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "Бібліотека Windows та її функції для програмування прямого доступу до буфера консолі" }
+  ],
+  "confidence": "high"
+}

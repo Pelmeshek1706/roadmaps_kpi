@@ -1,0 +1,547 @@
+{
+  "status": "ok",
+  "course_name": "Methods and Systems of Artificial Intelligence",
+  "course_profile": {
+    "one_sentence_summary": "A foundational university course covering classical AI paradigms, knowledge representation, expert systems, evolutionary algorithms, classical machine learning models, and foundational neural network architectures.",
+    "short_summary": "This course introduces undergraduate software engineering students to classical artificial intelligence and machine learning. Students study knowledge representation, rule-based expert systems, heuristic search, bio-inspired optimization (genetic algorithms, ant colony optimization, simulated annealing), and neural networks (Perceptron, Hopfield, Hamming, ART1, Cognitron, Neocognitron), alongside standard supervised and unsupervised machine learning algorithms.",
+    "discipline_positioning": [
+      "Core AI curriculum in Software Engineering",
+      "Prerequisite for advanced courses in neurotechnologies, fuzzy sets, and decision making"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence",
+      "score": 0.95
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.85
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.6
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.55
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Full university syllabus containing detailed lecture topics, laboratory assignments breakdown, grading criteria, and prerequisite structure."
+  },
+  "discipline_tags": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Knowledge Engineering",
+    "Neural Networks",
+    "Software Engineering",
+    "Pattern Recognition",
+    "Decision Support Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Knowledge Representation",
+      "State Space Search",
+      "Fuzzy Logic",
+      "Decision Support Systems",
+      "Expert Systems",
+      "Biological Neural Analogy"
+    ],
+    "methods_models": [
+      "Perceptron",
+      "Hopfield Network",
+      "Hamming Network",
+      "Cognitron",
+      "Neocognitron",
+      "ART1",
+      "Genetic Algorithms",
+      "Ant Colony Optimization",
+      "Simulated Annealing",
+      "Markov Chains",
+      "Naive Bayes",
+      "Decision Trees",
+      "Logistic Regression",
+      "Linear Discriminant Analysis",
+      "Support Vector Machines",
+      "K-Means Clustering",
+      "Random Forest",
+      "Boosting",
+      "Stacking"
+    ],
+    "data_modalities": [
+      "Tabular Data",
+      "Binary Images / Patterns",
+      "Rule Bases"
+    ],
+    "problem_types": [
+      "Pattern Recognition",
+      "Classification",
+      "Clustering",
+      "Combinatorial Optimization",
+      "Heuristic Search",
+      "Knowledge Inference"
+    ],
+    "application_domains": [
+      "Computer Vision",
+      "Decision Support",
+      "Flexible Computerized Systems"
+    ],
+    "engineering_aspects": [
+      "Algorithm Implementation",
+      "Experimental Evaluation",
+      "Software Testing and Verification"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [
+      "Google Classroom"
+    ],
+    "technologies_inferred_strong": [
+      "NumPy",
+      "Scikit-learn"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмування",
+        "мови програмування Python, Java, C++"
+      ],
+      "evidence": [
+        "Пререквізити: програмування, об'єктно-орієнтоване моделювання"
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus and Mathematical Analysis",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичний аналіз"
+      ],
+      "evidence": [
+        "Базові знання з дисциплін: математичний аналіз"
+      ]
+    },
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретна математика"
+      ],
+      "evidence": [
+        "Базові знання з дисциплін: дискретна математика"
+      ]
+    },
+    {
+      "skill_id": "probability_and_statistics",
+      "skill_label": "Probability Theory and Mathematical Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мат. статистики"
+      ],
+      "evidence": [
+        "необхідно мати теоретичну базу з ... мат. статистики"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithm Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія алгоритмів"
+      ],
+      "evidence": [
+        "Базові знання з дисциплін: теорія алгоритмів"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_modeling",
+      "skill_label": "Object-Oriented Modeling and Design",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "об’єктно – орієнтоване моделювання"
+      ],
+      "evidence": [
+        "Базові знання з дисциплін: об’єктно – орієнтоване моделювання"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "genetic_algorithm_implementation",
+      "skill_label": "Genetic Algorithm Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Генетичні алгоритми",
+        "ЛР 3. Генетичний алгоритм"
+      ],
+      "evidence": [
+        "Лекція 9. Генетичні алгоритми; Лабораторна робота 3: Генетичний алгоритм"
+      ]
+    },
+    {
+      "skill_id": "ant_colony_optimization",
+      "skill_label": "Ant Colony Optimization Algorithm Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритм мурахи",
+        "Лекція 11. Алгоритм мурахи"
+      ],
+      "evidence": [
+        "Лабораторна робота 2: Алгоритм мурахи; Лекція 11: Алгоритм мурахи"
+      ]
+    },
+    {
+      "skill_id": "fuzzy_logic_reasoning",
+      "skill_label": "Fuzzy Logic Modeling and Reasoning",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нечітка логіка",
+        "нечітких та важко формалізуємих задач"
+      ],
+      "evidence": [
+        "Лабораторна робота 4: Нечітка логіка"
+      ]
+    },
+    {
+      "skill_id": "state_space_search",
+      "skill_label": "State Space Search and Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модель станів",
+        "способів подання інтелектуальної задачі та методів пошуку рішень"
+      ],
+      "evidence": [
+        "Лабораторна робота 5: Модель станів"
+      ]
+    },
+    {
+      "skill_id": "recurrent_associative_memory_networks",
+      "skill_label": "Associative Memory Neural Network Implementation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нейронна мережа Хопфілда",
+        "Нейронна мережа Хемінга",
+        "мережі Хопфілда та Хемінга"
+      ],
+      "evidence": [
+        "ПРН 01: розробляти нейромережі різної архітектури, зокрема: мережі Хопфілда та Хемінга"
+      ]
+    },
+    {
+      "skill_id": "art_neural_networks",
+      "skill_label": "Adaptive Resonance Theory (ART1) Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритм ART1"
+      ],
+      "evidence": [
+        "Лабораторна робота 6: Алгоритм ART1"
+      ]
+    },
+    {
+      "skill_id": "perceptron_and_feedforward_networks",
+      "skill_label": "Perceptron and Feedforward Neural Network Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Нейронна мережа перцептрон",
+        "перцептрон, неокогнітрон, когнітрон"
+      ],
+      "evidence": [
+        "ПРН 01: розробляти нейромережі різної архітектури, зокрема: перцептрон, неокогнітрон, когнітрон; Лабораторна робота 7: Нейронні мережі"
+      ]
+    },
+    {
+      "skill_id": "knowledge_engineering_and_expert_systems",
+      "skill_label": "Knowledge Representation and Expert Systems Design",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Експертні системи",
+        "моделювання структури та розроблення експертних систем",
+        "моделі представлення знань"
+      ],
+      "evidence": [
+        "ПРН 05: моделювати структуру та розробляти експертні системи"
+      ]
+    },
+    {
+      "skill_id": "supervised_machine_learning",
+      "skill_label": "Supervised Machine Learning Classification and Regression",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "метод наївного Баєса",
+        "Дерева рішень",
+        "Логістична регресія",
+        "Метод опорних векторів",
+        "Лінійний дискримінантний аналіз"
+      ],
+      "evidence": [
+        "Лекція 17: Алгоритми МН: метод наївного Баєса, Дерева рішень, Логістична регресія, Лінійний дискримінантний аналіз, Метод опорних векторів"
+      ]
+    },
+    {
+      "skill_id": "ensemble_learning_methods",
+      "skill_label": "Ensemble Learning (Random Forest, Boosting, Stacking)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Стекінг",
+        "Випадковий ліс",
+        "Бустінг"
+      ],
+      "evidence": [
+        "Лекція 18: Алгоритми МН: Стекiнг, Випадковий ліс. Бустінг"
+      ]
+    },
+    {
+      "skill_id": "pattern_recognition",
+      "skill_label": "Pattern Recognition System Development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробляти системи розпізнавання образів",
+        "Системи розпізнавання образів. Комп'ютерний зір"
+      ],
+      "evidence": [
+        "ПРН 01: розробляти системи розпізнавання образів; Лекція 8: Системи розпізнавання образів"
+      ]
+    },
+    {
+      "skill_id": "stochastic_optimization",
+      "skill_label": "Stochastic and Metaheuristic Optimization (Simulated Annealing)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритм відпалу",
+        "Ланцюги Маркова"
+      ],
+      "evidence": [
+        "Лекція 10: Ланцюги Маркова; Лекція 12: Алгоритм відпалу"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand foundational AI paradigms, including symbolic knowledge representation and connectionist approaches",
+      "Understand operational mechanics of artificial neural network models (Perceptron, Hopfield, Hamming, Cognitron, Neocognitron, ART1)",
+      "Understand probabilistic and metaheuristic optimization methods including Markov Chains, Simulated Annealing, Genetic Algorithms, and Ant Colony Optimization",
+      "Understand theoretical principles behind supervised classification algorithms and ensemble learning (Boosting, Bagging/Random Forest, Stacking)"
+    ],
+    "practical_implementation": [
+      "Implement bio-inspired search and optimization algorithms (Genetic Algorithm, Ant Colony Optimization) from scratch or using high-level languages",
+      "Implement associative memory and clustering neural networks (ART1, Hopfield, Hamming)",
+      "Implement Perceptron-based architectures for classification and pattern recognition tasks in Python, Java, or C++",
+      "Formulate rule bases and inference engines for expert systems and decision support tasks",
+      "Construct state-space problem representations and apply state search methods"
+    ],
+    "analysis_validation": [
+      "Evaluate algorithmic convergence and performance of metaheuristic search strategies on optimization benchmarks",
+      "Assess recognition accuracy and generalization capability of pattern recognition and neural network systems"
+    ],
+    "architecture_design": [
+      "Design rule-based knowledge representation architectures for expert systems",
+      "Design pattern recognition pipelines incorporating preprocessing, feature extraction, and neural/statistical classifiers"
+    ],
+    "research_and_prototyping": [
+      "Prototype intelligent software modules to address ill-defined and non-formalizable engineering problems"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Hands-on coding computer practicum (7 structured laboratory assignments)",
+      "Individual assignment defense and oral report via Skype / LMS"
+    ],
+    "expected_artifacts": [
+      "Source code repositories implementing AI algorithms in Python, Java, or C++",
+      "Structured laboratory reports with experimental validation, screen forms, and detailed execution step commentary"
+    ],
+    "implementation_tasks": [
+      "Exploratory analysis of AI research tools and software",
+      "Implementation of Ant Colony Optimization",
+      "Implementation of Genetic Algorithm",
+      "Fuzzy logic modeling and inference",
+      "State-space problem modeling and solution",
+      "Implementation of the ART1 neural algorithm",
+      "Implementation and training of neural network models"
+    ],
+    "engineering_practices": [
+      "Algorithm design and verification",
+      "Independent multi-language programming (Python, Java, C++)",
+      "Technical report generation with documented execution logs and evaluation results"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "genetic_algorithm_implementation",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Genetic Algorithm Implementation",
+      "relation": "enables",
+      "reason": "Implementation of genetic algorithms in Python, C++, or Java requires solid programmatic problem-solving."
+    },
+    {
+      "from_id": "data_structures_and_algorithms",
+      "to_id": "ant_colony_optimization",
+      "from_label": "Data Structures and Algorithm Theory",
+      "to_label": "Ant Colony Optimization Algorithm Implementation",
+      "relation": "enables",
+      "reason": "Graph traversal, pathfinding, and optimization rely directly on algorithmic foundations."
+    },
+    {
+      "from_id": "state_space_search",
+      "to_id": "knowledge_engineering_and_expert_systems",
+      "from_label": "State Space Search and Modeling",
+      "to_label": "Knowledge Representation and Expert Systems Design",
+      "relation": "supports",
+      "reason": "Rule-based inference and decision support systems search through state spaces of facts and production rules."
+    },
+    {
+      "from_id": "perceptron_and_feedforward_networks",
+      "to_id": "pattern_recognition",
+      "from_label": "Perceptron and Feedforward Neural Network Design",
+      "to_label": "Pattern Recognition System Development",
+      "relation": "culminates_in",
+      "reason": "Feedforward neural networks and associative architectures are directly applied to solve pattern recognition problems."
+    },
+    {
+      "from_id": "supervised_machine_learning",
+      "to_id": "ensemble_learning_methods",
+      "from_label": "Supervised Machine Learning Classification and Regression",
+      "to_label": "Ensemble Learning (Random Forest, Boosting, Stacking)",
+      "relation": "extends",
+      "reason": "Ensemble methods extend base linear models and decision trees via bagging, boosting, and stacking."
+    },
+    {
+      "from_id": "art_neural_networks",
+      "to_id": "pattern_recognition",
+      "from_label": "Adaptive Resonance Theory (ART1) Implementation",
+      "to_label": "Pattern Recognition System Development",
+      "relation": "applies_to",
+      "reason": "ART1 networks perform unsupervised clustering and pattern recognition for binary input vectors."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical foundation of classical symbolic AI, expert systems, and fuzzy reasoning",
+      "Core biological and heuristic inspirations behind neural networks and evolutionary optimization algorithms",
+      "The mathematical underpinnings and limitations of Perceptrons, Hopfield nets, Hamming nets, and classical ML classifiers"
+    ],
+    "what_student_can_build": [
+      "Working software implementations of Genetic Algorithms and Ant Colony Optimization in Python, Java, or C++",
+      "Discrete associative memory and clustering models such as ART1 and Hopfield networks",
+      "Rule-based knowledge systems and decision models for ill-structured problem domains",
+      "Pattern classification pipelines using classical machine learning algorithms"
+    ],
+    "what_student_can_apply": [
+      "Selection of appropriate heuristic, connectionist, or statistical methods to complex non-formalized engineering challenges",
+      "Heuristic optimization to combinatorial graph problems",
+      "Fuzzy logic inference to control and decision support scenarios"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers foundational classical AI, expert systems, evolutionary algorithms, and neural network architectures.",
+      "source_type": "syllabus",
+      "source_title": "Методи та системи штучного інтелекту - Силабус",
+      "evidence_text": "Основним об’єктом вивчення є класичні технології ШІ та методи і напрямки застосування. Значна увага приділяється формуванню знань, вмінь та навичок, необхідних для розроблення і застосування моделей відображення знань, стратегій логічного виведення... нейронні мережі"
+    },
+    {
+      "claim": "Course includes 7 laboratory works covering Ant algorithm, Genetic algorithm, Fuzzy logic, State model, ART1, and Neural networks.",
+      "source_type": "syllabus",
+      "source_title": "Методи та системи штучного інтелекту - Силабус (стор. 5)",
+      "evidence_text": "1. Практичне ознайомлення з дослідницькими програмами на базі штучного інтелекту; 2. Алгоритм мурахи; 3. Генетичний алгоритм; 4. Нечітка логіка; 5. Модель станів; 6. Алгоритм ART1; 7. Нейронні мережі."
+    },
+    {
+      "claim": "Programming languages Python, Java, and C++ are explicitly used for completing computer practicum tasks.",
+      "source_type": "syllabus",
+      "source_title": "Методи та системи штучного інтелекту - Силабус (стор. 5)",
+      "evidence_text": "Лабораторні роботи виконуються з використанням мов програмування Python, Java, C++."
+    },
+    {
+      "claim": "Students are expected to model expert systems and implement neural networks including Perceptron, Neocognitron, Cognitron, Hopfield, and Hamming networks.",
+      "source_type": "syllabus",
+      "source_title": "Методи та системи штучного інтелекту - Силабус (стор. 2)",
+      "evidence_text": "ПРН 01 Вміння досліджувати й оцінювати програмні продукти з алгоритмами штучного інтелекту, розробляти нейромережі різної архітектури, зокрема: перцептрон, неокогнітрон, когнітрон, мережі Хопфілда та Хемінга, розробляти системи розпізнавання образів. ПРН 05 ... моделювати структуру та розробляти експертні системи."
+    }
+  ],
+  "confidence": "high"
+}

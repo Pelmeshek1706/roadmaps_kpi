@@ -1,0 +1,334 @@
+{
+  "status": "ok",
+  "course_name": "Group Dynamics and Communications",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on team collaboration, professional communication, and agile project management tailored for software engineering students.",
+    "short_summary": "This course equips software engineering students with essential soft skills, agile project management methodologies, and communication strategies. It covers team building, leadership, time management, technical documentation, and practical application of collaboration tools like JIRA and Confluence.",
+    "discipline_positioning": [
+      "Software Engineering Management",
+      "IT Project Management",
+      "Professional Soft Skills"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "project_management",
+      "domain_label": "Project Management",
+      "score": 0.85
+    },
+    {
+      "domain_id": "soft_skills_communication",
+      "domain_label": "Soft Skills & Communication",
+      "score": 0.90
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.65
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction based on a comprehensive university syllabus detailing lectures, practical tasks, evaluation criteria, and learning outcomes."
+  },
+  "discipline_tags": [
+    "Project Management",
+    "Organizational Behavior",
+    "Technical Communication",
+    "Agile Methodologies",
+    "Human Resource Management"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Group Dynamics",
+      "Leadership Styles",
+      "Motivation Theories",
+      "Time Management",
+      "Personal Effectiveness",
+      "Active Listening"
+    ],
+    "methods_models": [
+      "Agile",
+      "Scrum",
+      "Kanban",
+      "Scrumban",
+      "PDCA",
+      "SMART Goals",
+      "Eisenhower Matrix",
+      "Pareto Principle",
+      "Mind Mapping",
+      "RACI Matrix",
+      "User Stories"
+    ],
+    "data_modalities": [
+      "Technical Documentation",
+      "Project Roadmaps",
+      "Resumes"
+    ],
+    "problem_types": [
+      "Conflict Resolution",
+      "Task Prioritization",
+      "Resource Allocation",
+      "Team Building",
+      "Delegation"
+    ],
+    "application_domains": [
+      "Software Development",
+      "IT Project Management"
+    ],
+    "engineering_aspects": [
+      "Technical Specification (ТЗ)",
+      "Product Backlog Management",
+      "MVP Definition"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "JIRA",
+      "Confluence",
+      "LinkedIn"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "Presentation Software",
+      "Mind Mapping Software"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Moodle",
+      "Google Classroom"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_programming",
+      "skill_label": "Basic Programming",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовими знаннями з програмування"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "agile_project_management",
+      "skill_label": "Agile Project Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Гнучкі методології в управлінні проектами",
+        "Модель Scrum",
+        "Модель Kanban"
+      ],
+      "evidence": [
+        "Лекція 7 Гнучкі методології в управлінні проектами. Маніфест та принципи Agile. Модель Scrum. Модель Kanban."
+      ]
+    },
+    {
+      "skill_id": "technical_writing",
+      "skill_label": "Technical Writing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Складання технічної документації",
+        "Розділи технічного завдання"
+      ],
+      "evidence": [
+        "п.з. № 4 Формування ідеї проєкту: Mind Map, концепція та технічне завдання (ТЗ)"
+      ]
+    },
+    {
+      "skill_id": "requirements_engineering",
+      "skill_label": "Requirements Engineering",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Product Backlog",
+        "User Stories"
+      ],
+      "evidence": [
+        "п.з. № 5 Product Backlog та User Stories в JIRA i Confluence як інструменти командної комунікації"
+      ]
+    },
+    {
+      "skill_id": "team_collaboration",
+      "skill_label": "Team Collaboration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з командою",
+        "командна взаємодія"
+      ],
+      "evidence": [
+        "п.з. № 2 Презентація команди. Ролі в команді. RACI-матриця та відповідальність."
+      ]
+    },
+    {
+      "skill_id": "professional_presentation",
+      "skill_label": "Professional Presentation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Успішна презентація. Пітч проєктів"
+      ],
+      "evidence": [
+        "п.з. № 9 Фінальний пітч командного проєкту: презентація, аргументація та командна взаємодія"
+      ]
+    },
+    {
+      "skill_id": "time_management",
+      "skill_label": "Time Management",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тайм-менеджмент",
+        "Хронометраж"
+      ],
+      "evidence": [
+        "Лекція 8 Особиста ефективність. Тайм-менеджмент. Хронометраж."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand foundational theories of group dynamics, leadership, and motivation.",
+      "Comprehend Agile methodologies, including Scrum and Kanban frameworks.",
+      "Understand the principles of effective communication, active listening, and conflict resolution."
+    ],
+    "practical_implementation": [
+      "Create professional resumes and configure LinkedIn profiles for team identity.",
+      "Write comprehensive technical specifications (ТЗ) for software projects.",
+      "Configure and manage Product Backlogs using JIRA and Confluence.",
+      "Apply time management techniques such as the Eisenhower Matrix and Pomodoro/Time-tracking."
+    ],
+    "analysis_validation": [
+      "Analyze and define target audiences for software products.",
+      "Evaluate and prioritize features to define a Minimum Viable Product (MVP)."
+    ],
+    "architecture_design": [
+      "Structure team responsibilities using RACI matrices.",
+      "Design project concepts and workflows using Mind Maps."
+    ],
+    "research_and_prototyping": [
+      "Formulate initial project ideas and develop Product Roadmaps (Now-Next-Later)."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Team-based project planning",
+      "Software tool configuration (JIRA/Confluence)",
+      "Pitch presentations and defenses"
+    ],
+    "expected_artifacts": [
+      "Professional Resume & LinkedIn Profile",
+      "RACI Matrix",
+      "Target Audience Analysis Report",
+      "Mind Map and Technical Specification (ТЗ)",
+      "Product Backlog in JIRA/Confluence",
+      "Product Roadmap",
+      "Pitch Presentation Deck"
+    ],
+    "implementation_tasks": [
+      "Drafting User Stories in 'As a..., I want...' format",
+      "Prioritizing tasks in a backlog",
+      "Writing formal business correspondence",
+      "Delivering a final team project pitch"
+    ],
+    "engineering_practices": [
+      "Agile framework application",
+      "Requirements documentation",
+      "Issue tracking and collaborative workspace management"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "basic_programming",
+      "to_id": "agile_project_management",
+      "from_label": "Basic Programming",
+      "to_label": "Agile Project Management",
+      "relation": "enables",
+      "reason": "Basic programming knowledge provides the necessary context to understand software development lifecycles and effectively manage IT projects using Agile methodologies."
+    },
+    {
+      "from_id": "requirements_engineering",
+      "to_id": "agile_project_management",
+      "from_label": "Requirements Engineering",
+      "to_label": "Agile Project Management",
+      "relation": "supports",
+      "reason": "Creating user stories and product backlogs is a foundational activity within Agile project management."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The principles of effective teamwork and leadership within the IT industry.",
+      "How Agile frameworks like Scrum and Kanban operate in modern software development.",
+      "The psychological factors influencing motivation, communication, and conflict."
+    ],
+    "what_student_can_build": [
+      "A structured technical specification (ТЗ) document.",
+      "A comprehensive product backlog with prioritized user stories in JIRA.",
+      "A strategic product roadmap identifying the MVP."
+    ],
+    "what_student_can_apply": [
+      "Time management and personal productivity frameworks.",
+      "JIRA and Confluence for agile team collaboration.",
+      "Persuasion and presentation techniques during project pitches."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course requires basic programming knowledge as a prerequisite.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Групова динаміка та комунікації",
+      "evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування."
+    },
+    {
+      "claim": "Students learn to use JIRA and Confluence for backlog management.",
+      "source_type": "lab",
+      "source_title": "Силабус - Групова динаміка та комунікації",
+      "evidence_text": "п.з. № 5 Product Backlog та User Stories в JIRA i Confluence як інструменти командної комунікації"
+    },
+    {
+      "claim": "The course covers technical specification writing and mind mapping.",
+      "source_type": "lab",
+      "source_title": "Силабус - Групова динаміка та комунікації",
+      "evidence_text": "п.з. № 4 Формування ідеї проєкту: Mind Map, концепція та технічне завдання (ТЗ)"
+    },
+    {
+      "claim": "The course teaches various Agile methodologies like Scrum and Kanban.",
+      "source_type": "lecture",
+      "source_title": "Силабус - Групова динаміка та комунікації",
+      "evidence_text": "Лекція 7 Гнучкі методології в управлінні проектами. Маніфест та принципи Agile. Модель Scrum. Модель Kanban."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "ok",
+  "course_name": "Програмування веб-застосувань",
+  "discipline_tags": [
+    "Web Development",
+    "Frontend Development",
+    "Backend Development",
+    "UI/UX Design",
+    "Client-Server Architecture",
+    "Web Security",
+    "Web Optimization"
+  ],
+  "technology_tags_explicit": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Angular",
+    "Vue",
+    "React",
+    "Express.js",
+    "Git",
+    "Apache"
+  ],
+  "technology_tags_inferred": [
+    "npm",
+    "JSON",
+    "DOM API"
+  ],
+  "prerequisite_tags": [
+    "Discrete Mathematics",
+    "Algorithms and Data Structures",
+    "Programming Fundamentals",
+    "Computer Networks",
+    "Databases"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course focuses on web development technologies, specifically HTML, CSS, and JavaScript.",
+    "It covers client-server interaction and mentions establishing and configuring Node.js.",
+    "The literature and requirements sections explicitly list Git, Angular, Vue, React, ExpressJS, and the Apache web server.",
+    "Explicitly listed prerequisites are Computer Discrete Mathematics, Algorithms and Data Structures, Programming Fundamentals, Computer Systems and Networks, and Databases."
+  ]
+}

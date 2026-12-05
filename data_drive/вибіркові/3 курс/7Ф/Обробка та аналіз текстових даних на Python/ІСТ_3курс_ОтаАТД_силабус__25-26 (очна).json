@@ -1,0 +1,504 @@
+{
+  "status": "ok",
+  "course_name": "Text Data Processing and Analysis with Python",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive practical course on natural language processing and text analytics in Python covering preprocessing, classical machine learning models, topic modeling, spaCy pipelines, and transformer-based dialogue systems.",
+    "short_summary": "This course covers foundational and intermediate techniques in Natural Language Processing (NLP) using Python. Students learn text preprocessing, statistical vectorization (TF-IDF), word and document embeddings (Word2Vec, FastText, Doc2Vec), text classification with scikit-learn algorithms, topic modeling (LDA, NMF), sentiment analysis, named entity recognition, and advanced linguistic pipelines using spaCy and Hugging Face Transformers for conversational AI.",
+    "discipline_positioning": [
+      "Computer Science",
+      "Data Science",
+      "Artificial Intelligence",
+      "Software Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "natural_language_processing",
+      "domain_label": "Natural Language Processing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.85
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.8
+    },
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed official KPI university syllabus detailing lecture schedule (18 topics), laboratory works (8 assignments), prerequisites, evaluation rules, and course literature."
+  },
+  "discipline_tags": [
+    "Natural Language Processing",
+    "Text Mining",
+    "Machine Learning",
+    "Applied Data Science",
+    "Information Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "text corpus",
+      "bag of words",
+      "n-grams",
+      "tokenization",
+      "stemming",
+      "lemmatization",
+      "stop-word removal",
+      "part-of-speech tagging",
+      "synsets",
+      "semantic similarity",
+      "intent detection"
+    ],
+    "methods_models": [
+      "TF-IDF",
+      "Word2Vec",
+      "FastText",
+      "Doc2Vec",
+      "Naive Bayes",
+      "Logistic Regression",
+      "Support Vector Machines",
+      "Random Forest",
+      "Gradient Boosting",
+      "Latent Semantic Indexing",
+      "Latent Dirichlet Allocation",
+      "Non-Negative Matrix Factorization",
+      "hierarchical clustering",
+      "Transformers",
+      "Transfer Learning"
+    ],
+    "data_modalities": [
+      "unstructured text",
+      "corpora"
+    ],
+    "problem_types": [
+      "text classification",
+      "topic modeling",
+      "text clustering",
+      "sentiment analysis",
+      "named entity recognition",
+      "dialogue generation",
+      "information extraction"
+    ],
+    "application_domains": [
+      "chatbots",
+      "dialogue systems",
+      "automated text processing",
+      "document summarization"
+    ],
+    "engineering_aspects": [
+      "NLP pipelines",
+      "regex text cleaning",
+      "pipeline fine-tuning",
+      "model inference"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "NLTK",
+      "Gensim",
+      "TextBlob",
+      "spaCy",
+      "scikit-learn",
+      "pandas",
+      "Hugging Face Transformers"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "regex",
+      "NumPy"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "python_programming",
+      "skill_label": "Python Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мати досвід написання простих програм мовою Python"
+      ],
+      "evidence": [
+        "Пререквізити: ... мати досвід написання простих програм мовою Python."
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з програмування, структур даних та алгоритмів"
+      ],
+      "evidence": [
+        "Пререквізити: вміти користуватися комп’ютером, мати базові знання з програмування, структур даних та алгоритмів..."
+      ]
+    },
+    {
+      "skill_id": "calculus",
+      "skill_label": "Calculus",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичного аналізу"
+      ],
+      "evidence": [
+        "Пререквізити: ... математичного аналізу, математичної статистики..."
+      ]
+    },
+    {
+      "skill_id": "probability_and_statistics",
+      "skill_label": "Probability and Mathematical Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "математичної статистики"
+      ],
+      "evidence": [
+        "Пререквізити: ... математичної статистики..."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "text_preprocessing",
+      "skill_label": "Text Preprocessing & Normalization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "попередня обробка текстових даних",
+        "Види токенізації. Пошук коренів слів та лем. Видалення стоп-слів",
+        "регулярними виразами"
+      ],
+      "evidence": [
+        "Тема 1.2 Попередня обробка текстових даних. Задача та основні етапи попередньої обробки текстових даних. Бібліотека NLTK. Види токенізації. Пошук коренів слів та лем. Видалення стоп-слів.",
+        "Лабораторна робота №1. Робота з текстовими даними в Python: ... навчитись виконувати попередню обробку тексту за допомогою бібліотеки NLTK"
+      ]
+    },
+    {
+      "skill_id": "text_vectorization_statistical",
+      "skill_label": "Statistical Text Vectorization (BoW & TF-IDF)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сумка слів та n-грам. Модель TF-IDF. Формування моделей за допомогою бібліотеки scikit-learn"
+      ],
+      "evidence": [
+        "Тема 1.4 Статистичні моделі текстових даних. Використання моделей текстових даних. Сумка слів та n-грам. Модель TF-IDF. Формування моделей за допомогою бібліотеки scikit-learn."
+      ]
+    },
+    {
+      "skill_id": "word_and_document_embeddings",
+      "skill_label": "Word and Document Embeddings",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Модель Word2Vec та її архітектури. Її реалізація за допомогою бібліотеки Gensim. Модель FastText... Модель Doc2Vec"
+      ],
+      "evidence": [
+        "Тема 1.5 Моделі текстових даних на основі ШІ: Модель Word2Vec та її архітектури. Її реалізація за допомогою бібліотеки Gensim. Модель FastText. Її реалізація та пошук подібних слів. Модель Doc2Vec."
+      ]
+    },
+    {
+      "skill_id": "text_classification",
+      "skill_label": "Text Classification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Задача класифікації текстів та підходи до її вирішення. Наївний байєсів класифікатор з багатьма мітками. Логістична регресія. Опорні вектори. Випадкові ліси. Градієнтний бустинг"
+      ],
+      "evidence": [
+        "Тема 2.1 Класифікація текстів",
+        "Тема 2.2 Моделі класифікації в scikit-learn",
+        "Лабораторна робота №3. Класифікація текстових даних: Ознайомитись з класифікацією документів за допомогою моделей машинного навчання."
+      ]
+    },
+    {
+      "skill_id": "topic_modeling",
+      "skill_label": "Topic Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Задача моделювання тем. Ймовірнісні статистичні моделі для моделювання тем. Приховане семантичне індексування",
+        "Прихований розподіл Діріхле. Розклад невід’ємних матриць"
+      ],
+      "evidence": [
+        "Тема 2.3 Моделювання тем",
+        "Тема 2.4 Вилучення інформації про документ (LDA, NMF)",
+        "Лабораторна робота №4. Моделювання тем"
+      ]
+    },
+    {
+      "skill_id": "text_clustering",
+      "skill_label": "Text Clustering",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Кластеризація текстів. Міри подібності між документами... Ієрархічні моделі кластеризації"
+      ],
+      "evidence": [
+        "Тема 2.5 Кластеризація текстів: Міри подібності між документами. Вимірювання відстаней. Ієрархічні моделі кластеризації. Моделі кластеризації на основі розділів..."
+      ]
+    },
+    {
+      "skill_id": "sentiment_analysis",
+      "skill_label": "Sentiment Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз настроїв. Бібліотека Textblob"
+      ],
+      "evidence": [
+        "Тема 2.8 Аналіз настроїв",
+        "Лабораторна робота №5. Аналіз настроїв: Ознайомитись з вирішенням задачі аналізу настроїв"
+      ]
+    },
+    {
+      "skill_id": "named_entity_recognition",
+      "skill_label": "Named Entity Recognition (NER)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначення іменованих сутностей... Засоби для визначення іменованих сутностей та їх візуалізації у бібліотеці spaCy"
+      ],
+      "evidence": [
+        "Тема 2.7 Визначення іменованих сутностей та їх візуалізації у бібліотеці spaCy."
+      ]
+    },
+    {
+      "skill_id": "spacy_pipeline_engineering",
+      "skill_label": "NLP Pipeline Construction with spaCy",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Конвеєри обробки текстових даних в spaCy. Об’єкти doc, span, token",
+        "Навчання моделей spaCy",
+        "Синтаксичні залежності у spaCy... клас Matcher"
+      ],
+      "evidence": [
+        "Тема 3.1 Об’єкти бібліотеки spaCy",
+        "Тема 3.2 Моделі spaCy: Визначення власних навчальних даних та донавчання елементів конвеєру spaCy",
+        "Лабораторна робота №6. Навчання моделей spaCy",
+        "Лабораторна робота №7. Синтаксичні залежності у spaCy"
+      ]
+    },
+    {
+      "skill_id": "transformer_nlp_applications",
+      "skill_label": "Transformer-Based NLP and Dialogue Modeling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворювачі spaCy та бібліотеки Transformers",
+        "Діалогові системи",
+        "HuggingFace Transformers для побудови діалогових систем"
+      ],
+      "evidence": [
+        "Тема 3.3 Перетворювачі spaCy... Перенесене навчання.",
+        "Тема 3.4 Діалогові системи: Використання перетворювачів бібліотеки HuggingFace Transformers для побудови діалогових систем...",
+        "Лабораторна робота №8. Перетворювачі та діалогові системи"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the linguistic and statistical representation of text including corpora, bag of words, n-grams, and semantic structures",
+      "Understand theoretical foundations of embedding architectures (Word2Vec, FastText, Doc2Vec)",
+      "Understand probabilistic and algebraic foundations of topic modeling techniques (LDA, LSI, NMF)",
+      "Comprehend architectural concepts of transformer models and transfer learning principles in natural language processing"
+    ],
+    "practical_implementation": [
+      "Perform text cleaning, regex filtering, tokenization, stemming, lemmatization, and stop-word removal using NLTK and spaCy",
+      "Build vector representations using scikit-learn CountVectorizer, TfidfVectorizer, and Gensim embedding models",
+      "Train text classification pipelines using algorithms such as Naive Bayes, Logistic Regression, SVM, Random Forest, and Gradient Boosting",
+      "Extract topics and keywords from documents using LDA, NMF, and scikit-learn",
+      "Implement sentiment analysis solutions using rule-based lexicons (TextBlob) and ML models",
+      "Train and customize spaCy pipelines, implement rule-based matching with Matcher, and train custom text categorizers"
+    ],
+    "analysis_validation": [
+      "Evaluate classification performance on text datasets using appropriate metrics (accuracy, precision, recall, F1-score)",
+      "Analyze pairwise document similarity using geometric distance measures"
+    ],
+    "architecture_design": [
+      "Design multi-stage NLP processing pipelines combining tokenization, POS tagging, dependency parsing, and classification",
+      "Structure intent detection and response generation flows for conversational dialogue systems"
+    ],
+    "research_and_prototyping": [
+      "Prototype dialogue systems using pretrained Hugging Face Transformers models",
+      "Experiment with transferring pretrained transformer models to target NLP tasks"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual software implementation laboratory works (8 assignments, 18 contact hours)",
+      "Hands-on programming assignments completed in Python and submitted via Google Classroom"
+    ],
+    "expected_artifacts": [
+      "Executable Python scripts/notebooks demonstrating text processing and modeling pipelines",
+      "Laboratory reports documenting methodology, program output, and evaluation metrics",
+      "Modular control assessments (MKR file submissions)"
+    ],
+    "implementation_tasks": [
+      "Text preprocessing and regular expression cleaning using NLTK",
+      "Text representation building with scikit-learn and Gensim",
+      "Document classification model fitting and evaluation",
+      "Keyword extraction and topic modeling using LDA and NMF",
+      "Sentiment classification using TextBlob and ML classifiers",
+      "Training custom text categorization components in spaCy",
+      "Intent detection via syntactic dependency parsing and spaCy Matcher",
+      "Dialogue generation prototyping using pretrained Transformer models"
+    ],
+    "engineering_practices": [
+      "Standard NLP preprocessing pipeline structuring",
+      "Model evaluation against text datasets using multi-class metrics",
+      "Pipeline component customization and transfer learning utilization"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "text_preprocessing",
+      "to_id": "text_vectorization_statistical",
+      "from_label": "Text Preprocessing & Normalization",
+      "to_label": "Statistical Text Vectorization (BoW & TF-IDF)",
+      "relation": "enables",
+      "reason": "Clean, normalized tokens are strictly required to construct reliable Bag-of-Words and TF-IDF matrices."
+    },
+    {
+      "from_id": "text_vectorization_statistical",
+      "to_id": "text_classification",
+      "from_label": "Statistical Text Vectorization (BoW & TF-IDF)",
+      "to_label": "Text Classification",
+      "relation": "supports",
+      "reason": "Feature representations like TF-IDF vectors serve as direct inputs to scikit-learn classification models."
+    },
+    {
+      "from_id": "text_preprocessing",
+      "to_id": "word_and_document_embeddings",
+      "from_label": "Text Preprocessing & Normalization",
+      "to_label": "Word and Document Embeddings",
+      "relation": "enables",
+      "reason": "Tokenized and filtered corpora provide the sequential vocabulary needed to train Word2Vec and FastText models."
+    },
+    {
+      "from_id": "text_vectorization_statistical",
+      "to_id": "topic_modeling",
+      "from_label": "Statistical Text Vectorization (BoW & TF-IDF)",
+      "to_label": "Topic Modeling",
+      "relation": "supports",
+      "reason": "Term-document matrices generated via BoW and TF-IDF are decomposed by algorithms such as LDA and NMF to find topics."
+    },
+    {
+      "from_id": "text_classification",
+      "to_id": "sentiment_analysis",
+      "from_label": "Text Classification",
+      "to_label": "Sentiment Analysis",
+      "relation": "applies_to",
+      "reason": "Supervised classification techniques are directly applied to predict sentiment polarity classes."
+    },
+    {
+      "from_id": "spacy_pipeline_engineering",
+      "to_id": "named_entity_recognition",
+      "from_label": "NLP Pipeline Construction with spaCy",
+      "to_label": "Named Entity Recognition (NER)",
+      "relation": "enables",
+      "reason": "spaCy's processing pipeline provides built-in entity extractors and visualization tools."
+    },
+    {
+      "from_id": "spacy_pipeline_engineering",
+      "to_id": "transformer_nlp_applications",
+      "from_label": "NLP Pipeline Construction with spaCy",
+      "to_label": "Transformer-Based NLP and Dialogue Modeling",
+      "relation": "culminates_in",
+      "reason": "The course progresses from rule-based and statistical pipelines in spaCy to integrated transformers for conversational AI."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The end-to-end NLP workflow from raw text normalization to deep representation models",
+      "How statistical text representations (TF-IDF, BoW) differ from dense embeddings (Word2Vec, FastText) and contextual transformers",
+      "Theoretical mechanisms behind document classification, clustering, topic modeling, and dependency parsing"
+    ],
+    "what_student_can_build": [
+      "End-to-end automated text preprocessing pipelines with NLTK and spaCy",
+      "Supervised text classification models using scikit-learn",
+      "Topic extraction and document summarization systems with LDA and NMF",
+      "Custom spaCy models with trained text categorizers and rule-based pattern matching",
+      "Prototype dialogue systems leveraging Hugging Face Transformers"
+    ],
+    "what_student_can_apply": [
+      "Appropriate NLP tools and algorithms suited to specific business and analytical text domains",
+      "Evaluation metrics to validate and optimize text classification and topic modeling tasks"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on text data processing and analysis using Python and major NLP libraries.",
+      "source_type": "syllabus",
+      "source_title": "Обробка та аналіз текстових даних на Python - Силабус",
+      "evidence_text": "Метою навчальної дисципліни є формування у студентів теоретичних знань і практичних здатностей застосовувати загальні методи і засоби підготовки, статистичної обробки та аналізу текстових даних, використовуючи основні бібліотеки мови Python для роботи з текстовими даними (NLTK, Gensim, Textblob, spaCy Scikit-learn, Pandas)."
+    },
+    {
+      "claim": "Prerequisites include computer skills, basic programming, data structures and algorithms, calculus, statistics, and simple Python programming.",
+      "source_type": "syllabus",
+      "source_title": "Обробка та аналіз текстових даних на Python - Силабус",
+      "evidence_text": "Пререквізити: вміти користуватися комп’ютером, мати базові знання з програмування, структур даних та алгоритмів, математичного аналізу, математичної статистики, мати досвід написання простих програм мовою Python."
+    },
+    {
+      "claim": "The course includes practical lab assignments covering NLTK, Gensim, Scikit-learn, spaCy, and Transformers.",
+      "source_type": "syllabus",
+      "source_title": "Обробка та аналіз текстових даних на Python - Силабус",
+      "evidence_text": "Лабораторні заняття: 1. Робота з текстовими даними в Python; 2. Моделі текстових даних; 3. Класифікація текстових даних; 4. Моделювання тем; 5. Аналіз настроїв; 6. Навчання моделей spaCy; 7. Синтаксичні залежності у spaCy; 8. Перетворювачі та діалогові системи."
+    }
+  ],
+  "confidence": "high"
+}

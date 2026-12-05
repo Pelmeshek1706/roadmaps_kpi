@@ -1,0 +1,373 @@
+```json
+{
+  "status": "ok",
+  "course_name": "Основи розробки програмного забезпечення мовою програмування Python",
+  "course_profile": {
+    "one_sentence_summary": "The course provides foundational knowledge and practical skills in software development using the Python programming language, covering procedural paradigms, object-oriented programming, and practical data handling.",
+    "short_summary": "This foundational course covers Python syntax, data types, control structures, and functional programming. It advances into object-oriented programming, file I/O operations (including JSON and CSV), exception handling, and the use of regular expressions to prepare students for real-world software engineering tasks.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Computer Science",
+      "Information Systems"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.9
+    },
+    {
+      "domain_id": "computer_science",
+      "domain_label": "Computer Science",
+      "score": 0.8
+    },
+    {
+      "domain_id": "scripting_and_automation",
+      "domain_label": "Scripting and Automation",
+      "score": 0.75
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 30,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The analysis is based on an official course syllabus containing 8 thematic modules, 30 specific lecture topics, 9 laboratory works, and detailed independent study requirements."
+  },
+  "discipline_tags": [
+    "Python Programming",
+    "Software Development",
+    "Object-Oriented Programming",
+    "Scripting"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Variables and Data Types",
+      "Control Structures",
+      "Namespaces and Scope",
+      "Object-Oriented Programming (OOP)",
+      "Exception Handling",
+      "Regular Expressions"
+    ],
+    "methods_models": [
+      "Procedural Programming",
+      "Functional Programming Basics",
+      "List Comprehensions",
+      "Class Inheritance"
+    ],
+    "data_modalities": [
+      "Strings",
+      "Lists and Tuples",
+      "Dictionaries and Sets",
+      "JSON",
+      "CSV",
+      "Text Files"
+    ],
+    "problem_types": [
+      "Data Parsing",
+      "Error Handling",
+      "Text Search and Replace",
+      "Data Serialization"
+    ],
+    "application_domains": [
+      "General Purpose Software Development",
+      "Data Processing",
+      "Backend Logic"
+    ],
+    "engineering_aspects": [
+      "Error Logging",
+      "Code Reusability",
+      "File and Directory Management"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "math",
+      "os",
+      "shutil",
+      "pathlib",
+      "json",
+      "pickle",
+      "logging",
+      "re"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Requests",
+      "openpyxl",
+      "IDLE",
+      "PyCharm",
+      "VS Code",
+      "pytest",
+      "unittest"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовими знаннями з програмування та алгоритмізації"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з програмування та алгоритмізації."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "python_programming",
+      "skill_label": "Python Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основи синтаксису Python",
+        "програмування мовою Python"
+      ],
+      "evidence": [
+        "Розкриваються основи синтаксису Python, типи даних, структури управління"
+      ]
+    },
+    {
+      "skill_id": "data_structures_manipulation",
+      "skill_label": "Data Structures Manipulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Список (list)",
+        "Словник (dict)",
+        "Кортеж (tuple)",
+        "Множина (set)"
+      ],
+      "evidence": [
+        "Лабораторна робота 3. Робота зі списками та словниками в Python"
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "об'єктно-орієнтоване програмування",
+        "Класи та об'єкти",
+        "Спадкування"
+      ],
+      "evidence": [
+        "Лабораторна робота 8. Класи та об'єкти: основи ООП... Написати програму, яка моделює базу даних... з використанням класів і об'єктів."
+      ]
+    },
+    {
+      "skill_id": "file_io_operations",
+      "skill_label": "File I/O Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "робота з файлами",
+        "Читання та запис текстових файлів"
+      ],
+      "evidence": [
+        "Модуль 5. Робота з файлами у Python... Читання та запис текстових файлів"
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Exception Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "обробка винятків",
+        "Конструкція try-except"
+      ],
+      "evidence": [
+        "Лабораторна робота 7. Основи обробки винятків в Python... реалізує обробку винятків для арифметичних операцій"
+      ]
+    },
+    {
+      "skill_id": "regular_expressions",
+      "skill_label": "Regular Expressions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "регулярні вирази",
+        "пошуку та заміни в рядках"
+      ],
+      "evidence": [
+        "Лабораторна робота 9. Використання регулярних виразів для пошуку та заміни в рядках"
+      ]
+    },
+    {
+      "skill_id": "data_serialization",
+      "skill_label": "Data Serialization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з JSON-файлами",
+        "робота з даними (CSV, JSON)"
+      ],
+      "evidence": [
+        "Лабораторна робота 6. Робота з JSON, CSV та Еxcel файлами у Python"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand Python's core syntax, variable scoping, namespaces, and basic data types.",
+      "Comprehend the principles of Object-Oriented Programming (OOP) including classes, inheritance, and polymorphism.",
+      "Understand the mechanics of runtime exceptions and error handling structures in Python."
+    ],
+    "practical_implementation": [
+      "Write scripts using conditional statements, loops (for, while), and list comprehensions.",
+      "Create and invoke functions using positional arguments, keyword arguments, default values, and lambdas.",
+      "Perform File I/O operations for reading and writing text, JSON, and CSV files.",
+      "Utilize regular expressions for complex string matching and text replacement tasks."
+    ],
+    "analysis_validation": [
+      "Validate user input and prevent application crashes using robust try-except-finally blocks and custom exceptions.",
+      "Log application errors using the logging module."
+    ],
+    "architecture_design": [
+      "Design modular Python applications by segregating logic into functions, classes, and external modules.",
+      "Model real-world entities using OOP class structures and constructors."
+    ],
+    "research_and_prototyping": [
+      "Prototype data processing scripts that read structured datasets, transform the data, and output results to new files."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer-based practicums focusing on independent problem solving.",
+      "Code implementation and script execution.",
+      "Preparation and defense of electronic laboratory reports."
+    ],
+    "expected_artifacts": [
+      "Python scripts performing mathematical computations and flow control.",
+      "Custom Python classes modeling data entities.",
+      "Scripts for parsing and modifying text, JSON, and CSV files.",
+      "Exception handling and logging routines."
+    ],
+    "implementation_tasks": [
+      "Develop programs utilizing standard and complex data types (lists, dictionaries, tuples, sets).",
+      "Implement file manipulation operations (open, read, write, append, close).",
+      "Construct regex patterns for text extraction and replacement.",
+      "Build recursive functions and apply lambda expressions."
+    ],
+    "engineering_practices": [
+      "Applying robust error handling to prevent script failure.",
+      "Structuring code logically using procedural and object-oriented paradigms.",
+      "Logging and debugging via standard library tools."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "python_programming",
+      "from_label": "Programming Basics",
+      "to_label": "Python Programming",
+      "relation": "supports",
+      "reason": "General programming knowledge supports the rapid acquisition of Python-specific syntax and logic."
+    },
+    {
+      "from_id": "python_programming",
+      "to_id": "data_structures_manipulation",
+      "from_label": "Python Programming",
+      "to_label": "Data Structures Manipulation",
+      "relation": "enables",
+      "reason": "Understanding core Python syntax is necessary to manipulate complex data structures like lists and dictionaries."
+    },
+    {
+      "from_id": "python_programming",
+      "to_id": "object_oriented_programming",
+      "from_label": "Python Programming",
+      "to_label": "Object-Oriented Programming",
+      "relation": "extends",
+      "reason": "Procedural Python skills are extended into the Object-Oriented paradigm using classes and inheritance."
+    },
+    {
+      "from_id": "exception_handling",
+      "to_id": "file_io_operations",
+      "from_label": "Exception Handling",
+      "to_label": "File I/O Operations",
+      "relation": "applies_to",
+      "reason": "Exception handling techniques are directly applied to manage file read/write errors (e.g., file not found, permission denied)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The fundamentals of the Python language, including its data structures, operators, and control flow.",
+      "The principles of Object-Oriented Programming, such as encapsulation, inheritance, and constructors."
+    ],
+    "what_student_can_build": [
+      "Console applications that interact with users and process input data.",
+      "Scripts that automate the parsing, manipulation, and storage of text, CSV, and JSON files.",
+      "Custom class hierarchies to model domain-specific data."
+    ],
+    "what_student_can_apply": [
+      "Regular expressions for advanced text validation and substitution.",
+      "Exception handling and logging to create resilient and debuggable software."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course teaches Python syntax, data types, OOP, and file processing.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування Python",
+      "evidence_text": "Розкриваються основи синтаксису Python, типи даних, структури управління, об'єктно-орієнтоване програмування, робота з файлами та винятками..."
+    },
+    {
+      "claim": "Basic programming knowledge is a strict prerequisite.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування Python",
+      "evidence_text": "Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з програмування та алгоритмізації."
+    },
+    {
+      "claim": "The course includes 9 dedicated laboratory sessions focused on practical application.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування Python",
+      "evidence_text": "Лабораторна робота 9. Використання регулярних виразів для пошуку та заміни в рядках"
+    },
+    {
+      "claim": "JSON, CSV, and Excel file handling are explicitly covered in labs.",
+      "source_type": "syllabus",
+      "source_title": "Основи розробки програмного забезпечення мовою програмування Python",
+      "evidence_text": "Лабораторна робота 6. Робота з JSON, CSV та Еxcel файлами у Python... Написати програму, яка зчитує дані з JSON, CSV або Excel файлів"
+    }
+  ],
+  "confidence": "high"
+}
+
+```

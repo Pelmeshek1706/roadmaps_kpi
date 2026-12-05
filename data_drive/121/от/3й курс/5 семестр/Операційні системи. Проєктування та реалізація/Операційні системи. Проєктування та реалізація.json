@@ -1,0 +1,385 @@
+{
+  "status": "ok",
+  "course_name": "Операційні системи. Проєктування та реалізація",
+  "course_profile": {
+    "one_sentence_summary": "Third-year course on the design and implementation of general-purpose operating system kernels: kernel structure, execution modes, interrupts and system calls, context switching and signals, process management, threading models and synchronization, file systems and memory management, with labs implementing memory allocators, page replacement and a file system.",
+    "short_summary": "Based mainly on Unix-like kernels but not tied to one OS, the course covers what a kernel is, its two parts and loading, execution modes, contexts and CPU privilege levels, transitions to kernel mode (hardware and software interrupts, exceptions), interrupt controllers and polling, system calls including virtual system calls and binary compatibility, preemptive and voluntary context switching, tickless and preemptible kernels, signals, monolithic kernels vs microkernels, and process states, creation and termination. It continues with multithreaded programs, atomic operations, compiler and memory barriers, N:1, 1:1 and N:M threading models, CPU affinity and priority inversion; file system concepts, the virtual file system, file descriptors, buffer and name caches, mounting, stackable and synthetic file systems, NAND flash and journaling; and memory management: segmentation, swapping, overlays, paged virtual memory, page tables (inverted, hashed), TLB, page replacement algorithms and working sets, demand paging, thrashing, page colouring, superpages, shared memory, copy-on-write and zero-copy. Students pick three of five labs: tag-based and slab memory allocators, page replacement algorithms and a two-part file system.",
+    "discipline_positioning": [
+      "Normative 3rd-year autumn course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "Requires Programming Fundamentals, Algorithms and Data Structures, Fundamentals of Computer Systems and Networks and Systems Programming; in the scheme leads to Software for High-Performance Computer Systems and Software Security"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "operating_systems", "domain_label": "Operating System Internals", "score": 0.95 },
+    { "domain_id": "systems_programming", "domain_label": "Low-level Systems Programming", "score": 0.7 },
+    { "domain_id": "concurrency", "domain_label": "Concurrency and Synchronization", "score": 0.45 },
+    { "domain_id": "computer_architecture", "domain_label": "Computer Architecture (interrupts, MMU)", "score": 0.35 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus 2026 for OP 'Інженерія програмного забезпечення комп'ютерних систем' (F2), 3rd year autumn. Detailed: 4 sections, 18 lectures with subtopics and 5 lab titles (choose 3). Lab guides and lecture notes on the 'Sikorsky' platform were not analysed; the lab language is not stated (C is inferred)."
+  },
+  "discipline_tags": [
+    "Operating Systems",
+    "Kernel Design",
+    "Concurrency",
+    "Memory Management",
+    "File Systems",
+    "Systems Programming",
+    "Unix"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "kernel and its components",
+      "execution modes and CPU privilege levels",
+      "execution contexts",
+      "hardware and software interrupts and exceptions",
+      "system calls and virtual system calls",
+      "preemptive and voluntary context switching",
+      "tickless and preemptible kernels",
+      "signals",
+      "monolithic kernel vs microkernel",
+      "process states, creation and termination",
+      "atomic operations, compiler and memory barriers",
+      "threading models N:1, 1:1, N:M",
+      "CPU affinity and priority inversion",
+      "virtual file system",
+      "file descriptors and open file descriptions",
+      "buffer cache and name cache",
+      "stackable and synthetic file systems",
+      "journaling file systems and NAND flash",
+      "segmentation, swapping and overlays",
+      "paged virtual memory and TLB",
+      "page replacement and working set",
+      "copy-on-write and zero-copy"
+    ],
+    "methods_models": [
+      "process state diagram",
+      "interrupt handling and polling",
+      "page table organizations (inverted, hashed)",
+      "demand paging and prefault",
+      "local and global replacement policies",
+      "page colouring and superpages",
+      "tag-based and slab memory allocation"
+    ],
+    "data_modalities": [
+      "kernel data structures",
+      "memory pages",
+      "file system metadata"
+    ],
+    "problem_types": [
+      "implementing memory allocators",
+      "simulating page replacement algorithms",
+      "implementing a file system",
+      "reasoning about synchronization correctness"
+    ],
+    "application_domains": [
+      "general-purpose operating systems",
+      "Unix-like kernels"
+    ],
+    "engineering_aspects": [
+      "reading existing kernel source code",
+      "writing efficient system and application programs"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": ["Unix-like operating systems"],
+    "technologies_inferred_strong": ["C"],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "C programming",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Основи програмування"],
+      "evidence": ["Prerequisites section; allocator and file system labs need low-level code"]
+    },
+    {
+      "skill_id": "c_pointers",
+      "skill_label": "Pointers and address arithmetic",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Memory allocator labs"]
+    },
+    {
+      "skill_id": "dynamic_memory_management_c",
+      "skill_label": "Dynamic memory management",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Labs implement general-purpose allocators"]
+    },
+    {
+      "skill_id": "linked_lists",
+      "skill_label": "Linked lists",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Алгоритми та структури даних"],
+      "evidence": ["Prerequisites section; free lists in allocators"]
+    },
+    {
+      "skill_id": "hash_tables",
+      "skill_label": "Hash tables",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Hashed page tables and name cache"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Tree data structures",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["File system directory trees, multi-level page tables"]
+    },
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Basics of computer systems organization",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Основи комп'ютерних систем і мереж"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "systems_programming_basics",
+      "skill_label": "Systems programming (system calls, processes from user space)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Системне програмування"],
+      "evidence": ["Prerequisites section (that course's syllabus is not available)"]
+    },
+    {
+      "skill_id": "linux_process_management",
+      "skill_label": "Processes and signals in Linux from the user side",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Signals, process states and procfs are studied from inside the kernel"]
+    },
+    {
+      "skill_id": "linux_storage_management",
+      "skill_label": "File systems and mounting in Linux",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["VFS, mounting and journaling file systems"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical literature in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Supplementary references (Silberschatz, Stallings, Tanenbaum) are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "os_kernel_architecture",
+      "skill_label": "Kernel structure, execution modes, privilege levels and monolithic vs microkernel designs",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Визначення ядра", "Режими виконання та контексти виконання", "Рівні привілеїв процесора", "Монолітне ядро та мікроядро"],
+      "evidence": ["Lectures 1-2, 7"]
+    },
+    {
+      "skill_id": "interrupts_and_system_calls",
+      "skill_label": "Interrupts, exceptions and system call mechanisms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Апаратні переривання. Програмні переривання. Виняткові ситуації", "Опрацювання апаратних переривань", "Системні виклики"],
+      "evidence": ["Lectures 3-5"]
+    },
+    {
+      "skill_id": "os_process_management",
+      "skill_label": "Context switching, scheduling triggers, signals and process life cycle in the kernel",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Примусове перемикання контексту", "Добровільне перемикання контексту", "Сигнали", "Управління процесами. Діаграма станів процесу"],
+      "evidence": ["Lectures 5-7"]
+    },
+    {
+      "skill_id": "concurrency_synchronization",
+      "skill_label": "Synchronization in multithreaded programs: atomic operations, compiler and memory barriers",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Синхронізація, атомарні дії", "бар’єр компілятора", "бар’єр пам’яті"],
+      "evidence": ["Lecture 8"]
+    },
+    {
+      "skill_id": "threading_models",
+      "skill_label": "Threading models N:1, 1:1 and N:M, CPU affinity and priority inversion",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Режим N:1", "Режим 1:1", "Режим N:M", "Інверсія пріоритетів"],
+      "evidence": ["Lectures 9-10"]
+    },
+    {
+      "skill_id": "file_system_internals",
+      "skill_label": "File system internals: VFS, descriptors, caches, mounting, stackable/synthetic and journaling file systems",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Віртуальна файлова система", "Буферний кеш. Кеш імен файлів", "Стекові файлові системи", "Журнальна файлова система"],
+      "evidence": ["Section 3", "Labs 4-5"]
+    },
+    {
+      "skill_id": "virtual_memory_management",
+      "skill_label": "Virtual memory: paging, page tables, TLB, page replacement, working set, shared memory and copy-on-write",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Сторінкова пам’ять", "Таблиця сторінок", "Буфер асоціативної трансляції", "Алгоритми заміни сторінок", "copy-on-write"],
+      "evidence": ["Section 4", "Lab 3"]
+    },
+    {
+      "skill_id": "memory_allocator_implementation",
+      "skill_label": "Implementing general-purpose memory allocators (boundary tags, slab)",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Алокатор пам’яті загального призначення з використанням тегів", "з використанням розподілу slab"],
+      "evidence": ["Labs 1-2"]
+    },
+    {
+      "skill_id": "kernel_source_reading",
+      "skill_label": "Reading and understanding parts of existing kernel source code",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["розуміння частин вихідних кодів наявних ядер операційних систем загального призначення"],
+      "evidence": ["Course description"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain how a kernel switches modes, handles interrupts and implements system calls",
+      "Compare monolithic kernels and microkernels and threading models",
+      "Explain VFS, caching and journaling in file systems",
+      "Explain paged virtual memory, TLB and page replacement"
+    ],
+    "practical_implementation": [
+      "Implement a general-purpose memory allocator with boundary tags or slabs",
+      "Implement page replacement algorithms",
+      "Implement parts of a file system"
+    ],
+    "analysis_validation": [
+      "Reason about correctness of synchronization with atomics and barriers",
+      "Compare page replacement policies and detect thrashing"
+    ],
+    "architecture_design": [
+      "Choose kernel and memory management design trade-offs for efficient system programs"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "3 labs chosen from 5 (allocators, page replacement, file system)",
+      "Lab reports",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Memory allocator implementation",
+      "Page replacement simulator",
+      "File system implementation",
+      "Lab reports"
+    ],
+    "implementation_tasks": [
+      "Tag-based allocator",
+      "Slab allocator",
+      "Page replacement algorithms",
+      "File system part 1",
+      "File system part 2"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "computer_systems_networks_basics", "to_id": "os_kernel_architecture", "from_label": "Computer systems basics", "to_label": "Kernel architecture", "relation": "enables", "reason": "Kernel design builds on CPU and memory organization" },
+    { "from_id": "systems_programming_basics", "to_id": "interrupts_and_system_calls", "from_label": "Systems programming", "to_label": "Interrupts and system calls", "relation": "enables", "reason": "System calls used from user space are studied inside the kernel" },
+    { "from_id": "os_kernel_architecture", "to_id": "interrupts_and_system_calls", "from_label": "Kernel architecture", "to_label": "Interrupts and system calls", "relation": "enables", "reason": "Mode transitions are triggered by interrupts and system calls" },
+    { "from_id": "interrupts_and_system_calls", "to_id": "os_process_management", "from_label": "Interrupts and system calls", "to_label": "Process management", "relation": "enables", "reason": "Timer interrupts drive preemptive context switching" },
+    { "from_id": "os_process_management", "to_id": "threading_models", "from_label": "Process management", "to_label": "Threading models", "relation": "extends", "reason": "Threads extend the process execution model" },
+    { "from_id": "concurrency_synchronization", "to_id": "threading_models", "from_label": "Synchronization", "to_label": "Threading models", "relation": "supports", "reason": "Each model implements its own synchronization" },
+    { "from_id": "dynamic_memory_management_c", "to_id": "memory_allocator_implementation", "from_label": "Dynamic memory management", "to_label": "Allocator implementation", "relation": "enables", "reason": "Labs implement malloc-like allocators" },
+    { "from_id": "linked_lists", "to_id": "memory_allocator_implementation", "from_label": "Linked lists", "to_label": "Allocator implementation", "relation": "supports", "reason": "Free blocks are kept in lists" },
+    { "from_id": "hash_tables", "to_id": "virtual_memory_management", "from_label": "Hash tables", "to_label": "Virtual memory", "relation": "supports", "reason": "Hashed page tables" },
+    { "from_id": "virtual_memory_management", "to_id": "memory_allocator_implementation", "from_label": "Virtual memory", "to_label": "Allocator implementation", "relation": "supports", "reason": "Allocators request pages from the VM system" },
+    { "from_id": "linux_storage_management", "to_id": "file_system_internals", "from_label": "Linux storage management", "to_label": "File system internals", "relation": "supports", "reason": "User-level mounting and file systems are explained from inside" },
+    { "from_id": "os_kernel_architecture", "to_id": "kernel_source_reading", "from_label": "Kernel architecture", "to_label": "Kernel source reading", "relation": "enables", "reason": "Understanding kernel structure is needed to read its code" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How a general-purpose kernel manages processes, threads, files and memory",
+      "Why synchronization needs atomics and memory barriers",
+      "Trade-offs of kernel, threading and memory designs"
+    ],
+    "what_student_can_build": [
+      "Memory allocators, page replacement simulators and a simple file system"
+    ],
+    "what_student_can_apply": [
+      "Kernel knowledge to write efficient system and application programs",
+      "Reading parts of real kernel source code"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course focus on kernel implementation", "source_type": "syllabus", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "принципів функціонування, проєктування та реалізацій ядер операційних систем загального призначення" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "Основи програмування, Алгоритми та структури даних, Основи комп'ютерних систем і мереж, Системне програмування" },
+    { "claim": "Threading models", "source_type": "lecture", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026 — лекції 9-10", "evidence_text": "Режим N:1 … Режим 1:1 … Режим N:M" },
+    { "claim": "Lab choice", "source_type": "lab", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "Необхідно самостійно вибрати три лабораторні роботи із запропонованих" },
+    { "claim": "Allocator labs", "source_type": "lab", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "Алокатор пам’яті загального призначення з використанням розподілу slab" }
+  ],
+  "confidence": "high"
+}

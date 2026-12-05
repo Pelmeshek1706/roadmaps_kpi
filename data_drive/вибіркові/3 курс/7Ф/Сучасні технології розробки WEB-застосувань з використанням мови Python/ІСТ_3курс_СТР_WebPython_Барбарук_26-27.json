@@ -1,0 +1,545 @@
+{
+  "status": "ok",
+  "course_name": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
+  "course_profile": {
+    "one_sentence_summary": "Practical training in developing scalable Python backend and full-stack web applications using Django, Flask, FastAPI, alongside relational and NoSQL databases via ORMs.",
+    "short_summary": "The course covers modern principles and engineering practices for web application development using Python. It guides students through foundational Python programming, network protocols, server architecture (MVC/MVT), relational (PostgreSQL, SQLite) and document-oriented (MongoDB) databases, object-relational mapping (SQLAlchemy, Peewee), and major web frameworks (Django, Flask, FastAPI). Hands-on laboratory work focuses on routing, templating, form validation, user authentication, database migrations, and structured API/application deployment.",
+    "discipline_positioning": [
+      "Backend Web Development",
+      "Software Engineering",
+      "Database Integration and ORM"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Web Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases & Data Persistence",
+      "score": 0.85
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.75
+    },
+    {
+      "domain_id": "network_programming",
+      "domain_label": "Network Programming",
+      "score": 0.5
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 9,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 8,
+    "coverage_comment": "Full official course syllabus containing detailed lecture topics, laboratory work specifications, prerequisites, assessment rules, and literature."
+  },
+  "discipline_tags": [
+    "Web Development",
+    "Backend Engineering",
+    "Software Engineering",
+    "Database Systems",
+    "Computer Science"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "MVC Pattern",
+      "MVT Architecture",
+      "HTTP Protocol",
+      "Client-Server Architecture",
+      "Object-Relational Mapping",
+      "Request-Response Lifecycle",
+      "User Authentication and Sessions"
+    ],
+    "methods_models": [
+      "Relational Data Modeling",
+      "Document Data Modeling",
+      "Active Record Pattern",
+      "Data Mapper Pattern",
+      "Database Migrations"
+    ],
+    "data_modalities": [
+      "Relational Data",
+      "Document Data",
+      "JSON",
+      "HTML/CSS Static Assets"
+    ],
+    "problem_types": [
+      "CRUD Operations",
+      "Web Routing",
+      "Form Processing and Validation",
+      "User Authorization and Session Management",
+      "Data Persistence and Query Optimization"
+    ],
+    "application_domains": [
+      "Enterprise Web Applications",
+      "Content Management Systems",
+      "Web APIs and Microservices"
+    ],
+    "engineering_aspects": [
+      "Project Modular Structure",
+      "Database Schema Migration",
+      "Password Hashing",
+      "Environment Configuration",
+      "Template Inheritance"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "SQL",
+      "HTML"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Django",
+      "Flask",
+      "FastAPI",
+      "SQLAlchemy",
+      "Peewee",
+      "Jinja2",
+      "PyMongo",
+      "psycopg",
+      "Flask-SQLAlchemy",
+      "Flask-Migrate",
+      "Alembic",
+      "flask-login",
+      "WTForms",
+      "MongoEngine",
+      "Werkzeug",
+      "Bootstrap"
+    ],
+    "systems_platforms_explicit": [
+      "PostgreSQL",
+      "SQLite",
+      "MongoDB",
+      "MongoDB Compass",
+      "PyCharm"
+    ],
+    "technologies_inferred_strong": [
+      "pip",
+      "WSGI",
+      "Git"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Pyramid",
+      "Tornado",
+      "Bottle",
+      "CherryPy",
+      "TurboGears",
+      "Web2Py",
+      "PonyORM",
+      "SQLObject",
+      "Tortoise ORM",
+      "MySQL"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "python_basics",
+      "skill_label": "Basic Python Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовими знаннями з програмування"
+      ],
+      "evidence": [
+        "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з програмування"
+      ]
+    },
+    {
+      "skill_id": "relational_database_basics",
+      "skill_label": "Relational Database Concepts and SQL",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "баз даних"
+      ],
+      "evidence": [
+        "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з ... баз даних."
+      ]
+    },
+    {
+      "skill_id": "computer_networking_basics",
+      "skill_label": "Computer Networking & Web Protocols",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп’ютерних мереж",
+        "розроблення web-застосувань"
+      ],
+      "evidence": [
+        "Пререквізити: базовими знаннями з програмування, операційних систем, розроблення web-застосувань, комп’ютерних мереж, баз даних."
+      ]
+    },
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційних систем"
+      ],
+      "evidence": [
+        "Пререквізити: базовими знаннями з програмування, операційних систем..."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "django_development",
+      "skill_label": "Web Development with Django",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення вебзастосунка використовуючи фреймворк Django",
+        "Django: моделі, адміністрування, представлення, шаблони та URL-адреси"
+      ],
+      "evidence": [
+        "Лабораторні роботи 5-7: Створення вебзастосунка використовуючи фреймворк Django: розгортання, маршрутизація, робота з формами, підключення до бази даних та робота з моделями."
+      ]
+    },
+    {
+      "skill_id": "flask_development",
+      "skill_label": "Web Development with Flask",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення вебзастосунка використовуючи фреймворк Flask"
+      ],
+      "evidence": [
+        "Лабораторні роботи 8-9: Створення вебзастосунка використовуючи фреймворк Flask: розгортання серверу Flask, маршрутизація, шаблони, форми, аутентифікація, панель адміністратора."
+      ]
+    },
+    {
+      "skill_id": "fastapi_development",
+      "skill_label": "API Development with FastAPI",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання фреймворку FastAPI та SQLAlchemy ORM для створення вебзастосунку мовою Python"
+      ],
+      "evidence": [
+        "Лабораторна робота 3: Використання фреймворку FastAPI та SQLAlchemy ORM для створення вебзастосунку мовою Python."
+      ]
+    },
+    {
+      "skill_id": "sqlalchemy_orm",
+      "skill_label": "Relational Data Modeling with SQLAlchemy",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ORM SQLAlchemy",
+        "SQLAlchemy Core",
+        "Flask-SQLAlchemy"
+      ],
+      "evidence": [
+        "Тема 10: ORM SQLAlchemy, CRUD операції з допомогою SQLAlchemy Core, реляційні відношення; Лаб 3 та Лаб 8."
+      ]
+    },
+    {
+      "skill_id": "peewee_orm",
+      "skill_label": "Data Access with Peewee ORM",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Python ORM Peewee"
+      ],
+      "evidence": [
+        "Тема 9. Python ORM Peewee: Визначення моделі, збереження даних, фільтрація, відношення один до багатьох."
+      ]
+    },
+    {
+      "skill_id": "mongodb_integration",
+      "skill_label": "Document Database Modeling with MongoDB and PyMongo",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Документо-орієнтована СУБД MongoDB",
+        "Інтеграція MongoDB з Python за допомогою PyMongo"
+      ],
+      "evidence": [
+        "Лабораторна робота 4: Використання СУБД MongoDB при створенні вебзастосунку мовою Python, пагінація, фільтрація, індекси."
+      ]
+    },
+    {
+      "skill_id": "postgresql_integration",
+      "skill_label": "Database Integration with PostgreSQL and Psycopg",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання СУБД PostgreSQL при створенні вебзастосунку мовою Python",
+        "Модуль psycopg"
+      ],
+      "evidence": [
+        "Лабораторна робота 2: Модуль psycopg, створення БД та таблиці в PostgreSQL, CRUD операції."
+      ]
+    },
+    {
+      "skill_id": "database_migrations",
+      "skill_label": "Schema Migration Management with Alembic and Django Migrations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Міграція моделей",
+        "Міграції бази даних за допомогою Alembic",
+        "Flask-Migrate"
+      ],
+      "evidence": [
+        "Лабораторна робота 8: Міграції бази даних за допомогою Alembic: розширення Flask-Migrate; Тема 15: Міграція моделей в Django."
+      ]
+    },
+    {
+      "skill_id": "web_templating_jinja",
+      "skill_label": "Server-Side HTML Templating with Jinja2 and Django Templates",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Django Template Engine",
+        "Основи шаблонізатора Jinja",
+        "розроблення представлення використанням шаблонів"
+      ],
+      "evidence": [
+        "Тема 15, 17: Django Template Engine, Jinja2 макроси, фільтри, успадкування шаблонів; Лабораторні 6, 8."
+      ]
+    },
+    {
+      "skill_id": "user_authentication_authorization",
+      "skill_label": "Web Authentication and Session Security Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "автентифікація",
+        "flask-login",
+        "хешування паролів"
+      ],
+      "evidence": [
+        "Лабораторна робота 9: Аутентифікація у Flask: створення моделі користувача, хешування паролів, інтеграція flask-login, завершення сеансів; Тема 15 у Django."
+      ]
+    },
+    {
+      "skill_id": "form_validation_processing",
+      "skill_label": "Web Form Handling and Data Validation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "робота з формами",
+        "валідація даних",
+        "WTForms"
+      ],
+      "evidence": [
+        "Лаб 6, 7 (Django Forms, валідація, стилізація Bootstrap), Лаб 8 (WTForms, контактна форма)."
+      ]
+    },
+    {
+      "skill_id": "python_socket_programming",
+      "skill_label": "Low-Level Network Programming with Sockets",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи мережевого програмування в Python",
+        "модуля socket"
+      ],
+      "evidence": [
+        "Тема 5: Програмні характеристики протоколів TCP та UDP, сокети, модуль socket."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand client-server architecture, HTTP/HTTPS request-response cycles, and session state management.",
+      "Comprehend architectural design patterns for web backends including MVC and MVT.",
+      "Understand the Object-Relational Impedance Mismatch and strategies used by ORM frameworks (Active Record vs Data Mapper).",
+      "Differentiate between Relational Databases (ACID, relational schema) and NoSQL Document Databases (BASE principles, MongoDB collections)."
+    ],
+    "practical_implementation": [
+      "Develop functional web applications with dynamic routing and view controllers using Flask and Django.",
+      "Build RESTful APIs and modern endpoints using FastAPI and SQLAlchemy.",
+      "Integrate relational databases (PostgreSQL, SQLite) and NoSQL databases (MongoDB) into Python applications.",
+      "Implement user signup, login, password hashing, and session protection using Django auth and Flask-Login.",
+      "Manage database migrations using Alembic, Flask-Migrate, and Django migrations."
+    ],
+    "analysis_validation": [
+      "Validate incoming user input from web forms and API requests using Django forms and WTForms.",
+      "Execute and profile database queries using ORM querysets and raw DBAPI connectors.",
+      "Inspect and manage document structures and indexes using MongoDB Compass."
+    ],
+    "architecture_design": [
+      "Structure multi-tier Python web application directories into reusable modular apps and packages.",
+      "Design relational schemas with One-to-Many and Many-to-Many relationships using ORM models.",
+      "Establish server-side templating hierarchies using base templates, template inheritance, and macro components."
+    ],
+    "research_and_prototyping": [
+      "Prototype lightweight microservices using FastAPI and SQLite.",
+      "Evaluate trade-offs between full-stack frameworks (Django) and microframeworks (Flask, FastAPI) for target application requirements."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer lab practicum (9 laboratory sessions of 2 academic hours each)",
+      "Individual lab defense with report submission and protocol evaluation"
+    ],
+    "expected_artifacts": [
+      "Source code repositories with structured Flask and Django applications",
+      "Database schema migration scripts (Alembic / Django migrations)",
+      "Database connection drivers and ORM configuration modules",
+      "HTML templates utilizing Jinja2 and Django Template Engine",
+      "Form validation and authentication modules",
+      "Laboratory completion reports and execution logs"
+    ],
+    "implementation_tasks": [
+      "Direct database querying via SQLite and psycopg PostgreSQL connector",
+      "FastAPI web service integration with SQLAlchemy models",
+      "Document ingestion, filtering, and indexing in MongoDB using PyMongo",
+      "Deployment of Django project with routing, static files, and admin panel",
+      "Django and Flask form rendering, data validation, and database ORM querying",
+      "Implementation of Flask user authentication flow, password hashing, and role-restricted views"
+    ],
+    "engineering_practices": [
+      "Modular code organization (Django apps, Flask application factories/blueprints)",
+      "Automated schema versioning through migrations",
+      "Secure credential handling (SECRET_KEY setup, hashed passwords)",
+      "Separation of presentation logic from data persistence (MVC/MVT pattern)"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "python_basics",
+      "to_id": "django_development",
+      "from_label": "Basic Python Programming",
+      "to_label": "Web Development with Django",
+      "relation": "enables",
+      "reason": "Core syntax, functions, and OOP in Python are required to build models, views, and routing logic in Django."
+    },
+    {
+      "from_id": "relational_database_basics",
+      "to_id": "sqlalchemy_orm",
+      "from_label": "Relational Database Concepts and SQL",
+      "to_label": "Relational Data Modeling with SQLAlchemy",
+      "relation": "enables",
+      "reason": "Understanding relational tables, joins, and SQL operations is essential for configuring ORM mappings and relations."
+    },
+    {
+      "from_id": "sqlalchemy_orm",
+      "to_id": "fastapi_development",
+      "from_label": "Relational Data Modeling with SQLAlchemy",
+      "to_label": "API Development with FastAPI",
+      "relation": "supports",
+      "reason": "SQLAlchemy models and session handling are directly used to provide persistence for FastAPI applications."
+    },
+    {
+      "from_id": "sqlalchemy_orm",
+      "to_id": "flask_development",
+      "from_label": "Relational Data Modeling with SQLAlchemy",
+      "to_label": "Web Development with Flask",
+      "relation": "supports",
+      "reason": "Flask-SQLAlchemy provides the persistence layer for data storage in Flask application labs."
+    },
+    {
+      "from_id": "sqlalchemy_orm",
+      "to_id": "database_migrations",
+      "from_label": "Relational Data Modeling with SQLAlchemy",
+      "to_label": "Schema Migration Management with Alembic and Django Migrations",
+      "relation": "enables",
+      "reason": "Alembic tracks changes made to SQLAlchemy models to generate migration revisions."
+    },
+    {
+      "from_id": "web_templating_jinja",
+      "to_id": "flask_development",
+      "from_label": "Server-Side HTML Templating with Jinja2 and Django Templates",
+      "to_label": "Web Development with Flask",
+      "relation": "supports",
+      "reason": "Jinja2 templates render the dynamic HTML interfaces and forms for Flask endpoints."
+    },
+    {
+      "from_id": "user_authentication_authorization",
+      "to_id": "django_development",
+      "from_label": "Web Authentication and Session Security Implementation",
+      "to_label": "Web Development with Django",
+      "relation": "culminates_in",
+      "reason": "Django provides built-in user models, views, and permission systems that culminate full-stack web authentication requirements."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The architectural foundations of web servers, HTTP protocol mechanisms, and MVC/MVT patterns.",
+      "How ORM layers translate object-oriented code into SQL statements and map relationships.",
+      "Differences between relational (PostgreSQL) and document (MongoDB) databases and their suitable use cases."
+    ],
+    "what_student_can_build": [
+      "Full-stack web applications with user authentication, form handling, and admin interfaces using Django and Flask.",
+      "High-performance REST API endpoints utilizing FastAPI and SQLAlchemy.",
+      "Database migration pipelines to manage evolving relational schemas safely."
+    ],
+    "what_student_can_apply": [
+      "Industry-standard Python frameworks (Django, Flask, FastAPI) for modern web backend engineering.",
+      "ORM tools (SQLAlchemy, Peewee) and NoSQL drivers (PyMongo) for robust application data persistence.",
+      "Secure authentication practices including password hashing and session management."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course covers web application development using Python frameworks Django, Flask, and FastAPI.",
+      "source_type": "syllabus",
+      "source_title": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
+      "evidence_text": "Особлива увага приділяється практичним питанням використання фреймворків Django, Flask та FastAPI, роботі з реляційними (SQLite, PostgreSQL) та NoSQL (MongoDB) базами даних..."
+    },
+    {
+      "claim": "Laboratory works include 9 specific assignments covering DB connections, FastAPI, MongoDB, Django, and Flask.",
+      "source_type": "syllabus",
+      "source_title": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
+      "evidence_text": "Лабораторні заняття: 1. Робота з базою даних SQLite ... 3. Використання фреймворку FastAPI та SQLAlchemy ORM ... 5-7. Створення вебзастосунка використовуючи фреймворк Django ... 8-9. Створення вебзастосунка використовуючи фреймворк Flask..."
+    },
+    {
+      "claim": "Prerequisites include basic programming, operating systems, web development, networks, and databases.",
+      "source_type": "syllabus",
+      "source_title": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
+      "evidence_text": "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з програмування, операційних систем, розроблення web-застосувань, комп’ютерних мереж, баз даних."
+    }
+  ],
+  "confidence": "high"
+}

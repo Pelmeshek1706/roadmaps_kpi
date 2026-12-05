@@ -1,0 +1,192 @@
+{
+  "status": "ok",
+  "course_name": "Українська мова за професійним спрямуванням",
+  "course_profile": {
+    "one_sentence_summary": "General-education course on professional and academic use of Ukrainian: language norms, functional and scientific styles, terminology, professional oral communication and presentation, academic integrity and academic writing.",
+    "short_summary": "University-wide course of the Department of Ukrainian Language, Literature and Culture (16 h lectures, 14 h practicals). Section 1 covers the formation and legal status of Ukrainian, language culture and norms (2019 orthography), functional styles, the scientific style and terminology. Section 2 covers communication as a professional tool, rhetoric and presentation skills, and oral professional communication forms. Section 3 covers academic culture and integrity and techniques of academic writing, citation and referencing.",
+    "discipline_positioning": [
+      "General-education (ЗО) humanities component in the first year of the F2/121 programme (semester 2 on the ОТ scheme)",
+      "Not a technical prerequisite for professional courses; supports report writing and documentation"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "professional_communication", "domain_label": "Professional Communication", "score": 0.85 },
+    { "domain_id": "academic_writing", "domain_label": "Academic Writing", "score": 0.7 },
+    { "domain_id": "ukrainian_language", "domain_label": "Ukrainian Language", "score": 0.9 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "University-wide syllabus ('для всіх') of the Department of Ukrainian Language, Literature and Culture, provided by the user as a PDF. Course description, outcomes and topic list were analysed."
+  },
+  "discipline_tags": [
+    "Ukrainian Language",
+    "Professional Communication",
+    "Academic Writing",
+    "Academic Integrity",
+    "Public Speaking"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "state language as professional language",
+      "language norms and 2019 orthography",
+      "functional styles",
+      "scientific style",
+      "terminology",
+      "academic integrity"
+    ],
+    "methods_models": [
+      "rhetoric and presentation techniques",
+      "academic writing techniques",
+      "citation and referencing rules"
+    ],
+    "data_modalities": [
+      "written text",
+      "spoken language"
+    ],
+    "problem_types": [
+      "editing professional texts",
+      "preparing documents",
+      "preparing presentations",
+      "avoiding plagiarism"
+    ],
+    "application_domains": [
+      "academic work",
+      "professional documentation"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "ukrainian_language_school",
+      "skill_label": "School-level knowledge of modern literary Ukrainian",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях із сучасної української літературної мови"],
+      "evidence": ["Prerequisites section"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "ukrainian_language_norms",
+      "skill_label": "Applying norms of modern literary Ukrainian and editing professional texts",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["послуговуватися нормами сучасної української літературної мови", "коригувати професійні тексти відповідно до норм"],
+      "evidence": ["Competences and learning outcomes"]
+    },
+    {
+      "skill_id": "scientific_and_business_style",
+      "skill_label": "Using scientific and official-business styles, terminology and dictionaries",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["вільно володіти мовними засобами наукового та офіційно-ділового стилів", "Науковий стиль у стильовій системі", "термінознавства"],
+      "evidence": ["Learning outcomes", "Section 1 topics"]
+    },
+    {
+      "skill_id": "business_document_writing",
+      "skill_label": "Preparing official documents",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["укладати документи"],
+      "evidence": ["Learning outcomes"]
+    },
+    {
+      "skill_id": "presentation_skills",
+      "skill_label": "Rhetoric, presentation and oral professional communication",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Риторика й мистецтво презентації", "Культура усного фахового спілкування"],
+      "evidence": ["Section 2 topics"]
+    },
+    {
+      "skill_id": "academic_writing_integrity",
+      "skill_label": "Academic writing with correct citations and adherence to academic integrity",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Мистецтво написання академічних текстів", "правил оформлення покликань і цитувань", "визначати та запобігати різним формам порушень академічної доброчесності"],
+      "evidence": ["Section 3 topics", "Learning outcomes"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe functional styles and features of the scientific style",
+      "Explain principles of academic integrity"
+    ],
+    "practical_implementation": [
+      "Edit professional texts according to current Ukrainian norms",
+      "Prepare official documents",
+      "Write academic texts with correct citations and references",
+      "Prepare and deliver a professional presentation"
+    ],
+    "analysis_validation": [
+      "Recognize and prevent violations of academic integrity"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": [
+      "Use sources of scientific information and information search methods"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Practical classes",
+      "Modular test",
+      "Credit test"
+    ],
+    "expected_artifacts": [],
+    "implementation_tasks": [],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "ukrainian_language_norms", "to_id": "scientific_and_business_style", "from_label": "Language norms", "to_label": "Scientific and business style", "relation": "enables", "reason": "Stylistic competence builds on correct norms" },
+    { "from_id": "scientific_and_business_style", "to_id": "academic_writing_integrity", "from_label": "Scientific and business style", "to_label": "Academic writing", "relation": "enables", "reason": "Academic texts are written in the scientific style" },
+    { "from_id": "scientific_and_business_style", "to_id": "business_document_writing", "from_label": "Scientific and business style", "to_label": "Document writing", "relation": "applies_to", "reason": "Documents follow the official-business style" },
+    { "from_id": "ukrainian_language_norms", "to_id": "presentation_skills", "from_label": "Language norms", "to_label": "Presentation skills", "relation": "supports", "reason": "Oral professional communication follows language culture norms" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Norms and styles of professional Ukrainian and rules of academic integrity"
+    ],
+    "what_student_can_build": [
+      "Properly formatted academic texts, documents and presentations"
+    ],
+    "what_student_can_apply": [
+      "Writing lab reports, coursework and diploma documentation in correct Ukrainian with proper citations"
+    ]
+  },
+  "evidence": [
+    { "claim": "Prerequisite is school Ukrainian", "source_type": "syllabus", "source_title": "Українська мова за професійним спрямуванням (загальний)", "evidence_text": "ґрунтується на здобутих під час навчання в середній загальноосвітній школі базових знаннях" },
+    { "claim": "Academic writing is a course section", "source_type": "syllabus", "source_title": "Українська мова за професійним спрямуванням (загальний)", "evidence_text": "Академічна доброчесність та основи академічного письма" },
+    { "claim": "Presentation skills are covered", "source_type": "syllabus", "source_title": "Українська мова за професійним спрямуванням (загальний)", "evidence_text": "Риторика й мистецтво презентації" }
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,315 @@
+{
+  "status": "ok",
+  "course_name": "Моделювання систем",
+  "course_profile": {
+    "one_sentence_summary": "This course focuses on mastering simulation modeling technologies for complex systems using Java and specialized software like Arena and CPN IDE.",
+    "short_summary": "Students will learn to develop and evaluate discrete-event simulation algorithms, stochastic Petri nets, and queuing networks. The course includes practical implementation in Java and usage of Arena, Simio, and CPN IDE for experimental research and system optimization.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Systems Modeling",
+      "Computer Science"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "systems_modeling",
+      "domain_label": "Systems Modeling",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.40
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extracted from the provided course syllabus detailing topics, labs, and prerequisites."
+  },
+  "discipline_tags": [
+    "Systems Modeling",
+    "Simulation",
+    "Petri Nets"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Discrete-event systems",
+      "Simulation modeling",
+      "Stochastic processes"
+    ],
+    "methods_models": [
+      "Queuing networks",
+      "Stochastic Petri nets",
+      "Petri-object models",
+      "Gradient descent"
+    ],
+    "data_modalities": [
+      "Random numbers"
+    ],
+    "problem_types": [
+      "System simulation",
+      "System optimization"
+    ],
+    "application_domains": [
+      "Information control systems",
+      "Decision support systems"
+    ],
+    "engineering_aspects": [
+      "Object-oriented simulation",
+      "Parallel computing"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Java"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Arena",
+      "Simio",
+      "CPN IDE",
+      "GPSS"
+    ],
+    "systems_platforms_explicit": [
+      "PetriObjModelPaint"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "modular_programming",
+      "skill_label": "Modular Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування. Частина 2. Модульне програмування"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 2. Модульне програмування»"
+      ]
+    },
+    {
+      "skill_id": "probability_theory",
+      "skill_label": "Probability Theory",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорія ймовірності"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін... «Теорія ймовірності»"
+      ]
+    },
+    {
+      "skill_id": "parallel_computing",
+      "skill_label": "Parallel Computing",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Технології паралельних обчислень"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін... «Технології паралельних обчислень»."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "discrete_event_simulation",
+      "skill_label": "Discrete-Event Simulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритми імітації на основі подійного представлення"
+      ],
+      "evidence": [
+        "Студент повинен вміти: розробляти алгоритми імітації на основі подійного представлення функціонування системи."
+      ]
+    },
+    {
+      "skill_id": "petri_net_modeling",
+      "skill_label": "Petri Net Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "імітації на основі представлення функціонування системи стохастичною мережею Петрі"
+      ],
+      "evidence": [
+        "Студент повинен вміти: розробляти алгоритми імітації на основі представлення функціонування системи стохастичною мережею Петрі."
+      ]
+    },
+    {
+      "skill_id": "simulation_software_application",
+      "skill_label": "Simulation Software Application",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "програмного забезпечення Arena Rockwell Software, CPN IDE"
+      ],
+      "evidence": [
+        "Студент повинен вміти: розробляти моделі систем з використанням програмного забезпечення Arena Rockwell Software, CPN IDE."
+      ]
+    },
+    {
+      "skill_id": "simulation_algorithm_evaluation",
+      "skill_label": "Simulation Algorithm Evaluation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "оцінювати точність та складність алгоритмів імітації"
+      ],
+      "evidence": [
+        "Студент повинен вміти: оцінювати точність та складність алгоритмів імітації."
+      ]
+    },
+    {
+      "skill_id": "parallel_simulation_execution",
+      "skill_label": "Parallel Simulation Execution",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "паралельні обчислення в алгоритмах імітації"
+      ],
+      "evidence": [
+        "Студент повинен вміти: використовувати паралельні обчислення в алгоритмах імітації та експериментальному дослідженні моделей систем."
+      ]
+    },
+    {
+      "skill_id": "experimental_design_and_optimization",
+      "skill_label": "Experimental Design and Optimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "експериментальне дослідження з моделями систем, у тому числі їх оптимізацію"
+      ],
+      "evidence": [
+        "Студент повинен вміти: виконувати експериментальне дослідження з моделями систем, у тому числі їх оптимізацію."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand formalization methods for complex systems, queuing networks, and stochastic Petri nets."
+    ],
+    "practical_implementation": [
+      "Develop simulation models using Java, Arena, Simio, and CPN IDE."
+    ],
+    "analysis_validation": [
+      "Evaluate the accuracy and computational complexity of simulation algorithms."
+    ],
+    "architecture_design": [
+      "Design object-oriented simulation algorithms and Petri-object models."
+    ],
+    "research_and_prototyping": [
+      "Conduct factorial experiments and optimize discrete-event systems using gradient and evolutionary methods."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Simulation modeling software development",
+      "Experimental research"
+    ],
+    "expected_artifacts": [
+      "Simulation models in Java",
+      "Models in Arena and CPN IDE",
+      "Random number generator tests"
+    ],
+    "implementation_tasks": [
+      "Develop a queuing network simulation",
+      "Implement a stochastic Petri net simulation",
+      "Create a Petri-object model"
+    ],
+    "engineering_practices": [
+      "Object-oriented design",
+      "Parallel computation",
+      "Algorithm verification and validation"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "modular_programming",
+      "to_id": "discrete_event_simulation",
+      "from_label": "Modular Programming",
+      "to_label": "Discrete-Event Simulation",
+      "relation": "enables",
+      "reason": "Requires programming skills to build and test simulation algorithms in Java."
+    },
+    {
+      "from_id": "probability_theory",
+      "to_id": "simulation_algorithm_evaluation",
+      "from_label": "Probability Theory",
+      "to_label": "Simulation Algorithm Evaluation",
+      "relation": "supports",
+      "reason": "Underpins random number generation and the analysis of stochastic networks."
+    },
+    {
+      "from_id": "parallel_computing",
+      "to_id": "parallel_simulation_execution",
+      "from_label": "Parallel Computing",
+      "to_label": "Parallel Simulation Execution",
+      "relation": "enables",
+      "reason": "Provides the basis for parallelizing simulation algorithms."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical foundations of discrete-event systems and stochastic modeling."
+    ],
+    "what_student_can_build": [
+      "Object-oriented simulation models in Java.",
+      "Stochastic Petri net models and queuing network simulations."
+    ],
+    "what_student_can_apply": [
+      "Simulation software tools like Arena, Simio, and CPN IDE for system research and optimization."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course uses Java, Arena, and CPN IDE for labs.",
+      "source_type": "syllabus",
+      "source_title": "МОДЕЛЮВАННЯ СИСТЕМ.pdf",
+      "evidence_text": "Лабораторні роботи виконуються з використанням мови програмування Java та, частково, програмного забезпечення Arena, Simio, CPN IDE..."
+    },
+    {
+      "claim": "The course requires previous knowledge in modular programming, probability theory, and parallel computing.",
+      "source_type": "syllabus",
+      "source_title": "МОДЕЛЮВАННЯ СИСТЕМ.pdf",
+      "evidence_text": "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 2. Модульне програмування», «Теорія ймовірності», «Технології паралельних обчислень»."
+    }
+  ],
+  "confidence": "high"
+}

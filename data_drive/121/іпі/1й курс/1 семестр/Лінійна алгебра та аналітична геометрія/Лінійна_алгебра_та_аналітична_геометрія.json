@@ -1,0 +1,575 @@
+{
+  "status": "ok",
+  "course_name": "Лінійна алгебра та аналітична геометрія",
+  "course_profile": {
+    "one_sentence_summary": "A foundational 3-credit first-semester course covering matrix algebra, determinants, systems of linear equations, vector algebra (scalar/vector/mixed products), analytic geometry (lines, planes, second-order curves and surfaces), linear spaces, linear operators, eigenvalues/eigenvectors, and quadratic forms.",
+    "short_summary": "This mandatory course for first-year Software Engineering students provides the linear algebra and analytic geometry foundation for all subsequent mathematical and engineering disciplines. Section 1 covers matrices, determinants, inverse matrices, matrix rank, and systems of linear algebraic equations (Cramer's rule, Gaussian elimination, Kronecker-Capelli theorem, fundamental solution systems). Section 2 covers vector algebra (linear dependence, basis, scalar/vector/mixed products with applications) and analytic geometry on the plane and in 3D space (lines, planes, second-order curves). Section 3 introduces abstract linear spaces, linear operators with eigenvalues/eigenvectors, Euclidean spaces, and quadratic forms with canonical reduction. Assessment includes Moodle tests after each practical, two MKR parts, a home control assignment (ДКР), and a final залік.",
+    "discipline_positioning": [
+      "Foundation of mathematical and engineering education",
+      "Part of the Higher Mathematics educational component (ЗО11)",
+      "Prerequisite for Mathematical Analysis Part 2, Probability Theory, General Physics"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "linear_algebra",
+      "domain_label": "Linear Algebra",
+      "score": 0.85
+    },
+    {
+      "domain_id": "analytic_geometry",
+      "domain_label": "Analytic Geometry",
+      "score": 0.7
+    },
+    {
+      "domain_id": "pure_mathematics",
+      "domain_label": "Pure Mathematics (Foundations)",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Complete official syllabus (11 pages) with detailed hour breakdown per topic, full lecture plan (18 lectures including залік), practical session plan (9 sessions), assessment structure with weights (MKR 40, ДКР 40, tests 20), prerequisite/postrequisite chains, competency mappings, and grading criteria. Coverage is strong for topic scope and intended outcomes."
+  },
+  "discipline_tags": [
+    "Linear Algebra",
+    "Analytic Geometry",
+    "Vector Algebra",
+    "Matrix Theory",
+    "Linear Spaces",
+    "Quadratic Forms"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Matrices and matrix operations",
+      "Determinants and their properties",
+      "Inverse matrices and matrix rank",
+      "Systems of linear algebraic equations",
+      "Vectors and linear operations",
+      "Linear dependence and independence",
+      "Basis and dimension",
+      "Scalar, vector, and mixed products",
+      "Lines on a plane (various equation forms)",
+      "Planes in 3D space (various equation forms)",
+      "Lines in 3D space",
+      "Second-order curves (ellipse, hyperbola, parabola)",
+      "Linear spaces and subspaces",
+      "Linear operators and their matrices",
+      "Eigenvalues and eigenvectors",
+      "Euclidean spaces and orthonormal bases",
+      "Quadratic forms and canonical reduction"
+    ],
+    "methods_models": [
+      "Cramer's rule",
+      "Gaussian elimination",
+      "Kronecker-Capelli theorem",
+      "Matrix inverse computation",
+      "Determinant expansion by minors",
+      "Fundamental solution system for homogeneous SLAE",
+      "Basis change for linear operator matrices",
+      "Reduction of quadratic forms to canonical form"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "Matrix arithmetic and equation solving",
+      "Determinant computation",
+      "Solving systems of linear equations (determined, underdetermined, overdetermined)",
+      "Vector product computations and geometric applications",
+      "Line and plane equation construction",
+      "Mutual position of geometric objects",
+      "Distance and angle computations in 2D/3D",
+      "Second-order curve classification and analysis",
+      "Eigenvalue/eigenvector computation",
+      "Quadratic form sign-definiteness analysis"
+    ],
+    "application_domains": [
+      "Engineering calculations",
+      "Physics and mechanics applications (via vector products)",
+      "Mathematical modeling foundations for software engineering"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [
+      "Moodle 3.6 (testing and ДКР platform)"
+    ],
+    "systems_platforms_explicit": [
+      "Електронний кампус (eCampus KPI)",
+      "Zoom (distance learning)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "secondary_school_algebra",
+      "skill_label": "Secondary-school algebra (equations, inequalities, polynomials)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly states the course builds on secondary-school algebra and geometry."
+      ]
+    },
+    {
+      "skill_id": "secondary_school_geometry",
+      "skill_label": "Secondary-school geometry (coordinate geometry, trigonometry, vectors basics)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "шкільного курсу математики (алгебри та геометрії)"
+      ],
+      "evidence": [
+        "Syllabus section 2 explicitly mentions geometry. Course immediately builds on coordinate systems and vector concepts."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "matrix_operations",
+      "skill_label": "Performing matrix operations (addition, multiplication, transposition, elementary transformations)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Арифметичні операції над матрицями: додавання, множення матриці на число, множення матриць",
+        "Елементарні перетворення матриць",
+        "Уміти виконувати операції над матрицями"
+      ],
+      "evidence": [
+        "Lecture 1, Practical session 1, listed as explicit program learning outcome."
+      ]
+    },
+    {
+      "skill_id": "determinant_computation",
+      "skill_label": "Computing determinants (2nd, 3rd, n-th order by cofactor expansion)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Визначники 2-го та 3-го порядків",
+        "Обчислення визначників n-го порядку методом розкладання",
+        "обчислювати визначники"
+      ],
+      "evidence": [
+        "Lecture 2, Practical session 1. Explicit learning outcome."
+      ]
+    },
+    {
+      "skill_id": "inverse_matrix_rank",
+      "skill_label": "Computing inverse matrices and matrix rank",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття оберненої матриці",
+        "Матричні рівняння",
+        "Обчислення рангу матриці"
+      ],
+      "evidence": [
+        "Lecture 3, Practical session 2."
+      ]
+    },
+    {
+      "skill_id": "linear_systems_solving",
+      "skill_label": "Solving systems of linear algebraic equations (Cramer, Gauss, matrix method, Kronecker-Capelli)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Теорема Кронекера-Капеллі",
+        "Методи розв'язання невироджених систем",
+        "Метод Гаусса розв'язання довільних систем",
+        "Фундаментальна система розв'язків",
+        "розв'язувати системи лінійних алгебраїчних рівнянь різними методами"
+      ],
+      "evidence": [
+        "Lectures 4-5, Practical session 2, MKR-1 scope. Explicit learning outcome."
+      ]
+    },
+    {
+      "skill_id": "vector_algebra_operations",
+      "skill_label": "Performing vector operations (linear, scalar/vector/mixed products) and applying them to geometric problems",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійні операції над векторами",
+        "Скалярний добуток векторів",
+        "Векторний добуток векторів",
+        "Мішаний добуток векторів",
+        "обчислювати скалярний, векторний та мішаний добуток векторів та застосовувати для розв'язання задач фізики та механіки"
+      ],
+      "evidence": [
+        "Lectures 6-9, Practical sessions 3-4, MKR-1 scope. Explicit learning outcome."
+      ]
+    },
+    {
+      "skill_id": "linear_dependence_basis",
+      "skill_label": "Analyzing linear dependence/independence of vector systems and decomposing vectors in a basis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійна залежність та незалежність системи векторів",
+        "Базис системи векторів",
+        "Розклад вектора за базисом на площині та в просторі"
+      ],
+      "evidence": [
+        "Lecture 7, Practical session 3."
+      ]
+    },
+    {
+      "skill_id": "line_plane_equations",
+      "skill_label": "Constructing and using equations of lines (2D) and planes (3D) in various forms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пряма на площині, різні види її рівняння",
+        "Площина у просторі, різні види її рівняння",
+        "Пряма в просторі, різні види її рівняння",
+        "складати основні типи рівнянь прямої та площини"
+      ],
+      "evidence": [
+        "Lectures 10, 12-13, Practical sessions 6-7, MKR-2 scope. Explicit learning outcome."
+      ]
+    },
+    {
+      "skill_id": "mutual_position_geometry",
+      "skill_label": "Solving mutual position problems for lines and planes in 3D (distances, angles, intersections)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні задачі для прямої на площині",
+        "Основні задачі для площини у просторі",
+        "Взаємне розташування двох прямих в просторі",
+        "Задачі на пряму та площину в просторі"
+      ],
+      "evidence": [
+        "Lectures 10, 12-13, Practical session 7."
+      ]
+    },
+    {
+      "skill_id": "second_order_curves",
+      "skill_label": "Analyzing second-order curves (ellipse, hyperbola, parabola): canonical equations and characteristics",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Криві другого порядку на площині: еліпс, гіпербола, парабола",
+        "Канонічні рівняння, характеристики кривих другого порядку",
+        "досліджувати криві та поверхні другого порядку"
+      ],
+      "evidence": [
+        "Lecture 11, Practical session 8. Explicit learning outcome."
+      ]
+    },
+    {
+      "skill_id": "second_order_surfaces",
+      "skill_label": "Understanding second-order surfaces (classification and characteristics)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Поверхні другого порядку. Загальне рівняння поверхні другого порядку"
+      ],
+      "evidence": [
+        "Listed for independent study (СРС) after Lecture 13. No dedicated practical session, so depth is limited."
+      ]
+    },
+    {
+      "skill_id": "linear_spaces_concept",
+      "skill_label": "Understanding linear spaces (definition, dimension, basis)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Лінійний простір: означення і приклади",
+        "Розмірність та базис лінійних просторів"
+      ],
+      "evidence": [
+        "Lecture 14. Section 3 has 8 lecture hours but only 1 practical hour, indicating theoretical emphasis."
+      ]
+    },
+    {
+      "skill_id": "eigenvalues_eigenvectors",
+      "skill_label": "Computing eigenvalues and eigenvectors of linear operators",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Власні числа та власні вектори лінійного оператора",
+        "Лінійні оператори та їх матриці",
+        "Перетворення матриці лінійного оператора при переході до нового базису"
+      ],
+      "evidence": [
+        "Lecture 15, Practical session 8 (combined with curves). Listed as explicit practical content."
+      ]
+    },
+    {
+      "skill_id": "quadratic_forms",
+      "skill_label": "Reducing quadratic forms to canonical form and determining sign-definiteness",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття квадратичної форми",
+        "Зведення квадратичної форми до канонічного вигляду",
+        "Знаковизначені квадратичні форми"
+      ],
+      "evidence": [
+        "Lecture 17, Practical session 8 (combined)."
+      ]
+    },
+    {
+      "skill_id": "euclidean_spaces_concept",
+      "skill_label": "Understanding Euclidean spaces and orthonormal bases",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Евклідові простори: основні означення",
+        "Ортонормований базис евклідового простору"
+      ],
+      "evidence": [
+        "Lecture 16. Theoretical topic with no visible dedicated practical work."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand matrix algebra, determinant theory, and matrix rank",
+      "Know the Kronecker-Capelli theorem and conditions for SLAE solvability",
+      "Understand vector spaces: linear dependence, basis, dimension",
+      "Know scalar, vector, and mixed products with their geometric interpretations",
+      "Understand the structure of linear spaces, linear operators, and their matrix representations",
+      "Know eigenvalue/eigenvector theory and quadratic form classification"
+    ],
+    "practical_implementation": [
+      "Perform matrix operations and compute determinants of arbitrary order",
+      "Solve systems of linear equations by Cramer's rule, Gaussian elimination, and matrix method",
+      "Compute scalar, vector, and mixed products and apply them to physics/mechanics problems",
+      "Construct equations of lines (2D), planes (3D), and lines (3D) in various forms",
+      "Analyze second-order curves: classify, find canonical form, determine characteristics",
+      "Compute eigenvalues and eigenvectors; reduce quadratic forms to canonical form"
+    ],
+    "analysis_validation": [
+      "Determine solvability and solution structure of linear systems",
+      "Analyze mutual positions of geometric objects (lines, planes) in 2D and 3D",
+      "Determine sign-definiteness of quadratic forms"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "9 practical (seminar) sessions with problem-solving",
+      "8 Moodle tests after each practical (20 points total)",
+      "2-part modular control paper (MKR-1: linear algebra + vectors, MKR-2: analytic geometry, 40 points total)",
+      "Home control assignment (ДКР) via Moodle tests (40 points)",
+      "Залік (credit-based, no separate exam)"
+    ],
+    "expected_artifacts": [
+      "Solutions to homework problem sets from textbooks",
+      "ДКР solutions (Moodle test format)",
+      "MKR written solutions"
+    ],
+    "implementation_tasks": [
+      "Matrix operations and determinant computations",
+      "Inverse matrix and matrix equation solving",
+      "SLAE solving by multiple methods with rank analysis",
+      "Vector operations and product computations",
+      "Linear dependence analysis and basis decomposition",
+      "Line and plane equation construction in 2D/3D",
+      "Mutual position and distance/angle problems",
+      "Second-order curve analysis (ellipse, hyperbola, parabola)",
+      "Eigenvalue/eigenvector computation",
+      "Quadratic form canonical reduction"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    {
+      "from_id": "matrix_operations",
+      "to_id": "determinant_computation",
+      "from_label": "Matrix operations",
+      "to_label": "Determinant computation",
+      "relation": "enables",
+      "reason": "Matrix structure understanding is prerequisite for determinant theory."
+    },
+    {
+      "from_id": "determinant_computation",
+      "to_id": "inverse_matrix_rank",
+      "from_label": "Determinant computation",
+      "to_label": "Inverse matrix and rank",
+      "relation": "enables",
+      "reason": "Inverse matrix computation requires determinants; rank determination uses minor determinants."
+    },
+    {
+      "from_id": "inverse_matrix_rank",
+      "to_id": "linear_systems_solving",
+      "from_label": "Inverse matrix and rank",
+      "to_label": "Solving SLAE",
+      "relation": "enables",
+      "reason": "Cramer's rule uses determinants, matrix method uses inverses, Kronecker-Capelli uses rank."
+    },
+    {
+      "from_id": "linear_dependence_basis",
+      "to_id": "linear_systems_solving",
+      "from_label": "Linear dependence and basis",
+      "to_label": "Solving SLAE",
+      "relation": "supports",
+      "reason": "Fundamental solution systems of homogeneous SLAE are built from linearly independent vectors."
+    },
+    {
+      "from_id": "vector_algebra_operations",
+      "to_id": "line_plane_equations",
+      "from_label": "Vector algebra operations",
+      "to_label": "Line and plane equations",
+      "relation": "enables",
+      "reason": "Normal and direction vectors, cross products are used to derive line and plane equations."
+    },
+    {
+      "from_id": "line_plane_equations",
+      "to_id": "mutual_position_geometry",
+      "from_label": "Line and plane equations",
+      "to_label": "Mutual position problems",
+      "relation": "enables",
+      "reason": "Mutual position analysis requires equations of the objects being compared."
+    },
+    {
+      "from_id": "line_plane_equations",
+      "to_id": "second_order_curves",
+      "from_label": "Line and plane equations",
+      "to_label": "Second-order curves",
+      "relation": "supports",
+      "reason": "Coordinate geometry skills from lines extend to analyzing conic sections."
+    },
+    {
+      "from_id": "linear_dependence_basis",
+      "to_id": "linear_spaces_concept",
+      "from_label": "Linear dependence and basis",
+      "to_label": "Linear spaces",
+      "relation": "enables",
+      "reason": "Concrete vector space concepts (basis, dimension) generalize to abstract linear spaces."
+    },
+    {
+      "from_id": "linear_spaces_concept",
+      "to_id": "eigenvalues_eigenvectors",
+      "from_label": "Linear spaces",
+      "to_label": "Eigenvalues and eigenvectors",
+      "relation": "enables",
+      "reason": "Linear operators act on linear spaces; eigenvalue theory requires understanding both."
+    },
+    {
+      "from_id": "eigenvalues_eigenvectors",
+      "to_id": "quadratic_forms",
+      "from_label": "Eigenvalues and eigenvectors",
+      "to_label": "Quadratic forms",
+      "relation": "enables",
+      "reason": "Canonical reduction of quadratic forms uses eigenvalues of the associated matrix."
+    },
+    {
+      "from_id": "matrix_operations",
+      "to_id": "eigenvalues_eigenvectors",
+      "from_label": "Matrix operations",
+      "to_label": "Eigenvalues and eigenvectors",
+      "relation": "supports",
+      "reason": "Eigenvalue computation requires matrix arithmetic and determinant skills."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Matrix algebra fundamentals and determinant theory",
+      "Conditions for solvability and solution structure of linear systems",
+      "Vector product semantics and their geometric/physical interpretations",
+      "Abstract linear space structure, linear operators, and eigenvalue theory",
+      "Quadratic form classification and sign-definiteness criteria"
+    ],
+    "what_student_can_build": [
+      "Solutions to arbitrary systems of linear algebraic equations using multiple methods",
+      "Equations of lines and planes in 2D/3D from geometric conditions",
+      "Canonical representations of second-order curves",
+      "Eigenvalue decompositions and canonical forms of quadratic expressions"
+    ],
+    "what_student_can_apply": [
+      "Matrix operations and determinant methods to solve engineering problems",
+      "Vector products to compute areas, volumes, distances, and angles",
+      "Analytic geometry techniques to model and solve spatial problems",
+      "Linear algebra methods (SLAE, eigenvalues) as a foundation for subsequent mathematical courses"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is mandatory, 3 credits (90 hours: 36 lec + 18 prac + 36 SRS), first year autumn semester, for 121 Software Engineering.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Реквізити навчальної дисципліни",
+      "evidence_text": "Спеціальність 121 Інженерія програмного забезпечення; Статус дисципліни Нормативна; Обсяг дисципліни 90 годин (36 годин – Лекції, 18 години – Практичні, 36 годин – СРС); 1 курс, осінній семестр"
+    },
+    {
+      "claim": "Prerequisites are limited to secondary-school algebra and geometry.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Пререквізити",
+      "evidence_text": "базується на знаннях, отриманих при вивченні шкільного курсу математики (алгебри та геометрії)"
+    },
+    {
+      "claim": "The course is part of Higher Mathematics (ЗО11) and precedes MA-2, Probability Theory, and General Physics.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 2 Постреквізити",
+      "evidence_text": "передує кредитному модулю «Математичний аналіз-2» і входить в освітній компонент «Вища математика». Освітній компонент «Вища математика» передує вивченню дисциплін «Теорія ймовірностей та математична статистика» (ПО4), «Загальна фізика» (ЗО12)."
+    },
+    {
+      "claim": "Section 3 (linear spaces, operators, quadratic forms) has 8 lecture hours but only 1 practical hour, indicating heavy theoretical emphasis.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 3 Зміст",
+      "evidence_text": "Розділ 3. Елементи лінійної алгебри: Тема 3.1. Лінійні простори та лінійні оператори. Квадратичні форми — Лекції 8, Практичні 1, СРС 5."
+    },
+    {
+      "claim": "Assessment: MKR 40 points (20+20), ДКР 40 points, Moodle tests 20 points. Залік at 60+ total.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Розділ 8 РСО",
+      "evidence_text": "МКР-1: ваговий бал 20 балів; МКР-2: ваговий бал 20 балів. Домашня контрольна робота Ваговий бал 40 балів. Максимальна кількість балів за всі тести дорівнює 20 балів. R_Семестрова = 40 + 40 + 20 = 100 балів."
+    },
+    {
+      "claim": "Second-order surfaces are assigned for independent study only.",
+      "source_type": "syllabus",
+      "source_title": "Силабус — Лекція 13, СРС",
+      "evidence_text": "На самостійне опрацювання: Поверхні другого порядку. Загальне рівняння поверхні другого порядку. Характеристики та форма основних поверхонь другого порядку."
+    }
+  ],
+  "confidence": "high"
+}

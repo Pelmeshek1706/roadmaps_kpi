@@ -1,0 +1,504 @@
+{
+  "status": "ok",
+  "course_name": "Professional Use of SQL and PL/SQL with Oracle 11g RDBMS",
+  "course_profile": {
+    "one_sentence_summary": "An advanced database course focused on constructing complex SQL queries, developing server-side logic in PL/SQL, and executing query performance optimization within Oracle Database.",
+    "short_summary": "This course covers advanced relational database engineering using Oracle Database and PL/SQL. Students learn complex query construction (including CTEs, hierarchical, and window analytic functions), procedural development (stored procedures, functions, packages, and triggers), batch processing techniques with bulk operations (BULK COLLECT, FORALL), and performance tuning using execution plans and indexing strategies.",
+    "discipline_positioning": [
+      "Relational Database Management Systems",
+      "Enterprise Backend Engineering",
+      "Data Engineering and SQL Optimization"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "databases",
+      "domain_label": "Databases & RDBMS",
+      "score": 0.95
+    },
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.75
+    },
+    {
+      "domain_id": "data_engineering",
+      "domain_label": "Data Engineering",
+      "score": 0.7
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.55
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 6,
+    "coverage_comment": "Analyzed an official university syllabus containing comprehensive course metadata, prerequisite definitions, detailed 18-lecture thematic outline, 7 laboratory work specifications, self-study modules, exam questions, and grading policies."
+  },
+  "discipline_tags": [
+    "Database Engineering",
+    "Relational Databases",
+    "SQL Programming",
+    "Server-Side Scripting",
+    "Database Administration & Tuning",
+    "Software Engineering"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Relational Data Modeling",
+      "Data Integrity Constraints",
+      "Procedural Extensions to SQL",
+      "Database Triggers",
+      "Stored Procedures and Functions",
+      "Packages and Encapsulation",
+      "Execution Plans",
+      "Data Dictionary"
+    ],
+    "methods_models": [
+      "Common Table Expressions (CTE)",
+      "Hierarchical Queries",
+      "Analytic Window Functions",
+      "Set Operators",
+      "Bulk Processing (BULK COLLECT and FORALL)",
+      "Query Plan Analysis (EXPLAIN PLAN)",
+      "Database Normalization and Denormalization"
+    ],
+    "data_modalities": [
+      "Relational Tabular Data",
+      "Hierarchical and Tree-Structured Data",
+      "Database Dictionaries and Metadata"
+    ],
+    "problem_types": [
+      "Complex Data Retrieval",
+      "Data Transformation and Pivoting",
+      "Business Logic Automation",
+      "Query Performance Bottleneck Analysis",
+      "Exception and Transaction Handling"
+    ],
+    "application_domains": [
+      "Enterprise Application Backend",
+      "Transactional Processing Systems (OLTP)",
+      "Analytical Reporting Systems"
+    ],
+    "engineering_aspects": [
+      "Query Plan Optimization",
+      "Index Strategy Tuning",
+      "Database Schema Design",
+      "Code Refactoring and Standards",
+      "Logging and Error Handling"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "SQL",
+      "PL/SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Oracle SQL Developer",
+      "Oracle Database 11g",
+      "Oracle Database Express Edition (XE)"
+    ],
+    "systems_platforms_explicit": [
+      "Oracle Database",
+      "RDBMS"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Oracle Database 19c",
+      "Oracle Database 21c",
+      "Oracle Database 23ai",
+      "Oracle Dev Gym",
+      "FreeSQL"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "relational_data_modeling",
+      "skill_label": "Relational Data Modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Вміти проводити інфологічне та даталогічне моделювання",
+        "на базі нормалізованої даталогічної моделі вміти будувати фізичну модель даних в РСУБД Oracle 11g"
+      ],
+      "evidence": [
+        "Syllabus Prerequisites state students must be able to conduct conceptual and logical modeling, and build physical schemas in Oracle 11g based on normalized models."
+      ]
+    },
+    {
+      "skill_id": "basic_sql_querying",
+      "skill_label": "Basic SQL Querying",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "виконувати прості однотабличні запити",
+        "бути ознайомленим з конструкцією JOIN"
+      ],
+      "evidence": [
+        "Course prerequisites explicitly mandate familiarity with single-table SELECT statements and basic JOIN operations."
+      ]
+    },
+    {
+      "skill_id": "database_normalization",
+      "skill_label": "Database Normalization",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "на базі нормалізованої даталогічної моделі",
+        "методи де-нормалізації"
+      ],
+      "evidence": [
+        "Prerequisites state building physical models based on normalized data models, and the course covers practical denormalization."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "complex_sql_querying",
+      "skill_label": "Complex SQL Querying",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробляти складні SQL-запити із використанням підзапитів, CTE, JOIN, агрегатних та аналітичних функцій",
+        "підзапити, CTE, ієрархічних та аналітичних запитів"
+      ],
+      "evidence": [
+        "Program learning outcomes and Lab Works 3 and 4 explicitly require developing complex queries with subqueries, correlated subqueries, and CTEs."
+      ]
+    },
+    {
+      "skill_id": "sql_analytic_functions",
+      "skill_label": "SQL Analytic and Window Functions",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналітичні функції (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG, SUM OVER, PARTITION BY)",
+        "формування вікон обробки даних за допомогою конструкцій OVER та PARTITION BY"
+      ],
+      "evidence": [
+        "Lectures 5 and 6 and Lab Work 4 are dedicated to window functions, cumulative calculations, and sliding aggregations."
+      ]
+    },
+    {
+      "skill_id": "hierarchical_sql_queries",
+      "skill_label": "Hierarchical and Recursive SQL Queries",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "ієрархічні та рекурсивні запити",
+        "CONNECT BY, START WITH та рекурсивних загальних табличних виразів (Recursive WITH)"
+      ],
+      "evidence": [
+        "Lecture 4 and Lab Work 5 require implementing hierarchical queries using CONNECT BY / START WITH as well as Recursive CTEs."
+      ]
+    },
+    {
+      "skill_id": "sql_data_transformation",
+      "skill_label": "SQL Data Transformation (Pivoting)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "PIVOT/UNPIVOT",
+        "перетворення структури результатів SQL-запитів за допомогою операторів PIVOT та UNPIVOT"
+      ],
+      "evidence": [
+        "Lecture 7 and Lab Work 4 include implementing data reshaping via PIVOT and UNPIVOT operators."
+      ]
+    },
+    {
+      "skill_id": "plsql_programming",
+      "skill_label": "PL/SQL Procedural Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ програмування мовою PL/SQL та структури PL/SQL-програм",
+        "створювати PL/SQL-блоки, процедури, функції, пакети та тригери"
+      ],
+      "evidence": [
+        "Lectures 8-10 and Lab Work 6 cover anonymous PL/SQL blocks, control flow, loops, dynamic SQL, and records."
+      ]
+    },
+    {
+      "skill_id": "plsql_cursors_exception_handling",
+      "skill_label": "PL/SQL Cursors and Exception Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використовувати курсори, винятки, колекції",
+        "явні та неявні курсори, атрибути курсорів, EXCEPTION"
+      ],
+      "evidence": [
+        "Lecture 10 and self-study task 9 cover explicit/implicit cursors, cursor attributes, row-by-row fetching, and standard/custom exception handlers."
+      ]
+    },
+    {
+      "skill_id": "stored_routines_and_packages",
+      "skill_label": "Oracle Stored Procedures, Functions, and Packages",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "призначення та особливостей процедур, функцій, пакетів",
+        "створити збережувані процедури, функції та пакет Oracle"
+      ],
+      "evidence": [
+        "Lectures 11-13 and Lab Work 7 cover designing and deploying stored procedures with IN/OUT parameters, user-defined functions, and package specifications and bodies."
+      ]
+    },
+    {
+      "skill_id": "database_triggers",
+      "skill_label": "Oracle Database Triggers",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "тригери різних типів, реалізувати обробку винятків",
+        "створення тригерів для автоматизації виконання операцій у базі даних"
+      ],
+      "evidence": [
+        "Lecture 13 and Lab Work 6 specifically target building statement and row-level triggers (FOR EACH ROW, :OLD/:NEW) for automated data auditing and validation."
+      ]
+    },
+    {
+      "skill_id": "database_query_optimization",
+      "skill_label": "Database Query Plan Analysis and Optimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "аналізувати плани виконання та застосовувати індекси й інші засоби оптимізації SQL/PLSQL",
+        "EXPLAIN PLAN, AUTOTRACE, SQL Trace, оптимізація JOIN, індекси"
+      ],
+      "evidence": [
+        "Lectures 14-15 and Lab Work 7 cover analyzing Oracle execution plans with EXPLAIN PLAN, index utilization, and rewriting SQL statements."
+      ]
+    },
+    {
+      "skill_id": "plsql_bulk_processing",
+      "skill_label": "PL/SQL Bulk Data Processing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "BULK COLLECT та FORALL для пакетної обробки даних",
+        "мінімізація кількості звернень до SQL-ядра Oracle"
+      ],
+      "evidence": [
+        "Lecture 16 and self-study task 10 detail bulk processing to eliminate context switching between the PL/SQL engine and SQL engine."
+      ]
+    },
+    {
+      "skill_id": "oracle_data_dictionary_inspection",
+      "skill_label": "Oracle Data Dictionary and Metadata Inspection",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "використання словника даних Oracle",
+        "використати словник даних Oracle для аналізу структури бази даних"
+      ],
+      "evidence": [
+        "Lectures 17-18 emphasize querying Oracle data dictionary views and metadata views for schema inspection and programmatic validation."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the internal execution architecture of SQL queries and the role of the Oracle Cost-Based Optimizer",
+      "Differentiate between single-table, join, hierarchical, and analytic query evaluation mechanisms",
+      "Understand the mechanics of PL/SQL execution contexts, context switches, and bulk processing advantages",
+      "Explain the encapsulation model of Oracle Packages (specification vs. body) and trigger execution levels (statement vs. row-level)"
+    ],
+    "practical_implementation": [
+      "Formulate complex SELECT statements integrating joins, subqueries, set operations (UNION, INTERSECT, MINUS), and CTEs",
+      "Implement analytical reporting using window ranking (RANK, DENSE_RANK, ROW_NUMBER) and navigation (LEAD, LAG) functions",
+      "Develop recursive CTEs and CONNECT BY queries to traverse hierarchy models",
+      "Write modular PL/SQL programs including stored procedures, functions, packages, and database triggers",
+      "Apply BULK COLLECT and FORALL for batch DML operations to maximize execution efficiency"
+    ],
+    "analysis_validation": [
+      "Analyze execution plans generated via EXPLAIN PLAN to detect costly table scans, sub-optimal join types, and indexing issues",
+      "Compare performance between row-by-row cursor iteration and bulk array processing",
+      "Verify data consistency and integrity constraints across custom database schemas"
+    ],
+    "architecture_design": [
+      "Design database schemas including tables, constraints, sequences, views, and materialized views based on functional requirements",
+      "Design server-side business logic architectures using packaged subprograms and triggers"
+    ],
+    "research_and_prototyping": [
+      "Prototype alternative query formulation methods (e.g., IN vs. EXISTS vs. JOIN) and benchmark elapsed time and resource metrics"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual hands-on database laboratory assignments in Oracle SQL Developer connected to Oracle Database XE",
+      "Modular control assessments (MCQ and practical code formulation)",
+      "Technical laboratory reporting and oral defense"
+    ],
+    "expected_artifacts": [
+      "SQL scripts for schema creation, tables, constraints, views, and sequence definitions",
+      "Executable SQL query scripts demonstrating complex aggregations, analytic functions, and hierarchical joins",
+      "PL/SQL code modules (.sql/.pks/.pkb) containing trigger definitions, stored procedures, functions, and packages",
+      "Execution plan analysis reports (EXPLAIN PLAN outputs) comparing query optimization results"
+    ],
+    "implementation_tasks": [
+      "Configuring the Oracle development environment and loading test database schemas (HR/SH)",
+      "Designing custom schema variants with full primary/foreign key constraint integrity",
+      "Building queries with GROUP BY, HAVING, and window partitions (OVER, PARTITION BY)",
+      "Writing row-level audit triggers utilizing :OLD and :NEW pseudorecords",
+      "Implementing batch processing pipelines with BULK COLLECT and FORALL",
+      "Refactoring sub-optimal SQL queries based on execution plan insights"
+    ],
+    "engineering_practices": [
+      "Adherence to SQL and PL/SQL formatting, naming conventions, and documentation standards",
+      "Robust exception handling and transaction boundary management (SAVEPOINT, COMMIT, ROLLBACK)",
+      "Performance-aware query design avoiding cursor loops where bulk processing is applicable",
+      "Data dictionary utilization for schema governance and metadata checking"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "relational_data_modeling",
+      "to_id": "complex_sql_querying",
+      "from_label": "Relational Data Modeling",
+      "to_label": "Complex SQL Querying",
+      "relation": "enables",
+      "reason": "Understanding relational models and schema relationships is essential for synthesizing multi-table joins and subqueries."
+    },
+    {
+      "from_id": "basic_sql_querying",
+      "to_id": "complex_sql_querying",
+      "from_label": "Basic SQL Querying",
+      "to_label": "Complex SQL Querying",
+      "relation": "extends",
+      "reason": "The course advances elementary SELECT/WHERE syntax to complex multi-level CTEs, subqueries, and analytical queries."
+    },
+    {
+      "from_id": "complex_sql_querying",
+      "to_id": "sql_analytic_functions",
+      "from_label": "Complex SQL Querying",
+      "to_label": "SQL Analytic and Window Functions",
+      "relation": "extends",
+      "reason": "Analytic functions extend standard aggregation by computing cumulative and partition-scoped metrics without collapsing result sets."
+    },
+    {
+      "from_id": "complex_sql_querying",
+      "to_id": "plsql_programming",
+      "from_label": "Complex SQL Querying",
+      "to_label": "PL/SQL Procedural Programming",
+      "relation": "supports",
+      "reason": "PL/SQL wraps SQL data manipulation logic within procedural execution blocks and cursor structures."
+    },
+    {
+      "from_id": "plsql_programming",
+      "to_id": "stored_routines_and_packages",
+      "from_label": "PL/SQL Procedural Programming",
+      "to_label": "Oracle Stored Procedures, Functions, and Packages",
+      "relation": "culminates_in",
+      "reason": "Procedural language foundations culminate in encapsulated schema-level database packages, stored procedures, and functions."
+    },
+    {
+      "from_id": "plsql_programming",
+      "to_id": "database_triggers",
+      "from_label": "PL/SQL Procedural Programming",
+      "to_label": "Oracle Database Triggers",
+      "relation": "enables",
+      "reason": "Writing trigger bodies requires mastery of PL/SQL syntax, exception management, and transactional logic."
+    },
+    {
+      "from_id": "plsql_programming",
+      "to_id": "plsql_bulk_processing",
+      "from_label": "PL/SQL Procedural Programming",
+      "to_label": "PL/SQL Bulk Data Processing",
+      "relation": "extends",
+      "reason": "Bulk processing (BULK COLLECT/FORALL) optimizes standard procedural cursor loops by batching iterations to reduce engine context switches."
+    },
+    {
+      "from_id": "complex_sql_querying",
+      "to_id": "database_query_optimization",
+      "from_label": "Complex SQL Querying",
+      "to_label": "Database Query Plan Analysis and Optimization",
+      "relation": "culminates_in",
+      "reason": "Query complexity requires execution plan evaluation (EXPLAIN PLAN) and indexing tuning to ensure enterprise scalability."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The internal architecture of the Oracle RDBMS query optimizer and execution plan components",
+      "The architectural difference between client-side processing and database server-side procedural execution",
+      "How indexes, join algorithms, and execution statistics influence query speed and resource consumption"
+    ],
+    "what_student_can_build": [
+      "Complex SQL analytical reports utilizing CTEs, hierarchical recursion, and window partitioning",
+      "Server-side enterprise PL/SQL application logic comprising stored procedures, functions, packages, and triggers",
+      "Efficient batch data-loading and manipulation routines using bulk collection constructs"
+    ],
+    "what_student_can_apply": [
+      "EXPLAIN PLAN and AUTOTRACE diagnostic tools to detect and resolve query performance bottlenecks",
+      "Structured exception handling, logging, and transactional integrity mechanisms (SAVEPOINT/ROLLBACK) in relational databases",
+      "Oracle data dictionary views to inspect system catalogs, object dependencies, and database metadata"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on SQL and PL/SQL specifically using Oracle RDBMS (Oracle 11g, with mentions of newer versions).",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Професійне використання SQL та PL/SQL на прикладі РСУБД Oracle11g... студенти познайомляться з конструювання складних запитів, аналізом та оптимізацією відпрацювання SQL запитів на сервері РСУБД Oracle 11g."
+    },
+    {
+      "claim": "The course has 7 structured laboratory works totaling 18 academic hours of lab classes.",
+      "source_type": "syllabus",
+      "source_title": "Лабораторні роботи",
+      "evidence_text": "Лабораторні роботи: 1. Налаштування Oracle SQL Developer... 2. Розробка власної схеми даних... 3. Розробка складних SQL-запитів... 4. Агрегування та аналітична обробка даних... 5. Ієрархічні та рекурсивні SQL-запити... 6. Програмування мовою PL/SQL... 7. Розробка процедур, функцій та оптимізація SQL."
+    },
+    {
+      "claim": "Optimization and execution plan analysis is a major component of lectures and practical tasks.",
+      "source_type": "syllabus",
+      "source_title": "Розділ 5. Оптимізація SQL та PL/SQL",
+      "evidence_text": "Лекція 14. Аналіз продуктивності SQL-запитів: Oracle Optimizer, Explain Plan, аналіз планів виконання... Лекція 16: Оптимізація програм PL/SQL: BULK COLLECT, FORALL."
+    },
+    {
+      "claim": "Prior competencies in data modeling and basic SQL are mandatory prerequisites.",
+      "source_type": "syllabus",
+      "source_title": "2. Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Вміти проводити інфологічне та даталогічне моделювання; на базі нормалізованої даталогічної моделі вміти будувати фізичну модель даних в РСУБД Oracle 11g; виконувати прості однотабличні запити та бути ознайомленим з конструкцією JOIN."
+    }
+  ],
+  "confidence": "high"
+}

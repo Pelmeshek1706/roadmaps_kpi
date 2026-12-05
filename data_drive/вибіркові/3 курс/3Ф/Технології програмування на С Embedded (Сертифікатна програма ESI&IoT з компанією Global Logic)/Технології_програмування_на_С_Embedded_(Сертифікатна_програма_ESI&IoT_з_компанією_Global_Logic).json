@@ -1,0 +1,337 @@
+{
+  "status": "ok",
+  "course_name": "Технології програмування C/Embedded",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on programming embedded systems using the C language, focusing on microcontroller architecture, peripheral management, and hardware-software interaction.",
+    "short_summary": "This course covers the theoretical and practical aspects of developing software for embedded systems. Students learn C programming techniques specific to hardware, such as pointer manipulation, bitwise operations, and memory management, while actively working with STM32 microcontrollers, STM32CubeIDE, and hardware registers.",
+    "discipline_positioning": [
+      "Embedded Systems",
+      "Low-level Programming",
+      "Computer Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.95
+    },
+    {
+      "domain_id": "c_programming",
+      "domain_label": "C Programming",
+      "score": 0.90
+    },
+    {
+      "domain_id": "microcontrollers",
+      "domain_label": "Microcontrollers",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The syllabus provides detailed weekly topics, laboratory tasks, and prerequisite information."
+  },
+  "discipline_tags": [
+    "Embedded Systems",
+    "Low-level Programming",
+    "Computer Engineering",
+    "Internet of Things"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "C Preprocessor",
+      "Structures",
+      "Pointers and Addresses",
+      "Bitwise Operations",
+      "Microcontroller Memory"
+    ],
+    "methods_models": [
+      "Address Arithmetic",
+      "Macro Replacement",
+      "Memory Address Calculation",
+      "Peripheral Configuration"
+    ],
+    "data_modalities": [
+      "ELF binaries",
+      "Hardware Registers"
+    ],
+    "problem_types": [
+      "Driver Development",
+      "Hardware Interfacing",
+      "Code Assembly Analysis"
+    ],
+    "application_domains": [
+      "Internet of Things",
+      "Cyber-physical Systems",
+      "Robotics"
+    ],
+    "engineering_aspects": [
+      "IDE Configuration",
+      "Microcontroller Flashing",
+      "Version Control Integration"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "STM32CubeIDE",
+      "Qemu",
+      "Vim",
+      "Eclipse",
+      "Git",
+      "GNU Tools"
+    ],
+    "systems_platforms_explicit": [
+      "STM32F4-DISCO",
+      "STM StarterKit GlobalLogic"
+    ],
+    "technologies_inferred_strong": [
+      "ARM Cortex-M"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "PIC MCUs"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "os_command_line_basics",
+      "skill_label": "Operating Systems & Command Line Basics",
+      "min_level_required": 1,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основи операційних систем та інструментів командного середовища"
+      ],
+      "evidence": [
+        "Students should have basic theoretical and practical knowledge regarding OS basics and command line tools."
+      ]
+    },
+    {
+      "skill_id": "digital_electronics_fundamentals",
+      "skill_label": "Digital Electronics Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "принципи комп'ютерної логіки та цифрової електроніки"
+      ],
+      "evidence": [
+        "Knowledge of computer logic and digital electronics principles is required."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базові знання з архітектури комп'ютерів та їх складових"
+      ],
+      "evidence": [
+        "Basic knowledge of computer architecture and components."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "фундаментальні навички алгоритмізації та програмування"
+      ],
+      "evidence": [
+        "Fundamental skills in algorithmization and programming."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "embedded_c_programming",
+      "skill_label": "Embedded C Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "С як мова програмування для вбудованих систем",
+        "знайомство з мовою низького рівня С"
+      ],
+      "evidence": [
+        "Using C as a programming language for embedded systems, manipulating pointers, structs, and bitwise operators."
+      ]
+    },
+    {
+      "skill_id": "device_driver_development",
+      "skill_label": "Device Driver Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "розробка драйверів",
+        "розробки та використання драйверів елементів архітектурозалежного рівня"
+      ],
+      "evidence": [
+        "Ability to develop drivers for individual components of embedded systems."
+      ]
+    },
+    {
+      "skill_id": "microcontroller_peripheral_configuration",
+      "skill_label": "Microcontroller Peripheral Configuration",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Увімкнення периферійних пристроїв",
+        "Маніпуляція світлодіодами"
+      ],
+      "evidence": [
+        "Enabling peripheral devices and manipulating LEDs using programmable buttons."
+      ]
+    },
+    {
+      "skill_id": "hardware_register_manipulation",
+      "skill_label": "Hardware Register Manipulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Обчислення адрес периферійних регістрів"
+      ],
+      "evidence": [
+        "Calculating addresses of peripheral registers to interact directly with hardware."
+      ]
+    },
+    {
+      "skill_id": "elf_binary_analysis",
+      "skill_label": "ELF Binary Analysis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Аналіз ELF файлу за допомогою інструментів GNU",
+        "Дизасемблер"
+      ],
+      "evidence": [
+        "Analyzing ELF files using GNU tools and a disassembler."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the fundamental concepts, paradigms, and operating principles of embedded systems.",
+      "Comprehend the memory layout of microcontroller programs and basic address arithmetic. "
+    ],
+    "practical_implementation": [
+      "Write low-level C code using pointers, structures, and bitwise operators to interact with hardware.",
+      "Configure and manipulate microcontroller peripherals such as LEDs and programmable buttons.",
+      "Set up an embedded project using modern IDEs like STM32CubeIDE."
+    ],
+    "analysis_validation": [
+      "Analyze compiled ELF binaries using GNU tools and disassemblers to inspect generated assembly code."
+    ],
+    "architecture_design": [
+      "Design architecture-dependent device drivers based on embedded system functional principles."
+    ],
+    "research_and_prototyping": [
+      "Deploy code to physical boards (STM32F4-DISCO, GL Starter Kit) and emulate execution using Qemu."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Hardware programming labs",
+      "Code analysis and reverse-engineering sessions",
+      "IDE configuration workshops"
+    ],
+    "expected_artifacts": [
+      "C source code files demonstrating pointer, struct, and bitwise operations",
+      "Flashed microcontroller firmware",
+      "Git repositories with commit history"
+    ],
+    "implementation_tasks": [
+      "Writing C code to toggle LEDs directly using register addresses.",
+      "Initializing peripherals for STM32 microcontrollers.",
+      "Executing strings and arrays manipulations in an embedded context."
+    ],
+    "engineering_practices": [
+      "Version control using Git",
+      "IDE-based compilation and debugging (STM32CubeIDE)",
+      "Adhering to strict coding protocols and remote repository management"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "digital_electronics_fundamentals",
+      "to_id": "hardware_register_manipulation",
+      "from_label": "Digital Electronics Fundamentals",
+      "to_label": "Hardware Register Manipulation",
+      "relation": "enables",
+      "reason": "Understanding logic gates and digital signals directly translates to bitwise register manipulations in C."
+    },
+    {
+      "from_id": "computer_architecture_basics",
+      "to_id": "elf_binary_analysis",
+      "from_label": "Computer Architecture Basics",
+      "to_label": "ELF Binary Analysis",
+      "relation": "supports",
+      "reason": "Knowledge of basic computer architecture is required to understand program memory layout and disassembler outputs."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How C code maps directly to hardware memory and peripheral behavior.",
+      "The internal software structure of an embedded device driver."
+    ],
+    "what_student_can_build": [
+      "Bare-metal firmware for ARM Cortex-M microcontrollers like STM32.",
+      "Custom peripheral drivers controlling real-world electronics."
+    ],
+    "what_student_can_apply": [
+      "Low-level C features like raw pointers and bit-shifting.",
+      "Embedded toolchains including STM32CubeIDE, Qemu, and GNU analysis tools."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course is highly practical and targets STM32 architecture using C.",
+      "source_type": "syllabus",
+      "source_title": "Технології програмування на С Embedded",
+      "evidence_text": "Налаштування компілятора STM32CubeIDE. Процес створення embedded-проекту."
+    },
+    {
+      "claim": "Git is an expected engineering practice.",
+      "source_type": "syllabus",
+      "source_title": "Технології програмування на С Embedded",
+      "evidence_text": "робота з системою контролю версій Git... демонстрація власного репозиторію на GitLab"
+    },
+    {
+      "claim": "Prerequisites include understanding basic computer hardware and standard C/algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Технології програмування на С Embedded",
+      "evidence_text": "доцільно мати базові теоретичні та практичні знання... основи операційних систем... принципи комп'ютерної логіки... фундаментальні навички алгоритмізації"
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,555 @@
+{
+  "status": "ok",
+  "course_name": "Artificial Intelligence in Image Processing Tasks",
+  "course_profile": {
+    "one_sentence_summary": "A comprehensive undergraduate course covering classical digital image processing, feature engineering, and modern deep learning methods for computer vision tasks including classification, detection, segmentation, and tracking.",
+    "short_summary": "The course provides systematic training in computer vision and visual data processing, starting from spatial filtering, morphological operations, and keypoint matching to deep convolutional neural networks, transfer learning, object detection (YOLO), semantic/instance segmentation (U-Net), object tracking, and Edge AI deployment.",
+    "discipline_positioning": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Computer Vision"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_vision",
+      "domain_label": "Computer Vision",
+      "score": 0.95
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning & Deep Learning",
+      "score": 0.85
+    },
+    {
+      "domain_id": "image_processing",
+      "domain_label": "Digital Image Processing",
+      "score": 0.85
+    },
+    {
+      "domain_id": "edge_ai",
+      "domain_label": "Edge AI & Real-time Systems",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Full official course syllabus provided with detailed lecture schedule (18 lectures), laboratory breakdown (6 labs), prerequisites, grading criteria, and exam topics."
+  },
+  "discipline_tags": [
+    "Computer Vision",
+    "Digital Image Processing",
+    "Deep Learning",
+    "Machine Learning",
+    "Artificial Intelligence"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "digital image representation",
+      "color spaces",
+      "spatial filtering",
+      "convolution",
+      "keypoints and descriptors",
+      "receptive field",
+      "feature maps",
+      "bounding boxes",
+      "intersection over union",
+      "motion models"
+    ],
+    "methods_models": [
+      "Gaussian filtering",
+      "bilateral filtering",
+      "Sobel operator",
+      "Canny edge detector",
+      "Otsu binarization",
+      "morphological operations",
+      "Hough Transform",
+      "Harris corner detector",
+      "SIFT",
+      "ORB",
+      "RANSAC",
+      "homography estimation",
+      "k-NN",
+      "Support Vector Machines",
+      "Random Forest",
+      "Convolutional Neural Networks",
+      "ResNet",
+      "YOLO",
+      "Faster R-CNN",
+      "U-Net",
+      "Optical Flow",
+      "Kalman Filter",
+      "Vision Transformers"
+    ],
+    "data_modalities": [
+      "grayscale images",
+      "RGB images",
+      "multispectral images",
+      "thermal images",
+      "video sequences"
+    ],
+    "problem_types": [
+      "image filtering and noise reduction",
+      "edge detection",
+      "image binarization",
+      "feature matching",
+      "image classification",
+      "object detection",
+      "semantic segmentation",
+      "instance segmentation",
+      "object tracking"
+    ],
+    "application_domains": [
+      "robotics",
+      "medical imaging",
+      "intelligent transportation systems",
+      "industrial automation",
+      "edge embedded systems"
+    ],
+    "engineering_aspects": [
+      "data augmentation",
+      "transfer learning",
+      "fine-tuning",
+      "model quantization",
+      "pruning",
+      "latency and throughput optimization",
+      "edge inference"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "OpenCV",
+      "NumPy"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "PyTorch",
+      "TensorFlow"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "python_basics",
+      "skill_label": "Python Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмізації та програмування мовою Python"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з алгоритмізації та програмування мовою Python."
+      ]
+    },
+    {
+      "skill_id": "linear_algebra",
+      "skill_label": "Linear Algebra",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "лінійної алгебри"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з вищої математики, лінійної алгебри."
+      ]
+    },
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability Theory and Mathematical Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії ймовірностей і математичної статистики"
+      ],
+      "evidence": [
+        "Пререквізити: базові знання з теорії ймовірностей і математичної статистики."
+      ]
+    },
+    {
+      "skill_id": "numpy_array_manipulation",
+      "skill_label": "NumPy Numerical Data Handling",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "роботи з NumPy та представленням числових даних"
+      ],
+      "evidence": [
+        "Бажаними є базові навички роботи з NumPy та представленням числових даних."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "opencv_image_processing",
+      "skill_label": "OpenCV Image Manipulation and Preprocessing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові операції обробки зображень засобами OpenCV",
+        "використанням OpenCV"
+      ],
+      "evidence": [
+        "Лабораторна робота №1: Базові операції обробки зображень засобами OpenCV."
+      ]
+    },
+    {
+      "skill_id": "image_filtering_enhancement",
+      "skill_label": "Spatial Filtering and Noise Reduction",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Просторова фільтрація зображень",
+        "застосовувати методи фільтрації"
+      ],
+      "evidence": [
+        "Тема 1.4: Просторова фільтрація зображень (Gaussian, median, bilateral)."
+      ]
+    },
+    {
+      "skill_id": "edge_detection_morphology",
+      "skill_label": "Edge Detection and Morphological Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "виділення контурів",
+        "бінаризація, морфологічна обробка",
+        "метод Отсу",
+        "Hough Transform"
+      ],
+      "evidence": [
+        "Лабораторна робота №2: Сегментація та виділення структурних елементів зображення: бінаризація, морфологічна обробка, пошук контурів, Hough Transform."
+      ]
+    },
+    {
+      "skill_id": "feature_extraction_matching",
+      "skill_label": "Feature Detection, Description, and Matching",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ключові точки, дескриптори та зіставлення зображень",
+        "SIFT, ORB, BRIEF",
+        "RANSAC",
+        "гомографія"
+      ],
+      "evidence": [
+        "Лабораторна робота №3: Ключові точки, дескриптори та зіставлення зображень (ratio test, RANSAC, гомографія)."
+      ]
+    },
+    {
+      "skill_id": "classical_image_classification",
+      "skill_label": "Classical Machine Learning for Image Classification",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класичні методи машинного навчання для зображень",
+        "k-NN, SVM, Random Forest"
+      ],
+      "evidence": [
+        "Тема 2.4: Класичні методи машинного навчання для зображень: k-NN, SVM, Random Forest на hand-crafted ознаках."
+      ]
+    },
+    {
+      "skill_id": "cnn_training_transfer_learning",
+      "skill_label": "CNN Design, Training, and Transfer Learning",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Класифікація зображень із використанням згорткової нейронної мережі",
+        "transfer learning",
+        "проєктувати, навчати та тестувати згорткові нейронні мережі"
+      ],
+      "evidence": [
+        "Лабораторна робота №4: Класифікація зображень із використанням CNN, transfer learning."
+      ]
+    },
+    {
+      "skill_id": "object_detection_implementation",
+      "skill_label": "Object Detection Implementation and Evaluation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Детекція об’єктів на зображеннях і відео",
+        "YOLO",
+        "mAP",
+        "NMS"
+      ],
+      "evidence": [
+        "Лабораторна робота №5: Детекція об'єктів на зображеннях і відео (YOLO, IoU, confidence threshold, NMS, mAP)."
+      ]
+    },
+    {
+      "skill_id": "image_segmentation",
+      "skill_label": "Neural Image Segmentation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Сегментація зображень нейронними мережами",
+        "U-Net",
+        "semantic, instance та panoptic segmentation"
+      ],
+      "evidence": [
+        "Тема 3.5 та Лабораторна робота №6: Сегментація та інтегрований аналіз візуальних даних, маски, U-Net, Dice coefficient, IoU."
+      ]
+    },
+    {
+      "skill_id": "visual_object_tracking",
+      "skill_label": "Visual Object Tracking in Video",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Трекінг об’єктів у відео",
+        "tracking-by-detection",
+        "Kalman filter",
+        "optical flow"
+      ],
+      "evidence": [
+        "Тема 3.6: Трекінг об'єктів у відео: single/multi-object tracking, optical flow, Kalman filter."
+      ]
+    },
+    {
+      "skill_id": "edge_cv_optimization",
+      "skill_label": "Edge AI and Real-time CV Optimization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Інтелектуальні системи комп’ютерного зору та Edge AI",
+        "quantization",
+        "latency/throughput"
+      ],
+      "evidence": [
+        "Тема 3.7: Інтелектуальні системи комп'ютерного зору та Edge AI; оптимізація моделей, quantization, edge inference."
+      ]
+    },
+    {
+      "skill_id": "computer_vision_evaluation_metrics",
+      "skill_label": "Computer Vision Model Performance Evaluation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "оцінювати якість моделей за допомогою метрик accuracy, precision, recall, F1-score, IoU та mAP"
+      ],
+      "evidence": [
+        "Програмні результати навчання: оцінювати якість моделей за допомогою метрик accuracy, precision, recall, F1-score, IoU та mAP."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand digital image formation, sampling, quantization, noise sources, and multi-channel representations (RGB, HSV, multispectral, thermal).",
+      "Explain mathematical foundations of spatial convolutions, gradient operators, and geometric transformations including homography.",
+      "Understand architectures and mechanisms of deep learning for vision: receptive fields, pooling, CNN backbones, one-stage vs two-stage detectors, and encoder-decoder segmentation architectures.",
+      "Understand motion modeling, optical flow, and Kalman filtering principles for tracking in video."
+    ],
+    "practical_implementation": [
+      "Implement image loading, color conversion, geometric transformation, and filtering pipelines using Python and OpenCV.",
+      "Implement binarization, morphological filtering, and contour extraction algorithms to isolate structural image components.",
+      "Extract local image features using detectors and descriptors (SIFT, ORB), execute matching, and filter false matches using ratio tests and RANSAC.",
+      "Build, train, and fine-tune convolutional neural networks using modern deep learning frameworks and transfer learning techniques.",
+      "Perform inference and pipeline integration for object detection models (such as YOLO) and segmentation models (such as U-Net) on images and video streams."
+    ],
+    "analysis_validation": [
+      "Evaluate classification performance using accuracy, precision, recall, and F1-score.",
+      "Validate object detection and segmentation quality using Intersection over Union (IoU), Mean Average Precision (mAP), and Dice coefficient.",
+      "Analyze latency, throughput, and performance trade-offs for edge inference applications."
+    ],
+    "architecture_design": [
+      "Select appropriate computer vision architectures (classical vs deep learning, one-stage vs two-stage detectors) based on application constraints and real-time requirements.",
+      "Design end-to-end multi-stage computer vision pipelines integrating detection, tracking, and segmentation."
+    ],
+    "research_and_prototyping": [
+      "Investigate modern advancements such as Vision Transformers, vision-language models, and self-supervised visual representation learning.",
+      "Prototype CV-based analytical solutions tailored to robotics, medical imaging, or intelligent surveillance domains."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 structured hands-on laboratory programming assignments (3 hours each, 18 hours total)",
+      "Individual lab defense with technical code review and theoretical Q&A"
+    ],
+    "expected_artifacts": [
+      "Executable Python scripts and notebooks utilizing OpenCV and deep learning frameworks",
+      "Trained classification, detection, and segmentation model weights and configurations",
+      "Technical laboratory reports including qualitative visual outputs and quantitative metric tables"
+    ],
+    "implementation_tasks": [
+      "Image processing and filtering in OpenCV (color spaces, affine transformations, noise filtering)",
+      "Binarization, morphology, contour analysis, and Hough Transform for primitive extraction",
+      "Local feature detection, SIFT/ORB matching, ratio testing, and RANSAC homography estimation",
+      "CNN dataset preprocessing, training/transfer learning, and classification evaluation",
+      "Object detection inference on image and video sequences, threshold tuning, and mAP evaluation",
+      "Segmentation mask prediction and multi-stage CV pipeline integration"
+    ],
+    "engineering_practices": [
+      "Dataset curation and train/validation/test splitting",
+      "Data augmentation and image normalization pipelines",
+      "Non-Maximum Suppression (NMS) and confidence threshold optimization",
+      "Model fine-tuning and transfer learning workflows"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "python_basics",
+      "to_id": "opencv_image_processing",
+      "from_label": "Python Programming",
+      "to_label": "OpenCV Image Manipulation and Preprocessing",
+      "relation": "enables",
+      "reason": "Writing image processing scripts in OpenCV relies on fundamental Python programming skills."
+    },
+    {
+      "from_id": "linear_algebra",
+      "to_id": "feature_extraction_matching",
+      "from_label": "Linear Algebra",
+      "to_label": "Feature Detection, Description, and Matching",
+      "relation": "supports",
+      "reason": "Geometric transformations, matrix operations, and homography estimation in feature matching are directly derived from linear algebra."
+    },
+    {
+      "from_id": "opencv_image_processing",
+      "to_id": "edge_detection_morphology",
+      "from_label": "OpenCV Image Manipulation and Preprocessing",
+      "to_label": "Edge Detection and Morphological Operations",
+      "relation": "enables",
+      "reason": "Morphological filters and contour finders are applied on preprocessed OpenCV image arrays."
+    },
+    {
+      "from_id": "edge_detection_morphology",
+      "to_id": "feature_extraction_matching",
+      "from_label": "Edge Detection and Morphological Operations",
+      "to_label": "Feature Detection, Description, and Matching",
+      "relation": "extends",
+      "reason": "Understanding low-level gradient operators and interest points provides the conceptual basis for local keypoint detectors."
+    },
+    {
+      "from_id": "feature_extraction_matching",
+      "to_id": "classical_image_classification",
+      "from_label": "Feature Detection, Description, and Matching",
+      "to_label": "Classical Machine Learning for Image Classification",
+      "relation": "supports",
+      "reason": "Hand-crafted feature vectors (e.g. HOG, keypoints) serve as feature inputs for classical classifiers like SVM and Random Forest."
+    },
+    {
+      "from_id": "cnn_training_transfer_learning",
+      "to_id": "object_detection_implementation",
+      "from_label": "CNN Design, Training, and Transfer Learning",
+      "to_label": "Object Detection Implementation and Evaluation",
+      "relation": "enables",
+      "reason": "Object detection architectures rely on CNN backbones for deep feature extraction."
+    },
+    {
+      "from_id": "cnn_training_transfer_learning",
+      "to_id": "image_segmentation",
+      "from_label": "CNN Design, Training, and Transfer Learning",
+      "to_label": "Neural Image Segmentation",
+      "relation": "enables",
+      "reason": "Segmentation models such as U-Net adapt convolutional encoder-decoder structures to output pixel-level masks."
+    },
+    {
+      "from_id": "object_detection_implementation",
+      "to_id": "visual_object_tracking",
+      "from_label": "Object Detection Implementation and Evaluation",
+      "to_label": "Visual Object Tracking in Video",
+      "relation": "supports",
+      "reason": "Tracking-by-detection pipelines utilize bounding-box detections across consecutive video frames."
+    },
+    {
+      "from_id": "object_detection_implementation",
+      "to_id": "edge_cv_optimization",
+      "from_label": "Object Detection Implementation and Evaluation",
+      "to_label": "Edge AI and Real-time CV Optimization",
+      "relation": "culminates_in",
+      "reason": "Real-time object detection models require quantization, pruning, and edge acceleration for deployment."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The end-to-end landscape of computer vision from classical filtering and descriptor matching to modern deep learning methods.",
+      "The theoretical mechanics behind convolutional networks, one-stage/two-stage detectors, segmentation architectures, and tracking algorithms.",
+      "Key evaluation metrics used to assess vision systems (IoU, mAP, Dice, precision-recall)."
+    ],
+    "what_student_can_build": [
+      "Classical image enhancement, filtering, and contour extraction scripts with OpenCV.",
+      "Keypoint matching and homography estimation routines for image alignment.",
+      "Convolutional neural networks trained from scratch or fine-tuned via transfer learning for visual classification.",
+      "Functional object detection and segmentation inference pipelines for video and images using pretrained models like YOLO and U-Net."
+    ],
+    "what_student_can_apply": [
+      "Standard CV and deep learning frameworks to solve practical automated image analysis problems.",
+      "Performance evaluation techniques to rigorously test and benchmark vision models.",
+      "Model optimization strategies targeting real-time edge execution."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on digital image processing, computer vision, and AI for visual data analysis.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Освітній компонент спрямований на формування системного розуміння методів цифрової обробки зображень, комп’ютерного зору та штучного інтелекту для автоматизованого аналізу візуальних даних."
+    },
+    {
+      "claim": "Hands-on implementation is conducted in Python using OpenCV and deep learning frameworks.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Практична складова передбачає реалізацію алгоритмів мовою Python із використанням OpenCV та фреймворків глибокого навчання, навчання і оцінювання моделей класифікації, детекції та сегментації зображень."
+    },
+    {
+      "claim": "The course requires mathematical prerequisites and Python programming.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Для успішного засвоєння дисципліни здобувач повинен мати базові знання з вищої математики, лінійної алгебри, теорії ймовірностей і математичної статистики, алгоритмізації та програмування мовою Python."
+    },
+    {
+      "claim": "Course contains 6 laboratory works covering OpenCV basics, segmentation/morphology, feature matching, CNN classification, object detection, and integrated analysis.",
+      "source_type": "syllabus",
+      "source_title": "Робоча програма навчальної дисципліни (Силабус)",
+      "evidence_text": "Лабораторні заняття: №1 Базові операції обробки зображень засобами OpenCV; №2 Сегментація та виділення структурних елементів; №3 Ключові точки, дескриптори та зіставлення; №4 Класифікація зображень із використанням CNN; №5 Детекція об’єктів; №6 Сегментація та інтегрований аналіз."
+    }
+  ],
+  "confidence": "high"
+}

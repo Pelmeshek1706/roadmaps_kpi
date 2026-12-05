@@ -1,0 +1,384 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Second-year course on requirements analysis and software modeling: ER data models, requirements specification with EARS, user stories and Gherkin, UML behavioral and structural diagrams, BPMN and architecture models, all kept consistent and traceable as text-based models in Git.",
+    "short_summary": "Students learn the role of models in software engineering and team communication, model domain data with ER diagrams (keys, cardinalities, many-to-many, normalization), document software with requirement specifications and ADRs in MADR format, elicit requirements from stakeholders and build a glossary, specify functional and non-functional requirements with EARS, write user stories and Gherkin acceptance scenarios, and build traceability matrices. They model functionality with use-case diagrams, interaction with sequence and communication diagrams, behavior with activity diagrams and state machines, business processes with BPMN, structure with class diagrams, and architecture with component, deployment and package diagrams, then check consistency across models. Five labs model one system end to end in Markdown with Mermaid/PlantUML or Draw.io exports, each with spec.md, a consistency audit and DEFENSE.md.",
+    "discipline_positioning": [
+      "Second part of the 'Software Engineering Components' series, 2nd year autumn, OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Prerequisite for Software Architecture (part 3), Software Quality and Testing (part 4), the Software Engineering Components coursework and the diploma project"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "requirements_engineering", "domain_label": "Requirements Engineering", "score": 0.85 },
+    { "domain_id": "software_modeling", "domain_label": "Software Modeling (UML, ER, BPMN)", "score": 0.9 },
+    { "domain_id": "software_design", "domain_label": "Software Architecture Modeling", "score": 0.4 },
+    { "domain_id": "data_modeling", "domain_label": "Data Modeling", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus for OP 'Інженерія програмного забезпечення комп'ютерних систем' (F2), 2nd year autumn. Detailed: 6 sections, 15 lectures with topics, 5 labs with goals and artefact format. Lecture notes and lab guides on the 'Sikorsky' platform were not analysed."
+  },
+  "discipline_tags": [
+    "Requirements Engineering",
+    "Software Modeling",
+    "UML",
+    "BPMN",
+    "Data Modeling",
+    "Software Architecture",
+    "Software Documentation",
+    "Behavior-Driven Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "role of models in software engineering",
+      "entities, attributes and relationships",
+      "cardinality, primary and foreign keys",
+      "normalization",
+      "stakeholders and glossary",
+      "functional and non-functional requirements",
+      "quality attributes",
+      "requirement quality criteria",
+      "actors, use cases and system boundary",
+      "synchronous and asynchronous messages",
+      "states, transitions and events",
+      "provided and required interfaces",
+      "model consistency and traceability"
+    ],
+    "methods_models": [
+      "ER diagrams",
+      "EARS requirement syntax",
+      "user stories",
+      "Gherkin Given/When/Then scenarios",
+      "traceability matrix (requirement - scenario - use case)",
+      "UML use-case diagrams (include, extend, generalization)",
+      "UML sequence and communication diagrams (alt, opt, loop fragments)",
+      "UML activity diagrams (fork/join, swimlanes)",
+      "UML state machines",
+      "BPMN (pools, lanes, events, tasks, gateways)",
+      "UML class diagrams",
+      "UML component, deployment and package diagrams",
+      "Architecture Decision Records (MADR)"
+    ],
+    "data_modalities": [
+      "textual requirement specifications",
+      "diagrams as code"
+    ],
+    "problem_types": [
+      "domain analysis",
+      "requirements elicitation and specification",
+      "end-to-end modeling of one software system",
+      "detecting inconsistencies between models"
+    ],
+    "application_domains": [
+      "information systems"
+    ],
+    "engineering_aspects": [
+      "models versioned and reviewed in Git",
+      "spec.md and DEFENSE.md documents",
+      "consistency audits between successive models",
+      "team communication through models"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Draw.io", "PlantUML", "Mermaid", "Git", "Markdown"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["HowProgrammingWorks examples"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software engineering fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["ПО 07.1 «Компоненти програмної інженерії. Частина 1. Вступ до програмної інженерії»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "software_lifecycle_modeling",
+      "skill_label": "Software life-cycle models",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ПО 07.1 «Компоненти програмної інженерії. Частина 1»"],
+      "evidence": ["Prerequisites section; modeling is placed at life-cycle stages"]
+    },
+    {
+      "skill_id": "structured_programming",
+      "skill_label": "Structured programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ПО 02.1 «Основи програмування. Частина 1. Базові конструкції»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "programming_paradigms",
+      "skill_label": "Programming paradigms and methodologies",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["ПО 02.2 «Основи програмування. Частина 2. Методології програмування»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Data structures",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["ПО 01.2 «Алгоритми та структури даних. Частина 2. Структури даних»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Git workflow",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["All lab artefacts are kept and reviewed in Git"]
+    },
+    {
+      "skill_id": "finite_state_machines",
+      "skill_label": "Finite state machines",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["State machine modeling (lecture 11) builds on automata from discrete mathematics"]
+    },
+    {
+      "skill_id": "binary_relations",
+      "skill_label": "Relations and cardinality",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Cardinality of ER relationships"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "er_data_modeling",
+      "skill_label": "Domain data modeling with ER diagrams: entities, attributes, relationships, keys, cardinality and normalization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделювання даних: ER-моделі", "Нормалізація та усунення надмірності"],
+      "evidence": ["Lecture 2", "Lab 1"]
+    },
+    {
+      "skill_id": "requirements_elicitation",
+      "skill_label": "Domain analysis and requirements elicitation with stakeholders and glossary",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Аналіз предметної області та збір вимог", "Зацікавлені сторони (стейкхолдери)", "глосарій"],
+      "evidence": ["Lecture 4"]
+    },
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Specifying functional and non-functional requirements with EARS and quality criteria",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Функціональні та нефункціональні вимоги, атрибути якості", "Нотація EARS"],
+      "evidence": ["Lecture 5", "Lab 2"]
+    },
+    {
+      "skill_id": "user_stories_acceptance_criteria",
+      "skill_label": "User stories and Gherkin acceptance scenarios",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Користувацькі історії (user stories)", "Сценарії прийняття у форматі Gherkin (Given/When/Then)"],
+      "evidence": ["Lecture 6", "Lab 2"]
+    },
+    {
+      "skill_id": "requirements_traceability",
+      "skill_label": "Traceability between requirements, scenarios, use cases and models",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Матриця трасування «вимога — сценарій — прецедент»", "Перевірка узгодженості й трасування моделей"],
+      "evidence": ["Lectures 6, 15", "Labs 2, 5"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML modeling: use-case, sequence, communication, activity, state machine and class diagrams",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Діаграми прецедентів", "Діаграми послідовності та комунікації", "Діаграми діяльності та машина станів", "Діаграми класів"],
+      "evidence": ["Lectures 7-8, 10-11, 13", "Labs 2-4"]
+    },
+    {
+      "skill_id": "bpmn_process_modeling",
+      "skill_label": "Business process modeling with BPMN",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделювання бізнес-процесів: BPMN", "Пули та доріжки. Події … задачі, шлюзи"],
+      "evidence": ["Lecture 12", "Lab 4"]
+    },
+    {
+      "skill_id": "architecture_modeling",
+      "skill_label": "Architecture modeling with component, deployment and package diagrams and interfaces",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Моделювання архітектури: діаграми компонентів, розгортання та пакетів", "надані та потрібні інтерфейси"],
+      "evidence": ["Lecture 14", "Lab 5"]
+    },
+    {
+      "skill_id": "model_consistency_checking",
+      "skill_label": "Checking consistency between models and with requirements",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["забезпечувати узгодженість моделей між собою та з вимогами, виявляти й усувати розбіжності", "аудит узгодженості"],
+      "evidence": ["Learning outcomes", "Lab format"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Software documentation: requirement specifications, ADRs (MADR), spec and defense documents",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Документація ПЗ: вимоги, ADR", "записи архітектурних рішень (ADR у форматі MADR)", "spec.md, DEFENSE.md"],
+      "evidence": ["Lecture 3", "Lab format"]
+    },
+    {
+      "skill_id": "diagrams_as_code",
+      "skill_label": "Diagrams as code with PlantUML/Mermaid and Draw.io, versioned in Git",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Інструменти моделювання (Draw.io, PlantUML)", "Markdown + Mermaid/PlantUML", "ведення моделей у Git"],
+      "evidence": ["Lecture 1", "Lab format"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the purpose of ER, UML and BPMN models and where each fits",
+      "Distinguish functional and non-functional requirements and criteria of good requirements",
+      "Explain how models are traced to each other and to requirements"
+    ],
+    "practical_implementation": [
+      "Build ER models with keys, cardinalities and normalization",
+      "Write EARS requirements, user stories and Gherkin acceptance scenarios",
+      "Draw use-case, sequence, communication, activity, state machine, BPMN, class and component diagrams with PlantUML/Mermaid or Draw.io"
+    ],
+    "analysis_validation": [
+      "Audit consistency of a new model with earlier ones",
+      "Build a traceability matrix and find gaps",
+      "Choose a suitable notation for a modeling task"
+    ],
+    "architecture_design": [
+      "Model system architecture with components, interfaces and external integrations",
+      "Record architecture decisions as ADRs"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 labs modeling one software system end to end, each extending previous models",
+      "Text-based artefacts (Markdown + Mermaid/PlantUML or Draw.io export) kept in Git",
+      "Modular test with theory and a modeling task"
+    ],
+    "expected_artifacts": [
+      "ER model with normalization audit",
+      "Requirements, use-case diagram and traceability matrix",
+      "Sequence diagram of a key scenario",
+      "Activity/state/BPMN model of a business process",
+      "Component diagram traced to all previous models",
+      "spec.md and DEFENSE.md for every lab"
+    ],
+    "implementation_tasks": [
+      "Data modeling (ER)",
+      "Requirements analysis and use cases",
+      "Interaction modeling",
+      "Behavior and process modeling",
+      "Architecture modeling"
+    ],
+    "engineering_practices": [
+      "Version control of models",
+      "Review of text-based models",
+      "Consistency audits",
+      "Architecture Decision Records"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "software_engineering_fundamentals", "to_id": "requirements_elicitation", "from_label": "Software engineering fundamentals", "to_label": "Requirements elicitation", "relation": "enables", "reason": "Requirements work is a life-cycle activity introduced in part 1" },
+    { "from_id": "requirements_elicitation", "to_id": "requirements_specification", "from_label": "Requirements elicitation", "to_label": "Requirements specification", "relation": "enables", "reason": "Collected requirements are then specified" },
+    { "from_id": "requirements_specification", "to_id": "user_stories_acceptance_criteria", "from_label": "Requirements specification", "to_label": "User stories and Gherkin", "relation": "extends", "reason": "Stories and scenarios refine specified requirements" },
+    { "from_id": "user_stories_acceptance_criteria", "to_id": "requirements_traceability", "from_label": "User stories and Gherkin", "to_label": "Traceability", "relation": "supports", "reason": "Scenarios are linked to requirements in the matrix" },
+    { "from_id": "requirements_specification", "to_id": "uml_modeling", "from_label": "Requirements specification", "to_label": "UML modeling", "relation": "enables", "reason": "Use cases and behavior models are derived from requirements" },
+    { "from_id": "er_data_modeling", "to_id": "uml_modeling", "from_label": "ER modeling", "to_label": "UML modeling", "relation": "supports", "reason": "Class diagrams are linked to the ER model" },
+    { "from_id": "finite_state_machines", "to_id": "uml_modeling", "from_label": "Finite state machines", "to_label": "UML modeling", "relation": "supports", "reason": "UML state machines build on automata" },
+    { "from_id": "uml_modeling", "to_id": "architecture_modeling", "from_label": "UML modeling", "to_label": "Architecture modeling", "relation": "extends", "reason": "Component and deployment diagrams extend structural UML" },
+    { "from_id": "uml_modeling", "to_id": "bpmn_process_modeling", "from_label": "UML modeling", "to_label": "BPMN", "relation": "supports", "reason": "Activity diagrams prepare for process modeling" },
+    { "from_id": "requirements_traceability", "to_id": "model_consistency_checking", "from_label": "Traceability", "to_label": "Model consistency checking", "relation": "enables", "reason": "Consistency is checked through trace links" },
+    { "from_id": "git_workflow", "to_id": "diagrams_as_code", "from_label": "Git workflow", "to_label": "Diagrams as code", "relation": "supports", "reason": "Text-based diagrams are versioned and reviewed in Git" },
+    { "from_id": "architecture_modeling", "to_id": "technical_documentation", "from_label": "Architecture modeling", "to_label": "Technical documentation", "relation": "supports", "reason": "Architecture decisions are recorded as ADRs" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How requirements and models support communication in a team and with customers",
+      "Which notation fits which modeling task",
+      "How models of one system stay consistent and traceable"
+    ],
+    "what_student_can_build": [
+      "A full set of models for one system: ER, requirements, use cases, interaction, behavior, BPMN and architecture",
+      "Requirement specifications with user stories and Gherkin scenarios"
+    ],
+    "what_student_can_apply": [
+      "EARS and Gherkin when writing requirements and acceptance criteria",
+      "Diagrams as code and Git for model versioning",
+      "ADRs to record architecture decisions"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course goal: modeling and requirements analysis with ER, UML, BPMN", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "за допомогою стандартних нотацій (ER, UML, BPMN)" },
+    { "claim": "Requirements methods taught", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "EARS, user stories, сценарії Gherkin" },
+    { "claim": "Modeling tools", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "оволодіння інструментами моделювання (Draw.io, PlantUML)" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "ПО 07.1 «Компоненти програмної інженерії. Частина 1. Вступ до програмної інженерії»" },
+    { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "ПО 07.3 «Компоненти програмної інженерії. Частина 3. Архітектура програмного забезпечення»" },
+    { "claim": "Labs model one system in text-based artefacts", "source_type": "lab", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ — лабораторні", "evidence_text": "Лабораторні роботи виконуються як послідовне моделювання однієї програмної системи" }
+  ],
+  "confidence": "high"
+}

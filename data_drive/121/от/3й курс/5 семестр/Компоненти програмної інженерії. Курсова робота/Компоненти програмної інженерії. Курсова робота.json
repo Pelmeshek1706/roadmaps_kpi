@@ -1,0 +1,309 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Курсова робота",
+  "course_profile": {
+    "one_sentence_summary": "Coursework in which the student passes every stage of the software life cycle on one applied task: agreed technical specification, requirements analysis, design, implementation, testing and deployment, ending with a formal explanatory note and defence.",
+    "short_summary": "The coursework consolidates the Software Engineering Components series. After agreeing a technical specification, the student analyses requirements, designs the software (UML/BPMN models, architecture), develops, tests and deploys a working product, and writes an explanatory note according to the Ukrainian standard for scientific and technical reports (title page, assignment, schedule, abstracts in Ukrainian and English, technical specification, explanatory note, program listing, appendices). References cover SWEBOK, ISO/IEC/IEEE 12207 and 29148, BABOK, UML 2.5.1, BPMN 2.0 and software architecture books.",
+    "discipline_positioning": [
+      "Coursework of the Software Engineering Components series, 3rd year autumn, OP 'Software Engineering of Computer Systems' (F2/121)",
+      "Integrates requirements, modeling, architecture, databases, programming, testing and deployment; prepares for pre-diploma practice and the diploma project"
+    ],
+    "course_nature": {
+      "theory_level": "low",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_engineering_process", "domain_label": "Software Life Cycle in Practice", "score": 0.9 },
+    { "domain_id": "requirements_engineering", "domain_label": "Requirements Engineering", "score": 0.4 },
+    { "domain_id": "software_design", "domain_label": "Software Design", "score": 0.4 },
+    { "domain_id": "technical_writing", "domain_label": "Technical Documentation", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: no ОТ syllabus found. Used the syllabus of department ІПІ for OP 'Інженерія програмного забезпечення інформаційних систем', 3rd year autumn, 1 credit. Medium detail: goal, competences, stages and report structure; no topic list. The ОТ version may differ."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Software Life Cycle",
+    "Coursework Project",
+    "Requirements Engineering",
+    "Software Design",
+    "Technical Documentation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "software life cycle stages",
+      "technical specification",
+      "requirements analysis",
+      "software design and architecture",
+      "testing and deployment"
+    ],
+    "methods_models": [
+      "UML",
+      "BPMN",
+      "ISO/IEC/IEEE 12207 life cycle processes",
+      "ISO/IEC/IEEE 29148 requirements engineering",
+      "SWEBOK",
+      "BABOK"
+    ],
+    "data_modalities": [
+      "project documentation",
+      "source code"
+    ],
+    "problem_types": [
+      "solving an applied task end to end through the life cycle"
+    ],
+    "application_domains": [
+      "information systems"
+    ],
+    "engineering_aspects": [
+      "explanatory note per the Ukrainian standard for scientific and technical reports",
+      "abstracts in Ukrainian and English",
+      "work schedule",
+      "project defence"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": ["C++", "Microsoft Visual Studio"]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Requirements specification",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Компоненти програмної інженерії» (ПО 07)"],
+      "evidence": ["Prerequisites section; requirements analysis is a project stage"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Компоненти програмної інженерії» (ПО 07)", "Офіційна нотація мови UML"],
+      "evidence": ["Prerequisites section", "References"]
+    },
+    {
+      "skill_id": "architecture_documentation",
+      "skill_label": "Architecture documentation",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Documenting Software Architectures. Views and Beyond"],
+      "evidence": ["References; Software Architecture is part 3 of the series"]
+    },
+    {
+      "skill_id": "relational_database_design",
+      "skill_label": "Relational database design",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Бази даних» (ПО 05)"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["«Основи програмування» (ПО 02)"],
+      "evidence": ["Prerequisites section; software is implemented"]
+    },
+    {
+      "skill_id": "tree_data_structures",
+      "skill_label": "Algorithms and data structures",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Алгоритми і структури даних» (ПО 01)"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Version control",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Development and deployment of a working product"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Technical documentation",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Technical specification and explanatory note"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_project_integration",
+      "skill_label": "Passing all life-cycle stages on one project: requirements, design, development, testing, deployment",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["закріплення у студентів навичок проходження кожного з етапів життєвого циклу", "Аналіз вимог до ПЗ, проектування ПЗ, розробка ПЗ, тестування ПЗ, розгортання ПЗ"],
+      "evidence": ["Goal", "Stage 2"]
+    },
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Writing and agreeing a technical specification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Узгоджене ТЗ", "технічне завдання"],
+      "evidence": ["Stage 1", "Report structure"]
+    },
+    {
+      "skill_id": "architecture_decision_making",
+      "skill_label": "Designing the software and justifying design choices",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["проектування ПЗ", "Застосовувати на практиці ефективні підходи щодо проектування"],
+      "evidence": ["Stage 2", "ПРН12"]
+    },
+    {
+      "skill_id": "software_testing_basics",
+      "skill_label": "Testing the developed software",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["тестування ПЗ"],
+      "evidence": ["Stage 2"]
+    },
+    {
+      "skill_id": "software_deployment_basics",
+      "skill_label": "Deploying the developed software",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["розгортання ПЗ", "засоби розгортання та підтримки програмного забезпечення"],
+      "evidence": ["Stage 2", "Course subject"]
+    },
+    {
+      "skill_id": "technical_documentation",
+      "skill_label": "Formal explanatory note per the national report standard, with abstracts in Ukrainian and English",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Оформлення пояснювальної записки", "реферат (анотація) англійською мовою"],
+      "evidence": ["Stage 3", "Report structure"]
+    },
+    {
+      "skill_id": "design_decision_justification",
+      "skill_label": "Defending project results",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Захист КР", "документувати та презентувати результати розробки"],
+      "evidence": ["Stage 4", "ПРН23"]
+    },
+    {
+      "skill_id": "software_standards_awareness",
+      "skill_label": "Applying professional standards (ISO/IEC/IEEE 12207, 29148, SWEBOK)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Знати і застосовувати професійні стандарти", "ISO/IEC/IEEE 12207", "ISO/IEC/IEEE 29148"],
+      "evidence": ["ПРН4", "References"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [],
+    "practical_implementation": [
+      "Develop, test and deploy a working software product for an applied task",
+      "Write a technical specification and an explanatory note"
+    ],
+    "analysis_validation": [
+      "Analyse requirements of the chosen task"
+    ],
+    "architecture_design": [
+      "Design the structure and behaviour of the software with standard notations"
+    ],
+    "research_and_prototyping": [
+      "Use research elements when solving the coursework task"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual coursework project with defence"
+    ],
+    "expected_artifacts": [
+      "Agreed technical specification",
+      "Working software",
+      "Explanatory note with program listing and appendices"
+    ],
+    "implementation_tasks": [
+      "Requirements analysis",
+      "Design",
+      "Development",
+      "Testing",
+      "Deployment"
+    ],
+    "engineering_practices": [
+      "Documentation per national standard",
+      "Life-cycle based project work"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "requirements_specification", "to_id": "architecture_decision_making", "from_label": "Requirements specification", "to_label": "Design decisions", "relation": "enables", "reason": "Design follows agreed requirements" },
+    { "from_id": "uml_modeling", "to_id": "architecture_decision_making", "from_label": "UML modeling", "to_label": "Design decisions", "relation": "supports", "reason": "Design is expressed with UML/BPMN" },
+    { "from_id": "relational_database_design", "to_id": "software_project_integration", "from_label": "Relational database design", "to_label": "Project integration", "relation": "supports", "reason": "Projects store data in databases" },
+    { "from_id": "oop_fundamentals", "to_id": "software_project_integration", "from_label": "OOP", "to_label": "Project integration", "relation": "supports", "reason": "Software is implemented in code" },
+    { "from_id": "architecture_decision_making", "to_id": "software_project_integration", "from_label": "Design decisions", "to_label": "Project integration", "relation": "enables", "reason": "Implementation follows the design" },
+    { "from_id": "software_testing_basics", "to_id": "software_deployment_basics", "from_label": "Testing", "to_label": "Deployment", "relation": "supports", "reason": "Tested software is deployed" },
+    { "from_id": "software_project_integration", "to_id": "technical_documentation", "from_label": "Project integration", "to_label": "Technical documentation", "relation": "culminates_in", "reason": "The project ends with the explanatory note" },
+    { "from_id": "technical_documentation", "to_id": "design_decision_justification", "from_label": "Technical documentation", "to_label": "Defence", "relation": "supports", "reason": "The note is the basis of the defence" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How all life-cycle stages connect in a real project"
+    ],
+    "what_student_can_build": [
+      "A complete small software product with its specification and documentation"
+    ],
+    "what_student_can_apply": [
+      "Standards and notations of software engineering in an individual project"
+    ]
+  },
+  "evidence": [
+    { "claim": "Goal", "source_type": "syllabus", "source_title": "Курсова робота з КПІ, силабус ІПІ (замінник)", "evidence_text": "закріплення у студентів навичок проходження кожного з етапів життєвого циклу програмного забезпечення" },
+    { "claim": "Execution stage", "source_type": "syllabus", "source_title": "Курсова робота з КПІ, силабус ІПІ (замінник)", "evidence_text": "Аналіз вимог до ПЗ, проектування ПЗ, розробка ПЗ, тестування ПЗ, розгортання ПЗ" },
+    { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Курсова робота з КПІ, силабус ІПІ (замінник)", "evidence_text": "«Компоненти програмної інженерії” (ПО 07), «Бази даних” (ПО 05)" }
+  ],
+  "confidence": "medium"
+}

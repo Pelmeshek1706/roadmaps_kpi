@@ -1,0 +1,23 @@
+{
+"status": "ok",
+"course_name": "Вища математика. Частина 3",
+"discipline_tags": [
+"Advanced Calculus",
+"Infinite Series",
+"Fourier Analysis",
+"Complex Analysis",
+"Operational Calculus",
+"Laplace Transform"
+],
+"technology_tags_explicit": [],
+"technology_tags_inferred": [],
+"prerequisite_tags": [
+"Analytic Geometry",
+"Calculus"
+],
+"confidence": "high",
+"evidence": [
+"The document explicitly outlines three main sections: 'Розділ 1. Ряди' (Series, including Fourier), 'Розділ 2. Теорія функцій комплексної змінної' (Theory of functions of a complex variable), and 'Розділ 3. Операційне числення' (Operational calculus / Laplace transform).",
+"Prerequisites explicitly include 'Аналітична геометрія' (Analytic Geometry) and 'Вища математика. Частина 1, 2' (Higher Mathematics Parts 1 & 2, which conventionally cover Calculus)."
+]
+}

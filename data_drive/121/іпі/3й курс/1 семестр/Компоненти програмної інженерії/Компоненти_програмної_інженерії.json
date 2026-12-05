@@ -1,0 +1,390 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Якість та тестування програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "This course forms a system of knowledge and skills in using modern methods, tools, and technologies for software testing and quality assurance.",
+    "short_summary": "The course covers fundamental testing processes, requirements analysis, test design techniques, and defect life cycle management. Students learn to use industry-standard tools like Jira, Confluence, Postman, and JMeter to implement manual and automated testing across web and mobile platforms.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Information Systems"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "quality_assurance",
+      "domain_label": "Quality Assurance",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.8
+    },
+    {
+      "domain_id": "software_testing",
+      "domain_label": "Software Testing",
+      "score": 0.95
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The extraction is based entirely on the provided official course syllabus."
+  },
+  "discipline_tags": [
+    "Software Engineering",
+    "Quality Assurance",
+    "Software Testing"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "software reliability",
+      "fundamental testing process",
+      "defect life cycle",
+      "test documentation"
+    ],
+    "methods_models": [
+      "black-box testing",
+      "white-box testing",
+      "static and dynamic testing",
+      "test design techniques"
+    ],
+    "data_modalities": [
+      "software requirements",
+      "user interface",
+      "APIs"
+    ],
+    "problem_types": [
+      "defect tracking",
+      "usability issues",
+      "performance bottlenecks"
+    ],
+    "application_domains": [
+      "web applications",
+      "mobile applications",
+      "Android applications",
+      "cloud/SaaS"
+    ],
+    "engineering_aspects": [
+      "test execution",
+      "API testing",
+      "performance testing",
+      "version control"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "programming languages"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Jira",
+      "Confluence",
+      "JMeter",
+      "Postman",
+      "Zephyr"
+    ],
+    "systems_platforms_explicit": [
+      "Android",
+      "Cloud/SaaS"
+    ],
+    "technologies_inferred_strong": [
+      "HTTP",
+      "REST"
+    ],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "object_oriented_programming",
+      "skill_label": "Object-Oriented Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Об'єктно-орієнтоване програмування"
+      ],
+      "evidence": [
+        "Study of the discipline relies on knowledge gained from studying Object-Oriented Programming."
+      ]
+    },
+    {
+      "skill_id": "web_development_basics",
+      "skill_label": "Web Development Basics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Веб-орієнтована розробка програмного забезпечення"
+      ],
+      "evidence": [
+        "Study of the discipline relies on knowledge gained from studying Web-oriented software development."
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "мови програмування"
+      ],
+      "evidence": [
+        "Study of the discipline relies on knowledge of programming languages."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "requirements_analysis",
+      "skill_label": "Requirements Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз вимог до ПЗ",
+        "User Story (аналіз вимог до ПЗ)"
+      ],
+      "evidence": [
+        "Students learn requirement definitions, good requirement characteristics, and complete a lab on User Stories."
+      ]
+    },
+    {
+      "skill_id": "ui_ux_testing",
+      "skill_label": "UI/UX Testing",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування UI/UX дизайну",
+        "Тестування UI/UX дизайну"
+      ],
+      "evidence": [
+        "A dedicated lecture and lab work are focused on testing UI/UX design, including usability and interface elements."
+      ]
+    },
+    {
+      "skill_id": "test_planning",
+      "skill_label": "Test Planning",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка Test Plan",
+        "Тестова документація"
+      ],
+      "evidence": [
+        "Students learn test documentation and are required to develop a Test Plan during laboratory work."
+      ]
+    },
+    {
+      "skill_id": "test_case_design",
+      "skill_label": "Test Case Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Техніки тест-дизайну",
+        "Побудова чек-листа та тестового покриття",
+        "Розробка позитивних та негативних тест-кейсів"
+      ],
+      "evidence": [
+        "Practicums involve building checklists, test coverage, and designing positive and negative test cases."
+      ]
+    },
+    {
+      "skill_id": "defect_reporting",
+      "skill_label": "Defect Reporting",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Документування дефектів в JIRA та Confluence",
+        "Життєвий цикл дефекту"
+      ],
+      "evidence": [
+        "Lectures cover the defect lifecycle and practical documentation of defects using Jira and Confluence."
+      ]
+    },
+    {
+      "skill_id": "api_testing",
+      "skill_label": "API Testing",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Автоматизація тестування: REST. Postman"
+      ],
+      "evidence": [
+        "Lecture topics explicitly include automation testing using REST and Postman, exploring HTTP methods and API concepts."
+      ]
+    },
+    {
+      "skill_id": "performance_testing",
+      "skill_label": "Performance Testing",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування продуктивності",
+        "Автоматизація тестування: JMeter"
+      ],
+      "evidence": [
+        "Lectures introduce performance testing, writing basic user scenarios, logging, and reading test data using JMeter."
+      ]
+    },
+    {
+      "skill_id": "mobile_application_testing",
+      "skill_label": "Mobile Application Testing",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування мобільних пристроїв",
+        "Специфіка тестування Аndroid додатків"
+      ],
+      "evidence": [
+        "The course covers specific testing methodologies for mobile devices and Android applications, including interruptions, battery, and installation testing."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the fundamental processes, phases, and life cycle of software testing and defects.",
+      "Comprehend different software architectures (Web, Mobile, Cloud) and their corresponding testing strategies.",
+      "Know methods and tools for collecting, formulating, and analyzing software requirements."
+    ],
+    "practical_implementation": [
+      "Develop comprehensive test documentation including test plans, checklists, and test cases.",
+      "Document and track defects using project management and bug tracking tools like Jira and Confluence.",
+      "Implement basic automated testing scripts for performance and API testing using JMeter and Postman."
+    ],
+    "analysis_validation": [
+      "Analyze UI/UX designs to evaluate interface rules and overall usability.",
+      "Apply black-box, white-box, and experience-based test design techniques to ensure adequate test coverage.",
+      "Verify software functionality through systematic static and dynamic testing methodologies."
+    ],
+    "architecture_design": [
+      "Interpret underlying system architectures and HTTP communication protocols to construct effective API test requests."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums",
+      "Laboratory works"
+    ],
+    "expected_artifacts": [
+      "User stories",
+      "Test Plan",
+      "Checklists",
+      "Positive and negative test cases",
+      "Defect reports in Jira"
+    ],
+    "implementation_tasks": [
+      "Testing UI/UX designs",
+      "Analyzing software requirements to create user stories",
+      "Executing manual tests based on designed test cases",
+      "Recording performance test scenarios in JMeter"
+    ],
+    "engineering_practices": [
+      "Requirements traceability",
+      "Defect tracking",
+      "Version control concepts",
+      "Test execution and management"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "object_oriented_programming",
+      "to_id": "test_case_design",
+      "from_label": "Object-Oriented Programming",
+      "to_label": "Test Case Design",
+      "relation": "supports",
+      "reason": "Knowledge of object-oriented programming supports understanding internal software structures for white-box test design techniques."
+    },
+    {
+      "from_id": "web_development_basics",
+      "to_id": "api_testing",
+      "from_label": "Web Development Basics",
+      "to_label": "API Testing",
+      "relation": "enables",
+      "reason": "Prior knowledge of web development enables practical understanding of web architecture and HTTP needed for REST API testing."
+    },
+    {
+      "from_id": "requirements_analysis",
+      "to_id": "test_case_design",
+      "from_label": "Requirements Analysis",
+      "to_label": "Test Case Design",
+      "relation": "requires",
+      "reason": "Proper requirements analysis and user story definition are prerequisites to establishing test coverage and building valid test cases."
+    },
+    {
+      "from_id": "test_case_design",
+      "to_id": "defect_reporting",
+      "from_label": "Test Case Design",
+      "to_label": "Defect Reporting",
+      "relation": "culminates_in",
+      "reason": "Execution of completed test cases ultimately results in identifying and reporting software defects."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The role and fundamental processes of software testing and quality assurance.",
+      "The principles of requirements engineering, usability rules, and defect life cycles.",
+      "The specific testing challenges and approaches for different platforms, including mobile, web, and cloud environments."
+    ],
+    "what_student_can_build": [
+      "A complete suite of testing documentation, including Test Plans, Checklists, and diverse Test Cases.",
+      "Structured defect reports within modern issue tracking environments like Jira.",
+      "Basic automated test execution scripts using Postman and JMeter."
+    ],
+    "what_student_can_apply": [
+      "Test design techniques including black-box and white-box methods.",
+      "UI/UX testing protocols to validate user interfaces.",
+      "API request construction to test RESTful web services."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course requires object-oriented programming and web development knowledge.",
+      "source_type": "syllabus",
+      "source_title": "Силабус - Пререквізити",
+      "evidence_text": "Study of the discipline relies on knowledge gained by students when studying the disciplines 'Object-oriented programming', 'Web-oriented software development', programming languages."
+    },
+    {
+      "claim": "The course includes extensive laboratory work focused on test planning and execution.",
+      "source_type": "lab",
+      "source_title": "Силабус - Тематика лабораторних робіт",
+      "evidence_text": "Topics of computer practicums/laboratory works: 1. UI/UX design testing 2. User Story (software requirements analysis) 3. Test Plan development 4. Building checklists and test coverage 5. Developing positive and negative test cases."
+    },
+    {
+      "claim": "Students learn to use industry-standard tools like Jira, Confluence, JMeter, and Postman.",
+      "source_type": "lecture",
+      "source_title": "Силабус - Зміст навчальної дисципліни",
+      "evidence_text": "Execution of tests. Documenting defects in JIRA and Confluence... Automation of testing: JMeter, REST. Postman."
+    }
+  ],
+  "confidence": "high"
+}

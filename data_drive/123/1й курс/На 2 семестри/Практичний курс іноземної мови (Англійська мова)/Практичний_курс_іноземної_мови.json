@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "course_name": "Англійська мова",
+  "discipline_tags": [
+    "English for Specific Purposes",
+    "Technical Communication",
+    "Academic Writing"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "English B1 Level"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers English for IT specialties including Software Engineering, Computer Science, and Cybersecurity.",
+    "Specific topics include Mathematical Modelling, Software Development Life Cycle (SDLC), Agile methodology, AI, and Network Security.",
+    "Prerequisites explicitly state a basic level of foreign language proficiency not lower than B1."
+  ]
+}

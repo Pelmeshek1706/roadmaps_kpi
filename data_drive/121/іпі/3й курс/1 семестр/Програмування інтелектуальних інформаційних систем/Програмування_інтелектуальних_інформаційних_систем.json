@@ -1,0 +1,394 @@
+{
+  "status": "ok",
+  "course_name": "Програмування інтелектуальних інформаційних систем",
+  "course_profile": {
+    "one_sentence_summary": "The course focuses on the theoretical foundations and practical application of intelligent data analysis, Data Mining, and computational intelligence methods for software engineering.",
+    "short_summary": "Students will learn models and algorithms of Data Mining, Text Mining, and search algorithms, including genetic algorithms, graph optimization, and discrete programming. The course emphasizes practical skills in Python, Java, and C++ for developing intelligent information systems and solving complex optimization and classification problems.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Artificial Intelligence",
+      "Data Mining"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "artificial_intelligence",
+      "domain_label": "Artificial Intelligence",
+      "score": 0.90
+    },
+    {
+      "domain_id": "data_mining",
+      "domain_label": "Data Mining",
+      "score": 0.95
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.85
+    },
+    {
+      "domain_id": "algorithms",
+      "domain_label": "Algorithms & Optimization",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Extraction is based on the provided syllabus for the 'Programming Intelligent Information Systems' course[cite: 713, 715, 716]."
+  },
+  "discipline_tags": [
+    "Computer Science",
+    "Software Engineering",
+    "Data Science",
+    "Artificial Intelligence"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "intelligent information systems",
+      "computational intelligence",
+      "evolutionary programming"
+    ],
+    "methods_models": [
+      "Data Mining",
+      "Text Mining",
+      "machine learning",
+      "genetic algorithms",
+      "decision trees",
+      "support vector machines",
+      "k-means clustering",
+      "minimax algorithm",
+      "alpha-beta pruning",
+      "Dijkstra's algorithm",
+      "Prim's algorithm",
+      "branch and bound method",
+      "gradient method"
+    ],
+    "data_modalities": [
+      "large datasets",
+      "text data",
+      "graphs"
+    ],
+    "problem_types": [
+      "classification",
+      "clustering",
+      "optimization",
+      "pattern recognition",
+      "forecasting"
+    ],
+    "application_domains": [
+      "information retrieval systems",
+      "decision support systems",
+      "enterprise problem solving"
+    ],
+    "engineering_aspects": [
+      "software development",
+      "algorithm implementation",
+      "system integration"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "OLAP"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Moodle",
+      "Google Class",
+      "Skype",
+      "OneDrive"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "algorithms_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми та структури даних"
+      ],
+      "evidence": [
+        "Knowledge of 'Algorithms and Data Structures' is necessary to master the discipline[cite: 768]."
+      ]
+    },
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основи програмування"
+      ],
+      "evidence": [
+        "Knowledge of 'Programming Basics' is necessary to master the discipline[cite: 768]."
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Бази даних"
+      ],
+      "evidence": [
+        "Knowledge of 'Databases' is necessary to master the discipline[cite: 768]."
+      ]
+    },
+    {
+      "skill_id": "data_analysis_basics",
+      "skill_label": "Data Analysis Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз даних в ІС"
+      ],
+      "evidence": [
+        "Knowledge of 'Data Analysis in IS' is necessary to master the discipline[cite: 768]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "data_mining",
+      "skill_label": "Data Mining",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "інтелектуального аналізу даних",
+        "Data Mining"
+      ],
+      "evidence": [
+        "Students will develop the ability to use Data Mining technologies for information systems[cite: 733]."
+      ]
+    },
+    {
+      "skill_id": "text_mining",
+      "skill_label": "Text Mining",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Text Mining",
+        "Алгоритми пошуку текстових збігів"
+      ],
+      "evidence": [
+        "Students will master the main technologies of Text Mining[cite: 730]."
+      ]
+    },
+    {
+      "skill_id": "classification_algorithms",
+      "skill_label": "Classification Algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "задач класифікації",
+        "дерева рішень",
+        "метод опорних векторів"
+      ],
+      "evidence": [
+        "Students will learn classification models, decision trees, and support vector machines[cite: 800]."
+      ]
+    },
+    {
+      "skill_id": "clustering_algorithms",
+      "skill_label": "Clustering Algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "задач кластеризації",
+        "алгоритм к-середніх"
+      ],
+      "evidence": [
+        "The course covers clustering tasks and the k-means algorithm[cite: 800]."
+      ]
+    },
+    {
+      "skill_id": "graph_optimization",
+      "skill_label": "Graph Optimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми оптимізації на графах",
+        "Алгоритм Дейкстри",
+        "Алгоритм Пріма"
+      ],
+      "evidence": [
+        "Students will implement graph optimization algorithms, including Dijkstra's and Prim's algorithms[cite: 802, 810]."
+      ]
+    },
+    {
+      "skill_id": "genetic_algorithms",
+      "skill_label": "Genetic Algorithms",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Генетичні алгоритми"
+      ],
+      "evidence": [
+        "Lectures cover genetic algorithms and evolutionary programming[cite: 802]."
+      ]
+    },
+    {
+      "skill_id": "search_algorithms",
+      "skill_label": "Search Algorithms",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми пошуку",
+        "Алгоритм Лі та А*"
+      ],
+      "evidence": [
+        "Students implement search algorithms like A* and Lee algorithm during lab work[cite: 810]."
+      ]
+    },
+    {
+      "skill_id": "discrete_optimization",
+      "skill_label": "Discrete Optimization",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "дискретного програмування",
+        "Метод гілок та границь"
+      ],
+      "evidence": [
+        "Students implement the branch and bound method during lab work[cite: 810]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the theoretical foundations of intelligent data analysis and Data Mining[cite: 725, 744].",
+      "Know the basic models and tasks of Data Mining, including classification and clustering[cite: 745, 800].",
+      "Comprehend the architecture of information retrieval systems[cite: 802, 818]."
+    ],
+    "practical_implementation": [
+      "Develop intelligent information systems using modern programming languages (Python, Java, C++)[cite: 735, 811].",
+      "Implement search algorithms, including A*, Minimax, and NegaScout[cite: 810].",
+      "Implement graph optimization algorithms like Dijkstra's and Prim's[cite: 810]."
+    ],
+    "analysis_validation": [
+      "Analyze the complexity of technical systems and optimization tasks[cite: 751].",
+      "Evaluate the effectiveness of genetic algorithms[cite: 774]."
+    ],
+    "architecture_design": [
+      "Design intelligent information systems that integrate Data Mining methods[cite: 736, 738]."
+    ],
+    "research_and_prototyping": [
+      "Research the differences between classification and clustering methods[cite: 818]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums",
+      "Laboratory works"
+    ],
+    "expected_artifacts": [
+      "Software implementations in Python, Java, or C++",
+      "Laboratory reports"
+    ],
+    "implementation_tasks": [
+      "Implementing shortest path algorithms (Lee, A*)[cite: 810].",
+      "Implementing Minimax with alpha-beta pruning[cite: 810].",
+      "Implementing graph optimization algorithms (Dijkstra, Prim)[cite: 810].",
+      "Implementing the branch and bound method[cite: 810]."
+    ],
+    "engineering_practices": [
+      "Using modern programming paradigms (structural, object-oriented)[cite: 752].",
+      "Defending laboratory work with reports containing screen forms and execution logic[cite: 826, 860]."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "algorithms_data_structures",
+      "to_id": "graph_optimization",
+      "from_label": "Algorithms and Data Structures",
+      "to_label": "Graph Optimization",
+      "relation": "supports",
+      "reason": "Knowledge of fundamental algorithms supports understanding complex graph optimization algorithms like Dijkstra's and Prim's."
+    },
+    {
+      "from_id": "programming_basics",
+      "to_id": "data_mining",
+      "from_label": "Programming Basics",
+      "to_label": "Data Mining",
+      "relation": "enables",
+      "reason": "Basic programming skills enable students to implement complex Data Mining algorithms in Python, Java, or C++."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The theoretical concepts and algorithms underlying Data Mining, Text Mining, and computational intelligence[cite: 742, 743].",
+      "How to choose appropriate models for classification, clustering, and optimization tasks[cite: 800, 802]."
+    ],
+    "what_student_can_build": [
+      "Software implementations of advanced search and optimization algorithms[cite: 810].",
+      "Intelligent information systems capable of extracting knowledge from data[cite: 736, 756]."
+    ],
+    "what_student_can_apply": [
+      "Modern programming languages (Python, Java, C++) to solve complex data analysis problems[cite: 735, 811].",
+      "Machine learning and evolutionary programming methods to solve pattern recognition and forecasting tasks[cite: 737]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course teaches Data Mining and Text Mining techniques.",
+      "source_type": "syllabus",
+      "source_title": "Мета навчальної дисципліни",
+      "evidence_text": "оволодіння знаннями моделей та алгоритмів Data Mining; ... оволодіння основними технологіями Text Mining та візуального аналізу даних. [cite: 728, 730]"
+    },
+    {
+      "claim": "Students are required to implement specific algorithms in Python, Java, or C++.",
+      "source_type": "lab",
+      "source_title": "Комп'ютерний практикум, лабораторні заняття",
+      "evidence_text": "Лабораторні роботи виконуються з використанням мов програмування Python, Java, C++. [cite: 811]"
+    },
+    {
+      "claim": "The course has specific prerequisites, including Algorithms and Data Structures.",
+      "source_type": "syllabus",
+      "source_title": "Пререквізити та постреквізити дисципліни",
+      "evidence_text": "Міждисциплінарні зв'язки: для освоєння навчальної дисципліни... необхідні знання з дисципліни «Алгоритми та структури даних», «Основи програмування», «Бази даних» та «Аналіз даних в ІС». [cite: 768]"
+    }
+  ],
+  "confidence": "high"
+}

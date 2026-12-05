@@ -1,0 +1,579 @@
+{
+  "status": "ok",
+  "course_name": "Програмне забезпечення високопродуктивних комп'ютерних систем",
+  "course_profile": {
+    "one_sentence_summary": "Third-year parallel and distributed programming course: structures of parallel computer systems, parallel algorithm analysis, threads in modern languages and libraries, mutual exclusion and synchronization (semaphores, mutexes, events, critical sections, monitors), message passing, OpenMP, sockets and RPC.",
+    "short_summary": "Students study basic structures of parallel computer systems and their memory and interconnect organization, specifics and life cycle of parallel program development, the concept of unbounded parallelism, tiered-parallel algorithm form, Brent's lemma and the Munro-Paterson theorem, and parallel algorithms for linear algebra. They learn the thread concept, states and operations and threads in modern languages and libraries, thread communication types and interaction models, the mutual exclusion and synchronization problem, Dekker's algorithms, semaphores, mutexes, events and critical sections, monitors, message passing, sockets and RPC, and developing programs for shared-memory, local-memory and distributed systems. Five labs program independent threads, low-level synchronization (semaphores, mutexes, events, critical sections, barriers, atomics), monitors, OpenMP and message passing; self-study covers Python threads, Java thread pools, Modula monitors, PVM, Occam, OpenMP loops and Ada GLADE.",
+    "discipline_positioning": [
+      "Normative 3rd-year spring course of OP 'Software Engineering of Computer Systems' (F2/121), department of Computer Engineering",
+      "Requires Programming Fundamentals, OOP, Algorithms and Data Structures, Software Engineering Components and Fundamentals of Computer Systems and Networks; supports Software Security and Complex Systems Design, and in the scheme AI Technologies"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "parallel_computing",
+      "domain_label": "Parallel and High-Performance Computing",
+      "score": 0.95
+    },
+    {
+      "domain_id": "concurrency",
+      "domain_label": "Concurrency and Synchronization",
+      "score": 0.85
+    },
+    {
+      "domain_id": "distributed_systems",
+      "domain_label": "Distributed Programming",
+      "score": 0.35
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Parallel Computer Architectures",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official ОТ syllabus (lecturer O. Korochkin), 3rd year spring; its header names the OP 'Програмне забезпечення високопродуктивних комп’ютерних систем' and mentions 'Комп’ютерні системи та мережі' in the competences, which look like template errors. Detailed: 10 sections with topics, 5 labs and self-study topics; no per-lecture breakdown. The lab language is not fixed (Ada, Java, C#, Python and OpenMP are mentioned)."
+  },
+  "discipline_tags": [
+    "Parallel Programming",
+    "Concurrency",
+    "Multithreading",
+    "Synchronization",
+    "High-Performance Computing",
+    "OpenMP",
+    "Distributed Systems"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "structures of parallel computer systems",
+      "memory and interconnect organization",
+      "life cycle of parallel program development",
+      "unbounded parallelism",
+      "tiered-parallel form of algorithms",
+      "thread states and operations",
+      "thread communication and interaction models",
+      "mutual exclusion and synchronization",
+      "monitors",
+      "message passing",
+      "shared-memory and local-memory systems",
+      "distributed computer systems"
+    ],
+    "methods_models": [
+      "Brent's lemma",
+      "Munro-Paterson theorem",
+      "parallel linear algebra algorithms",
+      "Dekker's algorithms",
+      "semaphores, mutexes, events, critical sections",
+      "barriers and atomic variables",
+      "sockets",
+      "RPC",
+      "OpenMP loop parallelization",
+      "thread pools"
+    ],
+    "data_modalities": [
+      "matrices and vectors",
+      "messages"
+    ],
+    "problem_types": [
+      "parallelizing computations",
+      "coordinating interacting threads",
+      "avoiding race conditions",
+      "programming distributed applications"
+    ],
+    "application_domains": [
+      "multicore and parallel computer systems",
+      "distributed systems",
+      "high-performance computing"
+    ],
+    "engineering_aspects": [
+      "debugging parallel programs",
+      "evaluating parallel algorithm efficiency",
+      "choosing synchronization primitives"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Ada"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "OpenMP"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Java",
+      "C#",
+      "Python",
+      "Modula",
+      "Occam",
+      "PVM",
+      "GLADE",
+      ".NET"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "c_programming_basics",
+      "skill_label": "Programming fundamentals",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "“Основи програмування”"
+      ],
+      "evidence": [
+        "Prerequisites section"
+      ]
+    },
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "“Об’єктна - орієнтоване програмування”"
+      ],
+      "evidence": [
+        "Prerequisites section; monitors and thread classes"
+      ]
+    },
+    {
+      "skill_id": "algorithm_complexity_analysis",
+      "skill_label": "Algorithm complexity analysis",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "“Алгоритми і структури даних”"
+      ],
+      "evidence": [
+        "Prerequisites section; parallel algorithm evaluation"
+      ]
+    },
+    {
+      "skill_id": "software_engineering_fundamentals",
+      "skill_label": "Software engineering fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": [
+        "“Компоненти програмної інженерії”"
+      ],
+      "evidence": [
+        "Prerequisites section; life cycle of parallel programs"
+      ]
+    },
+    {
+      "skill_id": "computer_systems_networks_basics",
+      "skill_label": "Basics of computer systems and networks",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "“Основи комп’ютерних систем і мереж”"
+      ],
+      "evidence": [
+        "Prerequisites section"
+      ]
+    },
+    {
+      "skill_id": "matrix_algebra",
+      "skill_label": "Matrix algebra",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Parallel linear algebra algorithms (Topic 3.4)"
+      ]
+    },
+    {
+      "skill_id": "linear_systems_solving",
+      "skill_label": "Solving linear systems",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Self-study: parallel algorithms for linear equation systems"
+      ]
+    },
+    {
+      "skill_id": "concurrency_synchronization",
+      "skill_label": "Synchronization basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Atomics and barriers were introduced in Operating Systems (semester 5)"
+      ]
+    },
+    {
+      "skill_id": "threading_models",
+      "skill_label": "Threading models",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Thread concept is studied from the OS view in semester 5"
+      ]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical literature in English",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": [
+        "Several references are in English"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "parallel_computer_architectures",
+      "skill_label": "Structures of parallel computer systems, memory and interconnect organization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структури паралельних комп’ютерних систем",
+        "Організація пам’яті та зв’язків у ПКС"
+      ],
+      "evidence": [
+        "Section 1"
+      ]
+    },
+    {
+      "skill_id": "parallel_algorithm_design",
+      "skill_label": "Analysing and building parallel algorithms (tiered form, Brent's lemma, parallel linear algebra)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аналіз та побудова паралельних алгоритмів",
+        "Лема Брента. Теорема Мунро-Петерсона",
+        "Паралельні алгоритми рішення основних задач лінійної алгебри"
+      ],
+      "evidence": [
+        "Section 3"
+      ]
+    },
+    {
+      "skill_id": "multithreaded_programming",
+      "skill_label": "Multithreaded programming with threads in modern languages and libraries",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Поняття потоку. Стан потоку. Операції з потоками",
+        "Потоки в сучасних мовах та бібліотеках паралельного програмування",
+        "Програмування незалежних потоків"
+      ],
+      "evidence": [
+        "Section 4",
+        "Lab 1"
+      ]
+    },
+    {
+      "skill_id": "concurrency_synchronization",
+      "skill_label": "Solving mutual exclusion and synchronization with semaphores, mutexes, events, critical sections, barriers and atomics",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Задачі взаємного виключення і синхронізації",
+        "Алгоритми Деккера",
+        "семафорів, мютексів, подій, критичних секцій, бар’єрів, атомік змінних"
+      ],
+      "evidence": [
+        "Section 6",
+        "Lab 2"
+      ]
+    },
+    {
+      "skill_id": "monitor_synchronization",
+      "skill_label": "Designing and using monitors for thread interaction",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Концепція моніторів",
+        "Реалізація і застосування моніторів"
+      ],
+      "evidence": [
+        "Section 7",
+        "Lab 3"
+      ]
+    },
+    {
+      "skill_id": "openmp_programming",
+      "skill_label": "Parallel programming with OpenMP",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "бібліотеки OpenMP",
+        "Паралельне програмування циклів в ОpenMP"
+      ],
+      "evidence": [
+        "Lab 4",
+        "Self-study 9.2"
+      ]
+    },
+    {
+      "skill_id": "message_passing_programming",
+      "skill_label": "Process interaction through message passing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Взаємодія процесів через посилання повідомлень",
+        "Програмування взаємодіючих потоків з застосування повідомлень"
+      ],
+      "evidence": [
+        "Section 8",
+        "Lab 5"
+      ]
+    },
+    {
+      "skill_id": "distributed_programming_sockets_rpc",
+      "skill_label": "Programming distributed systems with sockets and RPC",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Розробка програм для розподілених комп’ютерних систем",
+        "Сокети",
+        "RPC засоби"
+      ],
+      "evidence": [
+        "Sections 9-10"
+      ]
+    },
+    {
+      "skill_id": "parallel_program_debugging",
+      "skill_label": "Life cycle, debugging and evaluation of parallel programs",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Життєвий цикл розробки паралельних програм",
+        "Особливості налагодження паралельних програм"
+      ],
+      "evidence": [
+        "Topic 2.2",
+        "Self-study 2.2"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Describe structures of parallel and distributed computer systems",
+      "Explain the mutual exclusion problem and classical solutions",
+      "Explain theoretical bounds of parallel algorithms (Brent's lemma)"
+    ],
+    "practical_implementation": [
+      "Write programs with independent and interacting threads",
+      "Use semaphores, mutexes, events, critical sections, barriers and atomics",
+      "Use monitors, OpenMP and message passing"
+    ],
+    "analysis_validation": [
+      "Evaluate parallel algorithms and the features of target computer systems"
+    ],
+    "architecture_design": [
+      "Choose an interaction model for threads in shared-memory, local-memory and distributed systems"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "5 labs on parallel programming",
+      "Modular test and exam"
+    ],
+    "expected_artifacts": [
+      "Parallel programs with lab protocols and reports"
+    ],
+    "implementation_tasks": [
+      "Independent threads",
+      "Low-level synchronization primitives",
+      "Monitors",
+      "OpenMP",
+      "Message passing"
+    ],
+    "engineering_practices": [
+      "Debugging of parallel programs"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "computer_systems_networks_basics",
+      "to_id": "parallel_computer_architectures",
+      "from_label": "Computer systems basics",
+      "to_label": "Parallel computer architectures",
+      "relation": "enables",
+      "reason": "Parallel systems extend basic computer organization"
+    },
+    {
+      "from_id": "algorithm_complexity_analysis",
+      "to_id": "parallel_algorithm_design",
+      "from_label": "Complexity analysis",
+      "to_label": "Parallel algorithm design",
+      "relation": "enables",
+      "reason": "Parallel algorithms are evaluated by time and processor bounds"
+    },
+    {
+      "from_id": "matrix_algebra",
+      "to_id": "parallel_algorithm_design",
+      "from_label": "Matrix algebra",
+      "to_label": "Parallel algorithm design",
+      "relation": "supports",
+      "reason": "Parallel linear algebra algorithms"
+    },
+    {
+      "from_id": "threading_models",
+      "to_id": "multithreaded_programming",
+      "from_label": "Threading models",
+      "to_label": "Multithreaded programming",
+      "relation": "supports",
+      "reason": "User-level thread APIs map to kernel threading models"
+    },
+    {
+      "from_id": "multithreaded_programming",
+      "to_id": "concurrency_synchronization",
+      "from_label": "Multithreaded programming",
+      "to_label": "Synchronization",
+      "relation": "enables",
+      "reason": "Interacting threads need synchronization"
+    },
+    {
+      "from_id": "concurrency_synchronization",
+      "to_id": "monitor_synchronization",
+      "from_label": "Synchronization primitives",
+      "to_label": "Monitors",
+      "relation": "extends",
+      "reason": "Monitors are a higher-level synchronization construct"
+    },
+    {
+      "from_id": "oop_fundamentals",
+      "to_id": "monitor_synchronization",
+      "from_label": "OOP",
+      "to_label": "Monitors",
+      "relation": "supports",
+      "reason": "Monitors encapsulate shared data and operations"
+    },
+    {
+      "from_id": "multithreaded_programming",
+      "to_id": "openmp_programming",
+      "from_label": "Multithreaded programming",
+      "to_label": "OpenMP",
+      "relation": "extends",
+      "reason": "OpenMP is directive-based multithreading"
+    },
+    {
+      "from_id": "multithreaded_programming",
+      "to_id": "message_passing_programming",
+      "from_label": "Multithreaded programming",
+      "to_label": "Message passing",
+      "relation": "extends",
+      "reason": "Message passing is an alternative interaction model"
+    },
+    {
+      "from_id": "message_passing_programming",
+      "to_id": "distributed_programming_sockets_rpc",
+      "from_label": "Message passing",
+      "to_label": "Sockets and RPC",
+      "relation": "enables",
+      "reason": "Distributed programs exchange messages over the network"
+    },
+    {
+      "from_id": "concurrency_synchronization",
+      "to_id": "parallel_program_debugging",
+      "from_label": "Synchronization",
+      "to_label": "Parallel debugging",
+      "relation": "supports",
+      "reason": "Debugging focuses on races and deadlocks"
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How parallel and distributed systems are organized",
+      "Why and how threads must be synchronized"
+    ],
+    "what_student_can_build": [
+      "Multithreaded programs using semaphores, mutexes, monitors, OpenMP and message passing"
+    ],
+    "what_student_can_apply": [
+      "Choosing the right synchronization primitive",
+      "Parallelizing computations on multicore systems"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course goal",
+      "source_type": "syllabus",
+      "source_title": "ПЗ високопродуктивних КС, силабус ОТ",
+      "evidence_text": "створення програмного забезпечення для високопродуктивних паралельних комп’ютерних систем"
+    },
+    {
+      "claim": "Prerequisites",
+      "source_type": "syllabus",
+      "source_title": "ПЗ високопродуктивних КС, силабус ОТ",
+      "evidence_text": "“Основи програмування”, “Об’єктна - орієнтоване програмування”, “Алгоритми і структури даних”"
+    },
+    {
+      "claim": "Postrequisites",
+      "source_type": "syllabus",
+      "source_title": "ПЗ високопродуктивних КС, силабус ОТ",
+      "evidence_text": "“Безпека програмного забезпечення”, “Програмування складних систем”"
+    },
+    {
+      "claim": "Low-level sync lab",
+      "source_type": "lab",
+      "source_title": "ПЗ високопродуктивних КС, силабус ОТ — ЛР2",
+      "evidence_text": "семафорів, мютексів, подій, критичних секцій, бар’єрів, атомік змінних"
+    },
+    {
+      "claim": "OpenMP lab",
+      "source_type": "lab",
+      "source_title": "ПЗ високопродуктивних КС, силабус ОТ — ЛР4",
+      "evidence_text": "Програмування взаємодіючих потоків з застосування бібліотеки OpenMP"
+    }
+  ],
+  "confidence": "high"
+}

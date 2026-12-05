@@ -1,0 +1,400 @@
+{
+  "status": "ok",
+  "course_name": "Основи WEB-технологій",
+  "course_profile": {
+    "one_sentence_summary": "This course focuses on modern web technologies for designing and developing web applications, with an emphasis on backend frameworks, real-time communication, and API design.[cite: 1]",
+    "short_summary": "The course provides theoretical knowledge and practical skills in modern web development.[cite: 1] Key topics include real-time client-server communication using WebSockets, secure authentication with JSON Web Tokens (JWT), API creation using Node.js, GraphQL, and FastAPI, and the development of Telegram bots using Python and aiogram.[cite: 1]",
+    "discipline_positioning": [
+      "Web Development",
+      "Backend Engineering",
+      "Software Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.9
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.85
+    },
+    {
+      "domain_id": "api_design",
+      "domain_label": "API Design",
+      "score": 0.85
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 4,
+    "coverage_comment": "The extraction is based on the official syllabus document, which includes detailed lecture topics, laboratory work descriptions, and independent study tasks.[cite: 1]"
+  },
+  "discipline_tags": [
+    "Web Engineering",
+    "Backend Development",
+    "Software Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Client-Server Architecture",
+      "Real-time Communication",
+      "Web Authentication",
+      "Routing",
+      "Middleware"
+    ],
+    "methods_models": [
+      "RESTful API",
+      "GraphQL Queries and Mutations",
+      "Token-based Security",
+      "Server-Sent Events",
+      "CRUD Operations"
+    ],
+    "data_modalities": [
+      "JSON",
+      "Document-oriented Data"
+    ],
+    "problem_types": [
+      "Real-time Chat Implementation",
+      "User Authorization",
+      "Bot Interaction",
+      "Data Query Optimization"
+    ],
+    "application_domains": [
+      "Web Applications",
+      "Instant Messaging",
+      "Web Services"
+    ],
+    "engineering_aspects": [
+      "API Development",
+      "Web Prototyping",
+      "Database Integration",
+      "Server Configuration"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python",
+      "JavaScript"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Node.js",
+      "Express",
+      "Socket.IO",
+      "JSON Web Token (JWT)",
+      "GraphQL",
+      "FastAPI",
+      "aiogram",
+      "Figma"
+    ],
+    "systems_platforms_explicit": [
+      "Telegram Bot API",
+      "NoSQL DB"
+    ],
+    "technologies_inferred_strong": [
+      "HTTP",
+      "HTML"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "Draftium",
+      "Marvel",
+      "Wireframe",
+      "Just in mind",
+      "iPlotz"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Basic Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базовими знаннями з програмування"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування...[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "структур даних та алгоритмів"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з ... структур даних та алгоритмів[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "баз даних"
+      ],
+      "evidence": [
+        "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з ... баз даних.[cite: 1]"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "websocket_implementation",
+      "skill_label": "WebSocket Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "технології WebSoket",
+        "протоколом WebSocket",
+        "SocketIO"
+      ],
+      "evidence": [
+        "вміння проєктувати та реалізовувати WEB-застосунки на базі технології WebSoket;[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "jwt_authentication",
+      "skill_label": "JWT Authentication",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "jsonweb Token",
+        "JSON Web Token"
+      ],
+      "evidence": [
+        "вміння проєктувати та реалізовувати WEB-застосунки на базі технології jsonweb Token;[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "telegram_bot_development",
+      "skill_label": "Telegram Bot Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "telegram-bot застосунки",
+        "Telegram Bot API",
+        "aiogram"
+      ],
+      "evidence": [
+        "вміння проєктувати та розробляти telegram-bot застосунки на базі технологій Telegram Bot API ma aiogram;[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "nodejs_backend_development",
+      "skill_label": "Node.js Backend Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "NodeJS",
+        "Express"
+      ],
+      "evidence": [
+        "виконувати запити до БД мовою NodeJS;[cite: 1]",
+        "Тема 2.1 NodeJS. Створення сервера[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "graphql_api_design",
+      "skill_label": "GraphQL API Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "GraphQL"
+      ],
+      "evidence": [
+        "вміння оптимізувати передачу даних та забезпечити швидку роботу інтерфейсу за допомогою мови запитів GraphQL.[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "fastapi_development",
+      "skill_label": "FastAPI Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "FastAPI",
+        "Python (FastAPI)"
+      ],
+      "evidence": [
+        "Тема 2.6 Що таке FastAPI[cite: 1]",
+        "Лабораторна робота №6: Створення власного АРІ на Python (FastAPI).[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "nosql_database_integration",
+      "skill_label": "NoSQL Database Integration",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "документоорієнтовані бази даних (NoSQL DB)"
+      ],
+      "evidence": [
+        "вміння проєктувати та інтегрувати документоорієнтовані бази даних (NoSQL DB)[cite: 1]"
+      ]
+    },
+    {
+      "skill_id": "ui_prototyping",
+      "skill_label": "UI Prototyping",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "прототип сайту",
+        "Figma"
+      ],
+      "evidence": [
+        "Сворення макету сайту в інтернет-сервісі Figma[cite: 1]"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the mechanics of real-time communication using the WebSocket protocol.[cite: 1]",
+      "Comprehend the structure, lifecycle, and security principles of JSON Web Tokens (JWT).[cite: 1]",
+      "Understand the conceptual differences between RESTful services and GraphQL data querying.[cite: 1]"
+    ],
+    "practical_implementation": [
+      "Develop server-side web applications and HTTP APIs using Node.js and Express.[cite: 1]",
+      "Implement real-time chat applications utilizing Socket.IO.[cite: 1]",
+      "Create interactive Telegram bots using the aiogram library.[cite: 1]",
+      "Develop robust web APIs using Python and the FastAPI framework.[cite: 1]"
+    ],
+    "analysis_validation": [
+      "Validate JWT tokens to ensure secure access to web application endpoints.[cite: 1]",
+      "Verify the correct operation of backend applications during laboratory defenses.[cite: 1]"
+    ],
+    "architecture_design": [
+      "Design GraphQL schemas, including Queries and Mutations, to optimize data transfer.[cite: 1]",
+      "Integrate NoSQL document-oriented databases into backend services to perform CRUD operations.[cite: 1]"
+    ],
+    "research_and_prototyping": [
+      "Prototype web application interfaces using web-based design tools like Figma.[cite: 1]"
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "In-class coding and demonstration[cite: 1]",
+      "Project defense[cite: 1]",
+      "Independent practice[cite: 1]"
+    ],
+    "expected_artifacts": [
+      "Real-time chat application using Socket.IO[cite: 1]",
+      "Website authorization system using JWT[cite: 1]",
+      "Telegram bot with menus and AI integration[cite: 1]",
+      "Node.js CRUD application connected to a database[cite: 1]",
+      "GraphQL API with schemas and resolvers[cite: 1]",
+      "Custom REST API built with FastAPI[cite: 1]"
+    ],
+    "implementation_tasks": [
+      "Configuring WebSocket connections[cite: 1]",
+      "Writing backend routing logic[cite: 1]",
+      "Managing database requests and operations[cite: 1]",
+      "Designing GraphQL schemas[cite: 1]"
+    ],
+    "engineering_practices": [
+      "Following code formatting and architectural pattern guidelines[cite: 1]",
+      "Preparing technical documentation (protocols) for laboratory work[cite: 1]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_basics",
+      "to_id": "nodejs_backend_development",
+      "from_label": "Basic Programming",
+      "to_label": "Node.js Backend Development",
+      "relation": "enables",
+      "reason": "General programming concepts are necessary to write server-side logic in JavaScript/Node.js.[cite: 1]"
+    },
+    {
+      "from_id": "database_fundamentals",
+      "to_id": "nosql_database_integration",
+      "from_label": "Database Fundamentals",
+      "to_label": "NoSQL Database Integration",
+      "relation": "applies_to",
+      "reason": "Fundamental database knowledge is required to integrate and query NoSQL databases in the backend.[cite: 1]"
+    },
+    {
+      "from_id": "nodejs_backend_development",
+      "to_id": "graphql_api_design",
+      "from_label": "Node.js Backend Development",
+      "to_label": "GraphQL API Design",
+      "relation": "supports",
+      "reason": "Knowledge of setting up an API server in Node.js supports the subsequent implementation of a GraphQL endpoint.[cite: 1]"
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The architecture and operation of real-time web protocols like WebSockets.[cite: 1]",
+      "How secure token-based authentication is structured and validated.[cite: 1]",
+      "The theoretical and practical differences between traditional REST APIs and GraphQL.[cite: 1]"
+    ],
+    "what_student_can_build": [
+      "Interactive real-time web chats.[cite: 1]",
+      "Secure backend services with Node.js or FastAPI.[cite: 1]",
+      "Custom Telegram bots capable of handling user interaction and logic.[cite: 1]",
+      "Database-driven backend applications performing complex CRUD operations.[cite: 1]"
+    ],
+    "what_student_can_apply": [
+      "JWT for securing web endpoints.[cite: 1]",
+      "GraphQL schemas to optimize client-server data transfer.[cite: 1]",
+      "Modern web frameworks like Express and FastAPI for rapid API development.[cite: 1]"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Prerequisites include knowledge of programming, algorithms, and databases.",
+      "source_type": "syllabus",
+      "source_title": "Основи WEB-технологій",
+      "evidence_text": "Для успішного засвоєння дисципліни студент повинен володіти базовими знаннями з програмування, структур даних та алгоритмів, баз даних.[cite: 1]"
+    },
+    {
+      "claim": "The course teaches WebSocket implementation for real-time applications like chats.",
+      "source_type": "syllabus",
+      "source_title": "Основи WEB-технологій",
+      "evidence_text": "вміння проєктувати та реалізовувати WEB-застосунки на базі технології WebSoket;[cite: 1] ... Лабораторна робота №1: «Тема: Протокол WebSocket. Використання Socket.io для розробки чат-додатків»[cite: 1]"
+    },
+    {
+      "claim": "The course covers Python-based web and bot development.",
+      "source_type": "syllabus",
+      "source_title": "Основи WEB-технологій",
+      "evidence_text": "вміння проєктувати та розробляти telegram-bot застосунки на базі технологій Telegram Bot API ma aiogram;[cite: 1] ... Лабораторна робота №6: Створення власного АРІ на Python (FastAPI).[cite: 1]"
+    }
+  ],
+  "confidence": "high"
+}

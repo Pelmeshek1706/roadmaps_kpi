@@ -1,0 +1,700 @@
+{
+  "status": "ok",
+  "course_name": "Electronics and Microprocessor Technology",
+  "course_profile": {
+    "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering analog, pulse, and digital electronics, ADC/DAC conversion, 8/16-bit microprocessor and AVR microcontroller architectures, AVR assembly programming and machine-code verification, peripheral subsystems (interrupts, timers/PWM, GPIO, UART, RS-232/RS-485, SPI, I2C), and hands-on circuit and embedded simulation in AVR Studio and Proteus.",
+    "short_summary": "This course trains bachelor's students to analyze, calculate, simulate, and synthesize low-level electronic and microprocessor subsystems for computerized information and IoT systems. Progressing through 8 thematic sections, 16 lectures, and 14 computer labs, students study semiconductor diodes, transistors, thyristors, optoelectronics, operational amplifiers, active filters, oscillators, pulse shapers, Schmitt triggers, comparators, Boolean algebra minimization, combinational and sequential digital circuits, and ADC/DAC converters before transitioning to microprocessor system architecture (AVR Mega/Xmega and Intel 8086), memory organization, AVR assembly instruction sets and machine-code compilation in AVR Studio, interrupt and timer/PWM peripherals, DC motor control, serial interfaces (UART/USART, RS-232, RS-485, SPI, I2C/TWI) simulated in Proteus, and special AVR operating modes.",
+    "discipline_positioning": [
+      "Core undergraduate hardware-software engineering course for Bachelor's in Integrated Information Systems (Specialty F6)",
+      "Comprehensive foundation bridging analog/pulse/digital circuit electronics with AVR microcontroller architecture, assembly programming, and peripheral interfacing",
+      "Direct prerequisite for IoT Systems Engineering, Embedded Systems Design, Arduino/Raspberry Pi Microprocessor Systems, and Information Systems Engineering"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "electronics_and_hardware",
+      "domain_label": "Electronics and Hardware Engineering",
+      "score": 0.96
+    },
+    {
+      "domain_id": "embedded_systems",
+      "domain_label": "Embedded Systems",
+      "score": 0.92
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.65
+    },
+    {
+      "domain_id": "iot_systems",
+      "domain_label": "Internet of Things (IoT)",
+      "score": 0.45
+    },
+    {
+      "domain_id": "information_systems",
+      "domain_label": "Information Systems",
+      "score": 0.3
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 14,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 2,
+    "coverage_comment": "Extracted from a complete 20-page official course syllabus PDF containing competencies, program learning outcomes, explicit prerequisites and postrequisites, 8 thematic sections across 16 detailed lectures (32 hours), 14 computer lab specifications (28 hours), 44 self-study topics (120 hours), MKR scope, Appendix 1 (61 exam theoretical questions), and Appendix 2 (practical exam task specification for AVR instruction analysis and AVR Studio 4 machine-code compilation). Standalone circuit simulation manuals (Labs 1-7 do not name a specific analog simulator package, while Labs 8-14 explicitly specify AVR Studio and Proteus) and lecture slides were not provided."
+  },
+  "discipline_tags": [
+    "Electronics",
+    "Analog Electronics",
+    "Digital Electronics",
+    "Microprocessor Systems",
+    "Embedded Systems",
+    "Microcontrollers",
+    "Computer Architecture",
+    "Assembly Programming",
+    "Hardware Interfacing",
+    "Circuit Simulation"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "p-n junction and semiconductor I-V characteristics",
+      "BJT, JFET, MOSFET, thyristor, and optoelectronic device physics",
+      "Operational amplifier configurations, active filters, and sinusoidal oscillators",
+      "Pulse shaping, Schmitt triggers, analog comparators, and multivibrators",
+      "Boolean algebra, universal logic bases, and logic function minimization",
+      "Combinational and sequential digital logic (flip-flops, registers, counters)",
+      "ADC/DAC quantization error, sampling-and-hold, and conversion parameters",
+      "Microprocessor vs. microcontroller architecture and memory organization (Flash, SRAM, EEPROM, stack, DMA)",
+      "AVR instruction set architecture, addressing modes, flags, and machine code",
+      "Interrupt vectors, timers/counters, PWM modes, and watchdog timers",
+      "Serial communication protocols (UART/USART, RS-232, RS-485, SPI, I2C/TWI)",
+      "AVR clocking, sleep/low-power modes, reset, and self-programming"
+    ],
+    "methods_models": [
+      "Semiconductor device static I-V curve and load-line analysis",
+      "RC differentiating/integrating and linear ramp circuit analysis",
+      "Algebraic and graphical Boolean minimization",
+      "Combinational synthesis using multiplexers, decoders, ROM, and PLDs",
+      "SAR and parallel-serial ADC and R-2R ladder DAC parameter calculation",
+      "Timing diagram analysis for triggers, sequential circuits, and ADCs",
+      "AVR instruction encoding, cycle-accurate execution time calculation, and status flag tracing",
+      "Timer/counter configuration (Normal, CTC, Fast PWM, Phase/Frequency Correct PWM)",
+      "USART baud-rate and byte-transmission timing calculation",
+      "Hardware-in-the-loop virtual simulation and theory-vs-experiment comparison"
+    ],
+    "data_modalities": [
+      "Analog continuous voltage and current waveforms",
+      "Pulse and rectangular/sawtooth timing signals",
+      "Digital binary logic states and hexadecimal machine code",
+      "Serial bus data frames (UART, RS-232, RS-485, SPI, I2C)"
+    ],
+    "problem_types": [
+      "Analog, pulse, and digital electronic circuit calculation and simulation",
+      "Boolean logic minimization and combinational/sequential circuit synthesis",
+      "ADC and DAC resolution, quantization error, and transfer calculation",
+      "AVR instruction decoding, addressing mode analysis, and manual machine-code placement",
+      "Microcontroller peripheral configuration for timers, UART, ADC voltmeter, and DC motor control",
+      "Multi-microcontroller serial bus interfacing (RS-485, SPI, I2C)"
+    ],
+    "application_domains": [
+      "Computerized and integrated information systems (low-level hardware layer)",
+      "Embedded control and DC motor actuation",
+      "Digital measurement instrumentation (digital voltmeter)",
+      "Industrial and IoT microcontroller networks"
+    ],
+    "engineering_aspects": [
+      "Circuit modeling and theoretical-vs-simulated verification (Labs 1-7)",
+      "AVR assembly simulation and program memory inspection in AVR Studio",
+      "Microcontroller peripheral and actuator simulation in Proteus",
+      "Power supply, clocking, reset, and low-power mode engineering",
+      "Hardware-software co-verification and structured lab reporting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "AVR Assembly"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "AVR Studio",
+      "Proteus"
+    ],
+    "systems_platforms_explicit": [
+      "AVR Microcontrollers",
+      "Intel 8086",
+      "Programmable Logic Devices (PLD)",
+      "IoT"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Arduino"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "physics_electricity_and_semiconductors",
+      "skill_label": "Physics Fundamentals (Electricity and Magnetism)",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на навчальних дисциплінах: ... фізика",
+        "на базі знання фізики процесів"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Physics as a foundational discipline, supporting semiconductor p-n junctions, transistors, op-amps, filters, and power supplies."
+      ]
+    },
+    {
+      "skill_id": "higher_mathematics_basics",
+      "skill_label": "Higher Mathematics and Special Mathematics Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "вища математика; спецрозділи математики"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Higher Mathematics and Special Sections of Mathematics as foundational disciplines, supporting circuit differential/integral analysis, filters, and ADC/DAC calculations."
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_basics",
+      "skill_label": "Computer Architecture Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пререквізити: вміти користуватися комп'ютером, знати архітектуру обчислювальної машини"
+      ],
+      "evidence": [
+        "Section 2 explicitly requires knowing computer architecture before entering the course."
+      ]
+    },
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "базується на навчальних дисциплінах: ... програмування"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Programming as a prerequisite discipline, supporting microcontroller control-program development and AVR assembly programming."
+      ]
+    },
+    {
+      "skill_id": "algorithms_basics",
+      "skill_label": "Theory of Algorithms Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія алгоритмів"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Theory of Algorithms as a supporting discipline for control program design and microprocessor system algorithms."
+      ]
+    },
+    {
+      "skill_id": "operating_systems_basics",
+      "skill_label": "Operating Systems Fundamentals",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "операційні системи",
+        "вміти користуватися комп'ютером"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Operating Systems and computer literacy, supporting interrupt handling concepts, memory organization, and using simulation environments."
+      ]
+    },
+    {
+      "skill_id": "computer_networks_basics",
+      "skill_label": "Computer Networks Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп'ютерні мережі"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Computer Networks as a supporting discipline, providing context for serial modem links (RS-232) and microcontroller networks (RS-485, SPI, I2C)."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "analog_semiconductor_circuit_analysis",
+      "skill_label": "Analog Semiconductor Devices and Power Circuit Analysis",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Напівпровідникові діоди. Транзистори (біполярні, польові, МДН/МОН). Тиристори. Оптоелектронні пристрої. Джерела живлення електронних схем",
+        "Дослідження біполярних та польових транзисторів та електронних ключів"
+      ],
+      "evidence": [
+        "Lectures 1-2 and Lab 1 cover p-n junctions, rectifying/Zener diodes, BJT and FET/MOSFET static I-V characteristics and modes, thyristors, optoelectronics, and power supplies."
+      ]
+    },
+    {
+      "skill_id": "opamp_filters_and_oscillators",
+      "skill_label": "Operational Amplifiers, Active Filters, and Oscillators",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Операційні підсилювачі (ОП): інвертуючий, неінвертуючий, диференціальний, підсумовуючий, диференціюючий, інтегруючий, масштабуючий",
+        "Активні фільтри нижніх, верхніх частот та смугові фільтри. Генератори синусоїдальних коливань",
+        "Дослідження операційних підсилювачів"
+      ],
+      "evidence": [
+        "Lecture 2 and Lab 2 cover analyzing and simulating operational amplifier topologies, active low/high/band-pass filters, and RC sinusoidal oscillators."
+      ]
+    },
+    {
+      "skill_id": "pulse_electronics_and_signal_shaping",
+      "skill_label": "Pulse Electronics, Electronic Switches, Comparators, and Pulse Generators",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Формувачі імпульсів. Діодні, тиристорні та транзисторні ключі. Симетричні та несиметричні тригери (тригери Шмітта). Аналогові компаратори. Схеми формування рівнів. Обмежувачі напруги",
+        "Автоколивальний мультивібратор. Мультивібратор, що чекає. Генератор напруги, що змінюється лінійно",
+        "Дослідження імпульсних тригерів, аналогових компараторів та схем формування рівнів",
+        "Дослідження генераторів прямокутних та пилкоподібних імпульсів"
+      ],
+      "evidence": [
+        "Lectures 3-5 and Labs 1, 3, and 4 require calculating, analyzing timing diagrams, and simulating electronic switches, Schmitt triggers, analog comparators, level shapers, multivibrators, and ramp generators."
+      ]
+    },
+    {
+      "skill_id": "boolean_algebra_and_logic_minimization",
+      "skill_label": "Boolean Algebra and Logic Function Minimization",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосування алгебри логіки (булевої алгебри) при аналізі і синтезі цифрових електронних пристроїв. Реалізація логічних функцій в різних базисах. Мінімізація логічних функцій",
+        "Ціль МКР полягає у засвоєнні матеріалу з розділу, пов'язаного з розрахунком АЦП, ЦАП та окремих питань булевої алгебри"
+      ],
+      "evidence": [
+        "Lecture 5, SRS 16, and Section 8 (MKR) directly train and assess Boolean algebra, basis conversion, and algebraic/graphical minimization of logic functions."
+      ]
+    },
+    {
+      "skill_id": "combinational_digital_circuit_design",
+      "skill_label": "Combinational Digital Circuit Analysis and Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Основні типи логічних елементів. Типові КЦП: шифратори, дешифратори, мультиплексори, демультиплексори, суматори і напівсуматори, пристрої контролю парності, цифрові компаратори, проектування КЦП на ПЛІС",
+        "Дослідження комбінаційних цифрових пристроїв (КЦП)"
+      ],
+      "evidence": [
+        "Lecture 6 and Lab 6 require designing, simulating, and verifying standard combinational logic circuits (encoders, decoders, mux/demux, adders, comparators, parity checkers) and PLD synthesis concepts."
+      ]
+    },
+    {
+      "skill_id": "sequential_digital_circuit_design",
+      "skill_label": "Sequential Digital Circuit Analysis and Design",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Послідовні цифрові електронні пристрої: RS-, T-, D-, JK-тригери; паралельні, послідовні, регістри зсуву; лічильники; подільники частоти; розподілювачі",
+        "Дослідження послідовних цифрових пристроїв (ПЦП)"
+      ],
+      "evidence": [
+        "Lecture 7 and Lab 7 require analyzing timing diagrams and simulating flip-flops, registers, shift registers, counters, and frequency dividers."
+      ]
+    },
+    {
+      "skill_id": "adc_and_dac_conversion_engineering",
+      "skill_label": "ADC and DAC Circuit Calculation and Modeling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Призначення та види АЦП. Пристрій вибірки і зберігання (ПВЗ). АЦП послідовного наближення (AD571), паралельно-послідовний АЦП (MAX154). ЦАП R-2R (AD7520, MAX506)",
+        "Дослідження аналого-цифрових перетворювачів (АЦП) та цифро-аналогових перетворювачів (ЦАП)",
+        "Дослідження моделі АЦП та цифрового вольтметра",
+        "Розрахунок АЦП: абсолютна, відносна похибки квантування за рівнем; крок квантування за часом"
+      ],
+      "evidence": [
+        "Lectures 8 and 14, Labs 5 and 13, MKR, and Appendix 1 (items 9-17) thoroughly train ADC/DAC parameter calculation, quantization error analysis, and modeling including an AVR ATmega32 digital voltmeter in Proteus."
+      ]
+    },
+    {
+      "skill_id": "microprocessor_and_mcu_architecture",
+      "skill_label": "Microprocessor and AVR Microcontroller Architecture and Memory Organization",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структурна та функціональна схеми типової мікропроцесорної системи керування. Модульна структура МПС. Системна шина",
+        "Структура 8-розрядного та 16-розрядного мікропроцесора (i8086). Структура ядра 8-розрядного AVR-мікроконтролера",
+        "Організація пам'яті мікропроцесорних систем (Flash, SRAM, EEPROM, стек, DMA)"
+      ],
+      "evidence": [
+        "Lectures 9-10 and Appendix 1 (items 1-8, 18-22) cover modular MPS architecture, system buses, 8-bit AVR and 16-bit i8086 structures, Flash/SRAM/EEPROM organization, stack operation, and DMA."
+      ]
+    },
+    {
+      "skill_id": "avr_assembly_programming_and_machine_code",
+      "skill_label": "AVR Assembly Programming, Addressing Modes, and Machine Code Verification",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмна модель AVR-мікроконтролерів. Способи адресації операндів. Базовий набір команд AVR. Нові команди Mega та Xmega",
+        "Дослідження команд пересилання, арифметичних, логічних, роботи з бітами, передачі керування, підпрограм в AvrStudio",
+        "сформувати теоретичний машинний код команди та розмістити його в пам'яті програм... виконати компіляцію команди у симуляторі AVR-STUDIO 4"
+      ],
+      "evidence": [
+        "Lecture 11, Labs 8-10, Appendix 1 (items 23-51), and Appendix 2 (mandatory practical exam task) train AVR assembly instruction sets, addressing modes, cycle timing, flag effects, manual machine-code encoding, and compilation in AVR Studio."
+      ]
+    },
+    {
+      "skill_id": "microcontroller_interrupts_and_timers",
+      "skill_label": "Microcontroller Interrupt Subsystems, Timers/Counters, and PWM",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Організація підсистеми переривань. Таблиця векторів переривань. Маскування та пріоритети переривань",
+        "16-розрядні таймери/лічильники AVR (Normal, CTC, Fast PWM, Phase Correct PWM, Phase and Frequency Correct PWM). Вартовий таймер"
+      ],
+      "evidence": [
+        "Lecture 12 and Appendix 1 (items 55-61) cover interrupt handling, vector tables, masking/priorities, 16-bit AVR timer/counter and PWM modes, external event counting, and watchdog timers."
+      ]
+    },
+    {
+      "skill_id": "microcontroller_gpio_and_actuator_control",
+      "skill_label": "Microcontroller Parallel I/O Ports and Actuator Control",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Порти введення/виведення мікроконтролерів сімейства AVR",
+        "Дослідження моделі пристрою керування двигуном постійного струму в пакеті PROTEUS"
+      ],
+      "evidence": [
+        "Lecture 13, Lab 12, and Appendix 1 (items 52-54) cover parallel I/O interfacing and simulating a microcontroller-based DC motor control system in Proteus."
+      ]
+    },
+    {
+      "skill_id": "microcontroller_serial_interfaces_and_networks",
+      "skill_label": "Microcontroller Serial Interfaces and Bus Networks (UART, RS-232, RS-485, SPI, I2C)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Універсальний синхронно/асинхронний програмований інтерфейс (USART/УАПП). Інтерфейс RS-232. Мікроконтролерні мережі RS-485, SPI, I2C (TWI)",
+        "Дослідження моделі модуля УАПП в пакеті PROTEUS",
+        "Дослідження моделей послідовних цифрових інтерфейсів I2C та SPI в пакеті PROTEUS"
+      ],
+      "evidence": [
+        "Lectures 13-16 and Labs 11 and 14 train configuring, timing-calculating, and simulating UART/USART, SPI, and I2C/TWI interfaces in Proteus alongside RS-232 and RS-485 hardware protocols."
+      ]
+    },
+    {
+      "skill_id": "microcontroller_special_operating_modes",
+      "skill_label": "AVR Clocking, Low-Power Modes, Reset, and Self-Programming Awareness",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тактування AVR-мікроконтролерів. Режими зниженого енергоспоживання. Скидання мікроконтролерів. Самопрограмування AVR-мікроконтролерів. Аналоговий компаратор"
+      ],
+      "evidence": [
+        "Lecture 16 and SRS 40-44 introduce AVR clocking, sleep modes, reset mechanisms, self-programming, and the internal analog comparator without a dedicated lab."
+      ]
+    },
+    {
+      "skill_id": "electronic_and_embedded_circuit_simulation",
+      "skill_label": "Electronic Circuit and Embedded Hardware Simulation (AVR Studio & Proteus)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "виконати моделювання схем ... згідно посібника, порівняти практичні результати з теоретичними",
+        "виконати моделювання в пакеті AvrStudio",
+        "виконати моделювання в пакеті PROTEUS"
+      ],
+      "evidence": [
+        "All 14 computer labs require simulating analog, pulse, digital, and microcontroller circuits/programs and systematically comparing simulated outputs against theoretical calculations."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the physical operation, static I-V characteristics, and operating regimes of semiconductor diodes, BJTs, FETs/MOSFETs, thyristors, optoelectronics, operational amplifiers, active filters, oscillators, and power supplies.",
+      "Explain pulse-shaping circuits, electronic switches, Schmitt triggers, analog comparators, multivibrators, combinational and sequential digital logic blocks, and ADC/DAC architectures.",
+      "Contrast microprocessor and microcontroller architectures (AVR Mega/Xmega and Intel 8086), system bus organization, Flash/SRAM/EEPROM memory structures, stack, DMA, interrupt vector tables, and 16-bit timer/PWM modes.",
+      "Describe serial communication standards (UART/USART, RS-232, RS-485, SPI, I2C/TWI) and special AVR operating modes (clocking, low-power sleep, reset, self-programming)."
+    ],
+    "practical_implementation": [
+      "Simulate analog, pulse, and digital circuits (transistor switches, op-amps, Schmitt triggers, comparators, pulse generators, combinational/sequential devices, ADCs/DACs) and compare simulated outputs with theoretical calculations.",
+      "Write, assemble, and debug AVR assembly instruction sequences (data transfer, arithmetic, logic, bit operations, branching, subroutines, Mega/Xmega instructions) in AVR Studio and inspect program memory before and after compilation.",
+      "Build and simulate microcontroller-based hardware models in Proteus including UART communication, a DC motor controller, an ATmega32 ADC digital voltmeter, and I2C/SPI serial interfaces."
+    ],
+    "analysis_validation": [
+      "Minimize Boolean functions algebraically and graphically and verify combinational and sequential timing diagrams.",
+      "Calculate ADC and DAC performance metrics including absolute/relative quantization error, sampling time step, transfer coefficient, and maximum output voltage.",
+      "Manually decode AVR instructions to determine operand addressing modes, byte length, execution time at a specified clock frequency, status flag impact, and exact machine code placement in program memory."
+    ],
+    "architecture_design": [
+      "Synthesize combinational logic devices using gates, multiplexers, decoders, ROM, and PLDs as well as sequential counters, registers, and frequency dividers.",
+      "Select and integrate analog front-ends, ADC/DAC stages, microcontroller peripherals, and serial bus interfaces for low-level embedded control and IoT systems."
+    ],
+    "research_and_prototyping": [
+      "Prototype and verify low-level embedded hardware-software subsystems virtually in AVR Studio and Proteus prior to physical hardware implementation."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "14 computer lab works (28 classroom hours total) spanning analog, pulse, digital electronics (Labs 1-7), AVR Studio assembly simulation (Labs 8-10), and Proteus embedded peripheral simulation (Labs 11-14)",
+      "Two-stage lab defense consisting of pre-lab admission check and electronic report defense",
+      "1 Modular Control Work covering ADC/DAC calculations and Boolean algebra",
+      "Written final examination consisting of two theoretical questions and one practical AVR machine-code encoding and AVR Studio 4 compilation task"
+    ],
+    "expected_artifacts": [
+      "Simulation results and theory-vs-experiment comparison reports for transistors/switches, op-amps, pulse triggers/comparators, pulse generators, ADCs/DACs, and combinational/sequential circuits (Labs 1-7)",
+      "AVR Studio assembly simulation projects and memory/register verification reports for basic, control-flow, and Mega/Xmega instructions (Labs 8-10)",
+      "Proteus embedded hardware simulation models and reports for UART, DC motor control, ADC digital voltmeter, and I2C/SPI interfaces (Labs 11-14)",
+      "Worked MKR calculation sheet on Boolean algebra and ADC/DAC parameters",
+      "Exam practical deliverable containing manual AVR instruction machine-code derivation and pre-/post-compilation program memory screenshots from AVR Studio 4"
+    ],
+    "implementation_tasks": [
+      "Simulate BJT/FET switches, op-amp circuits, Schmitt triggers, comparators, level shapers, and rectangular/sawtooth pulse generators (Labs 1-4)",
+      "Simulate ADC/DAC converters, combinational digital devices, and sequential digital devices (Labs 5-7)",
+      "Simulate AVR data transfer, arithmetic, logical, bit-manipulation, branching, subroutine, and Mega/Xmega instructions in AVR Studio (Labs 8-10)",
+      "Simulate a UART module, a DC motor controller, an ADC digital voltmeter, and I2C/SPI serial buses in Proteus (Labs 11-14)",
+      "Derive theoretical machine code, timing, flags, and memory layout for a given AVR instruction and verify it via compilation in AVR Studio 4 (Exam Appendix 2)"
+    ],
+    "engineering_practices": [
+      "Quantitative validation comparing simulated circuit/program measurements against analytical calculations",
+      "Low-level instruction-set verification at the register, status-flag, timing, and binary machine-code level",
+      "Virtual embedded hardware-software co-simulation in AVR Studio and Proteus",
+      "Structured pre-lab preparation, electronic technical reporting, and oral defense"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "physics_electricity_and_semiconductors",
+      "to_id": "analog_semiconductor_circuit_analysis",
+      "from_label": "Physics Fundamentals (Electricity and Magnetism)",
+      "to_label": "Analog Semiconductor Devices and Power Circuit Analysis",
+      "relation": "enables",
+      "reason": "Foundational electricity and semiconductor physics directly enable understanding p-n junctions, diodes, BJTs, FETs, and thyristors."
+    },
+    {
+      "from_id": "higher_mathematics_basics",
+      "to_id": "opamp_filters_and_oscillators",
+      "from_label": "Higher Mathematics and Special Mathematics Basics",
+      "to_label": "Operational Amplifiers, Active Filters, and Oscillators",
+      "relation": "supports",
+      "reason": "Calculus and mathematical analysis support differentiating/integrating op-amp stages, active frequency filters, and RC oscillators."
+    },
+    {
+      "from_id": "analog_semiconductor_circuit_analysis",
+      "to_id": "pulse_electronics_and_signal_shaping",
+      "from_label": "Analog Semiconductor Devices and Power Circuit Analysis",
+      "to_label": "Pulse Electronics, Electronic Switches, Comparators, and Pulse Generators",
+      "relation": "enables",
+      "reason": "Diode, transistor, and thyristor operating regimes enable analyzing electronic switches, Schmitt triggers, and pulse generators."
+    },
+    {
+      "from_id": "opamp_filters_and_oscillators",
+      "to_id": "pulse_electronics_and_signal_shaping",
+      "from_label": "Operational Amplifiers, Active Filters, and Oscillators",
+      "to_label": "Pulse Electronics, Electronic Switches, Comparators, and Pulse Generators",
+      "relation": "supports",
+      "reason": "Operational amplifiers serve as the core integrated building blocks for op-amp Schmitt triggers, analog comparators, and linear ramp generators."
+    },
+    {
+      "from_id": "boolean_algebra_and_logic_minimization",
+      "to_id": "combinational_digital_circuit_design",
+      "from_label": "Boolean Algebra and Logic Function Minimization",
+      "to_label": "Combinational Digital Circuit Analysis and Design",
+      "relation": "enables",
+      "reason": "Boolean algebra, logic bases, and minimization techniques directly enable synthesizing combinational logic circuits."
+    },
+    {
+      "from_id": "sequential_digital_circuit_design",
+      "to_id": "combinational_digital_circuit_design",
+      "from_label": "Sequential Digital Circuit Analysis and Design",
+      "to_label": "Combinational Digital Circuit Analysis and Design",
+      "relation": "extends",
+      "reason": "Sequential flip-flops, registers, and counters build upon and extend combinational logic gates with state and clock timing."
+    },
+    {
+      "from_id": "pulse_electronics_and_signal_shaping",
+      "to_id": "adc_and_dac_conversion_engineering",
+      "from_label": "Pulse Electronics, Electronic Switches, Comparators, and Pulse Generators",
+      "to_label": "ADC and DAC Circuit Calculation and Modeling",
+      "relation": "supports",
+      "reason": "Analog comparators, switches, and op-amp stages directly underpin Sample-and-Hold circuits, SAR ADCs, and R-2R DACs."
+    },
+    {
+      "from_id": "computer_architecture_basics",
+      "to_id": "microprocessor_and_mcu_architecture",
+      "from_label": "Computer Architecture Basics",
+      "to_label": "Microprocessor and AVR Microcontroller Architecture and Memory Organization",
+      "relation": "enables",
+      "reason": "Prior computer architecture knowledge enables studying 8/16-bit microprocessor/MCU structures, system buses, Flash/SRAM/EEPROM memory, and DMA."
+    },
+    {
+      "from_id": "sequential_digital_circuit_design",
+      "to_id": "microprocessor_and_mcu_architecture",
+      "from_label": "Sequential Digital Circuit Analysis and Design",
+      "to_label": "Microprocessor and AVR Microcontroller Architecture and Memory Organization",
+      "relation": "supports",
+      "reason": "Registers, counters, and synchronous digital blocks form the hardware primitives inside microprocessor and microcontroller cores."
+    },
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "avr_assembly_programming_and_machine_code",
+      "from_label": "Programming Fundamentals",
+      "to_label": "AVR Assembly Programming, Addressing Modes, and Machine Code Verification",
+      "relation": "enables",
+      "reason": "Foundational programming concepts (branching, loops, subroutines, arithmetic/logic) enable writing and analyzing AVR assembly programs."
+    },
+    {
+      "from_id": "microprocessor_and_mcu_architecture",
+      "to_id": "avr_assembly_programming_and_machine_code",
+      "from_label": "Microprocessor and AVR Microcontroller Architecture and Memory Organization",
+      "to_label": "AVR Assembly Programming, Addressing Modes, and Machine Code Verification",
+      "relation": "enables",
+      "reason": "Understanding AVR register files, program counter, and memory spaces is required to use addressing modes and encode machine instructions."
+    },
+    {
+      "from_id": "avr_assembly_programming_and_machine_code",
+      "to_id": "microcontroller_interrupts_and_timers",
+      "from_label": "AVR Assembly Programming, Addressing Modes, and Machine Code Verification",
+      "to_label": "Microcontroller Interrupt Subsystems, Timers/Counters, and PWM",
+      "relation": "enables",
+      "reason": "Low-level AVR programming and subroutine/stack handling enable configuring interrupt vectors, ISRs, and 16-bit timer/PWM peripherals."
+    },
+    {
+      "from_id": "microcontroller_interrupts_and_timers",
+      "to_id": "microcontroller_gpio_and_actuator_control",
+      "from_label": "Microcontroller Interrupt Subsystems, Timers/Counters, and PWM",
+      "to_label": "Microcontroller Parallel I/O Ports and Actuator Control",
+      "relation": "supports",
+      "reason": "Timer/PWM generation and interrupt handling support controlling physical actuators such as DC motors via microcontroller I/O ports."
+    },
+    {
+      "from_id": "computer_networks_basics",
+      "to_id": "microcontroller_serial_interfaces_and_networks",
+      "from_label": "Computer Networks Basics",
+      "to_label": "Microcontroller Serial Interfaces and Bus Networks (UART, RS-232, RS-485, SPI, I2C)",
+      "relation": "supports",
+      "reason": "Networking concepts support understanding multi-node microcontroller communication protocols including RS-232, RS-485, SPI, and I2C."
+    },
+    {
+      "from_id": "microcontroller_serial_interfaces_and_networks",
+      "to_id": "electronic_and_embedded_circuit_simulation",
+      "from_label": "Microcontroller Serial Interfaces and Bus Networks (UART, RS-232, RS-485, SPI, I2C)",
+      "to_label": "Electronic Circuit and Embedded Hardware Simulation (AVR Studio & Proteus)",
+      "relation": "culminates_in",
+      "reason": "Microcontroller peripherals, ADC voltmeters, DC motor controllers, and UART/SPI/I2C buses culminate in full embedded system simulations in Proteus (Labs 11-14)."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Operating principles and circuit analysis of semiconductor devices, operational amplifiers, active filters, oscillators, pulse circuits, and combinational/sequential digital logic.",
+      "ADC/DAC conversion architectures, quantization error mathematics, and 8/16-bit microprocessor and AVR microcontroller internal and memory architectures.",
+      "AVR instruction formats, addressing modes, interrupt systems, 16-bit timers/PWM, serial bus protocols (UART, RS-232, RS-485, SPI, I2C/TWI), and special AVR modes (clocking, sleep, reset, self-programming)."
+    ],
+    "what_student_can_build": [
+      "Simulated analog, pulse, combinational, sequential, and ADC/DAC circuits verified against theoretical calculations.",
+      "AVR assembly instruction sequences assembled, traced, and memory-verified in AVR Studio.",
+      "Simulated embedded microcontroller applications in Proteus including UART links, a DC motor controller, an ATmega32 digital voltmeter, and I2C/SPI serial buses."
+    ],
+    "what_student_can_apply": [
+      "Boolean minimization and digital synthesis techniques alongside ADC/DAC parameter and quantization error calculations.",
+      "Manual AVR machine-code encoding, clock-cycle timing analysis, and status-flag verification for low-level embedded programming.",
+      "Hardware-software simulation workflows in AVR Studio and Proteus to validate electronic and embedded designs before physical prototyping."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The course covers calculation, modeling, analysis, and synthesis of analog, pulse, and digital electronic elements and microprocessor devices for computerized and IoT information systems.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Section 1 (Description, Subject, Outcomes)",
+      "evidence_text": "Студенти познайомляться з методами розрахунку, моделювання, аналізу та синтезу електронних пристроїв для мікропроцесорних та комп'ютеризованих інформаційних систем. Предмет навчальної дисципліни: основні аналогові, імпульсні та цифрові електронні елементи та мікропроцесорні пристрої. ПРН17: напівпровідникові прилади та інтегральні мікросхеми; архітектура, система команд, периферійні засоби мікропроцесорів та мікроконтролерів."
+    },
+    {
+      "claim": "Explicit prerequisites include Higher Mathematics, Special Sections of Mathematics, Programming, Operating Systems, Theory of Algorithms, Computer Networks, Physics, computer literacy, and Computer Architecture.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Section 2 (Prerequisites and Postrequisites)",
+      "evidence_text": "Навчальна дисципліна «Електроніка та мікропроцесорна техніка» базується на навчальних дисциплінах: вища математика; спецрозділи математики; програмування; операційні системи; теорія алгоритмів; комп'ютерні мережі; фізика. Пререквізити: вміти користуватися комп'ютером, знати архітектуру обчислювальної машини."
+    },
+    {
+      "claim": "Sections 1-3 (Lectures 1-8, Labs 1-7) cover analog electronics (diodes, transistors, thyristors, optoelectronics, op-amps, filters, oscillators, power supplies), pulse electronics (switches, Schmitt triggers, comparators, pulse generators), digital electronics (Boolean minimization, combinational and sequential circuits), and ADC/DAC converters.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Sections 3 and 4 (Lectures 1-8, Labs 1-7)",
+      "evidence_text": "Розділ 1: діоди, транзистори (біполярні, польові, МДН/МОН), тиристори, оптоелектроніка, ОП, активні фільтри, RC-генератори, джерела живлення; Розділ 2: формувачі імпульсів, ключі, тригери Шмітта, компаратори, мультивібратори, ГЛЗН; Розділ 3: булева алгебра, мінімізація, КЦП (шифратори, дешифратори, мультиплексори, суматори, ПЛІС), ПЦП (тригери, регістри, лічильники), АЦП (AD571, MAX154) і ЦАП (R-2R, AD7520, MAX506)."
+    },
+    {
+      "claim": "Sections 4-5 (Lectures 9-11, Labs 8-10, Exam Appendices 1-2) cover 8/16-bit microprocessor (i8086) and AVR (Mega/Xmega) architecture, memory organization, AVR assembly instruction sets, addressing modes, manual machine-code encoding, and compilation in AVR Studio.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Sections 3, 4 (Lectures 9-11, Labs 8-10), and Appendices 1-2",
+      "evidence_text": "Лекції 9-11 та КП 8-10: модульна структура МПС, 8/16-розрядний МП (i8086), ядро AVR, пам'ять Flash/SRAM/EEPROM, стек, DMA; програмна модель AVR, способи адресації, базові та нові команди Mega/Xmega, моделювання в AvrStudio; Додаток 2: сформувати теоретичний машинний код команди AVR, визначити час виконання та прапорці, виконати компіляцію в AVR-STUDIO 4."
+    },
+    {
+      "claim": "Sections 6-8 (Lectures 12-16, Labs 11-14) cover AVR interrupts, 16-bit timers/counters and PWM, GPIO ports, DC motor control, ATmega32 ADC voltmeter, serial interfaces (UART/USART, RS-232, RS-485, SPI, I2C/TWI) simulated in Proteus, and special AVR modes.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Sections 3 and 4 (Lectures 12-16, Labs 11-14)",
+      "evidence_text": "Лекції 12-16 та КП 11-14: підсистема переривань, 16-розрядні таймери/лічильники (Normal, CTC, Fast/Phase/Frequency Correct PWM), вартовий таймер, порти введення/виведення, УАПП/USART, RS-232, RS-485, SPI, I2C (TWI), тактування, режими зниженого енергоспоживання, скидання, самопрограмування AVR; моделювання в PROTEUS модуля УАПП, пристрою керування двигуном постійного струму, АЦП та цифрового вольтметра, інтерфейсів I2C та SPI."
+    },
+    {
+      "claim": "Arduino is mentioned only in recommended non-formal Coursera resources and postrequisite course titles rather than as a required main-course tool.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Sections 2 and 7",
+      "evidence_text": "Рекомендовані онлайн-курси: 5) Coursera Interfacing with the Arduino; Постреквізити: Проектування мікропроцесорних систем на базі Arduino та Raspberry PI."
+    },
+    {
+      "claim": "Assessment comprises 14 computer labs (two-stage admission and report defense), 1 MKR on ADC/DAC calculations and Boolean algebra, and a final exam with 2 theoretical questions and 1 practical AVR Studio machine-code task.",
+      "source_type": "syllabus",
+      "source_title": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf — Sections 7, 8, 9, and Appendices 1-2",
+      "evidence_text": "Виконання та захист 14 комп'ютерних практикумів (28 балів, два етапи + електронний звіт); МКР з розрахунку АЦП, ЦАП та булевої алгебри (22 бали); екзамен (50 балів: два теоретичних питання з Додатку 1 та одне практичне завдання з компіляції команди AVR у AVR-STUDIO 4 з Додатку 2)."
+    }
+  ],
+  "confidence": "high"
+}

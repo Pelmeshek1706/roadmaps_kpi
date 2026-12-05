@@ -1,0 +1,469 @@
+{
+  "status": "ok",
+  "course_name": "Modern Operating Systems",
+  "course_profile": {
+    "one_sentence_summary": "A foundational course on operating system design, hardware-software interaction, memory management, concurrency, and systems programming using Linux, assembly, and user-space file systems.",
+    "short_summary": "This course covers the principles, architecture, and operation of modern operating systems, with practical emphasis on Linux and Unix-like environments. Students explore hardware interaction, binary program interfaces (ABI), memory management, process scheduling and synchronization, file system architectures, and network socket programming through hands-on labs involving shell scripting, assembly language, system calls, and FUSE.",
+    "discipline_positioning": [
+      "Computer Science Core",
+      "Computer Engineering",
+      "Systems Programming"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "operating_systems",
+      "domain_label": "Operating Systems",
+      "score": 0.95
+    },
+    {
+      "domain_id": "systems_programming",
+      "domain_label": "Systems Programming",
+      "score": 0.85
+    },
+    {
+      "domain_id": "computer_architecture",
+      "domain_label": "Computer Architecture",
+      "score": 0.65
+    },
+    {
+      "domain_id": "computer_networks",
+      "domain_label": "Computer Networks",
+      "score": 0.45
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 12,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Official syllabus containing complete course metadata, detailed lecture program (12 topics), computer practicum specifications (6 labs), self-study topics, and assessment criteria."
+  },
+  "discipline_tags": [
+    "Operating Systems",
+    "Systems Programming",
+    "Computer Engineering",
+    "Software Engineering",
+    "Computer Science"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "kernel_architecture",
+      "system_calls",
+      "interrupts",
+      "virtual_memory",
+      "paging_and_segmentation",
+      "process_lifecycle",
+      "concurrency",
+      "application_binary_interface",
+      "executable_formats"
+    ],
+    "methods_models": [
+      "process_scheduling_algorithms",
+      "interprocess_communication",
+      "access_control_models",
+      "queuing_theory_in_os_security"
+    ],
+    "data_modalities": [
+      "binary_executables",
+      "network_packets",
+      "filesystem_metadata",
+      "text_streams"
+    ],
+    "problem_types": [
+      "race_conditions",
+      "deadlock_prevention",
+      "memory_fragmentation",
+      "performance_optimization",
+      "system_call_overhead"
+    ],
+    "application_domains": [
+      "systems_software",
+      "infrastructure_engineering",
+      "embedded_systems"
+    ],
+    "engineering_aspects": [
+      "user_space_filesystem_implementation",
+      "socket_programming",
+      "shell_automation",
+      "low_level_debugging",
+      "version_control"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Bash",
+      "Assembly"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "FUSE",
+      "Git"
+    ],
+    "systems_platforms_explicit": [
+      "Linux",
+      "Unix",
+      "Windows",
+      "Windows NT"
+    ],
+    "technologies_inferred_strong": [
+      "C"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "GAS",
+      "NASM",
+      "x86_64"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "discrete_mathematics",
+      "skill_label": "Discrete Mathematics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп’ютерної дискретної математика"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з комп’ютерної дискретної математика"
+      ]
+    },
+    {
+      "skill_id": "data_structures_and_algorithms",
+      "skill_label": "Data Structures and Algorithms",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "алгоритмів та структур даних"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з ... алгоритмів та структур даних"
+      ]
+    },
+    {
+      "skill_id": "computer_architecture_fundamentals",
+      "skill_label": "Computer Architecture Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "основ комп’ютерних систем та мереж"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання з ... основ комп’ютерних систем та мереж"
+      ]
+    },
+    {
+      "skill_id": "procedural_programming",
+      "skill_label": "Procedural Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "підходів до програмування"
+      ],
+      "evidence": [
+        "Вивчення дисципліни спирається на базові знання ... підходів до програмування",
+        "Програмування взаємодії з операційною системою"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "linux_cli_navigation",
+      "skill_label": "Linux Command Line Operations",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові команди в Linux",
+        "оволодіти практичними навичками роботи в системі Linux"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 1. Базові команди в Linux. Оволодіти практичними навичками роботи в системі Linux, ознайомитися із структурою файлової системи, основними командами роботи з файлами."
+      ]
+    },
+    {
+      "skill_id": "shell_scripting",
+      "skill_label": "Shell Scripting and Automation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Написання shell-скриптів",
+        "оптимізації shell-скрипта на великих обсягах даних"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 2. Написання shell-скриптів. Отримати практичні навички написання скриптів командної оболонки, дослідити процес оптимізації shell-скрипта на великих обсягах даних."
+      ]
+    },
+    {
+      "skill_id": "system_calls_programming",
+      "skill_label": "POSIX / Unix System Calls Programming",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування взаємодії з операційною системою",
+        "системні виклики",
+        "довкілля розробки в Linux/Unix-подібних операційних системах"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 3. Програмування взаємодії з операційною системою ... отримати навички написання програм для Linux/Unix-подібних ОС, вивчити метод взаємодії з ОС за допомогою системних викликів."
+      ]
+    },
+    {
+      "skill_id": "assembly_language_programming",
+      "skill_label": "Assembly Language and ABI Handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Системні виклики та асемблер",
+        "Бінарний програмний інтерфейс (ABI)"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 4. Системні виклики та асемблер. Навчитися використовувати її для вирішення задач управління ОС, засвоїти навики написання програм з використанням мови програмування Асемблер.",
+        "Тема 3. Бінарний програмний інтерфейс (ABI). Мова програмування Асемблер... Регістри процесора... Стек. Угода про виклики."
+      ]
+    },
+    {
+      "skill_id": "fuse_filesystem_development",
+      "skill_label": "User-Space Filesystem Development with FUSE",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Реалізація файлової системи",
+        "бібліотека FUSE",
+        "реалізувати файлову систему у довкіллі користувача за допомогою бібліотеки FUSE"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 5. Реалізація файлової системи ... освоїти бібліотеку FUSE, засвоїти концепцію побудови файлової системи, реалізувати файлову систему у довкіллі користувача за допомогою бібліотеки FUSE."
+      ]
+    },
+    {
+      "skill_id": "bsd_socket_network_programming",
+      "skill_label": "Network Programming with BSD Sockets",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Взаємодія через мережу",
+        "інтерфейс сокетів ОС",
+        "створення клієнтських мережевих додатків"
+      ],
+      "evidence": [
+        "Комп’ютерний практикум 6. Взаємодія через мережу ... отримати навики використання сокетів для створення клієнтських мережевих додатків."
+      ]
+    },
+    {
+      "skill_id": "virtual_memory_analysis",
+      "skill_label": "Memory Management and Address Translation Analysis",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пам’ять в операційній системі",
+        "Віртуальна пам’ять",
+        "трансляція адрес у х86"
+      ],
+      "evidence": [
+        "Тема 4. Пам’ять в операційній системі. Задачі керування пам’яттю. Віртуальні та фізичні адреси... Сегментна та сторінкова організації, схеми. Фрейми. Менеджер пам’яті."
+      ]
+    },
+    {
+      "skill_id": "concurrency_and_synchronization",
+      "skill_label": "Process Concurrency and Synchronization Management",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Паралельність процесів",
+        "Синхронізація процесів",
+        "Міжпроцесна взаємодія"
+      ],
+      "evidence": [
+        "Тема 6. Процеси в операційній системі ... Паралельність процесів. Потоки процесів, їх типи, види і стани.",
+        "Тема 7. Синхронізація процесів. Реентерабельність. Алгоритми диспетчера процесів. Міжпроцесна взаємодія"
+      ]
+    },
+    {
+      "skill_id": "software_performance_optimization",
+      "skill_label": "System-Level Software Performance Optimization",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "оптимізації функціонування існуючого програмного забезпечення",
+        "Процедури пошуку проблем швидкодії програмного забезпечення"
+      ],
+      "evidence": [
+        "виявляти проблеми швидкодії та оптимізовувати роботу існуючого програмного забезпечення",
+        "Практики оптимізації програмного забезпечення."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand OS kernel architecture, privilege rings, interrupt dispatching, and hardware-software abstraction boundaries.",
+      "Explain virtual memory mechanics including paging, segmentation, page faults, and x86 address translation.",
+      "Understand concurrency concepts: multithreading, context switching, CPU scheduling algorithms, and inter-process communication hazards."
+    ],
+    "practical_implementation": [
+      "Automate data-intensive and administrative tasks using shell scripts.",
+      "Implement systems software using direct POSIX system calls.",
+      "Write low-level assembly routines adhering to system calling conventions and ABI rules.",
+      "Develop custom user-space file systems utilizing the FUSE library.",
+      "Build networked client-server applications using the BSD socket API."
+    ],
+    "analysis_validation": [
+      "Diagnose software performance bottlenecks related to I/O and operating system interaction.",
+      "Analyze process lifecycles and thread state transitions."
+    ],
+    "architecture_design": [
+      "Design user-space file system structures including file mapping, hierarchy, and metadata storage.",
+      "Design network interaction layers based on socket communication and multi-tier architectural patterns."
+    ],
+    "research_and_prototyping": [
+      "Prototype custom file system prototypes using FUSE to evaluate user-space storage abstractions."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 structured computer practicums / lab works evaluated through individual software defense and written lab reports",
+      "Version control management and remote repository submission via Git",
+      "Virtual machine execution environments configured for target operating systems"
+    ],
+    "expected_artifacts": [
+      "Shell automation scripts optimized for processing large volumes of data",
+      "Systems programs written to invoke OS system calls directly",
+      "Assembly language modules interacting with CPU registers and handling calling conventions",
+      "Functional user-space file system implementation using the FUSE library",
+      "Client network application utilizing BSD sockets",
+      "Lab reports documenting execution results and code defense"
+    ],
+    "implementation_tasks": [
+      "File management and CLI operations in Linux",
+      "Shell script data pipeline optimization",
+      "System calls invocation from programming languages",
+      "Writing low-level code in Assembly",
+      "FUSE filesystem handler implementation",
+      "Socket creation, connection, data exchange, and closure"
+    ],
+    "engineering_practices": [
+      "Version control with Git",
+      "Virtualization / Virtual Machine deployment",
+      "Command-line environment operations",
+      "System debugging and ABI compliance"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "linux_cli_navigation",
+      "to_id": "shell_scripting",
+      "from_label": "Linux Command Line Operations",
+      "to_label": "Shell Scripting and Automation",
+      "relation": "enables",
+      "reason": "Mastery of command-line tools and file structures is the direct foundation for writing automated shell scripts."
+    },
+    {
+      "from_id": "shell_scripting",
+      "to_id": "system_calls_programming",
+      "from_label": "Shell Scripting and Automation",
+      "to_label": "POSIX / Unix System Calls Programming",
+      "relation": "supports",
+      "reason": "Understanding OS interactions from the shell facilitates understanding programmatic system call interfaces."
+    },
+    {
+      "from_id": "assembly_language_programming",
+      "to_id": "system_calls_programming",
+      "from_label": "Assembly Language and ABI Handling",
+      "to_label": "POSIX / Unix System Calls Programming",
+      "relation": "supports",
+      "reason": "Understanding the Application Binary Interface (ABI) and processor registers clarifies low-level system call dispatching."
+    },
+    {
+      "from_id": "system_calls_programming",
+      "to_id": "fuse_filesystem_development",
+      "from_label": "POSIX / Unix System Calls Programming",
+      "to_label": "User-Space Filesystem Development with FUSE",
+      "relation": "culminates_in",
+      "reason": "Building a custom user-space file system applies kernel-user interface concepts and low-level system operations."
+    },
+    {
+      "from_id": "system_calls_programming",
+      "to_id": "bsd_socket_network_programming",
+      "from_label": "POSIX / Unix System Calls Programming",
+      "to_label": "Network Programming with BSD Sockets",
+      "relation": "enables",
+      "reason": "BSD sockets are exposed as file descriptors and manipulated via system calls."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How an operating system manages CPU scheduling, virtual memory translation, disk storage, and hardware interrupts",
+      "The role and structure of an ABI, calling conventions, and the boundary between user space and kernel space",
+      "The architectural differences and design principles between Unix/Linux and Windows NT systems"
+    ],
+    "what_student_can_build": [
+      "Custom file system implementations running in user space with FUSE",
+      "Client network utilities using native BSD socket interfaces",
+      "Robust shell scripts for automating operating system workflows and data manipulation",
+      "Low-level software components interacting directly with kernel system calls and assembly routines"
+    ],
+    "what_student_can_apply": [
+      "Operating system mechanics to troubleshoot software bottlenecks and optimize application resource usage",
+      "Linux command-line environment and Git workflows for systems development and server configuration"
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course covers core modern operating systems topics and principles",
+      "source_type": "syllabus",
+      "source_title": "Сучасні операційні системи - Робоча програма навчальної дисципліни",
+      "evidence_text": "Метою дисципліни є отримання студентами фундаментальних знань про принципи побудови та функціонування сучасних операційних систем, формування розуміння суті та взаємодії процесів у операційних системах у розрізі роботи прикладного програміста."
+    },
+    {
+      "claim": "Prerequisites include discrete math, DSA, and computer systems basics",
+      "source_type": "syllabus",
+      "source_title": "Сучасні операційні системи - Пререквізити та постреквізити",
+      "evidence_text": "Вивчення дисципліни спирається на базові знання з комп’ютерної дискретної математика, алгоритмів та структур даних, основ комп’ютерних систем та мереж, та підходів до програмування і засобів візуалізації інтерфейсу користувача."
+    },
+    {
+      "claim": "Lab work requires Git and virtual machine environments",
+      "source_type": "syllabus",
+      "source_title": "Методика опанування навчальної дисципліни",
+      "evidence_text": "Завдання комп’ютерних практикумів виконуються з використанням обраного редактора коду, системи контролю версій Git та при потребі віртуальної машини із відповідною операційною системою."
+    },
+    {
+      "claim": "Practical labs cover Linux, shell scripting, syscalls, assembly, FUSE, and sockets",
+      "source_type": "syllabus",
+      "source_title": "Тематика комп’ютерних практикумів/лабораторних робіт",
+      "evidence_text": "Комп’ютерний практикум 1. Базові команди в Linux... Комп’ютерний практикум 2. Написання shell-скриптів... Комп’ютерний практикум 3. Програмування взаємодії з операційною системою... Комп’ютерний практикум 4. Системні виклики та асемблер... Комп’ютерний практикум 5. Реалізація файлової системи (FUSE)... Комп’ютерний практикум 6. Взаємодія через мережу (сокети)."
+    }
+  ],
+  "confidence": "high"
+}

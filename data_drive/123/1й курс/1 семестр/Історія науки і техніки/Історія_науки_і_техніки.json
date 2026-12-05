@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "course_name": "Історія науки і техніки",
+  "discipline_tags": [
+    "History of Science",
+    "History of Technology",
+    "Scientific Revolution",
+    "Industrial Revolution",
+    "Information Age"
+  ],
+  "technology_tags_explicit": [],
+  "technology_tags_inferred": [],
+  "prerequisite_tags": [
+    "World History",
+    "History of Ukraine"
+  ],
+  "confidence": "high",
+  "evidence": [
+    "The course covers the genesis and development of world science and technology from ancient times to the present.",
+    "Specific historical topics include the Neolithic revolution, Industrial Revolution, Scientific Revolution of the 17th century, and the Information Age.",
+    "Prerequisites are explicitly stated as basic knowledge of world history, history of Ukraine, and other humanities and natural science disciplines acquired in general secondary education."
+  ]
+}

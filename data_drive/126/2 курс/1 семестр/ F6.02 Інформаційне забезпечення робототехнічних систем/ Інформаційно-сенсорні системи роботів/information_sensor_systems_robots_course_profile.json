@@ -1,0 +1,637 @@
+{
+  "status": "ok",
+  "course_name": "Information and Sensor Systems of Robots (Інформаційно-сенсорні системи роботів)",
+  "course_profile": {
+    "one_sentence_summary": "A mandatory bachelor's course covering robotic information system architectures, physical and metrological principles of robotic sensors, hands-on sensor analysis labs, and machine vision algorithms for feature extraction and pattern recognition.",
+    "short_summary": "This core undergraduate course introduces the technologies, methods, and tools used to design and apply modern information and sensor systems in robotics. The lecture curriculum spans three sections: fundamentals and architectures of robotic information systems, typical robotic sensors (metrology, rangefinders, triangulation/trilateration, inductive, capacitive, Hall effect, MEMS accelerometers, tactile, force-torque, ultrasonic, infrared, optical, laser, cameras, and acoustic sensors), and machine vision systems (image preprocessing, SIFT/SURF/ORB feature extraction, image matching, and deep learning for classification and segmentation). Eight practical classes focus on analyzing individual hardware sensors (including ultrasonic, photoresistor, gas, HC-SR501 PIR, soil moisture, force-torque, IR receiver, and Hall effect sensors), supplemented by independent study on sensor signal filtering, system reliability, human-machine sensory interfaces, and sensor fusion.",
+    "discipline_positioning": [
+      "Mandatory bachelor's core course for the Information Systems and Technologies specialty under the Information Support of Robotic Systems educational program",
+      "Foundational robotics perception course building on mathematics, physics, and programming, and preparing students for Robotic Systems and Complexes as well as Computer Electronics and Microprocessor Systems"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "robotics",
+      "domain_label": "Robotics",
+      "score": 0.95
+    },
+    {
+      "domain_id": "computer_vision",
+      "domain_label": "Computer Vision",
+      "score": 0.65
+    },
+    {
+      "domain_id": "signal_processing",
+      "domain_label": "Signal Processing",
+      "score": 0.5
+    },
+    {
+      "domain_id": "machine_learning",
+      "domain_label": "Machine Learning",
+      "score": 0.25
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 8,
+    "lectures_used_count": 16,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analysis is based on a complete 10-page official university syllabus detailing 16 lecture topics, 8 practical lab titles and objectives, 12 independent study items, and assessment policies. Detailed lab procedures, hardware/microcontroller kits, software environments, and lecture slide decks are not included in the document, so technical stack specifics and implementation mastery levels are assessed conservatively."
+  },
+  "discipline_tags": [
+    "Robotics",
+    "Sensor Systems",
+    "Computer Vision",
+    "Signal Processing",
+    "Instrumentation and Metrology",
+    "Information Systems and Technologies",
+    "Pattern Recognition"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "robotic information systems",
+      "robot classification and manipulators",
+      "mobile robotic platforms",
+      "sensor metrology and calibration",
+      "accuracy, sensitivity, and dynamic range",
+      "triangulation and trilateration",
+      "MEMS accelerometers",
+      "tactile and force-torque sensing",
+      "RGB, depth, stereo, and infrared cameras",
+      "sensor fusion",
+      "human-machine sensory interfaces",
+      "sensor system fault tolerance"
+    ],
+    "methods_models": [
+      "optical and ultrasonic rangefinding",
+      "GPS localization",
+      "sensor signal filtering",
+      "image preprocessing and normalization",
+      "image binarization and contour extraction",
+      "keypoint detection and feature descriptors (SIFT, SURF, ORB)",
+      "correlation-based image matching",
+      "neural networks and deep learning for classification and segmentation"
+    ],
+    "data_modalities": [
+      "analog and digital sensor signals",
+      "2D RGB and infrared images",
+      "depth and stereo vision data",
+      "acoustic signals",
+      "force, pressure, and inertial measurements"
+    ],
+    "problem_types": [
+      "distance measurement and localization",
+      "motion, position, and velocity estimation",
+      "environmental and proximity sensing",
+      "sensor characterization and operational analysis",
+      "visual feature extraction and image matching",
+      "visual pattern classification and segmentation"
+    ],
+    "application_domains": [
+      "robotic manipulators",
+      "mobile robotics and navigation",
+      "industrial automation",
+      "human-robot interaction and Industry 5.0",
+      "environmental monitoring"
+    ],
+    "engineering_aspects": [
+      "hardware-software component integration",
+      "sensor selection and calibration",
+      "system scalability and reliability",
+      "signal noise filtering",
+      "technical lab reporting"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": [
+      "Arduino",
+      "ROS2",
+      "Embedded C",
+      "MATLAB",
+      "Simulink",
+      "Stateflow"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_basics",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Програмування"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Programming as a foundational prerequisite discipline for this course."
+      ]
+    },
+    {
+      "skill_id": "physics_fundamentals",
+      "skill_label": "Physics Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фізика"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Physics as a prerequisite discipline, underpinning the physical principles of inductive, capacitive, Hall, optical, acoustic, and mechanical sensors."
+      ]
+    },
+    {
+      "skill_id": "applied_mathematics_basics",
+      "skill_label": "Applied Mathematics Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Спеціальні розділи математики"
+      ],
+      "evidence": [
+        "Section 2 explicitly lists Special Chapters of Mathematics as a prerequisite discipline supporting localization, signal filtering, and image processing algorithms."
+      ]
+    },
+    {
+      "skill_id": "geometry_and_trigonometry",
+      "skill_label": "Geometry and Trigonometry",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Методи тріангуляції та трилатерації"
+      ],
+      "evidence": [
+        "Lecture 6 covers triangulation, trilateration, and spatial localization methods, which rely on geometric and trigonometric calculations."
+      ]
+    },
+    {
+      "skill_id": "python_basics",
+      "skill_label": "Python Basics",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [
+        "сучасні бібліотеки Python"
+      ],
+      "evidence": [
+        "Lecture 16 introduces modern Python libraries for pattern recognition and supplementary textbook D5 presents fundamental robotics and vision algorithms in Python."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "robotic_information_systems_architecture",
+      "skill_label": "Robotic Information Systems Architecture",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Принципи побудови роботизованих інформаційних систем",
+        "Класифікація інформаційних пристроїв та систем",
+        "Типи, класифікація та складові роботів"
+      ],
+      "evidence": [
+        "Lectures 1-4 and program outcomes ПРН13 and ПРН20 cover robot classifications, hardware-software architecture, scalability, reliability, and requirements specification for robotic information systems."
+      ]
+    },
+    {
+      "skill_id": "sensor_metrology_and_calibration",
+      "skill_label": "Sensor Characteristics, Metrology, and Calibration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Характеристики датчиків",
+        "точність, чутливість, динамічний діапазон, похибки; калібрування та метрологічні аспекти"
+      ],
+      "evidence": [
+        "Lecture 5 directly addresses sensor accuracy, sensitivity, dynamic range, measurement errors, calibration, and metrological evaluation."
+      ]
+    },
+    {
+      "skill_id": "rangefinding_and_localization",
+      "skill_label": "Rangefinding, Triangulation, and Trilateration",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Далекоміри. Методи тріангуляції та трилатерації",
+        "GPS, методи локалізації"
+      ],
+      "evidence": [
+        "Lecture 6 covers distance determination principles, optical and ultrasonic rangefinders, GPS, triangulation, trilateration, and localization methods."
+      ]
+    },
+    {
+      "skill_id": "proximity_and_electromagnetic_sensing",
+      "skill_label": "Inductive, Capacitive, and Hall Effect Sensing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Індуктивні та ємнісні датчики",
+        "Датчик Холла"
+      ],
+      "evidence": [
+        "Lectures 7 and 8 explain inductive, capacitive, and magnetic Hall sensors, reinforced by Practical Class 8 dedicated to Hall effect sensor analysis."
+      ]
+    },
+    {
+      "skill_id": "inertial_and_kinematic_sensing",
+      "skill_label": "Accelerometer and Position/Velocity Sensing",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "МЕМЅ-акселерометри",
+        "визначення положення й швидкості",
+        "Датчики положення, переміщення та швидкості"
+      ],
+      "evidence": [
+        "Lecture 8 and Independent Study Topic 7 cover MEMS accelerometers and sensors for position, displacement, and velocity estimation."
+      ]
+    },
+    {
+      "skill_id": "tactile_and_force_torque_sensing",
+      "skill_label": "Tactile and Force-Torque Sensing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тактильні та силомоментні датчики",
+        "Силомоментний датчик"
+      ],
+      "evidence": [
+        "Lecture 9 examines force/pressure measurement and tactile matrices for robotic manipulators, paired with Practical Class 6 on force-torque sensor analysis."
+      ]
+    },
+    {
+      "skill_id": "optical_ir_and_ultrasonic_sensing",
+      "skill_label": "Ultrasonic, Infrared, Optical, and Laser Sensing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Ультразвукові, інфрачервоні, оптичні та лазерні датчики",
+        "Ультразвуковий датчик",
+        "Фоторезистор",
+        "Інфрачервоний датчик руху (HC-SR501)",
+        "Інфрачервоні пульти та приймачі"
+      ],
+      "evidence": [
+        "Lecture 10 covers ultrasonic, IR, optical, and laser sensors, and Practical Classes 1, 2, 4, and 7 analyze ultrasonic sensors, photoresistors, HC-SR501 PIR motion sensors, and IR receivers."
+      ]
+    },
+    {
+      "skill_id": "environmental_sensor_analysis",
+      "skill_label": "Environmental Sensor Analysis (Gas and Soil Moisture)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Датчик газу",
+        "Датчик вологості ґрунту"
+      ],
+      "evidence": [
+        "Practical Classes 3 and 5 are dedicated to analyzing the operation of gas sensors and soil moisture sensors."
+      ]
+    },
+    {
+      "skill_id": "acoustic_sensing_fundamentals",
+      "skill_label": "Acoustic Sensing (Microphones and Hydrophones)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Звукові датчики, мікрофони та гідрофони"
+      ],
+      "evidence": [
+        "Lecture 12 covers operating principles, robotic/industrial applications, and signal analysis for sound sensors, microphones, and hydrophones."
+      ]
+    },
+    {
+      "skill_id": "robot_camera_systems",
+      "skill_label": "Robot Camera Systems (RGB, Depth, Stereo, Infrared)",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Камери",
+        "типи камер (RGB, глибинні, стерео); інфрачервоні камери"
+      ],
+      "evidence": [
+        "Lecture 11 introduces RGB, depth, stereo, and infrared cameras, their characteristics, and integration with machine vision algorithms."
+      ]
+    },
+    {
+      "skill_id": "sensor_signal_processing_and_filtering",
+      "skill_label": "Sensor Signal Filtering and Processing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Застосовувати методи, засоби та алгоритми обробки сигналів та зображень",
+        "Вивчення методів фільтрації та обробки сигналів із сенсорів"
+      ],
+      "evidence": [
+        "Program outcome ПРН21, Lecture 12, and Independent Study Topic 5 (8 hours) focus on methods and algorithms for filtering and processing signals acquired from sensors."
+      ]
+    },
+    {
+      "skill_id": "image_preprocessing_and_contour_extraction",
+      "skill_label": "Image Preprocessing, Filtering, and Contour Extraction",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми обробки інформації в СТЗ",
+        "попередня обробка зображень; фільтрація; нормалізація; виділення контурів і областей",
+        "фільтрація, бінаризація, контури"
+      ],
+      "evidence": [
+        "Lecture 13 and Independent Study Topic 6 cover image preprocessing, filtering, normalization, binarization, and contour/region extraction in machine vision systems."
+      ]
+    },
+    {
+      "skill_id": "visual_feature_extraction_and_matching",
+      "skill_label": "Visual Feature Extraction (SIFT, SURF, ORB) and Image Matching",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Алгоритми вилучення ознак",
+        "дескриптори ознак (SIFT, SURF, ORB)",
+        "Алгоритми перевірки відповідності зображень"
+      ],
+      "evidence": [
+        "Lectures 14 and 15 cover keypoint detection, SIFT/SURF/ORB descriptors for navigation, correlation methods, feature matching, and image similarity analysis."
+      ]
+    },
+    {
+      "skill_id": "deep_learning_pattern_recognition",
+      "skill_label": "Machine Learning and Deep Learning for Visual Pattern Recognition",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Машинне навчання для розпізнавання образів",
+        "нейронні мережі; глибинне навчання; застосування для класифікації та сегментації; сучасні бібліотеки Python"
+      ],
+      "evidence": [
+        "Lecture 16 introduces neural networks, deep learning for image classification and segmentation, and modern Python libraries as a conceptual lecture unit."
+      ]
+    },
+    {
+      "skill_id": "sensor_integration_and_fusion",
+      "skill_label": "Sensor Integration, Fault Tolerance, and Sensor Fusion",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Інтеграція сенсорів у робототехнічні системи",
+        "Надійність і відмовостійкість сенсорних систем",
+        "Сенсорне злиття даних (Sensor Fusion) в робототехніці"
+      ],
+      "evidence": [
+        "Independent Study Topics 8, 11, and 12 (12 hours total) address integrating sensors into robotic systems, sensor system reliability/fault tolerance, and sensor fusion."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the structure, classification, scalability, and hardware-software interaction principles of robotic information and sensor systems.",
+      "Describe metrological sensor characteristics (accuracy, sensitivity, dynamic range, errors, calibration) and physical operating principles across proximity, magnetic, inertial, tactile, force-torque, optical, ultrasonic, laser, camera, and acoustic sensors.",
+      "Explain distance measurement and localization techniques using rangefinders, GPS, triangulation, and trilateration.",
+      "Describe machine vision pipelines including image preprocessing, binarization, contour extraction, SIFT/SURF/ORB descriptors, correlation-based image matching, and deep learning classification/segmentation.",
+      "Explain foundational concepts of sensor fusion, sensor system reliability and fault tolerance, and human-robot sensory interfaces."
+    ],
+    "practical_implementation": [
+      "Investigate and operate common robotic and environmental sensors in guided practicums, including ultrasonic, photoresistor, gas, HC-SR501 PIR motion, soil moisture, force-torque, infrared remote/receiver, and Hall effect sensors.",
+      "Apply signal filtering and image preprocessing methods to extract meaningful sensory and visual features."
+    ],
+    "analysis_validation": [
+      "Analyze the operating behavior, advantages, and limitations of distinct sensor types under specific robotic and industrial conditions.",
+      "Evaluate sensor measurements with respect to accuracy, sensitivity, dynamic range, and calibration errors.",
+      "Assess image similarity and differences through feature matching and correlation analysis."
+    ],
+    "architecture_design": [
+      "Determine structural requirements and select appropriate hardware and software sensor components for robotic manipulators and mobile platforms.",
+      "Plan sensor integration into robotic control and navigation architectures accounting for reliability and fault tolerance."
+    ],
+    "research_and_prototyping": [
+      "Explore emerging paradigms in robotic perception including multi-sensor data fusion and human-machine sensory interaction in Industry 5.0 contexts."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Eight guided computer practicums focused on individual sensor analysis (14 hours total)",
+      "Two-stage lab evaluation consisting of report verification for formatting and task compliance followed by an oral defense interview"
+    ],
+    "expected_artifacts": [
+      "Written lab reports for each of the eight sensor practicums",
+      "Two written modular control work (MKR) assessments with individualized theoretical tasks (three questions per part)"
+    ],
+    "implementation_tasks": [
+      "Analyze ultrasonic sensor operation (Practical Class 1)",
+      "Analyze photoresistor operation (Practical Class 2)",
+      "Analyze gas sensor operation (Practical Class 3)",
+      "Analyze infrared motion sensor HC-SR501 operation (Practical Class 4)",
+      "Analyze soil moisture sensor operation (Practical Class 5)",
+      "Analyze force-torque sensor operation (Practical Class 6)",
+      "Analyze infrared remotes and receivers operation (Practical Class 7)",
+      "Analyze Hall effect sensor operation (Practical Class 8)"
+    ],
+    "engineering_practices": [
+      "Sensor operational analysis and characterization",
+      "Structured technical reporting and oral defense of engineering findings",
+      "Component selection and hardware-software requirement analysis for robotic systems"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "physics_fundamentals",
+      "to_id": "proximity_and_electromagnetic_sensing",
+      "from_label": "Physics Fundamentals",
+      "to_label": "Inductive, Capacitive, and Hall Effect Sensing",
+      "relation": "supports",
+      "reason": "Electromagnetic physics principles underpin the operating mechanisms of inductive, capacitive, and Hall effect sensors."
+    },
+    {
+      "from_id": "physics_fundamentals",
+      "to_id": "optical_ir_and_ultrasonic_sensing",
+      "from_label": "Physics Fundamentals",
+      "to_label": "Ultrasonic, Infrared, Optical, and Laser Sensing",
+      "relation": "supports",
+      "reason": "Acoustics and optics fundamentals support understanding ultrasonic, infrared, photoresistor, optical, and laser sensors."
+    },
+    {
+      "from_id": "physics_fundamentals",
+      "to_id": "tactile_and_force_torque_sensing",
+      "from_label": "Physics Fundamentals",
+      "to_label": "Tactile and Force-Torque Sensing",
+      "relation": "supports",
+      "reason": "Mechanics fundamentals support force, torque, and pressure measurement principles in tactile and force-torque sensors."
+    },
+    {
+      "from_id": "geometry_and_trigonometry",
+      "to_id": "rangefinding_and_localization",
+      "from_label": "Geometry and Trigonometry",
+      "to_label": "Rangefinding, Triangulation, and Trilateration",
+      "relation": "enables",
+      "reason": "Geometric and trigonometric principles directly enable triangulation, trilateration, and distance-based robot localization."
+    },
+    {
+      "from_id": "applied_mathematics_basics",
+      "to_id": "sensor_signal_processing_and_filtering",
+      "from_label": "Applied Mathematics Fundamentals",
+      "to_label": "Sensor Signal Filtering and Processing",
+      "relation": "supports",
+      "reason": "Mathematical foundations support filtering and signal processing algorithms applied to raw sensor outputs."
+    },
+    {
+      "from_id": "sensor_metrology_and_calibration",
+      "to_id": "sensor_signal_processing_and_filtering",
+      "from_label": "Sensor Characteristics, Metrology, and Calibration",
+      "to_label": "Sensor Signal Filtering and Processing",
+      "relation": "supports",
+      "reason": "Understanding sensor errors, sensitivity, and dynamic range guides how sensor signals are calibrated and filtered."
+    },
+    {
+      "from_id": "robot_camera_systems",
+      "to_id": "image_preprocessing_and_contour_extraction",
+      "from_label": "Robot Camera Systems (RGB, Depth, Stereo, Infrared)",
+      "to_label": "Image Preprocessing, Filtering, and Contour Extraction",
+      "relation": "enables",
+      "reason": "Camera characteristics and imaging modalities provide the input data processed by machine vision filtering and contour extraction algorithms."
+    },
+    {
+      "from_id": "image_preprocessing_and_contour_extraction",
+      "to_id": "visual_feature_extraction_and_matching",
+      "from_label": "Image Preprocessing, Filtering, and Contour Extraction",
+      "to_label": "Visual Feature Extraction (SIFT, SURF, ORB) and Image Matching",
+      "relation": "enables",
+      "reason": "Image filtering, normalization, and region extraction prepare visual inputs for keypoint detection, SIFT/SURF/ORB descriptors, and image matching."
+    },
+    {
+      "from_id": "image_preprocessing_and_contour_extraction",
+      "to_id": "deep_learning_pattern_recognition",
+      "from_label": "Image Preprocessing, Filtering, and Contour Extraction",
+      "to_label": "Machine Learning and Deep Learning for Visual Pattern Recognition",
+      "relation": "supports",
+      "reason": "Classical image preprocessing provides foundational representation concepts leading into neural network classification and segmentation."
+    },
+    {
+      "from_id": "programming_basics",
+      "to_id": "deep_learning_pattern_recognition",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Machine Learning and Deep Learning for Visual Pattern Recognition",
+      "relation": "supports",
+      "reason": "General programming proficiency supports understanding software pipelines and Python libraries for visual pattern recognition."
+    },
+    {
+      "from_id": "robotic_information_systems_architecture",
+      "to_id": "sensor_integration_and_fusion",
+      "from_label": "Robotic Information Systems Architecture",
+      "to_label": "Sensor Integration, Fault Tolerance, and Sensor Fusion",
+      "relation": "supports",
+      "reason": "Architectural principles of hardware-software interaction and reliability frame multi-sensor integration and sensor fusion."
+    },
+    {
+      "from_id": "sensor_signal_processing_and_filtering",
+      "to_id": "sensor_integration_and_fusion",
+      "from_label": "Sensor Signal Filtering and Processing",
+      "to_label": "Sensor Integration, Fault Tolerance, and Sensor Fusion",
+      "relation": "enables",
+      "reason": "Filtering and conditioning individual sensor streams enables combining heterogeneous measurements via sensor fusion."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How robotic information and sensor systems are structured, classified, and integrated across hardware and software modules.",
+      "How physical, optical, magnetic, inertial, tactile, force-torque, acoustic, and camera sensors operate, including their metrological characteristics, trade-offs, and calibration needs.",
+      "Core machine vision concepts including image preprocessing, SIFT/SURF/ORB feature extraction, image matching, neural network pattern recognition, and multi-sensor fusion."
+    ],
+    "what_student_can_build": [
+      "Structured requirements and component specifications for the sensory subsystem of a robotic manipulator or mobile platform.",
+      "Analytical test evaluations and technical reports documenting the behavior of common robotic and environmental sensors."
+    ],
+    "what_student_can_apply": [
+      "Selection criteria based on accuracy, sensitivity, dynamic range, and operating environment to choose sensors for robotic and industrial tasks.",
+      "Triangulation/trilateration principles, sensor signal filtering, and foundational machine vision techniques for robot localization and perception."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course identity, mandatory status, and scope covering technologies, methods, and tools for robotic information-sensor systems.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Силабус освітнього компонента «Інформаційно-сенсорні системи роботів»... Статус дисципліни: Обов'язкова (нормативна)... Предмет навчальної дисципліни технології, методи, засоби розробки та застосування сучасних інформаційно-сенсорних систем роботів."
+    },
+    {
+      "claim": "Explicit prerequisites and downstream postrequisites within the robotics curriculum.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Курс кредитного модуля базується на таких дисциплінах: «Спеціальні розділи математики», «Фізика», «Програмування». Цей курс забезпечує засвоєння студентами наступних дисциплін: «Робототехнічні системи та комплекси», «Комп'ютерна електроніка та мікропроцесорні системи»."
+    },
+    {
+      "claim": "Theoretical curriculum covers robotic IS architectures, diverse sensor modalities, and machine vision systems across 16 lectures.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Розділ 1. Інформаційні пристрої та системи (Теми 1.1-1.4); Розділ 2. Типові засоби ІС в робототехніці (Теми 2.1-2.8: характеристики датчиків, далекоміри, тріангуляція/трилатерація, індуктивні/ємнісні, Холла, акселерометри, тактильні/силомоментні, ультразвукові/ІЧ/оптичні/лазерні, камери, звукові); Розділ 3. Системи технічного зору (Теми 3.1-3.4: обробка зображень, SIFT/SURF/ORB, зіставлення, машинне навчання, бібліотеки Python)."
+    },
+    {
+      "claim": "Practical curriculum consists of 8 sensor analysis labs with two-stage report verification and oral defense.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Практичні заняття №1-8: Ультразвуковий датчик, Фоторезистор, Датчик газу, Інфрачервоний датчик руху (HC-SR501), Датчик вологості ґрунту, Силомоментний датчик, Інфрачервоні пульти та приймачі, Датчик Холла... завдання комп'ютерних практикумів захищаються у два етапи: перевірка звіту... захист завдання."
+    },
+    {
+      "claim": "Independent study covers sensor signal filtering, computer vision basics, sensor integration, fault tolerance, human-robot interaction, and sensor fusion.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Самостійна робота студента: Вивчення методів фільтрації та обробки сигналів із сенсорів (8 год); Основи комп'ютерного зору у робототехніці: фільтрація, бінаризація, контури; Датчики положення, переміщення та швидкості; Інтеграція сенсорів у робототехнічні системи; Індустрія 5.0; Людино-машинна взаємодія та сенсорні інтерфейси; Надійність і відмовостійкість сенсорних систем; Сенсорне злиття даних (Sensor Fusion)."
+    },
+    {
+      "claim": "Python is explicitly referenced in machine vision lectures and literature, while Arduino, ROS2, Embedded C, MATLAB, Simulink, and Stateflow appear only in optional external course recommendations.",
+      "source_type": "syllabus",
+      "source_title": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+      "evidence_text": "Тема 3.4: сучасні бібліотеки Python; Д5: Corke P. Robotics, Vision and Control. Fundamental Algorithms in Python... Рекомендовані онлайн-курси: Udemy (Arduino, ROS2, Microcontroller Embedded C Programming); MATLAB Academy (MATLAB, Simulink Onramp, Stateflow Onramp)."
+    }
+  ],
+  "confidence": "medium"
+}

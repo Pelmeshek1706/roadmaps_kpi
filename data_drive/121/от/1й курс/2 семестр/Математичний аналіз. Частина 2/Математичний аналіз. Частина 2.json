@@ -1,0 +1,280 @@
+{
+  "status": "ok",
+  "course_name": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
+  "course_profile": {
+    "one_sentence_summary": "Second-semester calculus course on definite integrals and their applications, differential calculus and extrema of functions of several variables, double and triple integrals, and numeric, power and Taylor series.",
+    "short_summary": "The course revisits indefinite integration, then covers the definite integral (Newton-Leibniz formula, areas, volumes, arc length, surface area), functions of several variables (partial derivatives, total differential, tangent plane, Taylor formula, local and conditional extrema), double and triple integrals with polar, cylindrical and spherical coordinates, numeric series and convergence tests, alternating series, power series and Taylor/Maclaurin expansions. Improper integrals and Fourier series are self-study topics. NOTE: the syllabus is issued for the ФІОТ F2 programme 'Інженерія програмного забезпечення інформаційних систем' (ІП stream) and is used as a substitute for the ІМ stream.",
+    "discipline_positioning": [
+      "Continuation of 'Mathematical Analysis. Part 1' in the first year of an F2 bachelor programme at ФІОТ",
+      "Prerequisite for probability theory and later quantitative courses"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "low",
+      "research_orientation": "low",
+      "software_engineering_orientation": "low"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "calculus", "domain_label": "Calculus / Mathematical Analysis", "score": 0.95 },
+    { "domain_id": "applied_mathematics", "domain_label": "Applied Mathematics", "score": 0.4 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: 2025/26 syllabus of the Department of Mathematical Analysis and Probability Theory for F2 OP 'Інженерія програмного забезпечення інформаційних систем' (ІП stream), not the ІМ stream. Same department and course title; ІМ content may differ slightly (e.g. indefinite integrals are already covered in the ІМ Part 1). Postrequisites listed in the document belong to the ІП programme and were not used."
+  },
+  "discipline_tags": [
+    "Mathematical Analysis",
+    "Calculus",
+    "Integral Calculus",
+    "Multivariable Calculus",
+    "Series"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "definite integral",
+      "Newton-Leibniz formula",
+      "functions of several variables",
+      "partial derivatives",
+      "total differential",
+      "tangent plane and normal",
+      "local and conditional extrema",
+      "double and triple integrals",
+      "numeric series convergence",
+      "alternating series",
+      "power series and radius of convergence",
+      "Taylor and Maclaurin series",
+      "improper integrals",
+      "Fourier series"
+    ],
+    "methods_models": [
+      "integration by substitution and by parts",
+      "change of variables to polar, cylindrical and spherical coordinates",
+      "comparison, ratio and root convergence tests",
+      "Leibniz test",
+      "Lagrange conditional extremum"
+    ],
+    "data_modalities": [],
+    "problem_types": [
+      "area, volume, arc length and surface area computation",
+      "optimization of functions of two variables",
+      "series convergence analysis",
+      "approximate calculations with power series"
+    ],
+    "application_domains": [
+      "engineering calculations",
+      "error estimation"
+    ],
+    "engineering_aspects": []
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Moodle (tests)"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "differential_calculus_single_variable",
+      "skill_label": "Differential calculus of one-variable functions",
+      "min_level_required": 3,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["базується на знаннях, отриманих при вивченні кредитного модуля «Математичний аналіз. Частина 1»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "indefinite_integration",
+      "skill_label": "Indefinite integration",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Definite integrals are computed via antiderivatives; in the ІМ stream indefinite integration is taught in Part 1"]
+    },
+    {
+      "skill_id": "limits_and_continuity",
+      "skill_label": "Limits and continuity",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["Limits of functions of several variables and series convergence build on limit theory"]
+    },
+    {
+      "skill_id": "analytic_geometry",
+      "skill_label": "Analytic geometry of lines, planes and surfaces",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Tangent planes, volumes of solids and coordinate system changes use analytic geometry"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "definite_integration_applications",
+      "skill_label": "Definite integrals and their applications (areas, volumes, arc length, surface area)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Формула Ньютона-Лейбніца", "Застосування визначеного інтеграла до обчислення площ плоских фігур та об’ємів тіл"],
+      "evidence": ["Lectures 4-5", "Practicals 4-5"]
+    },
+    {
+      "skill_id": "indefinite_integration",
+      "skill_label": "Indefinite integration techniques",
+      "result_level": 3,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Методи інтегрування невизначеного інтеграла", "Інтегрування раціональних функцій"],
+      "evidence": ["Lectures 1-3", "Practicals 1-3"]
+    },
+    {
+      "skill_id": "multivariable_differential_calculus",
+      "skill_label": "Differential calculus of several variables: partial derivatives, total differential, tangent plane, Taylor formula",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Частинні похідні функції багатьох змінних", "Повний диференціал функції", "Дотична площина і нормаль до поверхні"],
+      "evidence": ["Lectures 6-7", "Practicals 7-8"]
+    },
+    {
+      "skill_id": "multivariable_optimization",
+      "skill_label": "Local, global and conditional extrema of functions of two variables",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Локальні екстремуми функції двох змінних", "Найбільше та найменше значення функції в області", "Умовний екстремум"],
+      "evidence": ["Lecture 8", "Practical 9"]
+    },
+    {
+      "skill_id": "multiple_integrals",
+      "skill_label": "Double and triple integrals with change to polar, cylindrical and spherical coordinates",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Подвійний інтеграл", "Потрійний інтеграл", "перехід до циліндричної та сферичної систем координат"],
+      "evidence": ["Lectures 9-11", "Practicals 10-11"]
+    },
+    {
+      "skill_id": "numeric_series_convergence",
+      "skill_label": "Numeric series and convergence tests, absolute and conditional convergence",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Числові ряди", "достатні ознаки збіжності", "Знакозмінні числові ряди"],
+      "evidence": ["Lectures 12-14", "Practicals 13-14"]
+    },
+    {
+      "skill_id": "taylor_series_approximation",
+      "skill_label": "Power series, Taylor/Maclaurin expansions and approximate calculations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Степеневі ряди", "Ряди Тейлора та Маклорена", "Застосування степеневих рядів до наближених обчислень"],
+      "evidence": ["Lectures 14-15", "Practical 15"]
+    },
+    {
+      "skill_id": "fourier_series_basics",
+      "skill_label": "Trigonometric Fourier series (self-study)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Ряди Фур’є", "Теорема Діріхле"],
+      "evidence": ["Self-study topics"]
+    },
+    {
+      "skill_id": "improper_integrals",
+      "skill_label": "Improper integrals of the first and second kind (self-study)",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": ["Невласні інтеграли І та ІІ роду"],
+      "evidence": ["Self-study topics"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the definite integral as a limit of integral sums and its geometric meaning",
+      "Explain partial derivatives, differentiability and extrema of functions of several variables",
+      "State convergence tests for numeric and power series"
+    ],
+    "practical_implementation": [
+      "Compute areas, volumes, arc lengths and surface areas with definite integrals",
+      "Find extrema and conditional extrema of functions of two variables",
+      "Evaluate double and triple integrals using suitable coordinate systems",
+      "Expand functions into Taylor and Maclaurin series"
+    ],
+    "analysis_validation": [
+      "Determine convergence of numeric series and the radius of convergence of power series",
+      "Estimate calculation errors with the total differential"
+    ],
+    "architecture_design": [],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Problem-solving practical sessions",
+      "Two modular tests",
+      "Moodle tests",
+      "Exam"
+    ],
+    "expected_artifacts": [
+      "Typical calculation assignment on integral calculus, multivariable calculus and series"
+    ],
+    "implementation_tasks": [
+      "Definite integral applications",
+      "Extrema of functions of two variables",
+      "Multiple integrals",
+      "Series analysis"
+    ],
+    "engineering_practices": []
+  },
+  "curricular_relations": [
+    { "from_id": "indefinite_integration", "to_id": "definite_integration_applications", "from_label": "Indefinite integration", "to_label": "Definite integrals", "relation": "enables", "reason": "Newton-Leibniz formula uses antiderivatives" },
+    { "from_id": "multivariable_differential_calculus", "to_id": "multivariable_optimization", "from_label": "Multivariable differential calculus", "to_label": "Multivariable optimization", "relation": "enables", "reason": "Extrema conditions use partial derivatives" },
+    { "from_id": "definite_integration_applications", "to_id": "multiple_integrals", "from_label": "Definite integrals", "to_label": "Multiple integrals", "relation": "extends", "reason": "Double and triple integrals generalize the definite integral" },
+    { "from_id": "numeric_series_convergence", "to_id": "taylor_series_approximation", "from_label": "Numeric series", "to_label": "Power and Taylor series", "relation": "enables", "reason": "Power series convergence is analysed with numeric series tests" },
+    { "from_id": "taylor_series_approximation", "to_id": "fourier_series_basics", "from_label": "Power and Taylor series", "to_label": "Fourier series", "relation": "extends", "reason": "Fourier series are another functional series expansion" },
+    { "from_id": "definite_integration_applications", "to_id": "improper_integrals", "from_label": "Definite integrals", "to_label": "Improper integrals", "relation": "extends", "reason": "Improper integrals extend definite integrals to infinite limits or unbounded functions" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Integral calculus of one variable and calculus of several variables",
+      "Convergence of numeric and power series"
+    ],
+    "what_student_can_build": [
+      "Analytical solutions for geometric measures and two-variable optimization problems"
+    ],
+    "what_student_can_apply": [
+      "Multiple integrals and series expansions in probability theory and engineering calculations"
+    ]
+  },
+  "evidence": [
+    { "claim": "Part 1 is a prerequisite", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "базується на знаннях, отриманих при вивченні кредитного модуля «Математичний аналіз. Частина 1»" },
+    { "claim": "Syllabus is issued for the ІП programme", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "Освітня програма «Інженерія програмного забезпечення інформаційних систем»" },
+    { "claim": "Multiple integrals are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "Заміна змінних у потрійному інтегралі: перехід до циліндричної та сферичної систем координат" },
+    { "claim": "Series are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "Ряди Тейлора та Маклорена. ... Застосування степеневих рядів до наближених обчислень" }
+  ],
+  "confidence": "medium"
+}

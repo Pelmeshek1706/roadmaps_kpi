@@ -1,0 +1,367 @@
+{
+  "status": "ok",
+  "course_name": "Основи комп'ютерного моделювання",
+  "course_profile": {
+    "one_sentence_summary": "The course covers mathematical methods, algorithmic models, and software tools for simulation modeling of complex systems, stochastic signal processing, and real-time resource planning[cite: 1].",
+    "short_summary": "This discipline focuses on statistical modeling of random processes, spectral analysis with Fourier transforms, adaptive filtering using Kalman filters, and intelligent decision-making via Monte Carlo Tree Search[cite: 1]. Students will also explore spread spectrum technologies and scheduling algorithms for real-time systems[cite: 1].",
+    "discipline_positioning": [
+      "Computer Engineering[cite: 1]",
+      "Software Engineering[cite: 1]",
+      "Information Systems[cite: 1]"
+    ],
+    "course_nature": {
+      "theory_level": "high",
+      "implementation_level": "high",
+      "research_orientation": "medium",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "computer_modeling",
+      "domain_label": "Computer Modeling",
+      "score": 0.95
+    },
+    {
+      "domain_id": "data_science",
+      "domain_label": "Data Science",
+      "score": 0.70
+    },
+    {
+      "domain_id": "systems_engineering",
+      "domain_label": "Systems Engineering",
+      "score": 0.80
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 7,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "The analysis is based on a comprehensive official syllabus containing lecture topics, lab requirements, and explicit prerequisites[cite: 1]."
+  },
+  "discipline_tags": [
+    "Systems Modeling",
+    "Digital Signal Processing",
+    "Stochastic Processes",
+    "Operations Research"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Random variables[cite: 1]",
+      "Stationarity and ergodicity[cite: 1]",
+      "Autocorrelation and cross-correlation[cite: 1]",
+      "Spread spectrum[cite: 1]",
+      "Real-time scheduling[cite: 1]"
+    ],
+    "methods_models": [
+      "Monte Carlo method[cite: 1]",
+      "Fast Fourier Transform (FFT)[cite: 1]",
+      "Kalman filtering[cite: 1]",
+      "Monte Carlo Tree Search (MCTS)[cite: 1]",
+      "DSSS and FHSS[cite: 1]"
+    ],
+    "data_modalities": [
+      "Stochastic signals[cite: 1]",
+      "Time-series data[cite: 1]",
+      "Telecommunication channels[cite: 1]"
+    ],
+    "problem_types": [
+      "Noise filtering[cite: 1]",
+      "State prediction[cite: 1]",
+      "Resource allocation[cite: 1]",
+      "Algorithmic complexity analysis[cite: 1]"
+    ],
+    "application_domains": [
+      "Real-time systems[cite: 1]",
+      "Communication networks[cite: 1]",
+      "Game playing strategies[cite: 1]"
+    ],
+    "engineering_aspects": [
+      "Software implementation of mathematical models[cite: 1]",
+      "Data visualization[cite: 1]",
+      "Performance evaluation[cite: 1]"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "Python"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter Notebook",
+      "VS Code",
+      "Docker"
+    ],
+    "systems_platforms_explicit": [
+      "Real-time systems (RTS)"
+    ],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "probability_statistics",
+      "skill_label": "Probability and Statistics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія ймовірностей[cite: 1]",
+        "математична статистика[cite: 1]"
+      ],
+      "evidence": [
+        "Для успішного вивчення курсу необхідні базові знання з вищої математики (теорія ймовірностей, математична статистика)[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "algorithms_complexity",
+      "skill_label": "Algorithm Complexity Analysis",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорії алгоритмів (оцінка часової та просторової складності)[cite: 1]"
+      ],
+      "evidence": [
+        "необхідні базові знання з ... теорії алгоритмів (оцінка часової та просторової складності)[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "python_programming",
+      "skill_label": "Python Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "навички програмування мовами високого рівня (Python)[cite: 1]"
+      ],
+      "evidence": [
+        "Обов'язковими є навички програмування мовами високого рівня (Python)[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "digital_signal_processing_basics",
+      "skill_label": "Digital Signal Processing Basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "цифрової обробки сигналів[cite: 1]"
+      ],
+      "evidence": [
+        "Для успішного вивчення курсу необхідні базові знання з ... цифрової обробки сигналів[cite: 1]."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "statistical_data_generation",
+      "skill_label": "Statistical Data Generation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Генерація випадкових величин[cite: 1]",
+        "програмної реалізації генераторів випадкових чисел із різними законами розподілу[cite: 1]"
+      ],
+      "evidence": [
+        "реалізовувати ефективні програмні генератори випадкових процесів із заданими характеристиками[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "spectral_analysis_fft",
+      "skill_label": "Spectral Analysis with FFT",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Швидке перетворення Фур'є (ШПФ)[cite: 1]",
+        "Дискретне перетворення Фур'є (ДПФ)[cite: 1]"
+      ],
+      "evidence": [
+        "Реалізація алгоритмів ДПФ та ШПФ («метелик») для дослідження частотних характеристик[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "kalman_filtering",
+      "skill_label": "Kalman Filtering",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Фільтри Калмана[cite: 1]",
+        "Адаптивна фільтрація зашумлених гармонійних сигналів[cite: 1]"
+      ],
+      "evidence": [
+        "Адаптивна фільтрація зашумлених гармонійних сигналів та оцінка точності (MSE)[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "monte_carlo_tree_search",
+      "skill_label": "Monte Carlo Tree Search (MCTS)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Пошук по дереву Монте-Карло (MCTS)[cite: 1]",
+        "ігрових стратегій за допомогою алгоритму МСТЅ[cite: 1]"
+      ],
+      "evidence": [
+        "Моделювання ігрових стратегій за допомогою алгоритму МСТЅ та дослідження впливу «температури»[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "telecom_noise_simulation",
+      "skill_label": "Telecommunication Noise Simulation",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання завадостійких систем зв'язку[cite: 1]",
+        "DSSS, FHSS[cite: 1]"
+      ],
+      "evidence": [
+        "Дослідження шумостійкості методів DSSS, FHSS та THSS в умовах Гауссового шуму[cite: 1]."
+      ]
+    },
+    {
+      "skill_id": "real_time_scheduling_simulation",
+      "skill_label": "Real-time System Scheduling Simulation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Моделювання систем реального часу (СРЧ)[cite: 1]",
+        "Моделювання роботи планувальника задач[cite: 1]"
+      ],
+      "evidence": [
+        "Моделювання роботи планувальника задач та аналіз характеристик черг[cite: 1]."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand the mathematical foundations of simulation models[cite: 1].",
+      "Comprehend the theory of correlational and spectral analysis of random processes[cite: 1].",
+      "Understand the mechanics of Kalman filters for state estimation in dynamic systems[cite: 1].",
+      "Grasp the principles of MCTS, including selection, expansion, simulation, and backpropagation[cite: 1]."
+    ],
+    "practical_implementation": [
+      "Implement efficient software generators for random processes[cite: 1].",
+      "Perform digital signal processing in time and frequency domains using Python libraries[cite: 1].",
+      "Build noise-resistant models of data transmission under active interference[cite: 1].",
+      "Configure task scheduler parameters to minimize system response time[cite: 1]."
+    ],
+    "analysis_validation": [
+      "Conduct computational experiments to assess spatial and time complexity of algorithms[cite: 1].",
+      "Visualize simulation results such as spectrograms, MSE graphs, and heatmaps[cite: 1]."
+    ],
+    "architecture_design": [
+      "Design real-time system scheduling architectures[cite: 1].",
+      "Implement game algorithms using parametric MCTS agents[cite: 1]."
+    ],
+    "research_and_prototyping": [
+      "Research real-time task allocation strategies handling different intensity streams[cite: 1]."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Computer practicums in a computer lab[cite: 1]",
+      "Self-directed implementation assignments[cite: 1]"
+    ],
+    "expected_artifacts": [
+      "Python scripts and Jupyter notebooks[cite: 1]",
+      "Data visualizations (heatmaps, spectra, correlation graphs)[cite: 1]",
+      "Computational experiment reports[cite: 1]"
+    ],
+    "implementation_tasks": [
+      "Programming random variable generators and analyzing complexity[cite: 1]",
+      "Calculating autocorrelation and cross-correlation functions[cite: 1]",
+      "Implementing FFT algorithms (butterfly)[cite: 1]",
+      "Programming Kalman filters for noisy signal adaptation[cite: 1]",
+      "Simulating DSSS and FHSS spread spectrum techniques[cite: 1]"
+    ],
+    "engineering_practices": [
+      "Utilization of scientific libraries NumPy and SciPy[cite: 1]",
+      "Algorithm complexity evaluation (Big O)[cite: 1]",
+      "Model-Based Design lifecycle considerations[cite: 1]"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "probability_statistics",
+      "to_id": "statistical_data_generation",
+      "from_label": "Probability and Statistics",
+      "to_label": "Statistical Data Generation",
+      "relation": "enables",
+      "reason": "Understanding statistical distributions is required to programmatically generate data following uniform, normal, or exponential laws[cite: 1]."
+    },
+    {
+      "from_id": "algorithms_complexity",
+      "to_id": "spectral_analysis_fft",
+      "from_label": "Algorithm Complexity Analysis",
+      "to_label": "Spectral Analysis with FFT",
+      "relation": "applies_to",
+      "reason": "Complexity analysis principles are applied to evaluate the efficiency of the fast Fourier transform (FFT) algorithms versus naive approaches[cite: 1]."
+    },
+    {
+      "from_id": "python_programming",
+      "to_id": "kalman_filtering",
+      "from_label": "Python Programming",
+      "to_label": "Kalman Filtering",
+      "relation": "requires",
+      "reason": "Python is used as the primary tool to implement the iterative predict and update steps of the Kalman filter[cite: 1]."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "The underlying mathematical principles of statistical modeling and stochastic processes[cite: 1].",
+      "The architecture and performance criteria of real-time schedulers (throughput, latency, jitter)[cite: 1]."
+    ],
+    "what_student_can_build": [
+      "Python-based simulation models for digital signal processing, including FFT implementations and Kalman filters[cite: 1].",
+      "MCTS-driven agents for game strategy modeling[cite: 1]."
+    ],
+    "what_student_can_apply": [
+      "Adaptive filtering to noisy data sequences[cite: 1].",
+      "Monte Carlo methods to balance exploration and exploitation in decision-making[cite: 1]."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course prerequisites require Python programming and mathematical foundation.",
+      "source_type": "syllabus",
+      "source_title": "Основи комп'ютерного моделювання.pdf",
+      "evidence_text": "Для успішного вивчення курсу необхідні базові знання з вищої математики... Обов'язковими є навички програмування мовами високого рівня (Python)[cite: 1]."
+    },
+    {
+      "claim": "Lab work encompasses building FFT algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Основи комп'ютерного моделювання.pdf",
+      "evidence_text": "Лабораторна робота №3. Спектральний аналіз. Реалізація алгоритмів ДПФ та ШПФ («метелик»)[cite: 1]."
+    },
+    {
+      "claim": "The course involves real-time systems planning modeling.",
+      "source_type": "syllabus",
+      "source_title": "Основи комп'ютерного моделювання.pdf",
+      "evidence_text": "Моделювання роботи планувальника задач та аналіз характеристик черг[cite: 1]."
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,335 @@
+{
+"status": "ok",
+"course_name": "Розробка мобільних застосувань під IOS",
+"course_profile": {
+"one_sentence_summary": "Дисципліна спрямована на оволодіння принципами проектування, створення та супроводу мобільних додатків під операційну систему IOS з використанням мови Java.",
+"short_summary": "Курс охоплює вивчення структури та компонентів мобільних застосунків, зокрема життєвого циклу Activity, фрагментів, сервісів та Broadcast Receiver. Студенти отримають практичні навички роботи в IOS Studio, створення інтерфейсу користувача, збереження даних (Room, SharedPreferences, SQL), а також обробки мультимедіа, роботи з сенсорами, камерою та геолокацією.",
+"discipline_positioning": [
+"Розробка мобільних застосувань",
+"Інженерія програмного забезпечення"
+],
+"course_nature": {
+"theory_level": "medium",
+"implementation_level": "high",
+"research_orientation": "low",
+"software_engineering_orientation": "high"
+}
+},
+"domain_scores": [
+{
+"domain_id": "mobile_development",
+"domain_label": "Мобільна розробка",
+"score": 0.95
+},
+{
+"domain_id": "software_engineering",
+"domain_label": "Інженерія програмного забезпечення",
+"score": 0.85
+}
+],
+"source_coverage": {
+"analysis_mode": "single_document",
+"single_document_used": true,
+"syllabus_used": true,
+"lab_works_used_count": 6,
+"lectures_used_count": 18,
+"extra_materials_used_count": 0,
+"coverage_comment": "Спирається на наданий робочий силабус дисципліни."
+},
+"discipline_tags": [
+"Розробка мобільних застосувань",
+"Програмування",
+"Інформаційні системи та технології"
+],
+"topic_tags": {
+"core_concepts": [
+"Життєвий цикл Activity",
+"Компонент Fragment",
+"Фонові механізми Service та Broadcast Receiver",
+"Системні компоненти та маніфест"
+],
+"methods_models": [
+"Обробка подій",
+"Асинхронні повідомлення (наміри)",
+"Шаблони проектування додатків"
+],
+"data_modalities": [
+"Мультимедійні дані (аудіо, відео)",
+"Дані сенсорів (одно- та три-вимірні)",
+"Дані геолокації"
+],
+"problem_types": [
+"Збереження даних",
+"Керування інтерфейсом користувача",
+"Обробка фонових задач"
+],
+"application_domains": [
+"Мобільні застосунки"
+],
+"engineering_aspects": [
+"Робота з IDE IOS Studio",
+"Тестування на емуляторах та пристроях",
+"Інтеграція сторонніх бібліотек"
+]
+},
+"technology_tags": {
+"programming_languages": [
+"Java",
+"SQL"
+],
+"libraries_frameworks_tools_explicit": [
+"IOS Studio",
+"Room",
+"Navigation",
+"WebView",
+"Retrofit"
+],
+"systems_platforms_explicit": [
+"IOS",
+"Андроїд"
+],
+"technologies_inferred_strong": [
+"Android SDK (випливає з наявності Activity, Fragment, Room, Broadcast Receiver)"
+],
+"technologies_mentioned_in_resources_only": []
+},
+"input_skills_normalized": [
+{
+"skill_id": "programming_basics",
+"skill_label": "Основи програмування",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Основи програмування"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами «Основи програмування»."
+]
+},
+{
+"skill_id": "data_structures_algorithms",
+"skill_label": "Структури даних та алгоритми",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Структури даних та алгоритми"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... «Структури даних та алгоритми»."
+]
+},
+{
+"skill_id": "computer_networks_basics",
+"skill_label": "Комп'ютерні мережі",
+"min_level_required": 1,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Комп'ютерні мережі"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... «Комп'ютерні мережі»."
+]
+},
+{
+"skill_id": "databases_basics",
+"skill_label": "Бази даних",
+"min_level_required": 2,
+"importance": "required",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Бази даних"
+],
+"evidence": [
+"Для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами ... «Бази даних»."
+]
+}
+],
+"output_skills_normalized": [
+{
+"skill_id": "mobile_app_development_java",
+"skill_label": "Розробка мобільних застосувань мовою Java",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань"
+],
+"evidence": [
+"практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань."
+]
+},
+{
+"skill_id": "mobile_ui_development",
+"skill_label": "Розробка мобільного інтерфейсу (Activity, Fragment)",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Керування інтерфейсом користувача та обробка подій",
+"Створення та інтеграція фрагментів у IOS-застосунку"
+],
+"evidence": [
+"Керування інтерфейсом користувача та обробка подій в IOS-застосунках."
+]
+},
+{
+"skill_id": "mobile_data_persistence",
+"skill_label": "Збереження даних у мобільних додатках",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Збереження та керування даними",
+"збереження їх у вигляді пар «ключ-значення», до файлу або до бази даних SQL"
+],
+"evidence": [
+"розрізняються способи збереження даних: у вигляді пар «ключзначення» (SharedPreferences), робота з файлами та базами даних, бібліотека Room."
+]
+},
+{
+"skill_id": "hardware_sensors_integration",
+"skill_label": "Взаємодія з апаратними сенсорами",
+"result_level": 3,
+"importance": "core",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Робота з обладнанням",
+"Сенсори та системні апаратні ресурси"
+],
+"evidence": [
+"робота з обладнанням пристрою, особлива увага приділяється принципам роботи та взаємодії з вбудованими датчиками."
+]
+},
+{
+"skill_id": "mobile_multimedia_processing",
+"skill_label": "Обробка мультимедіа та графіки",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Робота з мультимедійними даними: аудіо та відео",
+"Графічні можливості"
+],
+"evidence": [
+"досліджується робота з графічними та мультимедійними даними."
+]
+},
+{
+"skill_id": "background_processing",
+"skill_label": "Робота з фоновими процесами",
+"result_level": 2,
+"importance": "secondary",
+"source": "explicit",
+"confidence": "high",
+"raw_mentions": [
+"Виконання задач у фоновому потоці",
+"Service та Broadcast Receiver"
+],
+"evidence": [
+"детальніше вивчаються компоненти сервіс та приймач широкомовних намірів, виконання задач у фонових потоках."
+]
+}
+],
+"learning_outcomes": {
+"theoretical_understanding": [
+"Розуміння структури та компонентів мобільного застосунку (Activity, Fragment, Service, Broadcast Receiver).",
+"Знання життєвого циклу діяльності та фрагментів.",
+"Розуміння механізмів обробки подій, керування ресурсами та дозволами."
+],
+"practical_implementation": [
+"Створення та налаштування користувацького інтерфейсу засобами IOS Studio.",
+"Реалізація збереження даних з використанням SharedPreferences, файлів або БД SQL (Room).",
+"Використання вбудованих сенсорів, камери та геолокаційних сервісів.",
+"Обробка мультимедійних даних (аудіо, відео) та відображення веб-контенту через WebView/Retrofit."
+],
+"analysis_validation": [
+"Тестування та налагодження мобільних додатків на вбудованому емуляторі та реальних пристроях."
+],
+"architecture_design": [
+"Проектування взаємодії між фрагментами та компонентом діяльності.",
+"Побудова архітектури для виконання фонових задач за допомогою системних служб."
+],
+"research_and_prototyping": [
+"Дослідження сторонніх бібліотек для обробки та відображення веб-контенту (Navigation, Retrofit)."
+]
+},
+"practical_components": {
+"lab_formats": [
+"Робота в інтегрованому середовищі розробки IOS Studio",
+"Запуск та тестування на емуляторах або реальних пристроях"
+],
+"expected_artifacts": [
+"Протоколи до лабораторних робіт, оформлені відповідно до вимог",
+"Функціонуючі мобільні застосунки з реалізованим цільовим функціоналом"
+],
+"implementation_tasks": [
+"Розробка інтерфейсу користувача та обробка подій (Лаб. 1)",
+"Інтеграція та налаштування взаємодії фрагментів (Лаб. 2)",
+"Налаштування збереження даних через Room або SharedPreferences (Лаб. 3)",
+"Обробка відео та аудіо з внутрішнього/зовнішнього сховища чи мережі (Лаб. 4)",
+"Отримання та обробка даних із вбудованих датчиків (Лаб. 5)"
+],
+"engineering_practices": [
+"Використання патернів проектування та архітектурних компонентів",
+"Налаштування системного маніфесту та дозволів (permissions)"
+]
+},
+"curricular_relations": [
+{
+"from_id": "mobile_ui_development",
+"to_id": "mobile_app_development_java",
+"from_label": "Розробка мобільного інтерфейсу (Activity, Fragment)",
+"to_label": "Розробка мобільних застосувань мовою Java",
+"relation": "supports",
+"reason": "Розробка інтерфейсу є невід'ємною частиною побудови повноцінного мобільного застосунку."
+},
+{
+"from_id": "mobile_data_persistence",
+"to_id": "mobile_app_development_java",
+"from_label": "Збереження даних у мобільних додатках",
+"to_label": "Розробка мобільних застосувань мовою Java",
+"relation": "extends",
+"reason": "Збереження даних (Room, SharedPreferences) розширює функціональні можливості застосунку."
+}
+],
+"student_takeaway": {
+"what_student_can_understand": [
+"Життєвий цикл та архітектуру мобільних застосунків, побудованих на основі Activity, Fragment, Service.",
+"Принципи роботи з системними службами та апаратними ресурсами мобільного пристрою."
+],
+"what_student_can_build": [
+"Мобільні застосунки з багатоекранним інтерфейсом, інтеграцією баз даних та мультимедіа.",
+"Додатки, які взаємодіють з камерою, сенсорами та геолокацією."
+],
+"what_student_can_apply": [
+"Мову Java та інструментарій IOS Studio для практичної розробки та тестування мобільного ПЗ."
+]
+},
+"evidence": [
+{
+"claim": "Курс орієнтований на розробку під IOS, але використовує Java та компоненти архітектури Android",
+"source_type": "syllabus",
+"source_title": "ІПІ_3курс_Розробка_мобільних_застосувань_під_iOS_очна.pdf",
+"evidence_text": "практичне використання можливостей та засобів мови Java при проектуванні та розробці мобільних застосувань. ... Структура програми під платформу Андроїд. Основні компоненти IOS-додатку та життєвий цикл Activity."
+},
+{
+"claim": "Лабораторні роботи покривають повний цикл від UI до роботи з сенсорами та мережею",
+"source_type": "lab",
+"source_title": "ІПІ_3курс_Розробка_мобільних_застосувань_під_iOS_очна.pdf",
+"evidence_text": "Лабораторна робота 1. Дослідження роботи з елементами керування. ... Лабораторна робота 5. Дослідження способів роботи з датчиками мобільних пристроїв."
+}
+],
+"confidence": "high"
+}

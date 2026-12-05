@@ -1,0 +1,800 @@
+{
+  "status": "ok",
+  "course_name": "Programming. Part 1. Fundamentals of Programming",
+  "course_profile": {
+    "one_sentence_summary": "An introductory C# course covering algorithm design, structured programming, arrays, text processing, debugging, file operations, and simple console applications.",
+    "short_summary": "The course develops foundational programming capabilities through lectures and ten computer practicums. Students work with number systems, C# data types, mathematical operations, conditions, loops, exceptions, methods, recursion, arrays, strings, regular expressions, files, and console controls. Practical work includes creating Visual Studio projects, checking program behavior, preparing electronic reports, and implementing a simple console game. Object-oriented concepts appear in the examination questions, but substantial object-oriented implementation is not established by the teaching and practicum outlines. The stated prerequisite is secondary-school Fundamentals of Informatics, and the course prepares students for Programming. Part 2. Data Structures and Algorithms.",
+    "discipline_positioning": [
+      "Introductory programming",
+      "Structured programming in C#",
+      "Foundations of algorithms and data structures",
+      "Basic software development practices"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "medium"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "programming_fundamentals",
+      "domain_label": "Programming Fundamentals",
+      "score": 1
+    },
+    {
+      "domain_id": "algorithms_and_data_structures",
+      "domain_label": "Algorithms and Data Structures",
+      "score": 0.75
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.4
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 10,
+    "lectures_used_count": 15,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed the supplied 12-page official syllabus, including prerequisites, course topics, lecture outlines, computer practicum outlines, independent-study topics, assessment requirements, and examination questions. The counts refer to ten identifiable practicum outlines and fifteen identifiable lecture outlines embedded in this document, not separately accessed teaching materials. The lecture schedule has sixteen numbered entries, one of which is an assessment. Referenced books, websites, and classroom materials were not accessed. Exact assignment specifications and examples of student performance are unavailable, so application outcomes are conservatively assigned level 2. Broad degree-program competencies concerning databases, networking, IoT, and information systems are not treated as demonstrated course-specific outputs. The source uses the class name 'StreamWrite'; this spelling is preserved without assuming a correction."
+  },
+  "discipline_tags": [
+    "Programming Fundamentals",
+    "Structured Programming",
+    "Algorithms and Data Structures",
+    "Software Development"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Von Neumann architecture",
+      "Positional number systems",
+      "Computer representation of numbers",
+      "Algorithm properties",
+      "Compilation and interpretation",
+      "Variables and constants",
+      "Data types",
+      "Arithmetic and logical expressions",
+      "Control flow",
+      "Exceptions",
+      "Methods and parameter passing",
+      "Variable scope and lifetime",
+      "Recursion",
+      "One-dimensional arrays",
+      "Multidimensional arrays",
+      "Jagged arrays",
+      "Strings",
+      "File streams",
+      "Introductory object-oriented concepts"
+    ],
+    "methods_models": [
+      "Algorithm flowcharts",
+      "Number-base conversion",
+      "Conditional branching",
+      "Loop-based iteration",
+      "Recursive computation",
+      "Array traversal",
+      "Array sorting",
+      "Linear search",
+      "Binary search",
+      "Array element insertion and deletion",
+      "Regular-expression matching",
+      "Breakpoint-based debugging"
+    ],
+    "data_modalities": [
+      "Numeric values",
+      "Boolean values",
+      "Arrays and matrices",
+      "Text strings",
+      "Text files",
+      "Keyboard input"
+    ],
+    "problem_types": [
+      "Mathematical computation",
+      "Conditional and iterative processing",
+      "Array searching and ordering",
+      "Text processing",
+      "File reading and writing",
+      "Filesystem manipulation",
+      "Runtime error handling",
+      "Interactive console programming"
+    ],
+    "application_domains": [
+      "Educational mathematical programs",
+      "Simple console games"
+    ],
+    "engineering_aspects": [
+      "IDE project creation",
+      "Program decomposition into methods",
+      "Exception handling",
+      "Debugging",
+      "Program correctness checking",
+      "Coding conventions",
+      "Electronic reports with screenshots and explanations",
+      "Practical-work demonstration and defense"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "C#"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Microsoft Visual Studio",
+      "Math",
+      "Array",
+      "String",
+      "StringBuilder",
+      "Regex",
+      "File",
+      "FileInfo",
+      "FileStream",
+      "StreamReader",
+      "StreamWrite",
+      "DriveInfo",
+      "DirectoryInfo",
+      "Console"
+    ],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [
+      ".NET"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "MSDN"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "basic_computer_literacy",
+      "skill_label": "Basic computer literacy",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "«Основи інформатики» середньої школи"
+      ],
+      "evidence": [
+        "Page 2, section 2: secondary-school Fundamentals of Informatics is the sole explicitly named prerequisite. Mapping this broad prerequisite to basic computer literacy is conservative; the syllabus does not enumerate its constituent skills or proficiency level."
+      ]
+    },
+    {
+      "skill_id": "elementary_arithmetic",
+      "skill_label": "Elementary arithmetic",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Перетворення між системами числення",
+        "Використання класу Math для застосування математичних операцій в обчисленнях",
+        "Способи застосування методів для розв’язання математичних задач"
+      ],
+      "evidence": [
+        "Page 6, practicums 1, 3, and 5: number-base conversions, mathematical calculations, and mathematical problems make elementary arithmetic a reasonable foundational requirement. No separate mathematics prerequisite is stated."
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "number_base_conversion",
+      "skill_label": "Number-base conversion",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Перетворення між системами числення (десяткова, двійкова, вісімкова, шістнадцяткова)"
+      ],
+      "evidence": [
+        "Page 4, lecture 1: positional number systems and computer representation of numbers.",
+        "Page 6, practicum 1: conversion among decimal, binary, octal, and hexadecimal systems."
+      ]
+    },
+    {
+      "skill_id": "algorithm_design",
+      "skill_label": "Basic algorithm design and representation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Засоби опису алгоритмів",
+        "Правила побудови схем алгоритмів",
+        "Побудова лінійних, розгалужених та циклічних алгоритмів для розв’язання задач"
+      ],
+      "evidence": [
+        "Page 4, lecture 1 and its independent-study task: algorithm properties, representation, flowchart rules, and construction of sequential, branching, and iterative algorithms."
+      ]
+    },
+    {
+      "skill_id": "csharp_basics",
+      "skill_label": "C# programming fundamentals",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Структура програми мовою С#",
+        "Типи даних",
+        "Організація введення-виведення даних",
+        "Створення проектів в Visual Studio",
+        "Написання програми для перевірки операцій з різними типами даних"
+      ],
+      "evidence": [
+        "Page 4, lectures 2 and 3: program structure, variables, constants, data types, expressions, assignment, and input/output.",
+        "Page 6, practicums 2 and 3: Visual Studio project creation, operations on data types, and calculations using Math."
+      ]
+    },
+    {
+      "skill_id": "conditional_logic",
+      "skill_label": "Conditional logic implementation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Прості та складені логічні вирази",
+        "Умовні оператори: if, if-else",
+        "Оператор поліваріантного вибору switch-case",
+        "Тернарний оператор"
+      ],
+      "evidence": [
+        "Page 4, lecture 3: logical expressions, if/else, switch/case, and independent study of the ternary operator.",
+        "Page 6, practicum 4: use of conditional statements in programs."
+      ]
+    },
+    {
+      "skill_id": "loop_programming",
+      "skill_label": "Loop-based programming",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Цикл з перед умовою",
+        "Цикл з після умовою",
+        "Цикл for",
+        "Цикл foreach",
+        "Застосування циклів для різних типів задач"
+      ],
+      "evidence": [
+        "Page 4, lecture 4: precondition, postcondition, and for loops, with foreach assigned for independent study.",
+        "Page 6, practicum 4: selecting and applying loops to different tasks."
+      ]
+    },
+    {
+      "skill_id": "exception_handling",
+      "skill_label": "Exception handling",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Особливості застосування try catch",
+        "Використання блоку finally",
+        "Використання оператора throw",
+        "Умовні оператори. Цикли. Обробка виключень"
+      ],
+      "evidence": [
+        "Page 4, lecture 5: try/catch, finally, and independent study of throw.",
+        "Page 6, practicum 4: exception handling is explicitly included in the practicum title, although detailed exception-handling exercises are not provided."
+      ]
+    },
+    {
+      "skill_id": "function_definition_and_calls",
+      "skill_label": "Function definition, parameter passing, and calls",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Створення методу",
+        "Параметри і аргументи методу",
+        "Використовування інструкції return",
+        "Передача параметрів у метод",
+        "Виклик метода в методі"
+      ],
+      "evidence": [
+        "Page 4, lecture 6: defining methods, passing parameters, using arguments and return values, and calling methods from methods.",
+        "Page 6, practicum 5: using C# methods to solve mathematical problems."
+      ]
+    },
+    {
+      "skill_id": "recursive_programming",
+      "skill_label": "Recursive programming",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Рекурсивне занурення та рекурсивне повернення",
+        "глибина рекурсії",
+        "Приклади застосування на основі знаходження факторіалу",
+        "Знаходження суми"
+      ],
+      "evidence": [
+        "Page 5, lecture 7: recursion, recursive descent and return, depth, and a C# factorial example; summation is assigned for independent study. A separate recursion practicum is not specified."
+      ]
+    },
+    {
+      "skill_id": "array_processing",
+      "skill_label": "Array and matrix processing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Одновимірні масиви: оголошення, ініціалізація, доступ до елементів",
+        "Багатовимірні масиви: оголошення, ініціалізація, доступ до елементів",
+        "Ступеневі масиви",
+        "Вставка та видалення елемента",
+        "Застосування класу методів Array"
+      ],
+      "evidence": [
+        "Page 5, lectures 8–10: one-dimensional, multidimensional, and jagged arrays; initialization, indexing, modification, matrix diagonals, and arrays as method parameters.",
+        "Page 6, practicums 6 and 7: working with one-dimensional and two-dimensional arrays."
+      ]
+    },
+    {
+      "skill_id": "array_searching",
+      "skill_label": "Array searching",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Пошук в масиві методом перебирання елементів",
+        "Бінарний пошук"
+      ],
+      "evidence": [
+        "Page 5, lecture 8: linear search through array elements; binary search is assigned for independent study. Detailed implementation requirements are not supplied."
+      ]
+    },
+    {
+      "skill_id": "array_sorting",
+      "skill_label": "Array sorting",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Сортування масиву"
+      ],
+      "evidence": [
+        "Page 5, lecture 8: array sorting is explicitly included. The syllabus does not identify particular sorting algorithms or require complexity analysis."
+      ]
+    },
+    {
+      "skill_id": "code_debugging",
+      "skill_label": "Code debugging",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Використання дебагінгу, як засіб знаходження помилок в коді",
+        "Місце зупинки для запуску відладчика",
+        "Методи роботи в режимі дебагінгу",
+        "Особливості перевірки коду програм"
+      ],
+      "evidence": [
+        "Page 5, lecture 11: locating errors using the debugger, breakpoints, and debugging operations.",
+        "Page 6, practicum 7: two-dimensional arrays and program-code checking."
+      ]
+    },
+    {
+      "skill_id": "string_manipulation",
+      "skill_label": "String manipulation",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Методи обробки тексту в С#",
+        "Особливості застосування класів String та StringBuilder",
+        "Робота з типом даних string"
+      ],
+      "evidence": [
+        "Page 5, lecture 12: text processing with String and StringBuilder.",
+        "Page 6, practicum 8: processing string data."
+      ]
+    },
+    {
+      "skill_id": "regular_expressions",
+      "skill_label": "Regular-expression text processing",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "символьні класи, групування, модифікатори",
+        "Методи обробки тексту за допомогою регулярних виразів",
+        "Особливості застосування класу Regex"
+      ],
+      "evidence": [
+        "Page 5, lecture 13: regular-expression syntax, character classes, grouping, modifiers, and Regex.",
+        "Page 6, practicum 8: applying regular expressions."
+      ]
+    },
+    {
+      "skill_id": "text_file_io",
+      "skill_label": "Text-file input and output",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Особливості роботи з текстовими файлами в С#",
+        "Методи класів File та FileInfo",
+        "читання-запису в файл",
+        "Використання текстових файлів"
+      ],
+      "evidence": [
+        "Pages 5–6, lecture 14: text files, file classes, streams, and reading and writing files.",
+        "Page 7, practicum 9: working with text files."
+      ]
+    },
+    {
+      "skill_id": "filesystem_operations",
+      "skill_label": "Filesystem operations",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з дисками. Робота з папками",
+        "Класи DriveInfo та DirectoryInfo",
+        "Особливості задач з файлами та файловою системою"
+      ],
+      "evidence": [
+        "Pages 5–6, lecture 14: disk and directory operations using DriveInfo and DirectoryInfo.",
+        "Page 7, practicum 9: tasks involving files and the filesystem."
+      ]
+    },
+    {
+      "skill_id": "console_application_development",
+      "skill_label": "Interactive console application development",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Застосування методів класу Console для написання консольних ігор",
+        "Особливості керування консолі за допомогою читання клавіш",
+        "Написання простої консольної гри з використанням елементів управління консолі"
+      ],
+      "evidence": [
+        "Page 6, lecture 15: Console methods and keyboard-controlled console interaction.",
+        "Page 7, practicum 10: implementing a simple console game."
+      ]
+    },
+    {
+      "skill_id": "object_oriented_programming_concepts",
+      "skill_label": "Object-oriented programming concept awareness",
+      "result_level": 1,
+      "importance": "incidental",
+      "source": "explicit",
+      "confidence": "medium",
+      "raw_mentions": [
+        "Переваги та недоліки ООП",
+        "Інкапсуляція. Наслідування. Поліморфізм"
+      ],
+      "evidence": [
+        "Page 12, examination questions 22 and 24: advantages and disadvantages of object-oriented programming, encapsulation, inheritance, and polymorphism. The practicum outlines do not establish corresponding object-oriented design or implementation outcomes."
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain positional number systems and conversions among decimal, binary, octal, and hexadecimal representations.",
+      "Explain basic algorithm structures and represent sequential, branching, and iterative solutions.",
+      "Describe C# program structure, variables, constants, data types, expressions, and input/output.",
+      "Explain conditions, loops, exceptions, method parameters, return values, and recursion.",
+      "Distinguish one-dimensional, multidimensional, and jagged arrays and describe basic searching and sorting operations.",
+      "Explain basic regular-expression constructs and file-stream operations.",
+      "Recognize encapsulation, inheritance, polymorphism, and introductory advantages and disadvantages of object-oriented programming."
+    ],
+    "practical_implementation": [
+      "Create basic C# projects in Visual Studio and implement calculations using built-in types and Math operations.",
+      "Implement programs using conditions, loops, exception handling, and parameterized methods.",
+      "Implement simple recursive computations following the examples and independent-study topics.",
+      "Initialize, access, and process arrays and matrices, including basic searching and sorting.",
+      "Process strings using String, StringBuilder, and regular expressions.",
+      "Read and write text files and perform basic filesystem operations.",
+      "Build a simple console game using console controls and keyboard input."
+    ],
+    "analysis_validation": [
+      "Check the behavior of operations on different C# data types.",
+      "Use debugger breakpoints and debugging operations to locate errors.",
+      "Check program behavior and document results with screenshots, explanations, and conclusions."
+    ],
+    "architecture_design": [
+      "Decompose small programs into methods with parameters and return values.",
+      "Choose basic control structures and array representations for the problems addressed in the course."
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Ten computer practicums described within the syllabus.",
+      "Number-system conversion exercises.",
+      "C# implementation exercises using Visual Studio.",
+      "Array-processing and debugging exercises.",
+      "Text, regular-expression, and file-processing exercises.",
+      "A final practicum implementing a simple console game.",
+      "Two-stage practical-work defense with an admission task and defense of the completed assignment."
+    ],
+    "expected_artifacts": [
+      "Completed number-base conversion exercises.",
+      "Visual Studio C# projects and programs.",
+      "Programs demonstrating calculations, control flow, exceptions, and methods.",
+      "Array-processing and text-processing programs.",
+      "Programs working with text files and the filesystem.",
+      "A simple interactive console game.",
+      "Electronic practicum reports containing screenshots, explanations, and conclusions."
+    ],
+    "implementation_tasks": [
+      "Convert values among decimal, binary, octal, and hexadecimal number systems.",
+      "Create C# projects and examine operations on different data types.",
+      "Use Math operations in calculations.",
+      "Apply conditions, loops, and exception handling.",
+      "Use methods to solve mathematical problems.",
+      "Store and process data in one-dimensional and two-dimensional arrays.",
+      "Debug programs and check their behavior.",
+      "Manipulate strings and apply regular expressions.",
+      "Read and write text files and work with the filesystem.",
+      "Implement console controls for a simple game."
+    ],
+    "engineering_practices": [
+      "IDE-based project development.",
+      "Method-based program decomposition.",
+      "Exception handling.",
+      "Debugger-assisted error diagnosis.",
+      "Program-result correctness checking.",
+      "Coding standards and naming conventions.",
+      "Documenting implementation and results in electronic reports.",
+      "Demonstrating and defending completed practical work."
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "algorithm_design",
+      "to_id": "conditional_logic",
+      "from_label": "Basic algorithm design and representation",
+      "to_label": "Conditional logic implementation",
+      "relation": "supports",
+      "reason": "Lecture 1 introduces branching algorithms, and lecture 3 develops their implementation using C# conditional statements."
+    },
+    {
+      "from_id": "algorithm_design",
+      "to_id": "loop_programming",
+      "from_label": "Basic algorithm design and representation",
+      "to_label": "Loop-based programming",
+      "relation": "supports",
+      "reason": "The independent-study work on iterative algorithms provides a conceptual foundation for the loops taught in lecture 4 and practicum 4."
+    },
+    {
+      "from_id": "csharp_basics",
+      "to_id": "function_definition_and_calls",
+      "from_label": "C# programming fundamentals",
+      "to_label": "Function definition, parameter passing, and calls",
+      "relation": "enables",
+      "reason": "The syllabus introduces program structure and types before methods, whose parameters, expressions, and return values use those foundations."
+    },
+    {
+      "from_id": "csharp_basics",
+      "to_id": "exception_handling",
+      "from_label": "C# programming fundamentals",
+      "to_label": "Exception handling",
+      "relation": "supports",
+      "reason": "Exception-handling constructs extend the basic C# programs introduced earlier in the lecture sequence."
+    },
+    {
+      "from_id": "function_definition_and_calls",
+      "to_id": "recursive_programming",
+      "from_label": "Function definition, parameter passing, and calls",
+      "to_label": "Recursive programming",
+      "relation": "enables",
+      "reason": "Lecture 7 builds on the method definitions, calls, parameters, and returns introduced in lecture 6."
+    },
+    {
+      "from_id": "loop_programming",
+      "to_id": "array_processing",
+      "from_label": "Loop-based programming",
+      "to_label": "Array and matrix processing",
+      "relation": "supports",
+      "reason": "Iterative processing provides a natural basis for the array traversal and matrix input/output tasks described in lectures 8 and 9; this dependency is inferred from the task structure."
+    },
+    {
+      "from_id": "array_processing",
+      "to_id": "array_searching",
+      "from_label": "Array and matrix processing",
+      "to_label": "Array searching",
+      "relation": "enables",
+      "reason": "Lecture 8 introduces array access and processing before linear search and the binary-search independent-study task."
+    },
+    {
+      "from_id": "array_processing",
+      "to_id": "array_sorting",
+      "from_label": "Array and matrix processing",
+      "to_label": "Array sorting",
+      "relation": "enables",
+      "reason": "Sorting is explicitly presented as an operation on the arrays introduced in lecture 8."
+    },
+    {
+      "from_id": "function_definition_and_calls",
+      "to_id": "array_processing",
+      "from_label": "Function definition, parameter passing, and calls",
+      "to_label": "Array and matrix processing",
+      "relation": "applies_to",
+      "reason": "Lecture 8 explicitly covers arrays as method parameters, and lecture 10 assigns working with jagged arrays in methods."
+    },
+    {
+      "from_id": "code_debugging",
+      "to_id": "array_processing",
+      "from_label": "Code debugging",
+      "to_label": "Array and matrix processing",
+      "relation": "applies_to",
+      "reason": "Practicum 7 explicitly combines two-dimensional array work with debugging and program-code checking."
+    },
+    {
+      "from_id": "string_manipulation",
+      "to_id": "regular_expressions",
+      "from_label": "String manipulation",
+      "to_label": "Regular-expression text processing",
+      "relation": "supports",
+      "reason": "Lecture 12 introduces string processing, lecture 13 develops pattern-based processing, and practicum 8 combines both."
+    },
+    {
+      "from_id": "string_manipulation",
+      "to_id": "text_file_io",
+      "from_label": "String manipulation",
+      "to_label": "Text-file input and output",
+      "relation": "supports",
+      "reason": "Text-file reading and writing operate on textual content; this dependency is inferred from the progression from text processing to text-file operations."
+    },
+    {
+      "from_id": "csharp_basics",
+      "to_id": "console_application_development",
+      "from_label": "C# programming fundamentals",
+      "to_label": "Interactive console application development",
+      "relation": "supports",
+      "reason": "Basic console input/output is introduced early and later extended to Console methods, keyboard controls, and a simple game."
+    },
+    {
+      "from_id": "conditional_logic",
+      "to_id": "console_application_development",
+      "from_label": "Conditional logic implementation",
+      "to_label": "Interactive console application development",
+      "relation": "supports",
+      "reason": "Responding to keyboard input in the console-game practicum naturally uses conditional behavior; this is an inferred dependency rather than a specified game design."
+    },
+    {
+      "from_id": "loop_programming",
+      "to_id": "console_application_development",
+      "from_label": "Loop-based programming",
+      "to_label": "Interactive console application development",
+      "relation": "supports",
+      "reason": "Repeated interaction in a simple console game provides an application of iteration; the syllabus does not prescribe a particular game-loop architecture."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How basic algorithms map to C# statements, methods, and data structures.",
+      "How numeric representations, data types, expressions, conditions, and loops behave.",
+      "How recursion, array searching and sorting, string processing, and regular expressions solve introductory problems.",
+      "How exceptions, debugging, file streams, and console interaction fit into small programs.",
+      "What the introductory terms encapsulation, inheritance, and polymorphism mean."
+    ],
+    "what_student_can_build": [
+      "Small C# programs for mathematical and array-processing tasks.",
+      "Programs that manipulate text and use regular expressions.",
+      "Programs that read and write text files and perform basic filesystem operations.",
+      "A simple keyboard-controlled console game within the scope of the practicum."
+    ],
+    "what_student_can_apply": [
+      "Number-base conversion and basic algorithm representation.",
+      "Conditions, loops, methods, simple recursion, and array operations.",
+      "Exception handling and debugger-assisted error diagnosis.",
+      "String-processing and file-handling APIs.",
+      "Coding conventions and documentation of practical results."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The document is an official syllabus for Programming. Part 1. Fundamentals of Programming, focused on basic algorithms and data structures.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 1–2",
+      "evidence_text": "ПРОГРАМУВАННЯ ЧАСТИНА 1. ОСНОВИ ПРОГРАМУВАННЯ. Робоча програма навчальної дисципліни (Силабус). Предметом вивчення дисципліни є теорія і практика застосування базових алгоритмічних структур і базових структур даних."
+    },
+    {
+      "claim": "The explicit prerequisite is secondary-school informatics, and the stated subsequent course is Programming. Part 2. Data Structures and Algorithms.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — page 2, section 2",
+      "evidence_text": "Пререквізити: для успішного засвоєння дисципліни студент повинен володіти освітніми компонентами: «Основи інформатики» середньої школи. Постреквізити: ... Програмування. Частина 2. Структури даних та алгоритми."
+    },
+    {
+      "claim": "Number representations and basic algorithm construction are explicitly taught and practiced.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 4 and 6, lecture 1 and practicum 1",
+      "evidence_text": "Правила побудови схем алгоритмів. Побудова лінійних, розгалужених та циклічних алгоритмів для розв’язання задач. Перетворення між системами числення (десяткова, двійкова, вісімкова, шістнадцяткова)."
+    },
+    {
+      "claim": "C# and Visual Studio are explicitly used for practical programming, including data-type operations and mathematical calculations.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — page 6, practicums 2–3",
+      "evidence_text": "Створення проєктів в С# та робота з типами даних. Створення проектів в Visual Studio. Написання програми для перевірки операцій з різними типами даних. Використання класу Math для застосування математичних операцій в обчисленнях."
+    },
+    {
+      "claim": "Conditional statements, iteration, and exception handling are supported by lecture topics and a dedicated practicum.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 4 and 6, lectures 3–5 and practicum 4",
+      "evidence_text": "Умовні оператори: if, if-else. Оператор поліваріантного вибору switch-case. Цикл for. Особливості застосування try catch. Використання блоку finally. Комп’ютерний практикум 4. Умовні оператори. Цикли. Обробка виключень."
+    },
+    {
+      "claim": "Methods and elementary recursion are explicit course topics, with practical method-based mathematical tasks.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 4–6, lectures 6–7 and practicum 5",
+      "evidence_text": "Створення методу. Параметри і аргументи методу. Використовування інструкції return. Поняття рекурсії. Рекурсивне занурення та рекурсивне повернення, глибина рекурсії. Способи застосування методів для розв’язання математичних задач."
+    },
+    {
+      "claim": "Array processing includes multiple array forms, sorting, linear search, binary search, and use of the Array class.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 5–6, lectures 8–10 and practicums 6–7",
+      "evidence_text": "Сортування масиву. Пошук в масиві методом перебирання елементів. Вставка та видалення елемента. Завдання на СРС: Бінарний пошук. Багатовимірні масиви: оголошення, ініціалізація, доступ до елементів. Ступеневі масиви. Застосування класу методів Array."
+    },
+    {
+      "claim": "Debugging is an explicit practical capability rather than merely a broad program-level aspiration.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 5–6, lecture 11 and practicum 7",
+      "evidence_text": "Використання дебагінгу, як засіб знаходження помилок в коді. Місце зупинки для запуску відладчика. Методи роботи в режимі дебагінгу. Комп’ютерний практикум 7. Двовимірні масиви, дебагінг."
+    },
+    {
+      "claim": "String, StringBuilder, and Regex are explicitly included in text-processing instruction.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 5–6, lectures 12–13 and practicum 8",
+      "evidence_text": "Особливості застосування класів String та StringBuilder. Синтаксис: символьні класи, групування, модифікатори та ін. Методи обробки тексту за допомогою регулярних виразів. Особливості застосування класу Regex."
+    },
+    {
+      "claim": "File input/output and filesystem operations are explicitly taught using named classes.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 5–7, lecture 14 and practicum 9",
+      "evidence_text": "Методи класів File та FileInfo. Методи класів FileStream, StreamReader та StreamWrite та особливості їх застосування. Методи класів DriveInfo та DirectoryInfo. Комп’ютерний практикум 9. Робота з файлами та файловою системою."
+    },
+    {
+      "claim": "A simple console game is an explicit expected implementation artifact.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 6–7, lecture 15 and practicum 10",
+      "evidence_text": "Застосування методів класу Console для написання консольних ігор. Особливості керування консолі за допомогою читання клавіш. Написання простої консольної гри з використанням елементів управління консолі."
+    },
+    {
+      "claim": "Coding conventions, electronic reports, correctness, and practical-work defense are explicit engineering practices.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 5, 8–9",
+      "evidence_text": "Стандарти оформлення коду: використання, склад, синтаксис. Норми кодування. Завдання комп'ютерних практикумів захищаються у два етапи. Бали за виконане завдання враховуються лише за наявності електронного звіту. Отримані результати коректні; протокол оформлено відповідно до вимог (структура, наявність скріншотів, пояснень, висновків)."
+    },
+    {
+      "claim": "Object-oriented concepts are examinable, but the document does not establish practical object-oriented design proficiency.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — page 12, examination questions 22 and 24",
+      "evidence_text": "22. Переваги та недоліки ООП. 24. Інкапсуляція. Наслідування. Поліморфізм."
+    },
+    {
+      "claim": "MSDN is mentioned as a supporting resource, while Visual Studio is additionally established as a practical tool.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — page 3, supporting literature; page 6, practicum 2",
+      "evidence_text": "Головна сторінка середовища MS Visual Studio. Головна сторінка MSDN. Створення проектів в Visual Studio."
+    },
+    {
+      "claim": ".NET is a strong inferred technology context, not an explicitly named platform in the syllabus.",
+      "source_type": "syllabus",
+      "source_title": "Programming. Part 1. Fundamentals of Programming — pages 4–6, language and class references",
+      "evidence_text": "Структура програми мовою С#. Класи String та StringBuilder. Клас Regex. Класи File та FileInfo. Класи DriveInfo та DirectoryInfo. Використання класу Console."
+    }
+  ],
+  "confidence": "medium"
+}

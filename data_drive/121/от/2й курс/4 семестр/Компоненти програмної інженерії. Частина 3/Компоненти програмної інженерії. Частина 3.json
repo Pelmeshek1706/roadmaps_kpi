@@ -1,0 +1,436 @@
+{
+  "status": "ok",
+  "course_name": "Компоненти програмної інженерії. Частина 3. Архітектура програмного забезпечення",
+  "course_profile": {
+    "one_sentence_summary": "Second-year software architecture course on making, documenting and communicating architectural decisions: views and notations, quality attributes, tactics and patterns (layers, monolith, SOA, microservices, event-driven, serverless, space-based), scaling, resilience, security, release strategies and CI/CD, data storage types and CAP.",
+    "short_summary": "Students learn the definition and purpose of architecture, its place in the SDLC and in Agile/Scrum sprint preparation, architecture documents with system decomposition and API design, C4 and 4+1 views and module, component-and-connector and allocation views. They specify quality attributes (availability, performance, security, modifiability) as scenarios, apply tactics and patterns (Layers, monolith, SOA, microservices), decompose systems into microservices with data migration, synchronization and aggregation, Saga transactions, sync/async REST and messaging, API Gateway, service discovery and externalized configuration. Further topics are event-driven architecture (event sourcing, CQRS, streaming, broker vs mediator), serverless, space-based architecture and caching topologies, the scaling cube, replication and sharding (Redis, PostgreSQL, MongoDB, Kafka), resilience patterns, identity and access management and authorization, release and branching strategies (gitflow) with CI/CD pipelines, relational, NoSQL and purpose-built data stores, and ACID, BASE and the CAP theorem. Six computer labs cover requirements, architecture decisions, microservices, event-driven design, scaling and reliability decisions.",
+    "discipline_positioning": [
+      "Third part of the 'Software Engineering Components' series, 2nd year spring, OP 'Software Engineering of Computer Systems' (F2/121); builds on Software Engineering Components part 2 and OOP",
+      "Together with Software Deployment Technologies leads to Software Engineering Components part 4 (Quality and Testing)"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "medium",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    { "domain_id": "software_architecture", "domain_label": "Software Architecture", "score": 0.95 },
+    { "domain_id": "distributed_systems", "domain_label": "Distributed Systems and Microservices", "score": 0.7 },
+    { "domain_id": "data_storage", "domain_label": "Data Storage Technologies", "score": 0.3 },
+    { "domain_id": "devops", "domain_label": "Release Management and CI/CD", "score": 0.2 },
+    { "domain_id": "software_security", "domain_label": "Identity and Access Management", "score": 0.2 }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 0,
+    "lectures_used_count": 0,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "SUBSTITUTE SOURCE: no ОТ syllabus found. Used the 2026 syllabus of department ІПІ (Informatics and Software Engineering) for OP 'Інженерія програмного забезпечення інформаційних систем', 2nd year spring. Detailed: 18 lecture topics with subtopics and 6 lab topics. Its prerequisites name 'Веб-орієнтована розробка ПЗ', which is not in the ОТ curriculum. The ОТ version may differ."
+  },
+  "discipline_tags": [
+    "Software Architecture",
+    "Architectural Patterns",
+    "Microservices",
+    "Event-Driven Architecture",
+    "Distributed Systems",
+    "Scalability",
+    "Architecture Documentation",
+    "CI/CD"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "architecture in the SDLC and Agile sprints",
+      "architecture views and notations",
+      "quality attributes",
+      "architectural tactics",
+      "monolith, SOA and microservices styles",
+      "event-driven architecture",
+      "serverless architecture",
+      "space-based architecture",
+      "scaling cube",
+      "replication and sharding",
+      "fault tolerance and resilience",
+      "identity and access management",
+      "release and branching strategies",
+      "relational, NoSQL and purpose-built data stores",
+      "ACID, BASE and CAP theorem"
+    ],
+    "methods_models": [
+      "C4 model",
+      "4+1 view model",
+      "module, component-and-connector and allocation views",
+      "quality attribute scenarios",
+      "Layers pattern",
+      "decomposition into microservices",
+      "Saga pattern",
+      "sync REST, async REST and messaging",
+      "API Gateway, service discovery, externalized configuration",
+      "event sourcing and CQRS",
+      "broker vs mediator topologies",
+      "caching patterns and topologies",
+      "resilience patterns at application, communication and infrastructure level",
+      "gitflow and other branching patterns",
+      "CI/CD pipelines",
+      "architecture decision documentation"
+    ],
+    "data_modalities": [
+      "architecture documents and diagrams",
+      "events and messages"
+    ],
+    "problem_types": [
+      "making and justifying architectural decisions",
+      "decomposing a system into services",
+      "designing for scalability and fault tolerance",
+      "choosing data storage"
+    ],
+    "application_domains": [
+      "distributed Web and cloud systems",
+      "SaaS"
+    ],
+    "engineering_aspects": [
+      "API design",
+      "data migration scripts",
+      "data synchronization and aggregation between services",
+      "authorization approaches and service accounts",
+      "CI/CD responsibility boundaries"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [],
+    "libraries_frameworks_tools_explicit": ["Redis", "PostgreSQL", "MongoDB", "Apache Kafka", "Serverless Framework", "Git"],
+    "systems_platforms_explicit": [],
+    "technologies_inferred_strong": [],
+    "technologies_mentioned_in_resources_only": []
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "oop_fundamentals",
+      "skill_label": "Object-oriented programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["«Об’єктно-орієнтоване програмування»"],
+      "evidence": ["Prerequisites section"]
+    },
+    {
+      "skill_id": "design_patterns",
+      "skill_label": "Design patterns",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Architectural patterns generalize design patterns from OOP"]
+    },
+    {
+      "skill_id": "uml_modeling",
+      "skill_label": "UML modeling",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Architecture views and notations; Software Engineering Components part 2 precedes this course in the ОТ scheme"]
+    },
+    {
+      "skill_id": "architecture_modeling",
+      "skill_label": "Component and deployment diagrams",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Component-and-connector and allocation views extend part 2 architecture modeling"]
+    },
+    {
+      "skill_id": "requirements_specification",
+      "skill_label": "Functional and non-functional requirements",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Quality attributes (non-functional requirements) and Lab 1 'system requirements'"]
+    },
+    {
+      "skill_id": "database_concepts",
+      "skill_label": "Database concepts (ACID, relational vs NoSQL)",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Data storage types and CAP theorem topics; Databases precedes in the ОТ scheme"]
+    },
+    {
+      "skill_id": "http_protocol",
+      "skill_label": "HTTP and Web basics",
+      "min_level_required": 1,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "low",
+      "raw_mentions": ["«Веб-орієнтована розробка програмного забезпечення»"],
+      "evidence": ["Prerequisites section of the ІПІ syllabus; REST communication patterns"]
+    },
+    {
+      "skill_id": "git_workflow",
+      "skill_label": "Git branches and merges",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "inferred",
+      "confidence": "medium",
+      "raw_mentions": [],
+      "evidence": ["Branching strategies (Topic 16)"]
+    },
+    {
+      "skill_id": "async_programming_js",
+      "skill_label": "Asynchronous programming",
+      "min_level_required": 1,
+      "importance": "optional",
+      "source": "inferred",
+      "confidence": "low",
+      "raw_mentions": [],
+      "evidence": ["Async communication and event-driven patterns"]
+    },
+    {
+      "skill_id": "english_reading_basic",
+      "skill_label": "Reading technical literature in English",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [],
+      "evidence": ["All references and lecture subtopics are in English"]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "software_architecture_fundamentals",
+      "skill_label": "Role of architecture and the architect in the SDLC and Agile process",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Поняття архітектури, її місце в циклі розробки програмного забезпечення", "Architecture in preparing sprints in Agile/Scrum"],
+      "evidence": ["Topic 1", "Course goal"]
+    },
+    {
+      "skill_id": "architecture_documentation",
+      "skill_label": "Documenting and communicating architecture with C4, 4+1 and other views",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Документування архітектури", "C4 views", "4+1 views", "Комунікувати архітектурні рішення"],
+      "evidence": ["Topics 2-3", "Lab 2"]
+    },
+    {
+      "skill_id": "architecture_decision_making",
+      "skill_label": "Making and justifying architectural decisions",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Приймати архітектурні рішення", "Прийняття та документування архітектурних рішень"],
+      "evidence": ["Learning outcomes", "Labs 2, 6"]
+    },
+    {
+      "skill_id": "quality_attributes_analysis",
+      "skill_label": "Quality attributes and quality attribute scenarios (availability, performance, security, modifiability)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Якісні атрибути(нефункціональні вимоги)", "Quality attribute scenarios"],
+      "evidence": ["Topic 4", "Lab 1"]
+    },
+    {
+      "skill_id": "architectural_patterns",
+      "skill_label": "Architectural tactics and styles: layers, monolith, SOA, serverless, space-based",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Архітектурі тактики та патерни", "Pattern “Layers”", "Моноліт. СОА. Мікросервіси", "Безсерверна архітектура", "Space-based architecture"],
+      "evidence": ["Topics 5-6, 10-11"]
+    },
+    {
+      "skill_id": "microservices_architecture",
+      "skill_label": "Microservices: decomposition, data patterns (Saga, sync, aggregation), communication and operations (API Gateway, service discovery)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Decomposing to microservices", "distributed transactions with Saga pattern", "Communication parrerns (sync REST, async REST, messaging", "API Gateway, Service Discovery"],
+      "evidence": ["Topics 6-8", "Lab 3"]
+    },
+    {
+      "skill_id": "event_driven_architecture",
+      "skill_label": "Event-driven architecture: event sourcing, CQRS, streaming, broker vs mediator",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Event-driven architecture", "Event sourcing", "CQRS", "Broker vs Mediator"],
+      "evidence": ["Topic 9", "Lab 4"]
+    },
+    {
+      "skill_id": "distributed_caching",
+      "skill_label": "Caching patterns and topologies for distributed systems",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Caching patterns", "Caching topologies"],
+      "evidence": ["Topic 11"]
+    },
+    {
+      "skill_id": "scalability_design",
+      "skill_label": "Designing for scalability: scaling cube, vertical/horizontal scaling, replication and sharding",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Scaling cube", "Vertical vs Horisontal scaling", "Replication vs sharding"],
+      "evidence": ["Topic 12", "Lab 5"]
+    },
+    {
+      "skill_id": "resilience_patterns",
+      "skill_label": "Fault tolerance and resilience patterns, failure scenario identification",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Патерни відмовостійкості та надійності", "Identifying failure scenarios", "Patterns for resiliency"],
+      "evidence": ["Topic 13", "Lab 6"]
+    },
+    {
+      "skill_id": "identity_access_management",
+      "skill_label": "Identity and access management and authorization approaches in architecture",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Identity and access management", "Authorization approaches", "Regular users vs service accounts"],
+      "evidence": ["Topics 14-15"]
+    },
+    {
+      "skill_id": "release_branching_cicd",
+      "skill_label": "Release and branching strategies (gitflow) and CI/CD pipelines",
+      "result_level": 1,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Стратегії випуску та розгалуження", "gitflow", "CI/CD", "Pipelines"],
+      "evidence": ["Topic 16"]
+    },
+    {
+      "skill_id": "data_storage_selection",
+      "skill_label": "Choosing data stores: relational, NoSQL (key-value, document, column, graph) and purpose-built",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Типи збереження даних", "NoSQL", "Purpose-built"],
+      "evidence": ["Topic 17"]
+    },
+    {
+      "skill_id": "distributed_consistency_models",
+      "skill_label": "ACID, BASE and CAP theorem for clustered systems",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": ["Кластерні системи. CAP теорема", "ACID", "BASE"],
+      "evidence": ["Topic 18"]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Explain the purpose of architecture and its place in the SDLC",
+      "Describe modern architectural styles and their trade-offs",
+      "Explain consistency models (ACID, BASE, CAP) and data store types"
+    ],
+    "practical_implementation": [
+      "Write an architecture document with decomposition and API design",
+      "Draw C4 and 4+1 views of a system"
+    ],
+    "analysis_validation": [
+      "Specify quality attribute scenarios",
+      "Identify failure scenarios and choose resilience patterns"
+    ],
+    "architecture_design": [
+      "Decompose a system into microservices with data and communication patterns",
+      "Design event-driven solutions with event sourcing and CQRS",
+      "Plan scaling with replication and sharding",
+      "Choose release and branching strategies"
+    ],
+    "research_and_prototyping": []
+  },
+  "practical_components": {
+    "lab_formats": [
+      "6 computer practicum works on architecture decisions"
+    ],
+    "expected_artifacts": [
+      "System requirements and quality attributes",
+      "Architecture decision records and architecture documents",
+      "Microservice, event-driven, scaling and reliability designs"
+    ],
+    "implementation_tasks": [
+      "Defining system requirements",
+      "Making and documenting architecture decisions",
+      "Microservice architecture",
+      "Event-driven architecture",
+      "Scaling",
+      "Reliability and fault-tolerance decisions"
+    ],
+    "engineering_practices": [
+      "Architecture documentation",
+      "CI/CD awareness",
+      "Branching strategies"
+    ]
+  },
+  "curricular_relations": [
+    { "from_id": "requirements_specification", "to_id": "quality_attributes_analysis", "from_label": "Requirements specification", "to_label": "Quality attributes", "relation": "enables", "reason": "Quality attributes are non-functional requirements" },
+    { "from_id": "uml_modeling", "to_id": "architecture_documentation", "from_label": "UML modeling", "to_label": "Architecture documentation", "relation": "enables", "reason": "Views use UML-like notations" },
+    { "from_id": "quality_attributes_analysis", "to_id": "architecture_decision_making", "from_label": "Quality attributes", "to_label": "Architecture decisions", "relation": "enables", "reason": "Decisions are driven by quality attributes" },
+    { "from_id": "design_patterns", "to_id": "architectural_patterns", "from_label": "Design patterns", "to_label": "Architectural patterns", "relation": "extends", "reason": "Architectural patterns work at system level" },
+    { "from_id": "architectural_patterns", "to_id": "microservices_architecture", "from_label": "Architectural patterns", "to_label": "Microservices", "relation": "extends", "reason": "Microservices are one style studied in depth" },
+    { "from_id": "microservices_architecture", "to_id": "event_driven_architecture", "from_label": "Microservices", "to_label": "Event-driven architecture", "relation": "supports", "reason": "Async messaging links services" },
+    { "from_id": "distributed_consistency_models", "to_id": "microservices_architecture", "from_label": "Consistency models", "to_label": "Microservices", "relation": "supports", "reason": "Saga and data sync handle consistency trade-offs" },
+    { "from_id": "distributed_caching", "to_id": "scalability_design", "from_label": "Caching", "to_label": "Scalability", "relation": "supports", "reason": "Caching is a scaling tactic" },
+    { "from_id": "scalability_design", "to_id": "resilience_patterns", "from_label": "Scalability", "to_label": "Resilience", "relation": "supports", "reason": "Replication also improves availability" },
+    { "from_id": "database_concepts", "to_id": "data_storage_selection", "from_label": "Database concepts", "to_label": "Data store selection", "relation": "enables", "reason": "Store types extend relational basics" },
+    { "from_id": "git_workflow", "to_id": "release_branching_cicd", "from_label": "Git workflow", "to_label": "Release and branching strategies", "relation": "enables", "reason": "Branching patterns are Git workflows" },
+    { "from_id": "architecture_decision_making", "to_id": "architecture_documentation", "from_label": "Architecture decisions", "to_label": "Architecture documentation", "relation": "culminates_in", "reason": "Decisions are recorded and communicated in documents" }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "How architecture is built and what an architect does",
+      "Trade-offs of monolith, SOA, microservices, event-driven and serverless styles",
+      "How scaling, caching, consistency and resilience interact"
+    ],
+    "what_student_can_build": [
+      "Architecture documents and C4 diagrams for a system",
+      "Microservice and event-driven designs with justified decisions"
+    ],
+    "what_student_can_apply": [
+      "Quality attribute scenarios to drive decisions",
+      "Resilience and scaling patterns in system design",
+      "Branching and CI/CD strategies in team projects"
+    ]
+  },
+  "evidence": [
+    { "claim": "Course subject", "source_type": "syllabus", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник)", "evidence_text": "прийняття архітектурних рішень в циклі розробки програмного забезпечення" },
+    { "claim": "Views", "source_type": "lecture", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник) — тема 3", "evidence_text": "C4 views" },
+    { "claim": "Microservices data patterns", "source_type": "lecture", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник) — тема 8", "evidence_text": "distributed transactions with Saga pattern" },
+    { "claim": "Scaling technologies", "source_type": "lecture", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник) — тема 12", "evidence_text": "Scaling examples (Redis, PostgreSQL, MongoDB, kafka, microservice)" },
+    { "claim": "Lab topics", "source_type": "lab", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник)", "evidence_text": "Мікросервісна архітектура" }
+  ],
+  "confidence": "medium"
+}

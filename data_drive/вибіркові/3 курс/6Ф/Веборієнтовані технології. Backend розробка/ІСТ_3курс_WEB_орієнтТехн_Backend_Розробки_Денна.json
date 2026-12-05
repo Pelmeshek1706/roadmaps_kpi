@@ -1,0 +1,682 @@
+{
+  "status": "ok",
+  "course_name": "WEB-орієнтовані технології. Backend розробки",
+  "course_profile": {
+    "one_sentence_summary": "Comprehensive course focused on server-side web development using Node.js, Express.js, MySQL, and Sequelize, covering REST API design, authentication, testing, caching, containerization, and cloud deployment.",
+    "short_summary": "This course equips undergraduate students with theoretical understanding and hands-on engineering skills to develop production-ready backend web applications. Topics cover client-server communication, Node.js and Express architecture, relational database modeling and querying with MySQL, ORM integration with Sequelize, secure authentication using JWT and bcrypt, automated API testing with Jest and Supertest, performance caching via Redis, OpenAPI/Swagger documentation, Docker containerization, and cloud deployment.",
+    "discipline_positioning": [
+      "Software Engineering",
+      "Web Technologies",
+      "Information Systems and Technologies"
+    ],
+    "course_nature": {
+      "theory_level": "medium",
+      "implementation_level": "high",
+      "research_orientation": "low",
+      "software_engineering_orientation": "high"
+    }
+  },
+  "domain_scores": [
+    {
+      "domain_id": "backend_development",
+      "domain_label": "Backend Development",
+      "score": 0.95
+    },
+    {
+      "domain_id": "web_development",
+      "domain_label": "Web Development",
+      "score": 0.9
+    },
+    {
+      "domain_id": "database_systems",
+      "domain_label": "Database Systems",
+      "score": 0.75
+    },
+    {
+      "domain_id": "software_engineering",
+      "domain_label": "Software Engineering",
+      "score": 0.7
+    },
+    {
+      "domain_id": "devops",
+      "domain_label": "DevOps & Cloud Deployment",
+      "score": 0.5
+    }
+  ],
+  "source_coverage": {
+    "analysis_mode": "single_document",
+    "single_document_used": true,
+    "syllabus_used": true,
+    "lab_works_used_count": 6,
+    "lectures_used_count": 18,
+    "extra_materials_used_count": 0,
+    "coverage_comment": "Analyzed from the official university course syllabus containing detailed lecture topics, structured laboratory assignments, grading criteria, and prerequisites."
+  },
+  "discipline_tags": [
+    "Backend Development",
+    "Web Engineering",
+    "Database Management",
+    "Software Architecture",
+    "API Development",
+    "DevOps"
+  ],
+  "topic_tags": {
+    "core_concepts": [
+      "Client-Server Architecture",
+      "HTTP Protocol",
+      "RESTful API Architecture",
+      "Middleware Pattern",
+      "Asynchronous Programming",
+      "Relational Data Modeling"
+    ],
+    "methods_models": [
+      "CRUD Operations",
+      "Entity-Relationship Modeling",
+      "Database Normalization",
+      "Token-Based Authentication",
+      "Password Hashing",
+      "API Caching",
+      "Automated Testing"
+    ],
+    "data_modalities": [
+      "JSON",
+      "Relational Tabular Data",
+      "Multipart Form Data / File Uploads"
+    ],
+    "problem_types": [
+      "Server-Side Application Development",
+      "Data Persistence and Querying",
+      "User Authentication and Access Control",
+      "API Performance Optimization",
+      "Application Containerization and Hosting"
+    ],
+    "application_domains": [
+      "Web Applications",
+      "Information Systems",
+      "Enterprise Backend Services"
+    ],
+    "engineering_aspects": [
+      "API Documentation",
+      "Data Validation",
+      "Centralized Error Handling",
+      "Server Monitoring and Logging",
+      "Containerization",
+      "Security Hardening"
+    ]
+  },
+  "technology_tags": {
+    "programming_languages": [
+      "JavaScript",
+      "SQL"
+    ],
+    "libraries_frameworks_tools_explicit": [
+      "Node.js",
+      "Express.js",
+      "npm",
+      "MySQL",
+      "mysql2",
+      "Sequelize",
+      "JWT",
+      "bcrypt",
+      "cookies",
+      "express-validator",
+      "Multer",
+      "Morgan",
+      "Winston",
+      "PM2",
+      "Postman",
+      "Jest",
+      "Supertest",
+      "Swagger",
+      "OpenAPI",
+      "Redis",
+      "Helmet",
+      "CORS",
+      "Docker"
+    ],
+    "systems_platforms_explicit": [
+      "Render",
+      "Railway"
+    ],
+    "technologies_inferred_strong": [
+      "Visual Studio Code"
+    ],
+    "technologies_mentioned_in_resources_only": [
+      "HTML",
+      "CSS"
+    ]
+  },
+  "input_skills_normalized": [
+    {
+      "skill_id": "programming_fundamentals",
+      "skill_label": "Programming Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Базові знання з програмування"
+      ],
+      "evidence": [
+        "Пререквізити та постреквізити дисципліни: Базові знання з програмування"
+      ]
+    },
+    {
+      "skill_id": "algorithms_and_data_structures",
+      "skill_label": "Algorithms and Data Structures",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "теорія алгоритмів"
+      ],
+      "evidence": [
+        "Пререквізити та постреквізити дисципліни: теорія алгоритмів"
+      ]
+    },
+    {
+      "skill_id": "computer_networks_basics",
+      "skill_label": "Computer Networks Basics",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "комп'ютерних мереж"
+      ],
+      "evidence": [
+        "Пререквізити та постреквізити дисципліни: комп'ютерних мереж"
+      ]
+    },
+    {
+      "skill_id": "database_fundamentals",
+      "skill_label": "Database Fundamentals",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "баз даних"
+      ],
+      "evidence": [
+        "Пререквізити та постреквізити дисципліни: баз даних"
+      ]
+    },
+    {
+      "skill_id": "frontend_web_basics",
+      "skill_label": "Client-Side Web Development Basics",
+      "min_level_required": 2,
+      "importance": "recommended",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "клієнтської розробки",
+        "розроблення веб-застосувань"
+      ],
+      "evidence": [
+        "Пререквізити та постреквізити дисципліни: клієнтської розробки, розроблення веб-застосувань"
+      ]
+    },
+    {
+      "skill_id": "javascript_programming",
+      "skill_label": "JavaScript Programming",
+      "min_level_required": 2,
+      "importance": "required",
+      "source": "inferred",
+      "confidence": "high",
+      "raw_mentions": [
+        "Node.js",
+        "app.js",
+        "async/await"
+      ],
+      "evidence": [
+        "Створення першого скрипту (app.js)... Використання з async/await"
+      ]
+    }
+  ],
+  "output_skills_normalized": [
+    {
+      "skill_id": "nodejs_backend_development",
+      "skill_label": "Node.js Backend Development",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "створення серверної частини WEB-додатків на платформі Node.js",
+        "Node.js: середовище виконання, npm"
+      ],
+      "evidence": [
+        "Метою навчальної дисципліни є надання студентам теоретичні знання та практичні навички створення серверної частини WEB-додатків на платформі Node.js"
+      ]
+    },
+    {
+      "skill_id": "expressjs_routing_and_middleware",
+      "skill_label": "Express.js Routing and Middleware Architecture",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Express.js: створення web-сервера",
+        "Маршрути, middleware"
+      ],
+      "evidence": [
+        "Тема 1.2 Node.js: середовище виконання, npm. Express.js: створення web-сервера",
+        "CRUD-операції Маршрути, middleware"
+      ]
+    },
+    {
+      "skill_id": "rest_api_design",
+      "skill_label": "RESTful API Design & Implementation",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "REST API. CRUD-операції",
+        "GET/POST/PUT/DELETE, JSON"
+      ],
+      "evidence": [
+        "РОЗДІЛ 3. РОЗРОБКА ФУНКЦІОНАЛЬНОГО REST API",
+        "CRUD-операції та маршрутизація (GET/POST/PUT/DELETE, JSON)"
+      ]
+    },
+    {
+      "skill_id": "relational_database_design_and_sql",
+      "skill_label": "Relational Database Design and SQL",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "MySQL. Основи SQL. Проєктування баз даних",
+        "SELECT, INSERT, UPDATE, DELETE",
+        "Нормалізація форм, ER-діаграми"
+      ],
+      "evidence": [
+        "Тема 2.1 MySQL. Основи SQL. Проєктування баз даних",
+        "Лекція № 5. Проєктування баз даних: Нормалізація форм, ER-діаграми"
+      ]
+    },
+    {
+      "skill_id": "orm_sequelize_data_modeling",
+      "skill_label": "ORM Data Modeling with Sequelize",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з ORM Sequelize",
+        "Створення моделей User, Post. Реалізація зв’язків One-to-Many"
+      ],
+      "evidence": [
+        "Тема 2.3 Робота з ORM Sequelize. Визначення моделі (таблиці). Синхронізація з базою. CRUD-операції з моделями. Робота з відносинами (Associations)"
+      ]
+    },
+    {
+      "skill_id": "jwt_authentication_and_authorization",
+      "skill_label": "Token-Based Authentication & Authorization (JWT & bcrypt)",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Аутентифікація та авторизація",
+        "JWT, bcrypt, cookies",
+        "Використання bcrypt для хешування паролів. Генерація токенів JWT"
+      ],
+      "evidence": [
+        "Тема 3.2 Аутентифікація та авторизація... JWT, bcrypt, cookies",
+        "Лабораторна робота № 3... Використання bcrypt для хешування паролів. Генерація токенів JWT. Middleware для перевірки доступу"
+      ]
+    },
+    {
+      "skill_id": "server_data_validation_and_error_handling",
+      "skill_label": "Backend Data Validation and Error Handling",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Валідація даних і обробка помилок",
+        "express-validator, try/catch",
+        "Централізована обробка помилок (errorHandler)"
+      ],
+      "evidence": [
+        "Лекція № 10. Валідація даних і обробка помилок: express-validator, try/catch",
+        "Лабораторна робота № 3: Використання express-validator... Централізована обробка помилок (errorHandler)"
+      ]
+    },
+    {
+      "skill_id": "file_upload_handling",
+      "skill_label": "File Upload and Storage Handling (Multer)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Робота з файлами та зображеннями",
+        "Multer, FileSystem"
+      ],
+      "evidence": [
+        "Тема 4.1 Робота з файлами та зображеннями: Multer, FileSystem",
+        "Лабораторна робота № 4: Використання multer для прийому файлів. Збереження файлів у локальне сховище. Валідація типів файлів"
+      ]
+    },
+    {
+      "skill_id": "application_logging_and_monitoring",
+      "skill_label": "Server Logging and Performance Monitoring",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Логування та моніторинг",
+        "Morgan, Winston",
+        "pm2 для моніторингу"
+      ],
+      "evidence": [
+        "Тема 4.2 Логування та моніторинг: Morgan, Winston, middleware",
+        "Лабораторна робота № 4: Використання morgan для логування запитів. Налаштування winston... Використання pm2 для моніторингу"
+      ]
+    },
+    {
+      "skill_id": "api_testing_automation",
+      "skill_label": "API Manual and Automated Testing (Postman, Jest, Supertest)",
+      "result_level": 2,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Тестування API",
+        "Postman, Jest, автоматичні тести",
+        "Supertest"
+      ],
+      "evidence": [
+        "Тема 4.3 Тестування API: Postman, Jest, автоматичні тести",
+        "Лабораторна робота № 5: Використання Postman для ручного тестування. Створення автоматичних тестів із Jest / Supertest"
+      ]
+    },
+    {
+      "skill_id": "api_documentation_openapi_swagger",
+      "skill_label": "API Documentation with Swagger / OpenAPI",
+      "result_level": 3,
+      "importance": "core",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Документування API (Swagger, OpenAPI)",
+        "swagger-ui-express"
+      ],
+      "evidence": [
+        "Тема 5.1 Документування API (Swagger, OpenAPI): Автоматична генерація документації",
+        "Лабораторна робота №6: Підключення swagger-ui-express. Опис маршрутів OpenAPI. Перевірка інтерактивної документації"
+      ]
+    },
+    {
+      "skill_id": "web_security_hardening",
+      "skill_label": "Web Application Security Hardening",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Безпека Node.js-додатків",
+        "helmet для захисту HTTP-заголовків",
+        "Налаштування CORS",
+        "Захист від SQL Injection, XSS"
+      ],
+      "evidence": [
+        "Лабораторна робота № 5: Використання helmet для захисту HTTP-заголовків. Налаштування CORS. Захист від SQL Injection, XSS"
+      ]
+    },
+    {
+      "skill_id": "server_caching_redis",
+      "skill_label": "Server-Side Caching with Redis",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Оптимізація та кешування",
+        "Redis, пагінація"
+      ],
+      "evidence": [
+        "Тема 5.2 Оптимізація та кешування: Redis, пагінація, async/await",
+        "Лабораторна робота № 5: Впровадження пагінації. Кешування результатів запитів (Redis або пам’ять)"
+      ]
+    },
+    {
+      "skill_id": "docker_containerization",
+      "skill_label": "Docker Containerization for Backend Services",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Docker",
+        "Створення Dockerfile",
+        "Налаштування бази MySQL у контейнері"
+      ],
+      "evidence": [
+        "Лекція № 17. Деплой Node.js-додатку: Docker, Render, Railway",
+        "Лабораторна робота №6: Створення Dockerfile. Налаштування бази MySQL у контейнері"
+      ]
+    },
+    {
+      "skill_id": "cloud_service_deployment",
+      "skill_label": "Cloud Deployment (Render / Railway)",
+      "result_level": 2,
+      "importance": "secondary",
+      "source": "explicit",
+      "confidence": "high",
+      "raw_mentions": [
+        "Деплой Node.js-додатку",
+        "Render, Railway",
+        "Розгортання готового API"
+      ],
+      "evidence": [
+        "Тема 6.2 Деплой Node.js-додатку: Docker, Render, Railway",
+        "Лабораторна робота №6: Деплой проєкту на Render / Railway... Розгортання готового API"
+      ]
+    }
+  ],
+  "learning_outcomes": {
+    "theoretical_understanding": [
+      "Understand client-server architecture principles, HTTP protocol methods, and REST design constraints.",
+      "Understand relational database theory, normal forms, and ER diagram modeling for domain entities.",
+      "Understand stateless authentication concepts using JSON Web Tokens (JWT) and secure password hashing mechanisms.",
+      "Understand caching mechanisms, pagination concepts, and backend security threats such as SQL Injection and XSS."
+    ],
+    "practical_implementation": [
+      "Configure and build web servers using Node.js and Express.js, utilizing modular project structures and npm dependencies.",
+      "Implement CRUD REST API endpoints adhering to standard HTTP methods (GET, POST, PUT, DELETE) and JSON payloads.",
+      "Integrate MySQL databases with Node.js using native drivers and the Sequelize ORM, modeling associations such as One-to-Many.",
+      "Implement user registration and authentication workflows with bcrypt hashing, JWT issuance, and authentication middleware.",
+      "Construct request validation layers using express-validator and set up centralized error-handling middlewares.",
+      "Implement file handling and uploading features using Multer and local storage, complete with file type validation.",
+      "Instrument application logging with Morgan and Winston, and monitor runtime metrics via PM2."
+    ],
+    "analysis_validation": [
+      "Perform manual API endpoint validation and automated testing using Postman, Jest, and Supertest.",
+      "Measure and analyze API response times and database query execution performance.",
+      "Verify server security headers and cross-origin resource sharing policies using Helmet and CORS."
+    ],
+    "architecture_design": [
+      "Design database schemas and entity relationships based on domain requirements.",
+      "Structure multi-tier Node.js applications separating controllers, routing, middleware, and data access layers."
+    ],
+    "research_and_prototyping": [
+      "Develop interactive API documentation specifications using OpenAPI and Swagger UI.",
+      "Containerize the backend server and MySQL database utilizing Dockerfiles and deploy services to Render or Railway."
+    ]
+  },
+  "practical_components": {
+    "lab_formats": [
+      "Individual laboratory programming assignments (6 structured labs) executed in an IDE (Visual Studio Code)",
+      "Comprehensive final backend integration project (REST API with MySQL)"
+    ],
+    "expected_artifacts": [
+      "Express.js web server application source code (package.json, app.js, routes, controllers)",
+      "Relational database schemas and Sequelize models (User, Post with One-to-Many associations)",
+      "Authentication and validation middleware implementations",
+      "Winston/Morgan logging configuration and PM2 monitoring setups",
+      "Automated test suites written in Jest and Supertest",
+      "Interactive Swagger UI API documentation specifications",
+      "Containerized configurations (Dockerfile) deployed on cloud hosting (Render/Railway)"
+    ],
+    "implementation_tasks": [
+      "Initializing Node.js projects and setting up Express server scripts",
+      "Designing database tables and running raw SQL and Sequelize ORM operations",
+      "Building user registration/login endpoints using bcrypt password hashing and JWT access tokens",
+      "Adding input sanitization and validation using express-validator",
+      "Handling image and file uploads with Multer and validating MIME types",
+      "Implementing query result caching using Redis or in-memory stores and configuring pagination",
+      "Securing HTTP headers via Helmet and configuring CORS policies",
+      "Writing automated integration tests for API endpoints with Jest and Supertest",
+      "Writing OpenAPI route descriptions and generating Swagger interactive docs",
+      "Writing a Dockerfile, packaging the application with MySQL, and deploying to Render/Railway"
+    ],
+    "engineering_practices": [
+      "Centralized error handling (errorHandler middleware)",
+      "Separation of concerns (routes, middleware, ORM models)",
+      "Defensive security practices against XSS and SQL injection",
+      "Automated integration testing and API endpoint documentation"
+    ]
+  },
+  "curricular_relations": [
+    {
+      "from_id": "programming_fundamentals",
+      "to_id": "nodejs_backend_development",
+      "from_label": "Programming Fundamentals",
+      "to_label": "Node.js Backend Development",
+      "relation": "requires",
+      "reason": "Basic understanding of programming logic and syntax is required to build applications in the Node.js runtime environment."
+    },
+    {
+      "from_id": "nodejs_backend_development",
+      "to_id": "expressjs_routing_and_middleware",
+      "from_label": "Node.js Backend Development",
+      "to_label": "Express.js Routing and Middleware Architecture",
+      "relation": "enables",
+      "reason": "Node.js serves as the execution environment on top of which Express.js web server routing and middleware are structured."
+    },
+    {
+      "from_id": "expressjs_routing_and_middleware",
+      "to_id": "rest_api_design",
+      "from_label": "Express.js Routing and Middleware Architecture",
+      "to_label": "RESTful API Design & Implementation",
+      "relation": "enables",
+      "reason": "Express routing and middleware mechanisms are directly used to implement REST CRUD endpoints and request lifecycles."
+    },
+    {
+      "from_id": "relational_database_design_and_sql",
+      "to_id": "orm_sequelize_data_modeling",
+      "from_label": "Relational Database Design and SQL",
+      "to_label": "ORM Data Modeling with Sequelize",
+      "relation": "supports",
+      "reason": "Knowledge of relational schema modeling and SQL queries is essential for mapping entities and associations via Sequelize ORM."
+    },
+    {
+      "from_id": "orm_sequelize_data_modeling",
+      "to_id": "rest_api_design",
+      "from_label": "ORM Data Modeling with Sequelize",
+      "to_label": "RESTful API Design & Implementation",
+      "relation": "supports",
+      "reason": "Sequelize models supply the data persistence and query methods required by the REST API controllers."
+    },
+    {
+      "from_id": "rest_api_design",
+      "to_id": "jwt_authentication_and_authorization",
+      "from_label": "RESTful API Design & Implementation",
+      "to_label": "Token-Based Authentication & Authorization (JWT & bcrypt)",
+      "relation": "extends",
+      "reason": "Authentication and authorization middlewares secure specific REST API endpoints."
+    },
+    {
+      "from_id": "rest_api_design",
+      "to_id": "api_testing_automation",
+      "from_label": "RESTful API Design & Implementation",
+      "to_label": "API Manual and Automated Testing (Postman, Jest, Supertest)",
+      "relation": "applies_to",
+      "reason": "Automated and manual tests verify the status codes, response bodies, and validation rules of the implemented REST endpoints."
+    },
+    {
+      "from_id": "rest_api_design",
+      "to_id": "api_documentation_openapi_swagger",
+      "from_label": "RESTful API Design & Implementation",
+      "to_label": "API Documentation with Swagger / OpenAPI",
+      "relation": "culminates_in",
+      "reason": "Documenting REST API routes and schemas with Swagger/OpenAPI provides the external interactive specification for client consumption."
+    },
+    {
+      "from_id": "nodejs_backend_development",
+      "to_id": "docker_containerization",
+      "from_label": "Node.js Backend Development",
+      "to_label": "Docker Containerization for Backend Services",
+      "relation": "applies_to",
+      "reason": "The Node.js backend and its associated MySQL database are packaged into container images using Docker."
+    },
+    {
+      "from_id": "docker_containerization",
+      "to_id": "cloud_service_deployment",
+      "from_label": "Docker Containerization for Backend Services",
+      "to_label": "Cloud Deployment (Render / Railway)",
+      "relation": "enables",
+      "reason": "Containerized backend setups facilitate deployment and service provisioning on cloud platforms like Render and Railway."
+    }
+  ],
+  "student_takeaway": {
+    "what_student_can_understand": [
+      "Client-server architecture, HTTP methods, and RESTful web service constraints.",
+      "Relational data modeling, table relationships, and the purpose of ORM mapping.",
+      "Backend security essentials including password hashing, JWT stateless authentication, CORS, and protection against common web attacks."
+    ],
+    "what_student_can_build": [
+      "A complete modular REST API built with Node.js and Express.js connected to a MySQL database.",
+      "Authentication systems supporting registration, login, and protected endpoints via JWT and bcrypt.",
+      "Automated integration test suites using Jest and Supertest, and interactive API documentation with Swagger UI.",
+      "Dockerized backend microservices ready for cloud deployment on platforms like Render or Railway."
+    ],
+    "what_student_can_apply": [
+      "Database schema normalization and ORM modeling techniques for domain data.",
+      "Input validation and centralized error handling patterns in production web services.",
+      "Performance optimization through query pagination, Redis caching, and PM2 monitoring."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "Course focuses on server-side web development using Node.js, Express.js, and MySQL",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента «WEB-орієнтовані технології. Backend розробки»",
+      "evidence_text": "Метою навчальної дисципліни є надання студентам теоретичні знання та практичні навички створення серверної частини WEB-додатків на платформі Node.js із використанням бази даних MySQL"
+    },
+    {
+      "claim": "The syllabus defines explicit prerequisites in programming, networks, and databases",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента «WEB-орієнтовані технології. Backend розробки»",
+      "evidence_text": "2. Пререквізити та постреквізити дисципліни: Базові знання з програмування, теорія алгоритмів, комп'ютерних мереж, баз даних, клієнтської розробки, розроблення веб-застосувань."
+    },
+    {
+      "claim": "Students learn and apply Sequelize ORM for data modeling and CRUD operations",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента «WEB-орієнтовані технології. Backend розробки»",
+      "evidence_text": "Тема 2.3 Робота з ORM Sequelize... Встановлення Sequelize. Ініціалізація підключення. Визначення моделі (таблиці). Синхронізація з базою. CRUD-операції з моделями. Робота з відносинами (Associations)."
+    },
+    {
+      "claim": "Security, authentication, and validation are implemented using JWT, bcrypt, and express-validator",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента «WEB-орієнтовані технології. Backend розробки»",
+      "evidence_text": "Лабораторна робота № 3... Використання bcrypt для хешування паролів. Генерація токенів JWT. Middleware для перевірки доступу. Використання express-validator. Створення middleware для валідації. Централізована обробка помилок (errorHandler)."
+    },
+    {
+      "claim": "Course covers testing, caching, Docker containerization, and cloud deployment",
+      "source_type": "syllabus",
+      "source_title": "Силабус освітнього компонента «WEB-орієнтовані технології. Backend розробки»",
+      "evidence_text": "Лабораторна робота № 5... Кешування результатів запитів (Redis або пам’ять)... Створення автоматичних тестів із Jest / Supertest. Лабораторна робота №6... Створення Dockerfile... Деплой проєкту на Render / Railway."
+    }
+  ],
+  "confidence": "high"
+}
