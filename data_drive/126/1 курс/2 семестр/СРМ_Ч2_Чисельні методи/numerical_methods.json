@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Спеціальні розділи математики – 2. Чисельні методи",
+    "en": "Special Topics in Mathematics. Part 2. Numerical Methods"
+  },
   "course_name": "Special Topics in Mathematics. Part 2. Numerical Methods",
   "course_profile": {
     "one_sentence_summary": "A numerical-analysis course combining implementation and computational investigation of equation solvers, matrix algorithms, function approximation, quadrature, differential-equation solvers, and optimization methods.",
@@ -939,5 +943,18 @@
       "evidence_text": "За узгодженням із викладачем студент може пройти онлайн-курси за профілем дисципліни ... Computational Science & Computational Learning with Python and MATLAB ... Computational Mathematics with SageMath ... Інтерактивні обчислення у Wolfram Cloud."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_1курс_СРМ_2_Чисельні_методи_Силабус_2026_27.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії. Якість та тестування програмного забезпечення",
+    "en": "Software Engineering Components. Software Quality and Testing"
+  },
   "course_name": "Компоненти програмної інженерії. Якість та тестування програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "This course forms a system of knowledge and skills in using modern methods, tools, and technologies for software testing and quality assurance.",
@@ -386,5 +390,18 @@
       "evidence_text": "Execution of tests. Documenting defects in JIRA and Confluence... Automation of testing: JMeter, REST. Postman."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Testing_24_25_3_5_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

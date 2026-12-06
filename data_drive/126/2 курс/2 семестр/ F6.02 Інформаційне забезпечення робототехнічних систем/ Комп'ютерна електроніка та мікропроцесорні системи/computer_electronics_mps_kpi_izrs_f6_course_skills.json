@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна електроніка та мікропроцесорні системи",
+    "en": "Computer Electronics and Microprocessor Systems"
+  },
   "course_name": "Computer Electronics and Microprocessor Systems",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Information Support of Robotic Systems covering analog, pulse, and digital electronics, Veitch-diagram Boolean minimization and combinational/sequential circuit synthesis, ADC/DAC conversion, 8/16-bit microprocessor and AVR microcontroller architectures, interrupts, timers, serial interfaces, and hands-on simulation of electronic and robotic control components.",
@@ -666,5 +670,18 @@
       "evidence_text": "7 комп'ютерних практикумів (70 балів) + МКР з розрахунку АЦП, ЦАП та булевої алгебри (30 балів); Залік автоматом або Залікова контрольна робота (100 балів): синтез комбінаційного цифрового пристрою для функції чотирьох змінних — ДДНФ/ДКНФ, мінімізація діаграмою Вєйча за 1 і 0, перетворення у базис І-НЕ чи АБО-НЕ, реалізація та вибір схеми з меншою кількістю мікросхем."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_2курс_КЕ_МПC силабус_- ІК-2026-2027 (6).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

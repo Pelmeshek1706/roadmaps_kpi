@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Англійська мова",
+    "en": "English"
+  },
   "course_name": "Англійська мова",
   "discipline_tags": [
     "English for Specific Purposes",

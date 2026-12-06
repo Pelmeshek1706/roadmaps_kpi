@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Практичний курс іноземної мови. Частина 1",
+    "en": "Practical Foreign Language Course. Part 1"
+  },
   "course_name": "Практичний курс іноземної мови. Частина 1",
   "course_profile": {
     "one_sentence_summary": "Year-long general foreign language course (English, German or French) aimed at moving students from B1 towards B1+ in speaking, listening, reading and writing for everyday, academic and professional communication.",
@@ -180,5 +184,18 @@
     { "claim": "Prerequisite B1", "source_type": "syllabus", "source_title": "Практичний курс іноземної мови. Частина 1 (загальний)", "evidence_text": "базовий рівень володіння іноземною мовою не нижче В1" },
     { "claim": "Spans semesters 1-2", "source_type": "syllabus", "source_title": "Практичний курс іноземної мови. Частина 1 (загальний)", "evidence_text": "І курс (І, ІІ семестр)" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Inozemna_mova_ch1_zahalnyi.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

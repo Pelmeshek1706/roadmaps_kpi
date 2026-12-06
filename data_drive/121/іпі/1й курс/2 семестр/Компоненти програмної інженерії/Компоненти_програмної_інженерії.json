@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії 1. Вступ до програмної інженерії",
+    "en": "Software Engineering Components. Part 1. Introduction to Software Engineering"
+  },
   "course_name": "Компоненти програмної інженерії 1. Вступ до програмної інженерії",
   "discipline_tags": [
     "Software Engineering",
@@ -309,7 +313,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {

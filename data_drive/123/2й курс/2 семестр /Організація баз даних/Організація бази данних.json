@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Організація бази даних",
+    "en": "Database Organization"
+  },
   "course_name": "Організація бази данних",
   "course_profile": {
     "one_sentence_summary": "Курс навчає проєктувати реляційну базу даних у PostgreSQL, писати транзакційні й аналітичні SQL-запити та виконувати міграції схеми з Prisma.",

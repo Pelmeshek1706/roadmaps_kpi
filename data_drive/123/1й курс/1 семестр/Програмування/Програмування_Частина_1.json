@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування. Частина 1",
+    "en": "Programming. Part 1"
+  },
   "course_name": "Програмування. Частина 1",
   "discipline_tags": [
     "Programming Fundamentals",
@@ -420,7 +424,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {

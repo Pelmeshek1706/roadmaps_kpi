@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Розробка мобільних застосувань під iOS", "en": "Mobile Application Development for iOS"},
 "status": "ok",
 "course_name": "Розробка мобільних застосувань під IOS",
 "course_profile": {
@@ -331,5 +331,18 @@
 "evidence_text": "Лабораторна робота 1. Дослідження роботи з елементами керування. ... Лабораторна робота 5. Дослідження способів роботи з датчиками мобільних пристроїв."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІПІ_3курс_Розробка_мобільних_застосувань_під_iOS_очна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

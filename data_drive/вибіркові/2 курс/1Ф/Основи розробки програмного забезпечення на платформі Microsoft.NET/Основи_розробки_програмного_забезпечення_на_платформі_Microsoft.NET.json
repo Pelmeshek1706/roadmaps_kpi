@@ -1,6 +1,10 @@
 ```json
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки програмного забезпечення на платформі .NET",
+    "en": "Fundamentals of Software Development on the .NET Platform"
+  },
   "course_name": "Основи розробки програмного забезпечення на платформі .NET",
   "course_profile": {
     "one_sentence_summary": "Курс присвячений об'єктно-орієнтованому проєктуванню, використанню шаблонів GOF, принципів SOLID та технологій LINQ і ADO.NET для розробки програмного забезпечення мовою C#.",
@@ -362,7 +366,20 @@
       "evidence_text": "Тема 3.2 Технології ADO.NET. Поняття підключеного рівня у ADO.NET. Поняття автономного рівня у ADO.NET. Робота із транзакціями."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки програмного забезпечення на платформі Microsoft.NET.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }
 
 ```

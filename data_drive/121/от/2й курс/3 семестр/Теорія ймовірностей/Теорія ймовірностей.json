@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія ймовірностей",
+    "en": "Probability Theory"
+  },
   "course_name": "Теорія ймовірностей",
   "course_profile": {
     "one_sentence_summary": "Second-year course on probability theory, mathematical statistics, random processes, queueing theory and information theory, applied to performance, reliability and data analysis tasks in computer systems and software.",
@@ -425,5 +429,18 @@
     { "claim": "Hypothesis tests", "source_type": "syllabus", "source_title": "Теорія ймовірностей, силабус ОТ", "evidence_text": "Методики Колмогорова, Вількоксона" },
     { "claim": "Queueing theory", "source_type": "lecture", "source_title": "Теорія ймовірностей, силабус ОТ — лекція 17", "evidence_text": "середньої довжини черги, часу затримки в системі" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "121/іпі/2й курс/3 семестр/Теорія ймовірностей/Sylabus-TJ_2025_ochna_.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

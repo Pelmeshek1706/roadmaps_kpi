@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія алгоритмів",
+    "en": "Theory of Algorithms"
+  },
   "course_name": "Theory of Algorithms",
   "course_profile": {
     "one_sentence_summary": "A course in algorithm design and analysis, data-structure implementation, searching, hashing, search trees, and sorting, with practical modeling, programming, testing, and timing-diagram simulation.",
@@ -850,5 +854,18 @@
       "evidence_text": "Нелінійні структури даних: граф. Алгоритми проходження графу та інші основні задачі на графах. ... Пошук по символьних рядках. Порівняння алгоритмів пошуку."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_1курс_Теорія_алгоритмів_Дорошенко_26-27_очна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
+    "en": "Software Engineering Components. Part 2. Software Requirements Modeling and Analysis"
+  },
   "course_name": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "Second-year course on requirements analysis and software modeling: ER data models, requirements specification with EARS, user stories and Gherkin, UML behavioral and structural diagrams, BPMN and architecture models, all kept consistent and traceable as text-based models in Git.",
@@ -380,5 +384,18 @@
     { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ", "evidence_text": "ПО 07.3 «Компоненти програмної інженерії. Частина 3. Архітектура програмного забезпечення»" },
     { "claim": "Labs model one system in text-based artefacts", "source_type": "lab", "source_title": "Компоненти програмної інженерії. Частина 2, силабус ОТ — лабораторні", "evidence_text": "Лабораторні роботи виконуються як послідовне моделювання однієї програмної системи" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S3_KPI_ch2_Vymohy.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

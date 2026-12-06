@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Технології розгортання ПЗ комп’ютерних систем",
+    "en": "Software Deployment Technologies for Computer Systems"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],

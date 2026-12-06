@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Алгоритми та структури даних – 2. Структура даних",
+    "en": "Algorithms and Data Structures. Part 2. Data Structures"
+  },
   "course_name": "Алгоритми та структури даних. Частина 2. Структура даних",
   "discipline_tags": [
     "Algorithms",
@@ -402,7 +406,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -419,7 +423,7 @@
           11,
           12
         ]
-      }
+      }, {"file": "ASD_24_25_1_2_denna.pdf", "pages": [1]}
     ]
   }
 }

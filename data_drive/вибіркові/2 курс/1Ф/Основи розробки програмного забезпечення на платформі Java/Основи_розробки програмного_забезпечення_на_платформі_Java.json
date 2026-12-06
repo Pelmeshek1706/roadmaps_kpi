@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "elective",
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки програмного забезпечення на платформі Java",
+    "en": "Fundamentals of Software Development on the Java Platform"
+  },
   "course_name": "Основи розробки програмного забезпечення на платформі Java",
   "course_profile": {
     "one_sentence_summary": "Курс навчає створювати програми на Java з класами, колекціями, графічним інтерфейсом, файловим збереженням і потоками.",
@@ -592,7 +596,7 @@
       "student_takeaway",
       "evidence",
       "confidence",
-      "legacy_recovery"
+      "legacy_recovery", "course_names"
     ],
     "sources": [
       {

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Протоколи і алгоритми електронного голосування",
+    "en": "Protocols and Algorithms of Electronic Voting"
+  },
   "course_name": "Protocols and Algorithms of Electronic Voting",
   "course_profile": {
     "one_sentence_summary": "This course covers the cryptographic foundations, mathematical algorithms, protocol architectures, and security threat analysis required to model, design, and evaluate remote electronic voting (e-Voting) systems.",
@@ -762,5 +766,18 @@
       "evidence_text": "Розділ 4 (Допоміжна література, п. 5): 'Bruce Schneier. Applied Cryptography, Second Edition: Protocols, Algorthms, and Source Code in C'"
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Протоколи_і_алгоритми_електронного_голосування.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Мережеве управління та протоколи", "en": "Network Management and Protocols"},
 "status": "ok",
 "course_name": "Мережеве управління та протоколи",
 "course_profile": {
@@ -295,5 +295,18 @@
 "evidence_text": "Лабораторна робота 3. Пошук несправностей в мережах на базі OC Windows... Лабораторна робота 6. Побудова та реалізація мережі... Опис та основні структури мережі VLAN."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІПІ_3курс_МУП_очна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

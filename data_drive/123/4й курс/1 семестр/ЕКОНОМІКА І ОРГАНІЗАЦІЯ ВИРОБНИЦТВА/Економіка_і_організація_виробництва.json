@@ -1,5 +1,9 @@
 {
     "status": "ok",
+    "course_names": {
+        "uk": "Економіка і організація виробництва",
+        "en": "Economics and Production Organization"
+    },
     "course_name": "Економіка і організація виробництва",
     "course_profile": {
         "one_sentence_summary": "A foundational course teaching IT engineering students the economic mechanisms, resource management, cost optimization, and production organization principles of an enterprise.",
@@ -409,5 +413,18 @@
             "evidence_text": "Прогнозування, його суть, зміст, типи та методи прогнозування. Система показників планування. Бізнес-план підприємства."
         }
     ],
-    "confidence": "high"
+    "confidence": "high",
+    "modified": {
+        "attributes": [
+            "course_names"
+        ],
+        "sources": [
+            {
+                "file": "Економіка_і_організація_виробництва.pdf",
+                "pages": [
+                    1
+                ]
+            }
+        ]
+    }
 }

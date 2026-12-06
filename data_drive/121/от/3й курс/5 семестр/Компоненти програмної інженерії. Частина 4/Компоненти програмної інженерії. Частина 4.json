@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії. Частина 4. Якість та тестування програмного забезпечення",
+    "en": "Software Engineering Components. Part 4. Software Quality and Testing"
+  },
   "course_name": "Компоненти програмної інженерії. Частина 4. Якість та тестування програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "Third-year software quality and testing course covering testing fundamentals, static analysis and inspections, defect reporting, unit testing and TDD, integration, system, property-based and regression testing, BDD with Gherkin, Web UI automation with Selenium, API testing with Postman, security testing, test documentation and planning, metrics and quality standards.",

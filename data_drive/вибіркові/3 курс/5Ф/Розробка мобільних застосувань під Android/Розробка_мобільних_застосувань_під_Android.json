@@ -2,6 +2,10 @@
   "course": 3,
   "discipline_kind": "elective",
   "status": "ok",
+  "course_names": {
+    "uk": "Розробка мобільних застосувань під Android",
+    "en": "Mobile Application Development for Android"
+  },
   "course_name": "Mobile Application Development for Android",
   "course_profile": {
     "one_sentence_summary": "Курс навчає створювати Android-застосунки на Java, працювати з інтерфейсом, збереженням даних, медіа й датчиками.",
@@ -920,7 +924,7 @@
       "learning_outcomes",
       "student_takeaway",
       "evidence",
-      "legacy_recovery"
+      "legacy_recovery", "course_names"
     ],
     "sources": [
       {

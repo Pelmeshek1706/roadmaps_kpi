@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Електроніка та мікропроцесорна техніка",
+    "en": "Electronics and Microprocessor Technology"
+  },
   "course_name": "Electronics and Microprocessor Technology",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering analog, pulse, and digital electronics, ADC/DAC conversion, 8/16-bit microprocessor and AVR microcontroller architectures, AVR assembly programming and machine-code verification, peripheral subsystems (interrupts, timers/PWM, GPIO, UART, RS-232/RS-485, SPI, I2C), and hands-on circuit and embedded simulation in AVR Studio and Proteus.",
@@ -696,5 +700,18 @@
       "evidence_text": "Виконання та захист 14 комп'ютерних практикумів (28 балів, два етапи + електронний звіт); МКР з розрахунку АЦП, ЦАП та булевої алгебри (22 бали); екзамен (50 балів: два теоретичних питання з Додатку 1 та одне практичне завдання з компіляції команди AVR у AVR-STUDIO 4 з Додатку 2)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_2курс_Електроніка_та_мікропроцесорна_техніка_силабус_F6_очна_Новацький.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

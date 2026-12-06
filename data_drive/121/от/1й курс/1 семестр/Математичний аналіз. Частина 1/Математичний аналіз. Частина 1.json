@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичний аналіз. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної",
+    "en": "Calculus. Part 1. Differential and Integral Calculus of Single-Variable Functions"
+  },
   "course_name": "Математичний аналіз. Частина 1. Диференціальне та інтегральне числення функцій однієї змінної",
   "course_profile": {
     "one_sentence_summary": "First-semester calculus course on limits, continuity, differentiation, function investigation and indefinite integration of functions of one variable, with complex numbers and rational function decomposition.",
@@ -225,5 +229,18 @@
     { "claim": "Differential calculus theorems and Taylor formula are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "Теореми Ферма, Ролля, Лаґранжа, Коші. Правило Бернуллі — Лопіталя ... Формула Тейлора" },
     { "claim": "Indefinite integration methods are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 1, силабус (потік ІМ) 2025", "evidence_text": "Інтегрування дробово-раціональних функцій. ... Інтегрування тригонометричних функцій" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Matematychnyi_analiz_ch1_IM.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

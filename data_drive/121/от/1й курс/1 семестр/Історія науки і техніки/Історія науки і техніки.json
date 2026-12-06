@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Історія науки і техніки",
+    "en": "History of Science and Technology"
+  },
   "course_name": "Історія науки і техніки",
   "course_profile": {
     "one_sentence_summary": "Курс розглядає розвиток науки й техніки від давніх цивілізацій до інформаційної епохи та навчає аналізувати його за історичними джерелами.",
@@ -236,7 +240,7 @@
       "learning_outcomes",
       "student_takeaway",
       "evidence",
-      "confidence"
+      "confidence", "course_names"
     ],
     "sources": [
       {
@@ -249,7 +253,7 @@
           9,
           12
         ]
-      }
+      }, {"file": "123/1й курс/1 семестр/Історія науки і техніки/Силабус Історія науки і техніки.docx.pdf", "pages": [1]}
     ]
   }
 }

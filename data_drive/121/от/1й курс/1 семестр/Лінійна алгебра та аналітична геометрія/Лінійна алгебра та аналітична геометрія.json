@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Лінійна алгебра та аналітична геометрія",
+    "en": "Linear Algebra and Analytic Geometry"
+  },
   "course_name": "Лінійна алгебра та аналітична геометрія",
   "course_profile": {
     "one_sentence_summary": "First-semester course on matrices, determinants, systems of linear equations, vector algebra, analytic geometry of lines, planes and second-order curves, and introductory linear operators, eigenvalues and quadratic forms.",
@@ -219,5 +223,18 @@
     { "claim": "Course precedes AI technologies", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "Передує вивченню дисципліни «Технологія штучного інтелекту»" },
     { "claim": "Eigenvalues and quadratic forms are covered", "source_type": "syllabus", "source_title": "Лінійна алгебра та аналітична геометрія, силабус 2025", "evidence_text": "Власні числа та власні вектори лінійного оператора. ... Зведення квадратичної форми до канонічного вигляду" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_LAAG_FIOT_IP_2025.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

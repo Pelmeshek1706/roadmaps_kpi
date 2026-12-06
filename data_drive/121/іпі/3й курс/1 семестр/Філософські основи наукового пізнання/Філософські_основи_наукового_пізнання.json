@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Філософські основи наукового пізнання",
+    "en": "Philosophical Foundations of Scientific Inquiry"
+  },
   "course_name": "Філософські основи наукового пізнання",
   "course_profile": {
     "one_sentence_summary": "The course introduces students to the process of cognition development, its highest form—science, and research forms, methods, and principles[cite: 292].",
@@ -306,5 +310,18 @@
       "evidence_text": "Міждисциплінарні зв'язки передбачають логічні взаємини навчальної дисципліни... з історичними, психологічними і правовими навчальними дисциплінами та з дисциплінами... зокрема, «Логіка», «Еристика»[cite: 310]."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "17 Філософські основи наукового пізнання.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

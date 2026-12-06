@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії – архітектура програмного забезпечення",
+    "en": "Software Engineering Components – Software Architecture"
+  },
   "course_name": "Компоненти програмної інженерії. Частина 3. Архітектура програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "Second-year software architecture course on making, documenting and communicating architectural decisions: views and notations, quality attributes, tactics and patterns (layers, monolith, SOA, microservices, event-driven, serverless, space-based), scaling, resilience, security, release strategies and CI/CD, data storage types and CAP.",
@@ -432,5 +436,18 @@
     { "claim": "Scaling technologies", "source_type": "lecture", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник) — тема 12", "evidence_text": "Scaling examples (Redis, PostgreSQL, MongoDB, kafka, microservice)" },
     { "claim": "Lab topics", "source_type": "lab", "source_title": "КПІ – архітектура ПЗ, силабус ІПІ 2026 (замінник)", "evidence_text": "Мікросервісна архітектура" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S4_KPI_ch3_Arkhitektura_PZ_IPI.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

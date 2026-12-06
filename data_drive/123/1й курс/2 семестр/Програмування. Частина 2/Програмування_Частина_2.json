@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування. Частина 2",
+    "en": "Programming. Part 2"
+  },
   "course_name": "Програмування. Частина 2. Об'єктно-орієнтоване програмування",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on Object-Oriented Programming (OOP) principles, focusing on classes, inheritance, polymorphism, and practical software design.",
@@ -326,5 +330,18 @@
       "evidence_text": "Створити власний клас з методами для модульного тестування одного з класу написаного в рамках однієї з лабораторних."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус - Програмування. Частина 2 2025 Очн.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

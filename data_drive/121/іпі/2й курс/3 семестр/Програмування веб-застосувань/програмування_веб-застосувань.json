@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування веб-застосувань",
+    "en": "Web Application Programming"
+  },
   "course_name": "Програмування веб-застосувань",
   "discipline_tags": [
     "Web Development",
@@ -438,7 +442,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -453,7 +457,7 @@
           8,
           9
         ]
-      }
+      }, {"file": "vypravleno_Sylabus_PVZ_2025_2kurs_3sem_denna.pdf", "pages": [1]}
     ]
   }
 }

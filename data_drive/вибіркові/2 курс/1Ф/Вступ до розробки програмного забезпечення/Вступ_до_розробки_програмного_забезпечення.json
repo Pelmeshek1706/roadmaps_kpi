@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Вступ до розробки програмного забезпечення",
+    "en": "Introduction to Software Development"
+  },
   "course_name": "Вступ до розробки програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "The course forms theoretical knowledge of basic software engineering definitions, methods, and processes, along with practical skills in domain research, lifecycle modeling, and requirements engineering[cite: 446].",
@@ -367,5 +371,18 @@
       "evidence_text": "Відпрацювання кожної лабораторної роботи... складається з двох частин: оформлення звіту і захист роботи[cite: 601]."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Вступ до розробки програмного забезпечення.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

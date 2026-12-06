@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Інженерія програмного забезпечення",
+    "en": "Software Engineering"
+  },
   "course_name": "Інженерія програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "Курс навчає проєктувати програмне забезпечення за допомогою UML і шаблонів, збирати застосунки та працювати з Git.",
@@ -462,7 +466,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

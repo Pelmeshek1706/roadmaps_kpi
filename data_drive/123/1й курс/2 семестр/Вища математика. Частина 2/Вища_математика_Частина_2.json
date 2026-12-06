@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Вища математика. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
+    "en": "Higher Mathematics. Part 2. Differential and Integral Calculus of Multivariable Functions"
+  },
   "course_name": "«Вища математика. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних»",
   "course_profile": {
     "one_sentence_summary": "A foundational mathematics course covering the differential and integral calculus of multivariable functions, field theory, and ordinary differential equations.",
@@ -282,5 +286,18 @@
       "evidence_text": "Рейтингова система оцінювання включає всі види семестрових завдань: роботу на практичних заняттях, виконання модульної контрольної роботи, якість виконання розрахунково-графічної роботи, складання екзамену."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ФІОТ_Силабус_ВМ_2_ІО_51_54,_ІО_о51_2025_2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
+    "en": "Algorithms and Data Structures. Part 1. Fundamentals of Algorithm Design"
+  },
   "course_name": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
   "course_profile": {
     "one_sentence_summary": "A 4-credit first-semester course covering algorithm fundamentals (linear, branching, cyclic), integer and iterative algorithms, combinatorics, recursion, array processing, search and sorting algorithms with complexity analysis, and linear data structures (stack, queue, deque, linked lists), with emphasis on flowchart-based algorithm design.",
@@ -654,5 +658,18 @@
       "evidence_text": "Практичні роботи (1-6) 5 бал × 6 = 30; Практичні роботи (7-8) 10 бал × 2 = 20; Захист (4 тести) 10 × 4 = 40; МКР = 10. Разом = 100."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ASD_Sylabus_2025_26_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Технології програмування на мові Python", "en": "Python Programming Technologies"},
 "status": "ok",
 "course_name": "Технології програмування на мові Python",
 "course_profile": {
@@ -395,5 +395,18 @@
 "evidence_text": "використання SwaggerUI для документування та тестування API, створення та розгортання мікросервісів за допомогою контейнерів Docker."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Технології_програмування_на_мові_Python.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Інформаційно-сенсорні системи роботів",
+    "en": "Information and Sensor Systems of Robots"
+  },
   "course_name": "Information and Sensor Systems of Robots (Інформаційно-сенсорні системи роботів)",
   "course_profile": {
     "one_sentence_summary": "A mandatory bachelor's course covering robotic information system architectures, physical and metrological principles of robotic sensors, hands-on sensor analysis labs, and machine vision algorithms for feature extraction and pattern recognition.",
@@ -633,5 +637,18 @@
       "evidence_text": "Тема 3.4: сучасні бібліотеки Python; Д5: Corke P. Robotics, Vision and Control. Fundamental Algorithms in Python... Рекомендовані онлайн-курси: Udemy (Arduino, ROS2, Microcontroller Embedded C Programming); MATLAB Academy (MATLAB, Simulink Onramp, Stateflow Onramp)."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_2курс_ІССР_Нікітін_2026_2027.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

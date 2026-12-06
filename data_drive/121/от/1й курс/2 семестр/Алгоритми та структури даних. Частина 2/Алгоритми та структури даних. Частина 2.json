@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Алгоритми та структури даних 2. Структури даних",
+    "en": "Algorithms and Data Structures. Part 2. Data Structures"
+  },
   "course_name": "Алгоритми та структури даних 2. Структури даних",
   "course_profile": {
     "one_sentence_summary": "Second-semester data structures course in C covering recursion, dynamic memory, linked lists, stacks and queues, graph theory and graph algorithms, trees, balanced search trees and hash tables, practised in five programming labs.",
@@ -387,5 +391,18 @@
     { "claim": "Windows GDI is used for graphics", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "Інтерфейс графічного пристрою (GDI). Бібліотека windows.h." },
     { "claim": "Hash tables and balanced trees are covered", "source_type": "syllabus", "source_title": "Алгоритми та структури даних 2, силабус 2026", "evidence_text": "Збалансовані дерева. ABL-дерево. ... Методи вирішення конфліктів." }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S2_ASD_ch2.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

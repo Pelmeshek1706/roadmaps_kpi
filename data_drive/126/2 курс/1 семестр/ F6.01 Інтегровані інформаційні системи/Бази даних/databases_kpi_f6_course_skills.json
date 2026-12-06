@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Бази даних",
+    "en": "Databases"
+  },
   "course_name": "Databases",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Information Systems and Technologies covering relational database theory, end-to-end conceptual-to-physical database design, SQL querying, Oracle Database administration, transaction and concurrency control, query optimization, and an overview of data warehousing and NoSQL systems.",
@@ -746,5 +750,18 @@
       "evidence_text": "Завдання комп'ютерних практикумів захищаються у два етапи — перевірка звіту та захист завдання; виконання та захист 7 завдань комп'ютерних практикумів; модульна контрольна робота з двох частин (лекції 1-6 та 8-12); семестровий контроль — екзамен."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_2курс_Бази_даних_Ульяницька_F6.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

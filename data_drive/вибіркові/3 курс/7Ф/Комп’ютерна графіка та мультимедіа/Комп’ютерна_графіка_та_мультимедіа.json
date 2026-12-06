@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна графіка та мультимедіа",
+    "en": "Computer Graphics and Multimedia"
+  },
   "course_name": "Комп'ютерна графіка та мультимедіа",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on the theoretical foundations and practical implementation of computer graphics, focusing on 2D and 3D rendering pipelines using WebGL and JavaScript.",
@@ -346,5 +350,18 @@
       "evidence_text": "Основи створення найпростішої WebGL-програми... Освітлення та затінення... Робота з відображенням текстур... Проекційні тіні та конвеєр візуалізації."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Комп’ютерна графіка та мультимедіа.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

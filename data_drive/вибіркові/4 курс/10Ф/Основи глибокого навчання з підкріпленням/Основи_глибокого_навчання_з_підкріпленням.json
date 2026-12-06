@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи глибокого навчання з підкріпленням",
+    "en": "Fundamentals of Deep Reinforcement Learning"
+  },
   "course_name": "Fundamentals of Deep Reinforcement Learning",
   "course_profile": {
     "one_sentence_summary": "This course provides theoretical foundations and practical implementation skills in classical and deep reinforcement learning, progressing from Markov decision processes and tabular algorithms to modern deep neural network methods for discrete and continuous control.",
@@ -780,5 +784,18 @@
       "evidence_text": "Розділ 2 (Постреквізити): 'у різноманітних прикладних сферах, зокрема в робототехніці, автономному транспорті, логістичній оптимізації, фінансовому моделюванні, адаптивному управлінні технологічними процесами та розробці інтелектуальних ігрових систем.'"
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи_глибокого_навчання_з_підкріпленням.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

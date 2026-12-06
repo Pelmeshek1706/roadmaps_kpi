@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Системне програмування",
+    "en": "Systems Programming"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],

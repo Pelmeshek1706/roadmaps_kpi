@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія ймовірностей і математична статистика",
+    "en": "Probability Theory and Mathematical Statistics"
+  },
   "course_name": "Probability Theory and Mathematical Statistics",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering probability theory, combinatorial and Bayesian reasoning, repeated independent trials, univariate and bivariate random variables, limit theorems, and applied mathematical statistics including estimation, confidence intervals, parametric and nonparametric hypothesis testing, linear regression, and introductory ANOVA.",
@@ -668,5 +672,18 @@
       "evidence_text": "Поточний контроль: виконання 15 практичних завдань (5 балів х 15 = 75 балів), виконання МКР після розділів 1 та 2 (5 задач х 5 балів = 25 балів); семестровий контроль — залік (автоматом від 60 балів або залікова контрольна робота з 2 теоретичних питань та 2 практичних завдань)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_2курс_ТЙтаМС_Богданова_ІА_денна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

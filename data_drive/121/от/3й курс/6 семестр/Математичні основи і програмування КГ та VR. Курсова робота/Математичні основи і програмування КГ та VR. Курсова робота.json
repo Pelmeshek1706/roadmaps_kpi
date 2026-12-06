@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичні основи і програмування комп’ютерної графіки та віртуальної реальності. Курсова робота",
+    "en": "Mathematical Foundations and Programming of Computer Graphics and Virtual Reality. Course Project"
+  },
   "course_name": "Математичні основи і програмування комп'ютерної графіки та віртуальної реальності. Курсова робота",
   "course_profile": {
     "one_sentence_summary": "Individual coursework in which the student builds a graphics application that renders realistic 3D scenes, models spatial forms and kinematics of moving objects, and documents it per DSTU 3008:2015.",
@@ -247,5 +251,18 @@
     { "claim": "Prerequisite", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR. Курсова робота, силабус ОТ", "evidence_text": "необхідно вивчити курс \"Математичні основи і програмування комп’ютерної графіки та віртуальної реальності\"" },
     { "claim": "Report standard", "source_type": "syllabus", "source_title": "Математичні основи і програмування КГ та VR. Курсова робота, силабус ОТ", "evidence_text": "ДСТУ 3008:2015" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S6_Mat_osnovy_KG_ta_VR_KR.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

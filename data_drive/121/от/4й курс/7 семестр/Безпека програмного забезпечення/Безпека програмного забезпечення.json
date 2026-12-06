@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Безпека програмного забезпечення",
+    "en": "Software Security"
+  },
   "course_name": "Безпека програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "Fourth-year information security course on protecting computer systems from unauthorized access: threat models, formal security models (Adept, Bell-LaPadula), password-based identification and logging, discretionary and mandatory access control, classical, symmetric (DES/3-DES) and asymmetric (RSA, ElGamal) cryptography, authentication, digital signatures, certificates and electronic payment systems.",
@@ -423,5 +427,18 @@
     { "claim": "RSA lab", "source_type": "lab", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025 — ЛР5", "evidence_text": "RSA - підсистеми управління ключами, шифрування та дешифрування повідомлень" },
     { "claim": "Prime generation lab", "source_type": "lab", "source_title": "Безпека програмного забезпечення, силабус ІПІ 2025 — ЛР4", "evidence_text": "алгоритмів генерації великих простих чисел" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S7_Bezpeka_PZ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

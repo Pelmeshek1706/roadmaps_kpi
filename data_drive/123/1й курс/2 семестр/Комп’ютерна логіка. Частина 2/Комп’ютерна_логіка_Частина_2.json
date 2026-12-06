@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна логіка. Частина 2",
+    "en": "Computer Logic. Part 2"
+  },
   "course_name": "«Комп’ютерна логіка. Частина 2. Комп’ютерна арифметика»",
   "course_profile": {
     "one_sentence_summary": "A foundational hardware engineering course focusing on data representation, computer arithmetic, and the logical synthesis of arithmetic units.",
@@ -290,5 +294,18 @@
       "evidence_text": "Практичні заняття виконуються з використованням моделюючих систем на комп'ютерах... коректність функціонування розроблених моделей на програмному емуляторі"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Комп’ютерна логіка. Частина 2.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

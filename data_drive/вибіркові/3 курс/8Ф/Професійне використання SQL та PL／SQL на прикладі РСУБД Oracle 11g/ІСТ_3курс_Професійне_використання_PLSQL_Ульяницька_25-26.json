@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Професійне використання SQL та PL/SQL на прикладі РСУБД Oracle 11g",
+    "en": "Professional Use of SQL and PL/SQL with Oracle 11g RDBMS"
+  },
   "course_name": "Professional Use of SQL and PL/SQL with Oracle 11g RDBMS",
   "course_profile": {
     "one_sentence_summary": "An advanced database course focused on constructing complex SQL queries, developing server-side logic in PL/SQL, and executing query performance optimization within Oracle Database.",
@@ -500,5 +504,18 @@
       "evidence_text": "Вміти проводити інфологічне та даталогічне моделювання; на базі нормалізованої даталогічної моделі вміти будувати фізичну модель даних в РСУБД Oracle 11g; виконувати прості однотабличні запити та бути ознайомленим з конструкцією JOIN."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Професійне_використання_PLSQL_Ульяницька_25-26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

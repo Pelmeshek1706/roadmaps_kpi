@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Українська мова за професійним спрямуванням",
+    "en": "Ukrainian for Professional Purposes"
+  },
   "course_name": "Українська мова за професійним спрямуванням",
   "course_profile": {
     "one_sentence_summary": "General-education course on professional and academic use of Ukrainian: language norms, functional and scientific styles, terminology, professional oral communication and presentation, academic integrity and academic writing.",
@@ -188,5 +192,18 @@
     { "claim": "Academic writing is a course section", "source_type": "syllabus", "source_title": "Українська мова за професійним спрямуванням (загальний)", "evidence_text": "Академічна доброчесність та основи академічного письма" },
     { "claim": "Presentation skills are covered", "source_type": "syllabus", "source_title": "Українська мова за професійним спрямуванням (загальний)", "evidence_text": "Риторика й мистецтво презентації" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Українська_мова_за_професійним_спрямуванням.doc.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

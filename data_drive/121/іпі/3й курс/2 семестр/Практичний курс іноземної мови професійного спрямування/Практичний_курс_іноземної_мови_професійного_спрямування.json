@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Практичний курс іноземної мови професійного спрямування. Частина 1 (англійська)",
+    "en": "Practical Foreign Language for Professional Purposes. Part 1 (English)"
+  },
   "course_name": "Практичний курс іноземної мови професійного спрямування. Частина 1 (англійська)",
   "course_profile": {
     "one_sentence_summary": "The course aims to develop foreign language communicative competence at the B2 level for professional IT contexts. [cite: 120, 121]",
@@ -308,5 +312,18 @@
       "evidence_text": "З метою вдосконалення навичок і умінь ефективного опрацювання автентичних професійно-орієнтованих джерел... здобувачам пропонується... підготувати презентацію та виступити з нею на практичному занятті. [cite: 206]"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "д_ФІОТ_121_Б_3 курс_силабус_АМ.doc.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Дипломне проектування",
+    "en": "Bachelor’s Thesis Project"
+  },
   "course_name": "Дипломне проектування",
   "course_profile": {
     "one_sentence_summary": "Final bachelor's qualification project in which the student develops and defends a diploma project that integrates all disciplines of the programme before the examination commission.",

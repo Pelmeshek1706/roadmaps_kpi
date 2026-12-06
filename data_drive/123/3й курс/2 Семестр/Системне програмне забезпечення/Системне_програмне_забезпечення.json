@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Системне програмне забезпечення",
+    "en": "System Software"
+  },
   "course_name": "System Software",
   "course_profile": {
     "one_sentence_summary": "An in-depth study of the principles of operation, design, and implementation of general-purpose operating system kernels, focusing on process management, multi-threading, file systems, and memory management.",
@@ -394,5 +398,18 @@
       "evidence_text": "Тема 2.1. ... Синхронізація, атомарні дії. Синхронізація, бар'єр компілятора. Синхронізація, бар'єр пам'яті."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "systemne_prohramne_zabezpechennya.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

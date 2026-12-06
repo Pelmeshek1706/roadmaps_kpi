@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Алгоритми та методи обчислень",
+    "en": "Algorithms and Computational Methods"
+  },
   "course_name": "Алгоритми та методи обчислень",
   "course_profile": {
     "one_sentence_summary": "Курс навчає оцінювати складність алгоритмів і реалізовувати чисельні методи для інтерполяції, рівнянь та систем рівнянь.",
@@ -422,7 +426,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

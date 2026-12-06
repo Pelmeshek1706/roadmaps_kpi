@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичні основи і програмування комп’ютерної графіки та віртуальної реальності",
+    "en": "Mathematical Foundations and Programming of Computer Graphics and Virtual Reality"
+  },
   "course_name": "Математичні основи і програмування комп'ютерної графіки та віртуальної реальності",
   "course_profile": {
     "one_sentence_summary": "Third-year computer graphics course on the mathematical and physical foundations and programming of 3D graphics: graphics APIs (GDI, Android Canvas, OpenGL ES with shaders), coordinate transformations and projections, lighting and shading, textures, polygon meshes, kinematics and skeletal animation, ray tracing and modern GPUs.",
@@ -397,5 +401,18 @@
     { "claim": "Ray tracing", "source_type": "lecture", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ — лекція 15", "evidence_text": "Модель Уіттеда" },
     { "claim": "Practicum on Android OpenGL ES", "source_type": "lab", "source_title": "Математичні основи і програмування КГ та VR, силабус ОТ — робота 1", "evidence_text": "GDI Windows; Android Graphics Canvas; Android OpenGL ES" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S6_Mat_osnovy_KG_ta_VR.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

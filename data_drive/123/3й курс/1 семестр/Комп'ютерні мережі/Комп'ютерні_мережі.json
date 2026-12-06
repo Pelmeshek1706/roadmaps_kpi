@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерні мережі",
+    "en": "Computer Networks"
+  },
   "course_name": "Комп’ютерні мережі",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on the architecture, protocols, and practical configuration of local and wide area computer networks.",
@@ -482,5 +486,18 @@
       "evidence_text": "До протоколу додаються посилання на Git з кодом програм (за необхідності) і посилання на всі необхідні супровідні матеріали для захисту, зокрема на відеозапис виконання практичного завдання"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "komputerni_merezhi.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

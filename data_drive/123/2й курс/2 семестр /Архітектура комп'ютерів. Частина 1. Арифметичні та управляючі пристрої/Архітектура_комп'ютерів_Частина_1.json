@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Архітектура комп’ютерів. Частина 1",
+    "en": "Computer Architecture. Part 1"
+  },
   "course_name": "Архітектура комп'ютерів. Частина 1",
   "course_profile": {
     "one_sentence_summary": "Курс пояснює, як процесор виконує команди, і навчає проєктувати арифметико-логічні пристрої та мікропрограмне керування.",
@@ -399,7 +403,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

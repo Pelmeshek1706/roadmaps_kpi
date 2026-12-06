@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Екологічна безпека та цивільний захист",
+    "en": "Environmental Safety and Civil Protection"
+  },
   "course_name": "Екологічна безпека та цивільний захист",
   "course_profile": {
     "one_sentence_summary": "A mandatory 2-credit first-semester course covering ecological safety legislation, environmental risk assessment, civil protection systems, emergency response for natural/technogenic/military emergencies, first aid principles, evacuation procedures, and individual/collective protection measures with special attention to wartime conditions.",
@@ -582,5 +586,18 @@
       "evidence_text": "Resources 19-58 list Ukrainian laws including Конституція, Кодекс цивільного захисту, laws on national security, environmental protection, nuclear energy, martial law, and numerous Cabinet of Ministers resolutions."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Sylabus_Ecology.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

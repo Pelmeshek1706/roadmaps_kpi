@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмне забезпечення високопродуктивних комп’ютерних систем",
+    "en": "Software for High-Performance Computer Systems"
+  },
   "course_name": "Програмне забезпечення високопродуктивних комп'ютерних систем",
   "course_profile": {
     "one_sentence_summary": "Third-year parallel and distributed programming course: structures of parallel computer systems, parallel algorithm analysis, threads in modern languages and libraries, mutual exclusion and synchronization (semaphores, mutexes, events, critical sections, monitors), message passing, OpenMP, sockets and RPC.",
@@ -575,5 +579,18 @@
       "evidence_text": "Програмування взаємодіючих потоків з застосування бібліотеки OpenMP"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S6_PZ_vysokoproduktyvnykh_KS.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

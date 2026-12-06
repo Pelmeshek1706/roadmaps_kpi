@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія ймовірностей",
+    "en": "Probability Theory"
+  },
   "course_name": "Теорія ймовірностей",
   "discipline_tags": [
     "Probability Theory",
@@ -314,7 +318,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -328,7 +332,7 @@
           7,
           8
         ]
-      }
+      }, {"file": "Sylabus-TJ_2025_ochna_.pdf", "pages": [1]}
     ]
   }
 }

@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Вступ до філософії",
+    "en": "Introduction to Philosophy"
+  },
   "course_name": "Філософія",
   "course_profile": {
     "one_sentence_summary": "Курс знайомить з історією світової та української філософії і навчає аналізувати й обговорювати питання буття, свідомості, пізнання та суспільства.",
@@ -357,7 +361,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

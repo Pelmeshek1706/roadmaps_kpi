@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Бази даних. Курсова робота",
+    "en": "Databases. Course Project"
+  },
   "course_name": "Бази даних. Курсова робота",
   "course_profile": {
     "one_sentence_summary": "Coursework accompanying the Databases course in which the student carries one domain through the full relational design cycle and implements the resulting database with SQL scripts.",

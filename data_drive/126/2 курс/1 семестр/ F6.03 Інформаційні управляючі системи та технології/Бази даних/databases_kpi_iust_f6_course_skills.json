@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Бази даних",
+    "en": "Databases"
+  },
   "course_name": "Databases",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering enterprise information systems context, conceptual ER modeling, relational theory and algebra, normalization, SQL querying and T-SQL procedural programming, DBMS storage internals, concurrency and query optimization, NoSQL (MongoDB), and blockchain fundamentals.",
@@ -766,5 +770,18 @@
       "evidence_text": "Під час Контрольної роботи студент отримує тестове питання в виді есе, яке передбачає написання SQL-запиту підвищеної складності; 7 завдань комп'ютерного практикуму з електронними протоколами в Moodle; експрес-тести після лекцій; 2 частини МКР; очний письмовий екзамен."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_2курс_БД_Попенко_оч_ОП25.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

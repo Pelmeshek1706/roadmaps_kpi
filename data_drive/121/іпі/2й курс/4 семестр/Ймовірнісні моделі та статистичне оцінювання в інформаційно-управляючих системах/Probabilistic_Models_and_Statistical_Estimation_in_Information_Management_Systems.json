@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Ймовірнісні моделі та статистичне оцінювання в інформаційно-управляючих системах",
+    "en": "Probabilistic Models and Statistical Estimation in Information Management Systems"
+  },
   "course_name": "Probabilistic Models and Statistical Estimation in Information Management Systems",
   "course_profile": {
     "one_sentence_summary": "A foundational course teaching mathematical statistics, hypothesis testing, and stochastic processes for analyzing data in information management systems.",
@@ -362,7 +366,7 @@
   "modified": {
     "attributes": [
       "curricular_relations",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -370,7 +374,7 @@
         "pages": [
           2
         ]
-      }
+      }, {"file": "sylabus_JMSOIUS_ochna_2025.pdf", "pages": [1]}
     ]
   }
 }

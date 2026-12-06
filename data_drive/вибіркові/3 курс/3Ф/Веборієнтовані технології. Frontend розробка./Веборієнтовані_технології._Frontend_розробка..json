@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "WEB-орієнтовані технології. Frontend розробки",
+    "en": "Web-Oriented Technologies. Front-End Development"
+  },
   "course_name": "WEB-орієнтовані технології. Frontend розробка",
   "course_profile": {
     "one_sentence_summary": "Комплексний курс із клієнтської веб-розробки, що охоплює семантичний HTML5, CSS3, сучасний JavaScript та екосистему React.",
@@ -344,5 +348,18 @@
       "evidence_text": "Лабораторна робота №1... GIT. GITHUB. Робота з репозиторіями... після виконання лабораторних та самостійних робіт, студенти розміщують посилання на них на GitHub."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Веборієнтовані_технології._Frontend_розробка..pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

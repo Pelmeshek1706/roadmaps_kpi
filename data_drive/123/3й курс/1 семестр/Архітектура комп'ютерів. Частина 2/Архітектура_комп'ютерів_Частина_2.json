@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Архітектура комп’ютерів. Частина 2. Процесори",
+    "en": "Computer Architecture. Part 2. Processors"
+  },
   "course_name": "Архітектура комп'ютерів. Частина 2",
   "course_profile": {
     "one_sentence_summary": "A comprehensive study of modern processor architectures, focusing on ARM systems, memory organization, I/O interfaces, and practical Linux kernel development for embedded devices.",
@@ -437,5 +441,18 @@
       "evidence_text": "Компіляція та кроскомпіляція. Інструменти для кроскомпіляції (Toolchains). Збирання виконуваних програм завантажувальника (u-boot), ядра (Kernel), файлової системи (RootFs)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "arkhitektura_komp_yuteriv_2_protsesory.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Технології програмування C/Embedded",
+    "en": "C/Embedded Programming Technologies"
+  },
   "course_name": "Технології програмування C/Embedded",
   "course_profile": {
     "one_sentence_summary": "A foundational course on programming embedded systems using the C language, focusing on microcontroller architecture, peripheral management, and hardware-software interaction.",
@@ -333,5 +337,18 @@
       "evidence_text": "доцільно мати базові теоретичні та практичні знання... основи операційних систем... принципи комп'ютерної логіки... фундаментальні навички алгоритмізації"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Технології програмування на С Embedded (Сертифікатна програма ESI&IoT з компанією Global Logic).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

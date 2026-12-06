@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Практикум з Linux",
+    "en": "Linux Workshop"
+  },
   "course_name": "Практикум з Linux",
   "course_profile": {
     "one_sentence_summary": "Hands-on second-year course on GNU/Linux architecture and administration: command line and bash, text filters, pipes and regular expressions, files and permissions, processes, packages and shared libraries, disks, file systems and LVM, boot, users and logging, and basic network configuration and troubleshooting.",
@@ -341,5 +345,18 @@
     { "claim": "LVM lab", "source_type": "lab", "source_title": "Практикум з Linux, силабус ОТ — лабораторна 9", "evidence_text": "Знайомство з основними командами для роботи з LVM" },
     { "claim": "Network diagnostics tools", "source_type": "lab", "source_title": "Практикум з Linux, силабус ОТ — лабораторна 8", "evidence_text": "ip, ifconfig, ping, netstat, traceroute" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S3_Praktykum_Linux.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи здорового способу життя",
+    "en": "Fundamentals of a Healthy Lifestyle"
+  },
   "course_name": "Основи здорового способу життя",
   "discipline_tags": [
     "Healthy Lifestyle (HLS)",
@@ -263,7 +267,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {

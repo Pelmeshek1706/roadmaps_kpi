@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Технології та протоколи мультисервісних мереж",
+    "en": "Technologies and Protocols of Multiservice Networks"
+  },
   "course_name": "Technologies and Protocols of Multiservice Networks",
   "course_profile": {
     "one_sentence_summary": "Comprehensive course on telecommunication infrastructures, OSI stack protocols, optical and wireless access technologies, and traffic capture and analysis in multiservice networks.",
@@ -469,5 +473,18 @@
       "evidence_text": "Цей курс базується на таких забезпечуючих дисциплінах: фізика, комп’ютерні мережі, теорія інформації та кодування."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус_форма_2026_2027_ТПММ_вибіркова_22_08_2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

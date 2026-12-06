@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичний аналіз. Частина 1. Диференціальне числення",
+    "en": "Calculus. Part 1. Differential Calculus"
+  },
   "course_name": "Математичний аналіз. Частина 1. Диференціальне числення",
   "course_profile": {
     "one_sentence_summary": "A foundational 5-credit first-semester course in mathematical analysis covering sets, limits of sequences and functions, continuity, differential calculus of single-variable functions (derivatives, Taylor formula, function investigation), complex numbers, and introduction to indefinite integrals with integration techniques.",
@@ -583,5 +587,18 @@
       "evidence_text": "Білет складається з 1 теоретичного питання і 4 практичних завдань. Ваговий бал кожного завдання 10. Максимальний бал 10х5=50."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус_ФІОТ_121_МА1_2022_23.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

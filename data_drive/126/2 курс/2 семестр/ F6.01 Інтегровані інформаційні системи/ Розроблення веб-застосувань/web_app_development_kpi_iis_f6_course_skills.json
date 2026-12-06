@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Розроблення веб-застосувань",
+    "en": "Web Application Development"
+  },
   "course_name": "Web Application Development",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering client-server web fundamentals, HTML/CSS responsive layout and animations, JavaScript and DOM manipulation, Vue.js frontend development, Python (Flask) server-side scripting, Postman API testing, and database integration culminating in a personal full-stack web application project.",
@@ -662,5 +666,18 @@
       "evidence_text": "Виконання та захист 11 комп'ютерних практикумів (9 робіт по 5 балів + роботи 9 та 11 по 15 балів = 75 балів; допуск + електронний протокол + захист); МКР (25 балів); АвтоЗалік від 60 балів або усний залік із двох теоретичних та одного практичного завдання."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_2курс_Розроблення_Веб_застосунків_2026_2027_Альбрехт.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

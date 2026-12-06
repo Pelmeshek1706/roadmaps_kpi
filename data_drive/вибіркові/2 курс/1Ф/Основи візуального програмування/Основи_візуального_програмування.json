@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Основи візуального програмування", "en": "Fundamentals of Visual Programming"},
 "status": "ok",
 "course_name": "Основи візуального програмування",
 "course_profile": {
@@ -369,5 +369,18 @@
 "evidence_text": "Тема 06: Симуляція інформаційно-керуючої системи в LabVIEW... реалізувати на базі цієї схеми програмну модель інформаційно-керуючої системи."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи візуального програмування.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

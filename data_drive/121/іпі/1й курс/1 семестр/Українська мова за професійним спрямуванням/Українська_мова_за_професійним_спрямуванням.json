@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Українська мова за професійним спрямуванням",
+    "en": "Ukrainian for Professional Purposes"
+  },
   "course_name": "Українська мова за професійним спрямуванням",
   "course_profile": {
     "one_sentence_summary": "A foundational course in professional Ukrainian language covering linguistic norms, academic writing and integrity, scientific style, rhetoric, and professional communication for all bachelor-level students.",
@@ -520,5 +524,18 @@
       "evidence_text": "Лекція 9. Корупція: зміст, причини, наслідки. Сутність поняття «корупція» та його головні складові. Антикорупційне законодавство."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус_Українська_мова_за_професійним_спрямуванням.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

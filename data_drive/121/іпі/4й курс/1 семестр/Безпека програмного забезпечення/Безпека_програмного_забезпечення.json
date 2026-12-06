@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Безпека програмного забезпечення",
+    "en": "Software Security"
+  },
   "course_name": "Безпека програмного забезпечення",
   "course_profile": {
     "one_sentence_summary": "This course provides foundational and practical knowledge in software security, covering access control models, symmetric and asymmetric cryptography, and secure electronic payment systems.",
@@ -413,5 +417,18 @@
       "evidence_text": "...і список літератури з посиланням на власний репозиторій git."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "БЕЗПЕКА ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

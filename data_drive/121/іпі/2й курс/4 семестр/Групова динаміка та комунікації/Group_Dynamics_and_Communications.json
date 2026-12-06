@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Групова динаміка та комунікації",
+    "en": "Group Dynamics and Communications"
+  },
   "course_name": "Group Dynamics and Communications",
   "course_profile": {
     "one_sentence_summary": "A foundational course on team collaboration, professional communication, and agile project management tailored for software engineering students.",
@@ -330,5 +334,18 @@
       "evidence_text": "Лекція 7 Гнучкі методології в управлінні проектами. Маніфест та принципи Agile. Модель Scrum. Модель Kanban."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "GDiK_25_26_2_4_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Історія науки і техніки",
+    "en": "History of Science and Technology"
+  },
   "course_name": "Історія науки і техніки",
   "discipline_tags": [
     "History of Science",
@@ -394,7 +398,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {

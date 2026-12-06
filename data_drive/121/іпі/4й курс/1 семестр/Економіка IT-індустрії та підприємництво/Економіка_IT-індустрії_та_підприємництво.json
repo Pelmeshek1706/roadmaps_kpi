@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Економіка IT-індустрії та підприємництво",
+    "en": "IT Industry Economics and Entrepreneurship"
+  },
   "course_name": "Економіка ІТ-індустрії та підприємництво",
   "course_profile": {
     "one_sentence_summary": "The course focuses on the economics of software engineering, including methods for estimating software size and cost.",
@@ -250,5 +254,18 @@
       "evidence_text": "знати та вміти застосовувати: не алгоритмічні методи оцінки витрат на створення програмного забезпечення; алгоритмічні методи оцінки витрат на створення програмного забезпечення."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Економіка IT-індустрії та підприємництво.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

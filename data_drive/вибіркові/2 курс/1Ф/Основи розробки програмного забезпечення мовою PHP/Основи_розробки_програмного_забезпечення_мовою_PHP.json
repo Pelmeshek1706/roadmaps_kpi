@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки програмного забезпечення мовою програмування PHP",
+    "en": "Fundamentals of Software Development in PHP"
+  },
   "course_name": "Основи розробки програмного забезпечення мовою програмування РНР",
   "course_profile": {
     "one_sentence_summary": "The course provides foundational knowledge and practical skills for developing dynamic web applications using the PHP programming language.",
@@ -355,5 +359,18 @@
       "evidence_text": "Комп'ютерний практикум 4. Взаємодія фронтенду та бекенду... Організація бекенду і фронтенду за допомогою Javascript та PHP."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки програмного забезпечення мовою PHP.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

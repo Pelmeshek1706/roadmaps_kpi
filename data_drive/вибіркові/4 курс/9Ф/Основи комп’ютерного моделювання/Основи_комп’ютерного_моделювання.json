@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи комп’ютерного моделювання",
+    "en": "Fundamentals of Computer Modeling"
+  },
   "course_name": "Основи комп'ютерного моделювання",
   "course_profile": {
     "one_sentence_summary": "The course covers mathematical methods, algorithmic models, and software tools for simulation modeling of complex systems, stochastic signal processing, and real-time resource planning[cite: 1].",
@@ -363,5 +367,18 @@
       "evidence_text": "Моделювання роботи планувальника задач та аналіз характеристик черг[cite: 1]."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи_комп’ютерного_моделювання.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

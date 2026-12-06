@@ -33,10 +33,10 @@ self.onmessage = async ({ data: { id, profile } }) => {
     });
     const calculate = await planner;
     const result = JSON.parse(calculate(JSON.stringify(profile)));
-    if (result.error) self.postMessage({ id, error: result.error });
+    if (result.error) self.postMessage({ id, error: result.error_uk });
     else self.postMessage({ id, result });
   } catch (error) {
     console.error("StudyPath planner failed:", error);
-    self.postMessage({ id, error: "The browser planner could not load. Reload the page and try again." });
+    self.postMessage({ id, error: "Не вдалося завантажити планувальник. Оновіть сторінку й спробуйте ще раз." });
   }
 };

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування інтелектуальних інформаційних систем",
+    "en": "Programming Intelligent Information Systems"
+  },
   "course_name": "Програмування інтелектуальних інформаційних систем",
   "course_profile": {
     "one_sentence_summary": "The course focuses on the theoretical foundations and practical application of intelligent data analysis, Data Mining, and computational intelligence methods for software engineering.",
@@ -390,5 +394,18 @@
       "evidence_text": "Міждисциплінарні зв'язки: для освоєння навчальної дисципліни... необхідні знання з дисципліни «Алгоритми та структури даних», «Основи програмування», «Бази даних» та «Аналіз даних в ІС». [cite: 768]"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "РО22_ПІІС_F.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

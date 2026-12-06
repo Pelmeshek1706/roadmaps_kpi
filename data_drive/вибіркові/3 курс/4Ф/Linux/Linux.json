@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Linux", "en": "Linux"},
 "status": "ok",
 "course_name": "Linux",
 "course_profile": {
@@ -336,5 +336,18 @@
 "evidence_text": "Опрацювати команди: env, export, who, path, alias, bind, cd, dirs, echo, enable, history, man, pwd, date, uname."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Linux_очна(денна).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

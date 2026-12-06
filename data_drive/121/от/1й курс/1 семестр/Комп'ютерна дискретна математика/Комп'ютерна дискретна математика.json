@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна дискретна математика",
+    "en": "Discrete Mathematics for Computing"
+  },
   "course_name": "Комп’ютерна дискретна математика",
   "course_profile": {
     "one_sentence_summary": "Foundational first-semester course on discrete mathematics for software engineers covering set theory, relations, functions, lattices, Boolean algebra and minimization, combinational circuit synthesis, finite automata and linear codes.",
@@ -567,5 +571,18 @@
       "evidence_text": "на практичних заняттях студенти розв’язують задачі біля дошки"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Kompyuterna_dyskretna_matematyka.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

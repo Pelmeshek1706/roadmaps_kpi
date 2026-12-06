@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Права і свободи людини",
+    "en": "Human Rights and Freedoms"
+  },
   "course_name": "Права і свободи людини",
   "course_profile": {
     "one_sentence_summary": "A comprehensive foundational course on human rights, the legal system of Ukraine, and the integration of legal awareness into sustainable development.",
@@ -309,5 +313,18 @@
       "evidence_text": "Сталий розвиток суспільства як глобальний виклик ХХІ століття ... Інститут прав людини в контексті переходу на засади сталого розвитку"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ПРАВА І СВОБОДИ ЛЮДИНИ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

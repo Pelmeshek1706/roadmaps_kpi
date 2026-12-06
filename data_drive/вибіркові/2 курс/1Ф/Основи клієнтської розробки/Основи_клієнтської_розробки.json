@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "elective",
   "status": "ok",
+  "course_names": {
+    "uk": "Основи клієнтської розробки",
+    "en": "Fundamentals of Front-End Development"
+  },
   "course_name": "Основи клієнтської розробки",
   "course_profile": {
     "one_sentence_summary": "Курс навчає створювати інтерактивні вебсторінки на HTML, CSS і JavaScript та спільно працювати над проєктом у Git.",
@@ -566,7 +570,7 @@
       "student_takeaway",
       "evidence",
       "confidence",
-      "legacy_recovery"
+      "legacy_recovery", "course_names"
     ],
     "sources": [
       {

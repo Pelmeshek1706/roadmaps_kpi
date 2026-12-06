@@ -1,6 +1,10 @@
 ```json
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки програмного забезпечення мовою програмування Python",
+    "en": "Fundamentals of Software Development in Python"
+  },
   "course_name": "Основи розробки програмного забезпечення мовою програмування Python",
   "course_profile": {
     "one_sentence_summary": "The course provides foundational knowledge and practical skills in software development using the Python programming language, covering procedural paradigms, object-oriented programming, and practical data handling.",
@@ -367,7 +371,20 @@
       "evidence_text": "Лабораторна робота 6. Робота з JSON, CSV та Еxcel файлами у Python... Написати програму, яка зчитує дані з JSON, CSV або Excel файлів"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки програмного забезпечення мовою програмування Python .pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }
 
 ```

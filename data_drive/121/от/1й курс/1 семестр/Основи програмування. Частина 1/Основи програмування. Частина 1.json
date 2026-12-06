@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи програмування. Частина 1. Базові конструкції",
+    "en": "Programming Fundamentals. Part 1. Basic Constructs"
+  },
   "course_name": "Основи програмування. Частина 1. Базові конструкції",
   "course_profile": {
     "one_sentence_summary": "First-semester procedural programming course in C covering data types, control flow, character I/O, functions and recursion, pointers and arrays, strings, program organization, file I/O, dynamic memory and structures, practised in 12 labs.",
@@ -338,5 +342,18 @@
     { "claim": "File I/O including binary mode is covered", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "бінарний ввід/вивід: функції fread() і fwrite()" },
     { "claim": "Dynamic memory and Big O are introduced", "source_type": "syllabus", "source_title": "Основи програмування. Частина 1 (ІПЗЕ), силабус 2025", "evidence_text": "динамічне виділення пам’яті; Big O нотація: використання функції malloc(), free()" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Osnovy_programuvannya_ch1_IPZE.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

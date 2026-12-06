@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Вступ до операційної системи Linux",
+    "en": "Introduction to the Linux Operating System"
+  },
   "course_name": "Вступ до операційних систем Linux",
   "course_profile": {
     "one_sentence_summary": "Курс навчає встановлювати й налаштовувати GNU/Linux, працювати з командним рядком та адмініструвати процеси, користувачів, мережу й диски.",
@@ -487,7 +491,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

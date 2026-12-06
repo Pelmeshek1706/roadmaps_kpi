@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Архітектура комп’ютерів. Частина 3. Мікропроцесорні системи",
+    "en": "Computer Architecture. Part 3. Microprocessor Systems"
+  },
   "course_name": "Computer Architecture. Part 3. Microprocessor Systems",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on the architecture, design, and programming of modern microprocessor systems, focusing heavily on the 32-bit STM32F4 microcontroller and ARM Cortex-M4 processor.",
@@ -440,7 +444,7 @@
   "confidence": "high",
   "modified": {
     "attributes": [
-      "output_skills_normalized"
+      "output_skills_normalized", "course_names"
     ],
     "sources": [
       {
@@ -451,7 +455,7 @@
           4,
           7
         ]
-      }
+      }, {"file": "arkhitektura_komp_yuteriv_3_mikroprotsesorni_zasoby.pdf", "pages": [1]}
     ]
   }
 }

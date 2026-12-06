@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи програмування. Курсова робота",
+    "en": "Programming Fundamentals. Course Project"
+  },
   "course_name": "Основи програмування. Курсова робота",
   "course_profile": {
     "one_sentence_summary": "Self-directed coursework in which students design, implement, document and defend one multi-module JavaScript/TypeScript project integrating the techniques of 'Programming Fundamentals. Part 2'.",
@@ -278,5 +282,18 @@
     { "claim": "Project uses JavaScript/TypeScript", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "багатомодульного програмного проєкту мовою JavaScript/TypeScript" },
     { "claim": "Six staged steps", "source_type": "syllabus", "source_title": "Основи програмування. Курсова робота, силабус ОТ 2026", "evidence_text": "Виконання курсової роботи складається з шести етапів" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S2_Osnovy_programuvannya_KR.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

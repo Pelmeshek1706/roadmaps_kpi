@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Технології Computer Vision", "en": "Computer Vision Technologies"},
 "status": "ok",
 "course_name": "Технології Computer Vision",
 "course_profile": {
@@ -327,5 +327,18 @@
 "evidence_text": "Практична частина дисципліни орієнтована на застосування мови програмування високого рівня Python з вивченням можливостей графічних бібліотек Graphics, Tkinter, Matplotlib, NumPy ... та спеціалізованих пакетів типу OpenCV, Pillow, OpenGL, Scipy, Scikit-learn, Tensorflow, Keras."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ОТ_3курс_Tekhnologiyi_Computer_Vision_очна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

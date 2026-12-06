@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Криміналістика в програмно-орієнтованих системах",
+    "en": "Digital Forensics in Software-Oriented Systems"
+  },
   "course_name": "Криміналістика в програмно-орієнтованих системах",
   "course_profile": {
     "one_sentence_summary": "A practical and methodological course focused on digital forensics and open-source intelligence (OSINT) techniques for cyber incident investigation and digital evidence handling.",
@@ -442,5 +446,18 @@
       "evidence_text": "Лабораторна робота №7. Збір та аналіз цифровиих доказів в ОС Windows. Основні питання – дослідження можливостей інструментів Digital Forensics для збору та аналізу цифрових доказів в ОС Windows"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Криміналістика_ПОС_Силабус_2025_docx.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

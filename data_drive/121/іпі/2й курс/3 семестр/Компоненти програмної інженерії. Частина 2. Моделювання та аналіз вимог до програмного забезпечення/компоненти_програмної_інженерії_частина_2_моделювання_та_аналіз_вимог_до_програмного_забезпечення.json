@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
+    "en": "Software Engineering Components. Part 2. Software Requirements Modeling and Analysis"
+  },
   "course_name": "Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення",
   "discipline_tags": [
     "Requirements Engineering",
@@ -328,7 +332,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {

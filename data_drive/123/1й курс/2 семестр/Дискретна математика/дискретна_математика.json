@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Дискретна математика",
+    "en": "Discrete Mathematics"
+  },
   "course_name": "Дискретна математика",
   "course_profile": {
     "one_sentence_summary": "A foundational course covering set theory, combinatorics, and graph theory, emphasizing the practical implementation of discrete algorithms using Python.",
@@ -410,5 +414,18 @@
       "evidence_text": "Теми лабораторних робіт... Множини... Бінарні відношення... Графи... Остовні дерева. Пошук найкоротших шляхів... Розфарбовування графа... Комбінаторика."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Дискретна математика_2025_26UA.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

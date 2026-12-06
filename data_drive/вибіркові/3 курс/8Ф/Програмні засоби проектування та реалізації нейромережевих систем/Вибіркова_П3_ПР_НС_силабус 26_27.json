@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмні засоби проектування та реалізації нейромережевих систем",
+    "en": "Software Tools for Designing and Implementing Neural Network Systems"
+  },
   "course_name": "Програмні засоби проектування та реалізації нейромережевих систем",
   "course_profile": {
     "one_sentence_summary": "Practical and theoretical study of artificial neural network architectures, deep learning models, and their implementation using Python, TensorFlow, and Keras for computer vision, audio, and NLP tasks.",
@@ -505,5 +509,18 @@
       "evidence_text": "Лекція 17. Мережі трансформери. Структура нейронних мереж трансформерів... Лекція 18. Великі лінгвістичні моделі. Архітектура великих лінгвістичних моделей і її особливості."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Вибіркова_П3_ПР_НС_силабус 26_27.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

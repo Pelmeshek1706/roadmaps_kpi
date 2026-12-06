@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Системне програмне забезпечення",
+    "en": "System Software"
+  },
   "course_name": "System Software",
   "course_profile": {
     "one_sentence_summary": "A foundational course on low-level system programming and computer architecture using x86 Assembly language.",
@@ -352,5 +356,18 @@
       "evidence_text": "Ці процедури викликаються за допомогою команди int (interrupt) із зазначенням вектора... DOS 21h... Процедури ВIOS пов'язані з вектором переривання 10h."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "vypravleno_SPZ_-denna_Lisovychenko_25_26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

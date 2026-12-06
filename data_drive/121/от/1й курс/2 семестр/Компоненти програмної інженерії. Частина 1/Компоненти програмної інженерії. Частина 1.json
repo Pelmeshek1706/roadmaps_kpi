@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії 1. Вступ до програмної інженерії",
+    "en": "Software Engineering Components. Part 1. Introduction to Software Engineering"
+  },
   "course_name": "Компоненти програмної інженерії. Частина 1. Вступ до програмної інженерії",
   "course_profile": {
     "one_sentence_summary": "Introductory software engineering course covering the history and structure of the discipline, forward, reverse and empirical engineering, software life cycle models, development approaches, software metrics, process maturity models, cost estimation and software ecosystems.",
@@ -253,5 +257,18 @@
     { "claim": "Six labs", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "Моделювання життєвого циклу ...; Відновлення інформації ... методами зворотної інженерії; ... Оцінка вартості програмного забезпечення; Моделювання екосистем" },
     { "claim": "Syllabus belongs to another OP", "source_type": "syllabus", "source_title": "Компоненти програмної інженерії 1 (ІПІ), силабус", "evidence_text": "Освітня програма Інженерія програмного забезпечення інформаційних систем" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S2_KPI_ch1_Vstup_do_PI_IPI.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

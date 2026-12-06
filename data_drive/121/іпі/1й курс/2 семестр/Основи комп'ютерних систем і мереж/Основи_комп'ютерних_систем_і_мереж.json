@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи комп’ютерних систем і мереж",
+    "en": "Fundamentals of Computer Systems and Networks"
+  },
   "course_name": "Основи комп'ютерних систем і мереж",
   "discipline_tags": [
     "Computer Networks",
@@ -381,7 +385,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -396,7 +400,7 @@
           8,
           10
         ]
-      }
+      }, {"file": "OKSM_24_25_1_2_denna.pdf", "pages": [1]}
     ]
   }
 }

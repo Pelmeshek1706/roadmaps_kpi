@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Екологічна безпека та цивільний захист",
+    "en": "Environmental Safety and Civil Protection"
+  },
   "course_name": "Екологічна безпека та цивільний захист",
   "course_profile": {
     "one_sentence_summary": "General-education course on environmental safety and civil protection: ecological safety law and ISO management standards, risk assessment, safety of equipment and IT workplaces, electromagnetic and laser safety, emergency response, fire safety, evacuation and first aid.",
@@ -218,5 +222,18 @@
     { "claim": "IT workplace requirements are covered", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "при організації робочих місць користувачів ВДТ ПЕОМ в офісі" },
     { "claim": "Practical work on fire extinguishers", "source_type": "syllabus", "source_title": "Екологічна безпека та цивільний захист (ОППЦБ, ОП ІПЗЕ)", "evidence_text": "Вибір виду і типу вогнегасників та визначення їх кількості та ємності" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Ekolohichna_bezpeka_ta_CZ_IPZE.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

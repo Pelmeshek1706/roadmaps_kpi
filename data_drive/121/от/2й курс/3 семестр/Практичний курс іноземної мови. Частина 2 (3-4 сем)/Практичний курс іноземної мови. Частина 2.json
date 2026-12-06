@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Практичний курс іноземної мови. Частина 2 (3-4 сем)",
+    "en": "Practical Foreign Language Course. Part 2"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна дискретна математика",
+    "en": "Discrete Mathematics for Computing"
+  },
   "course_name": "Комп'ютерна дискретна математика",
   "discipline_tags": [
     "Discrete Mathematics",
@@ -285,7 +289,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {

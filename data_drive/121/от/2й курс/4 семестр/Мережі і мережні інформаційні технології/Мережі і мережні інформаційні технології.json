@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Мережі і мережні інформаційні технології",
+    "en": "Networks and Network Information Technologies"
+  },
   "course_name": "Мережі і мережні інформаційні технології",
   "course_profile": {
     "one_sentence_summary": "Course on TCP/IP application-layer network services and their configuration on Linux: DNS, TLS, e-mail (SMTP, POP3, IMAP), file transfer and network storage (FTP, NFS, SMB/CIFS), HTTP with sessions, caching and load balancing, and instant messaging (XMPP, Matrix).",
@@ -333,5 +337,18 @@
     { "claim": "E-mail security", "source_type": "lecture", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27 — лекція 5", "evidence_text": "Автентифікація повідомлень за допомогою DKIM" },
     { "claim": "Diagnostic tools lab", "source_type": "lab", "source_title": "Мережі і мережні інформаційні технології, силабус ОТ 2026/27 — лабораторна 1", "evidence_text": "ping, traceroute, nslookup, dig, netstat, nmap, tcpdump" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S4_Merezhi_i_merezhni_IT.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Сучасні операційні системи",
+    "en": "Modern Operating Systems"
+  },
   "course_name": "Modern Operating Systems",
   "course_profile": {
     "one_sentence_summary": "A foundational course on operating system design, hardware-software interaction, memory management, concurrency, and systems programming using Linux, assembly, and user-space file systems.",
@@ -465,5 +469,18 @@
       "evidence_text": "Комп’ютерний практикум 1. Базові команди в Linux... Комп’ютерний практикум 2. Написання shell-скриптів... Комп’ютерний практикум 3. Програмування взаємодії з операційною системою... Комп’ютерний практикум 4. Системні виклики та асемблер... Комп’ютерний практикум 5. Реалізація файлової системи (FUSE)... Комп’ютерний практикум 6. Взаємодія через мережу (сокети)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "SOS_25_26_3_6_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

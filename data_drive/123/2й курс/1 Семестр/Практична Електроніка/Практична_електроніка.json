@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Практична електроніка",
+    "en": "Practical Electronics"
+  },
   "course_name": "Практична електроніка",
   "course_profile": {
     "one_sentence_summary": "Курс пояснює роботу аналогових, імпульсних і цифрових схем та навчає досліджувати електронні пристрої й реалізовувати окремі схеми на Arduino.",
@@ -372,7 +376,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

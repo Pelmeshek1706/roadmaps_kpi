@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Компоненти програмної інженерії – архітектура програмного забезпечення",
+    "en": "Software Engineering Components – Software Architecture"
+  },
   "course_name": "Software Engineering Components – Software Architecture",
   "course_profile": {
     "one_sentence_summary": "A foundational course on software architecture, focusing on architectural patterns, documentation, quality attributes, and the transition from monolithic to distributed systems.",
@@ -462,5 +466,18 @@
       "evidence_text": "При вивченні цієї дисципліни використовуються знання студентів з дисциплін: ... ПО 05 Бази даних; ПО 08.2 Компоненти програмної інженерії. Частина 2. Моделювання та аналіз вимог до програмного забезпечення."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Sylabus_Denna_Arhitektura_PZ_2026_docx-1-.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

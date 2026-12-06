@@ -521,7 +521,8 @@ def term_comparison(entry):
         "readiness_status": entry["readiness_status"],
         "missing": [gap["skill"] for gap in gaps if gap["status"] == "missing"],
         "conditional": [gap["skill"] for gap in gaps if gap["status"] == "conditional"],
-        "concurrent": [{"skill": gap["skill"], "title": gap["provider"]["title"]}
+        "concurrent": [{"skill": gap["skill"], "title": gap["provider"]["title"],
+                        "course_id": gap["provider"]["course_id"]}
                        for gap in gaps if gap["provider"] and gap["provider"]["semester"] == entry["comparison_semester"]],
     }
 

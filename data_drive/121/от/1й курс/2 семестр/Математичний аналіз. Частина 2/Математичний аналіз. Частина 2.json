@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
+    "en": "Calculus. Part 2. Differential and Integral Calculus of Multivariable Functions"
+  },
   "course_name": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
   "course_profile": {
     "one_sentence_summary": "Second-semester calculus course on definite integrals and their applications, differential calculus and extrema of functions of several variables, double and triple integrals, and numeric, power and Taylor series.",
@@ -276,5 +280,18 @@
     { "claim": "Multiple integrals are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "Заміна змінних у потрійному інтегралі: перехід до циліндричної та сферичної систем координат" },
     { "claim": "Series are covered", "source_type": "syllabus", "source_title": "Математичний аналіз. Частина 2, силабус ФІОТ F2 (ІП) 2025/26", "evidence_text": "Ряди Тейлора та Маклорена. ... Застосування степеневих рядів до наближених обчислень" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S2_Matematychnyi_analiz_ch2_F2_FIOT.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

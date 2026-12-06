@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерні мережі",
+    "en": "Computer Networks"
+  },
   "course_name": "Computer Networks (Комп'ютерні мережі)",
   "course_profile": {
     "one_sentence_summary": "A foundational bachelor's course covering computer network architecture, transmission media, addressing, routing, LAN and broadband/wireless access technologies, and hands-on Cisco Packet Tracer and Cisco IOS network configuration.",
@@ -660,5 +664,18 @@
       "evidence_text": "завдання комп'ютерних практикумів захищаються у два етапи... бали за виконане завдання враховуються лише за наявності електронного звіту... протокол оформлено відповідно до вимог (структура, наявність скріншотів, пояснень, висновків)."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_2курс_Комп'ютерні_мережі_Жураковський_2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

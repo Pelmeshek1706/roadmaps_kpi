@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Лінійна алгебра та аналітична геометрія",
+    "en": "Linear Algebra and Analytic Geometry"
+  },
   "course_name": "Лінійна алгебра та аналітична геометрія",
   "discipline_tags": [
     "Linear Algebra",
@@ -427,7 +431,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {
@@ -442,7 +446,7 @@
           8,
           10
         ]
-      }
+      }, {"file": "Силабус ЛААГ.pdf", "pages": [1]}
     ]
   }
 }

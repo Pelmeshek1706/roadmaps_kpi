@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Методи оптимізації та прийняття рішень",
+    "en": "Methods of Optimization and Decision Making"
+  },
   "course_name": "Methods of Optimization and Decision Making",
   "course_profile": {
     "one_sentence_summary": "A 3rd-year professional discipline for software engineering students covering numerical optimization methods (gradient, golden section, steepest descent), multi-criteria decision making (Pareto, scalarization, AHP), game theory (Nash equilibrium, LP duality), and decision psychology, with five computational lab works.",
@@ -541,5 +545,18 @@
       "evidence_text": "Військова справа та робототехніка, відстеження екологічних ризиків, моніторинг поточної ситуації на автошляхах. Такі тенденції, як «розумний» будинок, автоматичне керування транспортними засобами."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "SILABUS_MOPR_2025_2026_denna_v2.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

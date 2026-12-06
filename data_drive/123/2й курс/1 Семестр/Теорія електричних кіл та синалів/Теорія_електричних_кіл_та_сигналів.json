@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія електричних кіл та сигналів",
+    "en": "Theory of Electrical Circuits and Signals"
+  },
   "course_name": "Теорія електричних кіл та сигналів ",
   "course_profile": {
     "one_sentence_summary": "Курс навчає розраховувати електричні кола, досліджувати сигнали й перевіряти розрахунки лабораторними вимірюваннями.",
@@ -443,7 +447,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

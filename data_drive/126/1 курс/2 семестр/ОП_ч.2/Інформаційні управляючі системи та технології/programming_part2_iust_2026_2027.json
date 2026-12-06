@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування 2. Структури даних та алгоритми (FT-233)",
+    "en": "Programming 2. Data Structures and Algorithms (FT-233)"
+  },
   "course_name": "Programming 2. Data Structures and Algorithms (FT-233)",
   "course_profile": {
     "one_sentence_summary": "A C# and .NET application-development course progressing from programming fundamentals and object-oriented design to Windows Forms, database access, and ASP.NET Core MVC web applications.",
@@ -781,7 +785,7 @@
   "confidence": "medium",
   "modified": {
     "attributes": [
-      "curricular_relations"
+      "curricular_relations", "course_names"
     ],
     "sources": [
       {
@@ -789,7 +793,7 @@
         "pages": [
           3
         ]
-      }
+      }, {"file": "ІУСТ_1курс_Програмування_2_Силабус_26_27_дистанційна.pdf", "pages": [1]}
     ]
   }
 }

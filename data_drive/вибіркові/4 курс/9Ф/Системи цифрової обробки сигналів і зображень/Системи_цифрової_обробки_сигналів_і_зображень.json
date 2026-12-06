@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Системи цифрової обробки сигналів і зображень",
+    "en": "Digital Signal and Image Processing Systems"
+  },
   "course_name": "Системи цифрової обробки сигналів і зображень",
   "course_profile": {
     "one_sentence_summary": "This course introduces the fundamental concepts, algorithms, and practical implementation of digital signal and image processing using modern modeling tools like Scilab/Xcos[cite: 1].",
@@ -370,5 +374,18 @@
       "evidence_text": "Передумови, тобто дисципліни, вивчення яких має передувати вивченню цієї дисципліни: Дискретна математика. Програмування. Структури даних і алгоритми...[cite: 1]"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Системи_цифрової_обробки_сигналів_і_зображень.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

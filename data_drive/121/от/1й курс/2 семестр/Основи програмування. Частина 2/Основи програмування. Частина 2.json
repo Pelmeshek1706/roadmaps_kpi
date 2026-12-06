@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи програмування. Частина 2. Методології програмування",
+    "en": "Programming Fundamentals. Part 2. Programming Methodologies"
+  },
   "course_name": "Основи програмування. Частина 2. Методології програмування",
   "course_profile": {
     "one_sentence_summary": "Second-semester programming methodologies course on the JavaScript/Node.js platform covering paradigms, iterators and generators, modules and Git workflow, caching and queues, functional programming, async and reactive programming, streams, design patterns and generics in TypeScript.",
@@ -411,5 +415,18 @@
     { "claim": "Streams for data larger than memory", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "обробка набору даних, що не вміщується в пам’ять" },
     { "claim": "Design patterns lab tasks", "source_type": "syllabus", "source_title": "Основи програмування. Частина 2, силабус ОТ 2026", "evidence_text": "проксі, що додає облікові дані (API Key, JWT) до HTTP-запитів" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S2_Osnovy_programuvannya_ch2.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

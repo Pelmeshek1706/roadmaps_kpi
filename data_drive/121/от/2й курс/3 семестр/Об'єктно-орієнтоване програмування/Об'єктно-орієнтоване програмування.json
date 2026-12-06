@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Об’єктно-орієнтоване програмування",
+    "en": "Object-Oriented Programming"
+  },
   "course_name": "Об'єктно-орієнтоване програмування",
   "course_profile": {
     "one_sentence_summary": "Second-year course on object-oriented programming and design in C++, covering classes, inheritance and polymorphism, operator overloading, templates and the STL, interfaces and callbacks, UML class diagrams, GoF design patterns, SOLID and refactoring, practiced by building a message-driven Win32 graphical editor.",
@@ -474,5 +478,18 @@
     { "claim": "Lab on message-driven component system", "source_type": "lab", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ — Робота №6", "evidence_text": "Побудування програмної системи з множини об’єктів, керованих повідомленнями" },
     { "claim": "Development environments", "source_type": "syllabus", "source_title": "Об'єктно-орієнтоване програмування, силабус ОТ", "evidence_text": "Microsoft Visual Studio, Qt, Android Studio" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S3_OOP.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

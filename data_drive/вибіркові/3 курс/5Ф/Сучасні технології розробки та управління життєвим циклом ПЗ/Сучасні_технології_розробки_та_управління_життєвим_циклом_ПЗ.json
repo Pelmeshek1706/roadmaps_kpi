@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Сучасні технології розробки та управління життєвим циклом ПЗ",
+    "en": "Modern Technologies of Software Development and Lifecycle Management"
+  },
   "course_name": "Modern Technologies of Software Development and Lifecycle Management",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on software development lifecycle management, focusing on requirements engineering, UML modeling, software architecture, DevOps practices, CI/CD automation, and cloud deployment.",
@@ -382,5 +386,18 @@
       "evidence_text": "Лабораторна робота 1. Аналіз вимог і створення документації. ... Лабораторна робота 2. Створення UML-діаграм для проєкту. ... Лабораторна робота 3. Автоматизація тестування за допомогою інструментів CI/CD."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "STRtUZC_syllabus_a_gubskiy_2025_26_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

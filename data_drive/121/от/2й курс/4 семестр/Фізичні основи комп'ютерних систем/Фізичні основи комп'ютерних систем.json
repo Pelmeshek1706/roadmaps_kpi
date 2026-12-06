@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Фізичні основи комп’ютерних систем",
+    "en": "Physical Foundations of Computer Systems"
+  },
   "course_name": "Фізичні основи комп'ютерних систем",
   "course_profile": {
     "one_sentence_summary": "General physics course oriented to computer systems: electrostatics, current and magnetism, electromagnetic induction, oscillations and waves, geometric and wave optics, atomic and quantum physics, and solid-state physics of semiconductors, memory and display devices.",
@@ -300,5 +304,18 @@
     { "claim": "Quantum computing basics section", "source_type": "syllabus", "source_title": "Фізичні основи комп'ютерних систем, силабус кафедри загальної фізики 2025", "evidence_text": "Фізика атома та основи квантового комп'ютингу" },
     { "claim": "Semiconductors in memory", "source_type": "lecture", "source_title": "Фізичні основи комп'ютерних систем, силабус кафедри загальної фізики 2025 — лекція 17", "evidence_text": "Застосування напівпровідників у пристроях пам’яті" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S4_Fizychni_osnovy_KS.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

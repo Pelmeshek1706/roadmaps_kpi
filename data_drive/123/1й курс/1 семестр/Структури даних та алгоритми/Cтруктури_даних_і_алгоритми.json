@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Структури даних і алгоритми",
+    "en": "Data Structures and Algorithms"
+  },
   "course_name": "Структури даних і алгоритми",
   "discipline_tags": [
     "Data Structures",
@@ -471,7 +475,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {

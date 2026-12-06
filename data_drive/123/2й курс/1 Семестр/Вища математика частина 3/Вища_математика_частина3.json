@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "mandatory",
   "status": "ok",
+  "course_names": {
+    "uk": "Вища математика. Частина 3",
+    "en": "Higher Mathematics. Part 3"
+  },
   "course_name": "Вища математика. Частина 3",
   "course_profile": {
     "one_sentence_summary": "Курс навчає досліджувати ряди та функції комплексної змінної, застосовувати ряди Фур’є й перетворення Лапласа для розв’язування задач.",
@@ -354,7 +358,7 @@
       "student_takeaway",
       "evidence",
       "semester",
-      "legacy_evidence"
+      "legacy_evidence", "course_names"
     ],
     "sources": [
       {

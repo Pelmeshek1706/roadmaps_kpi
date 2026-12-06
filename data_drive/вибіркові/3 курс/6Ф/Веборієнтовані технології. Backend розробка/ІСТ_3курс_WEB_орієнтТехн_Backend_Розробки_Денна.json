@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "WEB-орієнтовані технології. Backend розробки",
+    "en": "Web-Oriented Technologies. Back-End Development"
+  },
   "course_name": "WEB-орієнтовані технології. Backend розробки",
   "course_profile": {
     "one_sentence_summary": "Comprehensive course focused on server-side web development using Node.js, Express.js, MySQL, and Sequelize, covering REST API design, authentication, testing, caching, containerization, and cloud deployment.",
@@ -678,5 +682,18 @@
       "evidence_text": "Лабораторна робота № 5... Кешування результатів запитів (Redis або пам’ять)... Створення автоматичних тестів із Jest / Supertest. Лабораторна робота №6... Створення Dockerfile... Деплой проєкту на Render / Railway."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_WEB_орієнтТехн_Backend_Розробки_Денна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

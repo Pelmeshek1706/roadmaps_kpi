@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Технології паралельних обчислень",
+    "en": "Parallel Computing Technologies"
+  },
   "course_name": "Технології паралельних обчислень",
   "course_profile": {
     "one_sentence_summary": "This course covers the principles, design, and implementation of highly efficient parallel and distributed algorithms using modern concurrency and message-passing technologies.",
@@ -318,5 +322,18 @@
       "evidence_text": "виконувати дослідження ефективності експериментальними методами; Практичне заняття 2 «Проведення експериментального дослідження ефективності паралельної програми»."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Технології паралельних обчислень.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

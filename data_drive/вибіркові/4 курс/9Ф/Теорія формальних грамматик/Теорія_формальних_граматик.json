@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія формальних граматик",
+    "en": "Formal Grammar Theory"
+  },
   "course_name": "Теорія формальних граматик",
   "course_profile": {
     "one_sentence_summary": "This course explores the theoretical foundations of formal grammars, finite automata, and computational models for analyzing and constructing programming languages[cite: 1].",
@@ -261,5 +265,18 @@
       "evidence_text": "Лабораторні роботи: 1. Побудова граматики на основі мовного тексту... 7. Властивості регулярних мов[cite: 1]"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Теорія_формальних_граматик.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

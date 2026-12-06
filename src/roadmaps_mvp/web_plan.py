@@ -12,6 +12,11 @@ from roadmaps_mvp.models import StrictModel
 
 ASSETS = Path(__file__).with_name("roadmap_web")
 CYRILLIC = re.compile(r"[А-Яа-яІіЇїҐґЄє]")
+INVALID_SETTINGS = "Перевірте спеціальність, курс, семестр і список пройдених дисциплін."
+
+
+def roadmap_error(message: str) -> dict[str, str]:
+    return {"error": message, "error_uk": INVALID_SETTINGS}
 
 
 class RoadmapRequest(StrictModel):
@@ -38,6 +43,7 @@ def course_cards(records) -> dict[str, dict]:
             description = re.sub(r"\s*\[cite[^\]]*\]", "", description).strip()
         cards[row.id] = {
             "title": row.title,
+            "titles": localized_titles(row),
             "description": description,
             "group": row.group,
             "revision": row.payload.get("modified"),
@@ -45,10 +51,22 @@ def course_cards(records) -> dict[str, dict]:
     return cards
 
 
+def localized_titles(row) -> dict[str, str]:
+    names = row.payload.get("course_names")
+    if not isinstance(names, dict):
+        names = {}
+    return {
+        language: value.strip() if isinstance(value := names.get(language), str) and value.strip() else row.title
+        for language in ("uk", "en")
+    }
+
+
 def make_roadmap_response(catalog, offerings):
     cards = course_cards(catalog.records)
+    course_titles = {identifier: card["titles"] for identifier, card in cards.items()}
     elective_options = sorted(
-        ({"id": row.id, "title": row.title, "group": row.group, "year": row.year} for row in catalog.records if row.specialty is None),
+        ({"id": row.id, "title": row.title, "titles": course_titles[row.id], "group": row.group, "year": row.year}
+         for row in catalog.records if row.specialty is None),
         key=lambda item: (item["title"].casefold(), item["group"] or ""),
     )
 
@@ -59,6 +77,7 @@ def make_roadmap_response(catalog, offerings):
         ) for item in term[field]}
         visible.update(item["course_id"] for item in plan["unscheduled_electives"])
         plan["courses"] = {identifier: cards[identifier] for identifier in visible}
+        plan["course_titles"] = course_titles
         plan["elective_options"] = elective_options
         plan["baseline_skills"] = [
             {"label": catalog.resolver.canonical_label(identifier), "level": level,
@@ -84,11 +103,11 @@ def make_browser_planner(root: Path):
         try:
             request = RoadmapRequest.model_validate_json(request_json)
         except ValueError:
-            return json.dumps({"error": "Check the programme and semester settings."})
+            return json.dumps(roadmap_error("Check the programme and semester settings."), ensure_ascii=False)
         try:
             result = roadmap_response(request)
         except ValueError as error:
-            return json.dumps({"error": str(error)})
+            return json.dumps(roadmap_error(str(error)), ensure_ascii=False)
         return json.dumps(result, ensure_ascii=False)
 
     return calculate

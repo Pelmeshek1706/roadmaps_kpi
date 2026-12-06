@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Операційні системи",
+    "en": "Operating Systems"
+  },
   "course_name": "Operating Systems",
   "course_profile": {
     "one_sentence_summary": "An introductory operating systems course combining theoretical study of resource management, networking, and security with guided Windows administration exercises.",
@@ -748,7 +752,7 @@
   "confidence": "medium",
   "modified": {
     "attributes": [
-      "curricular_relations"
+      "curricular_relations", "course_names"
     ],
     "sources": [
       {
@@ -756,7 +760,7 @@
         "pages": [
           2
         ]
-      }
+      }, {"file": "ІІС_1курс_ОС_Анікін_26-27.pdf", "pages": [1]}
     ]
   }
 }

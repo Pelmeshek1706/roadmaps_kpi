@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Бази даних",
+    "en": "Databases"
+  },
   "course_name": "Бази даних",
   "course_profile": {
     "one_sentence_summary": "Introductory relational databases course covering database types, CAP and ACID, Codd's relational model, the full design cycle from domain analysis and ER modeling to normalized physical schemas, SQL DDL/DML, integrity constraints, indexes and transactions on Oracle Database.",
@@ -325,5 +329,18 @@
     { "claim": "Normalization", "source_type": "lecture", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник) — лекція 7", "evidence_text": "Вісім нормальних форм (3 обов’язкові)" },
     { "claim": "Transactions", "source_type": "lecture", "source_title": "Бази даних-3. Курсова робота, силабус ІСТ (замінник) — лекція 18", "evidence_text": "Поняття COMMIT та ROLLBACK" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "126/2 курс/1 семестр/ F6.02 Інформаційне забезпечення робототехнічних систем/Бази даних/ІІС_2курс_Бази_даних_Ульяницька_F6.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

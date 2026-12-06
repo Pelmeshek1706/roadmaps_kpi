@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Інфраструктура інформаційних систем",
+    "en": "Information Systems Infrastructure"
+  },
   "course_name": "Інфраструктура інформаційних систем",
   "course_profile": {
     "one_sentence_summary": "Курс присвячений проєктуванню, розгортанню та управлінню сучасною ІТ-інфраструктурою на базі віртуалізації, хмарних обчислень (AWS, Azure) та рішень VMware.",
@@ -297,5 +301,18 @@
       "evidence_text": "використовувати підхід ІаС (англ. Infrastructure as code) для автоматизації розгортання ресурсів в інфраструктурі підприємства"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Інфраструктура інформаційних систем.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

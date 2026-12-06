@@ -28,7 +28,7 @@ python3 -m http.server 8767 --bind 127.0.0.1 --directory dist
 
 Open [the static preview](http://127.0.0.1:8767/studypath/). The build downloads and verifies a pinned Pyodide runtime. It packages the Python planner and course JSON with the site. The browser runs the planner in a Web Worker and keeps student input in the browser. The static host serves files only.
 
-To build again, use `--output` with an empty directory. The builder also accepts `--data-dir` and `--schedule`. The catalog bundle is publicly readable when deployed to public Pages. It contains course JSON and Ukrainian descriptions. Local PDFs and other source documents stay in `data_drive/`.
+To build again, use `--output` with an empty directory. The builder also accepts `--data-dir` and `--schedule`. The catalog bundle is publicly readable when deployed to public Pages. The Ukrainian interface displays the syllabus titles stored in `course_names.uk`. The same catalog field includes English titles in `course_names.en`. Local PDFs and other source documents stay in `data_drive/`.
 
 The **Deploy StudyPath to GitHub Pages** workflow runs on pushes to `new-look`. With **GitHub Actions** selected in the repository's **Settings → Pages**, it builds and publishes `dist/studypath` as the project's site.
 

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Лінійна алгебра та аналітична геометрія",
+    "en": "Linear Algebra and Analytic Geometry"
+  },
   "course_name": "Лінійна алгебра та аналітична геометрія",
   "course_profile": {
     "one_sentence_summary": "A foundational 3-credit first-semester course covering matrix algebra, determinants, systems of linear equations, vector algebra (scalar/vector/mixed products), analytic geometry (lines, planes, second-order curves and surfaces), linear spaces, linear operators, eigenvalues/eigenvectors, and quadratic forms.",
@@ -571,5 +575,18 @@
       "evidence_text": "На самостійне опрацювання: Поверхні другого порядку. Загальне рівняння поверхні другого порядку. Характеристики та форма основних поверхонь другого порядку."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ФІОТ_ІПІ_121._Лінійна_алгебра_та_аналітична_геометрія.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

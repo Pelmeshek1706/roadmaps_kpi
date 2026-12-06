@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Економіка IT-індустрії та підприємництво",
+    "en": "IT Industry Economics and Entrepreneurship"
+  },
   "course_name": "Економіка IT-індустрії та підприємництво",
   "course_profile": {
     "one_sentence_summary": "Fourth-year software economics course on the Ukrainian software industry, basic economic concepts, software size metrics (LOC, Halstead, McCabe, function, feature, use-case and object points) and non-algorithmic and algorithmic cost estimation methods with tools such as COCOMO, SLIM and SEER-SEM.",
@@ -249,5 +253,18 @@
     { "claim": "Size metrics", "source_type": "syllabus", "source_title": "Економіка IT-індустрії та підприємництво, силабус ІПІ (замінник)", "evidence_text": "Метрики стрічок коду, Халстеда, Маккейба" },
     { "claim": "COCOMO practical", "source_type": "syllabus", "source_title": "Економіка IT-індустрії та підприємництво, силабус ІПІ (замінник)", "evidence_text": "Конструктивна модель вартості COCOMO" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S7_Ekonomika_IT_IPI.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

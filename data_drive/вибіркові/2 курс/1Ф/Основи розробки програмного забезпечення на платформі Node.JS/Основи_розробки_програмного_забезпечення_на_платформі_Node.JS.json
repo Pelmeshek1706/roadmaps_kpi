@@ -2,6 +2,10 @@
   "course": 2,
   "discipline_kind": "elective",
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки програмного забезпечення на платформі Node.js",
+    "en": "Fundamentals of Software Development on Node.js"
+  },
   "course_name": "Основи розробки програмного забезпечення на платформі Node.JS",
   "course_profile": {
     "one_sentence_summary": "Курс навчає програмувати на JavaScript для Node.js, створювати вебсервіси на Express і підключати бази даних через Sequelize.",
@@ -839,7 +843,7 @@
       "learning_outcomes",
       "student_takeaway",
       "evidence",
-      "legacy_recovery"
+      "legacy_recovery", "course_names"
     ],
     "sources": [
       {

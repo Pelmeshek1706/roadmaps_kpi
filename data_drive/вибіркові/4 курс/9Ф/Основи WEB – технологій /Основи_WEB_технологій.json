@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи WEB-технологій",
+    "en": "Fundamentals of Web Technologies"
+  },
   "course_name": "Основи WEB-технологій",
   "course_profile": {
     "one_sentence_summary": "This course focuses on modern web technologies for designing and developing web applications, with an emphasis on backend frameworks, real-time communication, and API design.[cite: 1]",
@@ -396,5 +400,18 @@
       "evidence_text": "вміння проєктувати та розробляти telegram-bot застосунки на базі технологій Telegram Bot API ma aiogram;[cite: 1] ... Лабораторна робота №6: Створення власного АРІ на Python (FastAPI).[cite: 1]"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи_WEB_технологій.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи програмування. Частина 1. Базові конструкції",
+    "en": "Programming Fundamentals. Part 1. Basic Constructs"
+  },
   "course_name": "Основи програмування. Частина 1. Базові конструкції",
   "course_profile": {
     "one_sentence_summary": "A foundational first-semester course in C programming covering data types, control structures, arrays, pointers, functions, structures, preprocessor directives, and file I/O, with emphasis on algorithm design via flowcharts and their translation into working C code.",
@@ -592,5 +596,18 @@
       "evidence_text": "Критерії оцінювання комп'ютерного практикуму включають якість постановки задачі, побудови математичної моделі, розробки псевдокоду та блок схеми алгоритму, безпомилковість виконання коду програми, якість захисту та підготовки звіту."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Sylabus-OP_BK_denna_2025_2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Ділове спілкування та культура мовлення",
+    "en": "Business Communication and Speech Culture"
+  },
   "course_name": "Ділове спілкування та культура мовлення",
   "course_profile": {
     "one_sentence_summary": "A foundational course designed to develop students' professional communication skills, business writing proficiency, and understanding of academic integrity in the Ukrainian language.",
@@ -283,5 +287,18 @@
       "evidence_text": "застосовувати методи управління конфліктами... Ділові переговори: класифікація, структура; прийоми на різних етапах перемовин... Правила ведення суперечки. Полемічні прийоми."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Ділове_спілкування_та_культура_мовлення.doc.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

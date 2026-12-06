@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерні мережі",
+    "en": "Computer Networks"
+  },
   "course_name": "Computer Networks",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering OSI and TCP/IP layered architectures, physical and data-link technologies (Ethernet, Wi-Fi), IPv4/IPv6 addressing and subnetting, routing protocols (RIP, OSPF, BGP), transport and application protocols, hands-on Cisco Packet Tracer simulation and Linux remote network configuration, network security, and modern cloud, SDN/NFV, and IoT networking concepts.",
@@ -729,5 +733,18 @@
       "evidence_text": "Практичні роботи (8 завдань, 48 балів, звіт + усний захист); дві МКР (20 балів); індивідуальна робота / студентська доповідь або активність (12 балів; теми рефератів: SDN, Edge Computing, підмережі, IPv4/IPv6, 5G/WiFi 6E/LiFi, квантові мережі, IoT/AI); обов'язковий екзамен із теоретичної та практичної частин (20 балів)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_2курс_Комп’ютерні мережі 2026-27.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Реактивне програмування",
+    "en": "Reactive Programming"
+  },
   "course_name": "Reactive Programming",
   "course_profile": {
     "one_sentence_summary": "This course teaches the reactive programming paradigm in JavaScript and TypeScript using RxJS and the Angular framework to design, build, and deploy asynchronous, event-driven single-page web applications (SPAs).",
@@ -703,5 +707,18 @@
       "evidence_text": "Розділ 8: 'Спосіб 2: ... за захист сертифікату по курсу RxJava (https://www.educative.io/courses/reactive-programming-rxjava) та трьох лабораторних робіт'; Розділ 4 (Додаткова література, п. 11): 'Valerio De Sanctis ASP.NET Core 5 and Angular: Full-stack web development with .NET 5 and Angular 11.'"
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Реактивне_програмування.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

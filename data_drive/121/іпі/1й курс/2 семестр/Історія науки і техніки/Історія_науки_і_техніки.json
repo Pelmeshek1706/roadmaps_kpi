@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Історія науки і техніки",
+    "en": "History of Science and Technology"
+  },
   "course_name": "History of Science and Technology",
   "course_profile": {
     "one_sentence_summary": "A mandatory first-year humanities course covering the genesis, patterns, and milestones in the development of world science and technology from prehistory to the 21st century, integrated with global historical and cultural processes.",
@@ -568,5 +572,18 @@
       "evidence_text": "Тема 3.2. Розвиток науки і техніки у другій половині ХХ – на початку ХХІ ст.: Електротехніка та зв'язок. Комп'ютерні системи. Тема 3.3 Історія виникнення та розвитку інженерної освіти і технічних наук."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус Історія науки і техніки.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Розробка програмного забезпечення на платформі Java",
+    "en": "Software Development on the Java Platform"
+  },
   "course_name": "Розробка програмного забезпечення на платформі Java",
   "course_profile": {
     "one_sentence_summary": "This course forms theoretical knowledge and practical skills for software development on the Java platform using modern tools, libraries, and programming approaches[cite: 652].",
@@ -400,5 +404,18 @@
       "evidence_text": "Лабораторна робота 6. Розробка прикладного застосунку з використанням JDBC (4 год)... Інструменти збирання та керування залежностями. Використання систем Maven та Gradle для організації Java-проєктів... Робота з системою контролю версій Git[cite: 711, 743, 750]."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Розробка програмного забезпечення на платформі Java.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

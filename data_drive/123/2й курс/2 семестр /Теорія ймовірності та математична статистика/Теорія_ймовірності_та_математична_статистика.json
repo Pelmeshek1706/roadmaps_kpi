@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія ймовірностей та математична статистика",
+    "en": "Probability Theory and Mathematical Statistics"
+  },
   "course_name": "Probability Theory and Mathematical Statistics",
   "course_profile": {
     "one_sentence_summary": "A foundational course covering probability, random processes, queuing theory, and mathematical statistics, tailored for modeling and analyzing computer engineering systems.",
@@ -460,5 +464,18 @@
       "evidence_text": "Матеріал навчальної дисципліни пов'язаній з матеріалами, які вивчалися у курсах 'Вища математика: диференціальні обчислення, лінійна алгебра', 'Програмування' та 'Дискретна математика'."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "sylabus_teoriya_jmovirnostej_123.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

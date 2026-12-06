@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерна логіка. Частина 1",
+    "en": "Computer Logic. Part 1"
+  },
   "course_name": "Комп'ютерна локіка. Частина 1",
   "discipline_tags": [
     "Computer Logic",
@@ -296,7 +300,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence_legacy"
+      "evidence_legacy", "course_names"
     ],
     "sources": [
       {

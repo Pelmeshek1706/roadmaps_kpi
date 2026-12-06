@@ -11,13 +11,14 @@ from pydantic import ValidationError
 
 from roadmaps_mvp.drive_catalog import read_drive_catalog
 from roadmaps_mvp.drive_roadmap import prepare_catalog
-from roadmaps_mvp.web_plan import ASSETS, RoadmapRequest, load_offerings, make_roadmap_response
+from roadmaps_mvp.web_plan import ASSETS, RoadmapRequest, load_offerings, make_roadmap_response, roadmap_error
 
 ROUTES = {
     "/": ("index.html", "text/html"),
     "/app.js": ("app.js", "text/javascript"),
     "/roadmap-client.js": ("roadmap-client.js", "text/javascript"),
     "/style.css": ("style.css", "text/css"),
+    "/uk_labels.json": ("uk_labels.json", "application/json"),
 }
 
 
@@ -57,10 +58,10 @@ def make_handler(catalog, offerings):
                 request = RoadmapRequest.model_validate_json(self.rfile.read(length))
                 plan = roadmap_response(request)
             except ValidationError:
-                self.json_response(HTTPStatus.BAD_REQUEST, {"error": "Check the programme and semester settings."})
+                self.json_response(HTTPStatus.BAD_REQUEST, roadmap_error("Check the programme and semester settings."))
                 return
             except ValueError as error:
-                self.json_response(HTTPStatus.BAD_REQUEST, {"error": str(error)})
+                self.json_response(HTTPStatus.BAD_REQUEST, roadmap_error(str(error)))
                 return
             self.json_response(HTTPStatus.OK, plan)
 

@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Основи Front-end технологій", "en": "Fundamentals of Front-End Technologies"},
 "status": "ok",
 "course_name": "Основи front-end технологій",
 "course_profile": {
@@ -379,5 +379,18 @@
 "evidence_text": "Навчитись розгортати веб-сторінки на GitHub Pages."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Front_end_25-26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

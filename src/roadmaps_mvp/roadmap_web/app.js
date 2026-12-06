@@ -8,25 +8,54 @@ const dialog = byId("course-dialog");
 const settingsDialog = byId("settings-dialog");
 
 const topicNames = {
-  "data-science": "Data Science",
-  "web-development": "Web Development",
-  embedded: "Embedded",
+  "data-science": "Наука про дані",
+  "web-development": "Веброзробка",
+  embedded: "Вбудовані системи",
 };
-const departmentNames = { "іпі": "IPI", "от": "OT" };
+const departmentNames = { "іпі": "ІПІ", "от": "ОТ" };
+const pluralRules = new Intl.PluralRules("uk");
+const numberFormat = new Intl.NumberFormat("uk");
+const importanceLabels = { required: "Обов’язкова", recommended: "Рекомендована", optional: "Необов’язкова" };
+const evidenceFields = {
+  title: "назва",
+  summary: "опис",
+  tags: "теги",
+  outcomes: "результати навчання",
+  description: "опис",
+  discipline_tags: "теги дисципліни",
+  topic_tags: "тематичні теги",
+  technology_tags: "технології",
+  technology_tags_explicit: "технології із силабуса",
+  output_skills: "вихідні навички",
+  output_skills_normalized: "вихідні навички",
+  learning_outcomes: "результати навчання",
+  teaching_tags: "теми викладання",
+  practical_components: "практичні завдання",
+  student_takeaway: "підсумки навчання",
+  domain_scores: "предметні галузі",
+};
 const scoreLabels = {
-  topic: "Topic match",
-  new_skills: "New skills for this direction",
-  readiness: "Readiness",
-  evidence: "Source evidence",
+  topic: "Відповідність напряму",
+  new_skills: "Нові навички для цього напряму",
+  readiness: "Готовність",
+  evidence: "Дані з джерел",
 };
-const topicRoles = { core: "Core course", foundation: "Foundation", related: "Related course", weak: "Weak topic evidence" };
+const topicRoles = { core: "Основна дисципліна напряму", foundation: "Базова дисципліна", related: "Суміжна дисципліна", weak: "Слабка відповідність напряму" };
 const readinessLabels = {
-  ready: "Ready from your starting skills",
-  preparation: "Preparation needed",
-  unknown: "Readiness unknown",
+  ready: "Початкових навичок достатньо",
+  preparation: "Потрібна підготовка",
+  unknown: "Готовність невідома",
 };
 
 let plan;
+let ukLabels = {};
+const loadLabels = fetch(new URL("./uk_labels.json", import.meta.url))
+  .then(response => {
+    if (!response.ok) throw new Error("Не вдалося завантажити словник навичок.");
+    return response.json();
+  })
+  .then(labels => { ukLabels = labels; })
+  .catch(error => console.error("Помилка завантаження словника навичок", error));
 let requestInFlight;
 let roadmapLayout = "map";
 let saved = {};
@@ -60,7 +89,25 @@ function node(tag, value = "", className = "") {
 }
 
 function courseTitle(entry) {
-  return plan.courses[entry.course_id]?.title || entry.title;
+  return plan.course_titles[entry.course_id]?.uk || entry.title;
+}
+
+function skillLabel(label) {
+  const key = label.toLocaleLowerCase("uk").replaceAll("_", " ");
+  return Object.hasOwn(ukLabels, key) ? ukLabels[key] : label;
+}
+
+function evidenceLabel(field) {
+  return evidenceFields[field] || "інші дані силабуса";
+}
+
+function countLabel(count, one, few, many) {
+  const forms = { one, few, many };
+  return `${numberFormat.format(count)} ${forms[pluralRules.select(count)]}`;
+}
+
+function scoreNumber(value, digits) {
+  return value.toLocaleString("uk", { minimumFractionDigits: digits, maximumFractionDigits: digits });
 }
 
 function percent(value) {
@@ -68,15 +115,15 @@ function percent(value) {
 }
 
 function readiness(entry) {
-  return entry.readiness_status === "unknown" ? "Entry skills unverified" : `Entry-skill coverage ${percent(entry.components.readiness)}`;
+  return entry.readiness_status === "unknown" ? "Вимоги до вступних навичок потребують перевірки" : `Покриття вимог до вступних навичок ${percent(entry.components.readiness)}`;
 }
 
 function skillTags(items, limit = items.length) {
   const tags = node("span", "", "skill-tags");
   for (const item of items.slice(0, limit)) {
-    tags.append(node("span", `${item.skill} · ${item.level}/4`, "skill-tag"));
+    tags.append(node("span", `${skillLabel(item.skill)} · ${item.level}/4`, "skill-tag"));
   }
-  if (items.length > limit) tags.append(node("span", `+${items.length - limit} skills`, "skill-tag tag-more"));
+  if (items.length > limit) tags.append(node("span", `Ще ${items.length - limit}`, "skill-tag tag-more"));
   return tags;
 }
 
@@ -86,18 +133,18 @@ function courseCard(entry, caption, onMap = false) {
   const copy = node("span", "", "course-copy");
   copy.append(node("strong", courseTitle(entry)), node("span", caption));
   if (entry.score !== undefined && !onMap) {
-    copy.append(node("span", `${topicRoles[entry.topic_role]} · Topic match ${percent(entry.components.topic)} · ${readiness(entry)}`, "course-metrics"));
+    copy.append(node("span", `${topicRoles[entry.topic_role]} · Відповідність напряму ${percent(entry.components.topic)} · ${readiness(entry)}`, "course-metrics"));
   }
   if (entry.top_keywords?.length && !onMap) {
     const tags = node("span", "", "skill-tags");
-    for (const item of entry.top_keywords.slice(0, 5)) tags.append(node("span", item.label, "skill-tag"));
+    for (const item of entry.top_keywords.slice(0, 5)) tags.append(node("span", skillLabel(item.label), "skill-tag"));
     copy.append(tags);
   }
   button.append(copy);
   if (entry.score !== undefined) {
-    const score = onMap ? `${percent(entry.components.topic)} topic match` : `${Math.round(entry.score * 100)} / 100`;
+    const score = onMap ? `${percent(entry.components.topic)} відповідності напряму` : `${Math.round(entry.score * 100)} / 100`;
     const mark = node("span", score, "course-score");
-    if (onMap) mark.title = "Topic match";
+    if (onMap) mark.title = "Відповідність напряму";
     button.append(mark);
   }
   button.addEventListener("click", () => showCourse(entry));
@@ -114,50 +161,50 @@ function detailBlock(title, values) {
 }
 
 function sourceLabel(source) {
-  if (source.kind === "manual") return `Self-reported · ${source.level}/4`;
-  const kind = source.kind === "completed_elective" ? " · Completed elective" : "";
-  const semester = source.semester ? ` · Semester ${source.semester}` : "";
-  const projection = source.conditional ? " · Conditional on completing this course"
-    : source.kind?.startsWith("projected") ? " · Projected" : "";
-  const matched = source.matched_outcomes?.length ? ` · Mapped from ${source.matched_outcomes.join(" + ")}` : "";
-  return `${source.title}${kind}${semester} · ${source.level}/4${projection}${matched}`;
+  if (source.kind === "manual") return `Вказано вручну · ${source.level}/4`;
+  const kind = source.kind === "completed_elective" ? " · Пройдена вибіркова дисципліна" : "";
+  const semester = source.semester ? ` · Семестр ${source.semester}` : "";
+  const projection = source.conditional ? " · За умови завершення цієї дисципліни"
+    : source.kind?.startsWith("projected") ? " · Очікується" : "";
+  const matched = source.matched_outcomes?.length ? ` · Визначено за результатами ${source.matched_outcomes.map(skillLabel).join(" + ")}` : "";
+  return `${courseTitle(source)}${kind}${semester} · ${source.level}/4${projection}${matched}`;
 }
 
 function requirementSection(entry) {
   const section = node("section", "", "detail-section");
-  section.append(node("h3", "Entry skills compared with your profile"));
+  section.append(node("h3", "Вимоги до вступних навичок і ваш рівень"));
   if (!entry.requirements?.length) {
-    section.append(node("p", "Entry skills are not established in this course record."));
+    section.append(node("p", "У каталозі немає підтверджених вимог до вступних навичок із цієї дисципліни."));
     return section;
   }
-  section.append(node("p", `“By this semester” includes projected skills from earlier courses before Semester ${entry.comparison_semester}.`));
+  section.append(node("p", `У колонці «До початку семестру» враховано очікувані навички з дисциплін, запланованих до ${entry.comparison_semester}-го семестру.`));
   for (const requirement of entry.requirements) {
     const item = node("div", "", "requirement");
     const status = {
-      starting: "In starting profile",
-      projected: "Covered by an earlier planned course",
-      conditional: "Depends on completing an earlier course",
-      missing: requirement.profile_level === null ? "No verified coverage" : "Below required level",
+      starting: "Є в початковому профілі",
+      projected: "Передбачено попередньою запланованою дисципліною",
+      conditional: "Залежить від завершення попередньої дисципліни",
+      missing: requirement.profile_level === null ? "Рівень потребує підтвердження" : "Нижче потрібного рівня",
     }[requirement.status];
-    item.append(node("strong", requirement.skill), node("span", status, requirement.meets ? "requirement-met" : "requirement-gap"));
+    item.append(node("strong", skillLabel(requirement.skill)), node("span", status, requirement.meets ? "requirement-met" : "requirement-gap"));
     const level = (value) => value === null ? "—" : `${value}/4`;
-    item.append(node("p", `${requirement.importance} · Needs ${level(requirement.required_level)} · Starting ${level(requirement.starting_level)} · By this semester ${level(requirement.profile_level)}`));
+    item.append(node("p", `${importanceLabels[requirement.importance]} · Потрібний рівень ${level(requirement.required_level)} · Початковий рівень ${level(requirement.starting_level)} · До початку семестру ${level(requirement.profile_level)}`));
     if (requirement.sources.length) {
-      item.append(detailBlock("Skill sources", requirement.sources.map(sourceLabel)));
+      item.append(detailBlock("Джерела навички", requirement.sources.map(sourceLabel)));
     }
     if (requirement.possible_matches.length) {
-      item.append(detailBlock("Related skills to verify", requirement.possible_matches.map((candidate) =>
-        `${candidate.skill_id.replaceAll("_", " ")} · ${candidate.level}/4${candidate.sources.length ? ` · ${sourceLabel(candidate.sources[0])}` : ""}`)));
+      item.append(detailBlock("Споріднені навички для перевірки", requirement.possible_matches.map((candidate) =>
+        `${skillLabel(candidate.skill_id.replaceAll("_", " "))} · ${candidate.level}/4${candidate.sources.length ? ` · ${sourceLabel(candidate.sources[0])}` : ""}`)));
     }
     if (requirement.possible_courses?.length) {
-      item.append(detailBlock("Related curriculum courses to verify", requirement.possible_courses.map((course) =>
-        `${course.title} · Semester ${course.semester} · thematic evidence`)));
+      item.append(detailBlock("Суміжні дисципліни для перевірки", requirement.possible_courses.map((course) =>
+        `${courseTitle(course)} · Семестр ${course.semester} · тематичний збіг`)));
     }
     if (!requirement.meets && requirement.importance === "required") {
       const next = requirement.provider
-        ? `Potential source: ${sourceLabel(requirement.provider)}. A course in the same semester counts toward later semesters.`
-        : requirement.status === "conditional" ? "Check the earlier course’s entry requirements and completion first."
-          : "Verify your level or add this skill to your preparation.";
+        ? `Можливе джерело — ${sourceLabel(requirement.provider)}. Дисципліна з поточного семестру враховується для наступних семестрів.`
+        : requirement.status === "conditional" ? "Спочатку перевірте вимоги до вступних навичок і завершення попередньої дисципліни."
+          : "Перевірте свій рівень або додайте цю навичку до плану підготовки.";
       item.append(node("p", next));
     }
     section.append(item);
@@ -167,10 +214,10 @@ function requirementSection(entry) {
 
 function semesterComparison(entry) {
   const section = node("section", "", "detail-section");
-  section.append(node("h3", "Semester comparison"));
+  section.append(node("h3", "Порівняння семестрів"));
   const table = node("table", "", "semester-comparison");
   const header = node("tr");
-  for (const label of ["Semester", "Entry coverage", "Preparation still needed"]) {
+  for (const label of ["Семестр", "Покриття вступних вимог", "Що ще потрібно опанувати"]) {
     const cell = node("th", label);
     cell.scope = "col";
     header.append(cell);
@@ -181,17 +228,17 @@ function semesterComparison(entry) {
   for (const option of entry.semester_comparison) {
     const row = node("tr");
     const placed = entry.availability === "suggested" && option.semester === entry.comparison_semester;
-    const label = placed ? " · Suggested" : option.semester === entry.preferred_semester ? " · Earliest best fit" : "";
+    const label = placed ? " · Запропоновано" : option.semester === entry.preferred_semester ? " · Найраніший із найкращих варіантів" : "";
     if (placed) row.className = "comparison-selected";
     const covered = option.required_count - option.missing.length - option.conditional.length;
-    const status = option.readiness_status === "unknown" ? "Unverified" :
-      `${covered}/${option.required_count} required · ${percent(option.readiness)} weighted`;
+    const status = option.readiness_status === "unknown" ? "Потребує перевірки" :
+      `${covered}/${option.required_count} обов’язкових вимог · ${percent(option.readiness)} з урахуванням ваги`;
     const details = node("td");
-    if (option.missing.length) details.append(node("p", option.missing.join(", ")));
-    if (option.conditional.length) details.append(node("p", `Conditional: ${option.conditional.join(", ")}`));
+    if (option.missing.length) details.append(node("p", option.missing.map(skillLabel).join(", ")));
+    if (option.conditional.length) details.append(node("p", `Залежить від попередніх дисциплін — ${option.conditional.map(skillLabel).join(", ")}`));
     for (const provider of option.concurrent) details.append(node("p",
-      `${provider.title} teaches this in the same term. Verify ${provider.skill} before starting.`));
-    if (!details.children.length) details.append(node("p", option.readiness_status === "unknown" ? "Check prerequisites" : "Covered by the start of term"));
+      `${courseTitle(provider)} охоплює цю навичку в тому ж семестрі. Перед початком перевірте свій рівень за навичкою «${skillLabel(provider.skill)}».`));
+    if (!details.children.length) details.append(node("p", option.readiness_status === "unknown" ? "Перевірте вступні вимоги" : "Вимоги виконано до початку семестру"));
     row.append(node("td", `${option.semester}${label}`), node("td", status), details);
     body.append(row);
   }
@@ -203,23 +250,23 @@ function semesterComparison(entry) {
 function placement(entry) {
   if (entry.availability === "suggested") {
     const status = entry.readiness_status === "ready" ? readyLabel(entry) : readinessLabels[entry.readiness_status];
-    return `Suggested for Semester ${entry.comparison_semester} within the Year ${entry.year} elective catalog. The exact offering is unconfirmed. ${status}.`;
+    return `Запропоновано на ${entry.comparison_semester}-й семестр згідно з каталогом вибіркових дисциплін ${entry.year}-го курсу. Семестр викладання ще потребує підтвердження. ${status}.`;
   }
   if (entry.availability === "unconfirmed") {
-    return `Relevant elective for Year ${entry.year || "—"}. Its semester is unconfirmed; the skill comparison is provisional.`;
+    return `| "—"}. Its semester is unconfirmed; the skill comparison is provisional.|Вибіркова дисципліна для ${entry.year || "—"}-го курсу. Семестр викладання ще потребує підтвердження. Оцінка навичок попередня.|| "—"}. Its semester is unconfirmed; the skill comparison is provisional.`;
   }
   if (entry.kind === "mandatory" && !entry.topic_relevant) {
-    return "This course is on your required curriculum. Its topic match is below the recommendation threshold.";
+    return "Дисципліна обов’язкова у вашій освітній програмі. Відповідність обраному напряму нижча за поріг рекомендацій.";
   }
   if (entry.readiness_status === "preparation") {
-    return "The course matches your direction. Review the unresolved required skills before treating it as ready.";
+    return "Дисципліна відповідає вашому напряму. Перевірте, яких обов’язкових навичок ще бракує.";
   }
   if (entry.readiness_status === "unknown") {
-    return "The course record does not establish readiness. Its topic score can still help you explore it.";
+    return "Даних каталогу недостатньо для оцінки готовності. Оцінка відповідності допоможе зрозуміти, наскільки дисципліна близька до вашого напряму.";
   }
   return entry.kind === "mandatory"
-    ? "This required course also matches your direction and meets the identified entry requirements."
-    : "This elective matches your direction and meets the identified entry requirements.";
+    ? "Обов’язкова дисципліна відповідає вашому напряму, а визначені вступні вимоги виконано."
+    : "Вибіркова дисципліна відповідає вашому напряму, а визначені вступні вимоги виконано.";
 }
 
 function showCourse(entry) {
@@ -229,44 +276,44 @@ function showCourse(entry) {
   title.id = "course-title";
   const summary = node("p", metadata?.description || "Докладний опис дисципліни в каталозі відсутній.", "course-description");
   summary.lang = "uk";
-  const context = [entry.kind === "mandatory" ? "Required course" : "Elective", timingLabel(entry)].filter(Boolean);
+  const context = [entry.kind === "mandatory" ? "Обов’язкова дисципліна" : "Вибіркова дисципліна", timingLabel(entry)].filter(Boolean);
   content.replaceChildren(node("p", context.join(" · "), "course-context"), title, summary, node("p", placement(entry), "placement-note"));
   const evidence = node("details", "", "ranking-details");
-  evidence.append(node("summary", "Ranking and source evidence"));
+  evidence.append(node("summary", "Оцінка та джерела"));
 
-  if (entry.top_keywords?.length) evidence.append(detailBlock("Top skills and topics", entry.top_keywords.map(k =>
-    `${k.label} · ${k.strength} evidence points · ${k.level ? "Outcome level " + k.level + "/4" : "Course coverage"} · ${k.fields.map(field => field.replaceAll("_", " ")).join(", ")}`)));
+  if (entry.top_keywords?.length) evidence.append(detailBlock("Основні навички й теми", entry.top_keywords.map(k =>
+    `${skillLabel(k.label)} · ${k.strength} балів за дані з джерел · ${k.level ? "Рівень результату " + k.level + "/4" : "Тема дисципліни"} · ${k.fields.map(evidenceLabel).join(", ")}`)));
   if (entry.path_priority !== undefined) evidence.append(node("p",
-    `Semester priority ${(entry.path_priority * 100).toFixed(1)} / 100 · ${(entry.readiness_penalty * 100).toFixed(1)} points deducted for entry-skill gaps · ${(entry.placement_penalty * 100).toFixed(1)} points deducted for overlapping study.`, "list-copy"));
+    `Пріоритет у семестрі ${scoreNumber(entry.path_priority * 100, 1)} / 100 · ${scoreNumber(entry.readiness_penalty * 100, 1)} бала віднято за прогалини у вступних навичках · ${scoreNumber(entry.placement_penalty * 100, 1)} бала віднято за дублювання тем.`, "list-copy"));
   const outcomes = node("section", "", "detail-section");
-  outcomes.append(node("h3", "Skills this course teaches"));
+  outcomes.append(node("h3", "Навички, які розвиває дисципліна"));
   if (entry.outcomes?.length) outcomes.append(skillTags(entry.outcomes));
-  else outcomes.append(node("p", "Structured learning outcomes are unavailable for this course."));
+  else outcomes.append(node("p", "Для цієї дисципліни немає структурованих результатів навчання."));
   content.append(outcomes);
 
   if (entry.score !== undefined) {
     const score = node("section", "", "detail-section");
-    score.append(node("h3", `Score ${(entry.score * 100).toFixed(2)} / 100`),
-      node("p", `${topicRoles[entry.topic_role]} · Topic match ${percent(entry.components.topic)} · ${readiness(entry)}`),
-      node("p", "Outcomes with an unknown starting level receive partial credit. Confirmed prerequisites are checked separately."));
+    score.append(node("h3", `Оцінка ${scoreNumber(entry.score * 100, 2)} / 100`),
+      node("p", `${topicRoles[entry.topic_role]} · Відповідність напряму ${percent(entry.components.topic)} · ${readiness(entry)}`),
+      node("p", "Якщо початковий рівень навички невідомий, результат навчання враховується частково. Підтверджені вступні вимоги перевіряються окремо."));
     const breakdown = node("dl", "", "weights");
     for (const [component, contribution] of Object.entries(entry.weighted_contributions)) {
       const row = node("div");
       const points = contribution * 100;
-      row.append(node("dt", scoreLabels[component]), node("dd", `${points >= 0 ? "+" : ""}${points.toFixed(1)} pts`));
+      row.append(node("dt", scoreLabels[component]), node("dd", `${points >= 0 ? "+" : ""}${scoreNumber(points, 1)} б.`));
       breakdown.append(row);
     }
     score.append(breakdown);
     evidence.append(score);
     const topics = entry.topic_signals.map(({ concept, role, strength, fields }) =>
-      `${concept} · ${topicRoles[role]} signal ${percent(strength)} · ${fields.map((field) => field.replaceAll("_", " ")).join(", ")}`);
-    if (topics.length) evidence.append(detailBlock("Matched topics", topics));
+      `${skillLabel(concept)} · ${topicRoles[role]} · збіг ${percent(strength)} · ${fields.map(evidenceLabel).join(", ")}`);
+    if (topics.length) evidence.append(detailBlock("Тематичні збіги", topics));
   }
   content.append(requirementSection(entry));
   if (entry.semester_comparison?.length) content.append(semesterComparison(entry));
   if (metadata?.revision?.sources?.length) {
-    evidence.append(detailBlock("Syllabus sources", metadata.revision.sources.map(s =>
-      [s.file, s.pages?.length && `pp. ${s.pages.join(", ")}`, s.sections?.join(" · ") || s.section].filter(Boolean).join(" · "))));
+    evidence.append(detailBlock("Джерела в силабусах", metadata.revision.sources.map(s =>
+      [s.file, s.pages?.length && `с. ${s.pages.join(", ")}`, s.sections?.join(" · ") || s.section].filter(Boolean).join(" · "))));
   }
   content.append(evidence);
   dialog.scrollTop = 0;
@@ -288,40 +335,40 @@ function disclosure(title, items, caption, expanded = false) {
 
 const thesisIdeas = {
   "data-science": [
-    ["Forecast demand from historical data", "Compare a simple baseline with a time-series model. Use chronological splits to measure error.", /forecast|time.series|regression|прогноз|часов/iu],
-    ["Compare image classification models", "Train a baseline and a neural network and analyze failure cases on a held-out test set.", /image|computer vision|neural|зображен|нейрон/iu],
-    ["Classify Ukrainian text", "Build a labeled dataset, compare text representations and report per-class precision and recall.", /text|nlp|natural.language|текст/iu],
+    ["Прогнозування попиту за історичними даними", "Порівняйте просту базову модель із моделлю часових рядів. Для вимірювання похибки розділіть дані за часом.", /forecast|time.series|regression|прогноз|часов/iu],
+    ["Порівняння моделей класифікації зображень", "Навчіть базову модель і нейронну мережу та проаналізуйте їхні помилки на окремій тестовій вибірці.", /image|computer vision|neural|зображен|нейрон/iu],
+    ["Класифікація українськомовних текстів", "Підготуйте розмічену вибірку, порівняйте способи представлення тексту та визначте точність і повноту для кожного класу.", /text|nlp|natural.language|текст/iu],
   ],
   "web-development": [
-    ["Build an accessible study planner", "Build a keyboard-friendly interface, then test navigation, forms and layout on mobile.", /front.end|accessib|html|css|клієнтськ/iu],
-    ["Develop a course registration API", "Model courses and registrations, implement an API with permission checks, and test conflicting registrations.", /back.end|node.js|database|spring|rest|баз[аи] дан/iu],
-    ["Build a full-stack course search", "Connect a searchable client to a server and measure performance with a realistic catalog.", /web.development|web.application|веб.застос|javascript|search/iu],
+    ["Доступний планувальник навчання", "Розробіть інтерфейс із підтримкою клавіатури. Перевірте навігацію, форми та вигляд на мобільних пристроях.", /front.end|accessib|html|css|клієнтськ/iu],
+    ["API для запису на дисципліни", "Змоделюйте дисципліни й записи, реалізуйте API з перевіркою прав доступу та протестуйте конфлікти запису.", /back.end|node.js|database|spring|rest|баз[аи] дан/iu],
+    ["Пошук дисциплін із клієнтською та серверною частинами", "Під’єднайте пошуковий інтерфейс до сервера й виміряйте швидкодію на реалістичному каталозі.", /web.development|web.application|веб.застос|javascript|search/iu],
   ],
   embedded: [
-    ["Build a real-time sensor logger", "Read a sensor on a microcontroller and measure sampling latency, timing jitter and power use.", /microcontroller|hardware interface|sens[oe]r|rtos|мікроконтролер|датчик/iu],
-    ["Build an embedded Linux data gateway", "Run a service on a Linux device, collect serial data and test recovery after a network interruption.", /linux|serial|system.programming|системн.*програм/iu],
-    ["Prototype a low-power telemetry network", "Send readings from a sensor node and compare packet delivery and battery use across transmission settings.", /iot|mqtt|wireless|lpwan|інтернет речей/iu],
+    ["Реєстратор показань датчика в реальному часі", "Зчитайте показання датчика мікроконтролером і виміряйте затримку вибірки, коливання часових інтервалів та енергоспоживання.", /microcontroller|hardware interface|sens[oe]r|rtos|мікроконтролер|датчик/iu],
+    ["Шлюз збору даних на вбудованому Linux", "Запустіть службу на пристрої з Linux, зберіть дані через послідовний інтерфейс і перевірте відновлення після розриву мережі.", /linux|serial|system.programming|системн.*програм/iu],
+    ["Прототип енергоощадної телеметричної мережі", "Передавайте показання з вузла датчиків і порівняйте доставку пакетів та витрати заряду за різних налаштувань передавання.", /iot|mqtt|wireless|lpwan|інтернет речей/iu],
   ],
 };
 
 function renderThesis() {
   const branch = node("section", "", "map-stage thesis-stage");
   const heading = node("div", "", "map-heading");
-  heading.append(node("h3", "Thesis"), node("span", "Project ideas"));
+  heading.append(node("h3", "Дипломна робота"), node("span", "Ідеї проєктів"));
   const projects = node("div", "", "map-branch thesis-branch");
   const roadmapCourses = plan.terms.flatMap(term => term.suggested_path);
   for (const [title, description, relevant] of thesisIdeas[plan.profile.topic]) {
     const best = roadmapCourses.map(course => {
-      const match = [courseTitle(course), ...course.outcomes.filter(item => item.importance === "core").map(item => item.skill)]
+      const match = [course.title, ...course.outcomes.filter(item => item.importance === "core").map(item => item.skill)]
         .filter(text => relevant.test(text)).length;
       return { course, match };
     }).filter(item => item.match).sort((a, b) => b.match - a.match || b.course.score - a.course.score)[0]?.course;
     const idea = node("details", "", "map-item thesis-idea");
     idea.append(node("summary", title), node("p", description));
     if (best) {
-      const link = node("button", `${courseTitle(best)} · Sem ${best.comparison_semester}`, "link-button");
+      const link = node("button", `${courseTitle(best)} · Семестр ${best.comparison_semester}`, "link-button");
       link.addEventListener("click", () => showCourse(best));
-      idea.append(node("p", "Related course on your route", "thesis-source"), link);
+      idea.append(node("p", "Пов’язана дисципліна у вашому плані", "thesis-source"), link);
     }
     projects.append(idea);
   }
@@ -344,26 +391,26 @@ function renderMapPreparation(terms) {
   if (!skills.size && !unknown.length) return section;
   const details = node("details", "", "map-prep-card");
   const counts = [];
-  if (skills.size) counts.push(`${skills.size} skill${skills.size === 1 ? "" : "s"}`);
-  if (unknown.length) counts.push(`${unknown.length} course${unknown.length === 1 ? "" : "s"} to verify`);
-  details.append(node("summary", `Preparation for this year · ${counts.join(", ")}`));
+  if (skills.size) counts.push(countLabel(skills.size, "навичка", "навички", "навичок"));
+  if (unknown.length) counts.push(`перевірити ${countLabel(unknown.length, "дисципліну", "дисципліни", "дисциплін")}`);
+  details.append(node("summary", `Підготовка до цього курсу навчання · ${counts.join(", ")}`));
   const list = node("ul");
   for (const {gap, courses} of skills.values()) {
     const row = node("li");
-    row.append(node("strong", gap.skill),
-      node("p", gap.provider ? `Potential source: ${sourceLabel(gap.provider)}`
-        : gap.status === "conditional" ? "Depends on completing an earlier course. See the skill sources in the course details."
-          : "Verify your level or study independently."));
+    row.append(node("strong", skillLabel(gap.skill)),
+      node("p", gap.provider ? `Можливе джерело — ${sourceLabel(gap.provider)}`
+        : gap.status === "conditional" ? "Залежить від завершення попередньої дисципліни. Перегляньте джерела навички в картці."
+          : "Перевірте свій рівень або опануйте навичку самостійно."));
     for (const course of courses) {
-      const link = node("button", `${courseTitle(course)} · Sem ${course.comparison_semester}`, "link-button");
+      const link = node("button", `${courseTitle(course)} · Семестр ${course.comparison_semester}`, "link-button");
       link.addEventListener("click", () => showCourse(course));
       row.append(link);
     }
     list.append(row);
   }
   for (const course of unknown) {
-    const row = node("li", "Entry requirements to verify");
-    const link = node("button", `${courseTitle(course)} · Sem ${course.comparison_semester}`, "link-button");
+    const row = node("li", "Вступні вимоги для перевірки");
+    const link = node("button", `${courseTitle(course)} · Семестр ${course.comparison_semester}`, "link-button");
     link.addEventListener("click", () => showCourse(course));
     row.append(link);
     list.append(row);
@@ -377,19 +424,19 @@ function readyLabel(course) {
   const reliesOnProjection = course.requirements.some(requirement =>
     requirement.importance === "required" && (requirement.starting_level ?? 0) < requirement.required_level
   );
-  return reliesOnProjection ? "Entry skills projected" : "Entry criteria met";
+  return reliesOnProjection ? "Вступні навички очікуються" : "Вступні вимоги виконано";
 }
 
 function timingLabel(course) {
-  if (course.availability === "suggested") return `Suggested semester ${course.comparison_semester}`;
-  if (course.availability === "unconfirmed") return "Semester unconfirmed";
-  if (course.availability === "scheduled" && course.kind === "elective") return `Confirmed semester ${course.comparison_semester}`;
-  return course.comparison_semester ? `Semester ${course.comparison_semester}` : "";
+  if (course.availability === "suggested") return `Запропонований семестр ${course.comparison_semester}`;
+  if (course.availability === "unconfirmed") return "Семестр потребує підтвердження";
+  if (course.availability === "scheduled" && course.kind === "elective") return `Підтверджений семестр ${course.comparison_semester}`;
+  return course.comparison_semester ? `Семестр ${course.comparison_semester}` : "";
 }
 
 function courseNode(course) {
-  const kind = course.kind === "mandatory" ? "Required" :
-    course.availability === "suggested" ? "Elective · Suggested term" : "Elective · Confirmed term";
+  const kind = course.kind === "mandatory" ? "Обов’язкова" :
+    course.availability === "suggested" ? "Вибіркова · запропонований семестр" : "Вибіркова · підтверджений семестр";
   const status = course.readiness_status === "ready" ? readyLabel(course) : readinessLabels[course.readiness_status];
   const card = courseCard(course, kind, true);
   card.classList.add("map-course");
@@ -401,17 +448,17 @@ function courseNode(course) {
 
 function renderMapSemester(term) {
   const semester = node("section", "", "map-semester");
-  const heading = node("h4", `Semester ${term.semester}`);
+  const heading = node("h4", `Семестр ${term.semester}`);
   heading.id = `map-semester-${term.semester}`;
   semester.setAttribute("aria-labelledby", heading.id);
   semester.append(heading);
   const courses = term.suggested_path;
   const shown = new Set(courses.map(course => course.course_id));
-  if (!courses.length) semester.append(node("p", "No recommendations this semester.", "map-empty"));
+  if (!courses.length) semester.append(node("p", "На цей семестр рекомендацій немає.", "map-empty"));
   if (roadmapLayout === "map" && courses.length > 1) {
     const more = node("details", "", "more-courses");
     const count = courses.length - 1;
-    more.append(node("summary", `${count} more recommendation${count === 1 ? "" : "s"}`), ...courses.slice(1).map(courseNode));
+    more.append(node("summary", `Ще ${countLabel(count, "рекомендація", "рекомендації", "рекомендацій")}`), ...courses.slice(1).map(courseNode));
     semester.append(courseNode(courses[0]), more);
   } else semester.append(...courses.map(courseNode));
 
@@ -419,8 +466,8 @@ function renderMapSemester(term) {
   for (const course of [...term.mandatory, ...term.other_ready, ...term.after_preparation, ...term.elective_candidates]) {
     if (!shown.has(course.course_id) && !compared.has(course.course_id)) compared.set(course.course_id, course);
   }
-  if (compared.size) semester.append(disclosure("Other courses", [...compared.values()], course =>
-    [course.kind === "mandatory" ? "Required course" : "Elective option", timingLabel(course)].filter(Boolean).join(" · ")));
+  if (compared.size) semester.append(disclosure("Інші дисципліни", [...compared.values()], course =>
+    [course.kind === "mandatory" ? "Обов’язкова дисципліна" : "Вибіркова дисципліна", timingLabel(course)].filter(Boolean).join(" · ")));
   return semester;
 }
 
@@ -428,8 +475,8 @@ function renderRoadmap() {
   const view = byId("view-roadmap");
   const years = [...new Set(plan.terms.map(term => term.year))];
   const rail = node("nav", "", "year-index");
-  rail.setAttribute("aria-label", "Jump to a year or thesis");
-  rail.append(node("h2", "Jump to"));
+  rail.setAttribute("aria-label", "Перейти до курсу або дипломної роботи");
+  rail.append(node("h2", "Швидкий перехід"));
   function addStop(id, label) {
     const link = node("a", label);
     link.href = "#" + id;
@@ -437,11 +484,11 @@ function renderRoadmap() {
   }
   const main = node("div", "", "route-main");
   const toolbar = node("div", "", "route-toolbar");
-  const title = node("h2", "Course sequence");
+  const title = node("h2", "Послідовність дисциплін");
   const switcher = node("div", "", "view-switch");
   switcher.setAttribute("role", "group");
-  switcher.setAttribute("aria-label", "Roadmap layout");
-  for (const [mode, label] of [["map", "Year map"], ["list", "Semester list"]]) {
+  switcher.setAttribute("aria-label", "Вигляд навчального плану");
+  for (const [mode, label] of [["map", "Мапа курсів"], ["list", "Список за семестрами"]]) {
     const button = node("button", label);
     button.type = "button";
     button.setAttribute("aria-pressed", String(mode === roadmapLayout));
@@ -460,11 +507,11 @@ function renderRoadmap() {
     const terms = plan.terms.filter(term => term.year === year);
     const stage = node("section", "", "map-year");
     const header = node("div", "", "year-band");
-    const name = node("h3", `Year ${year}`);
+    const name = node("h3", `${year}-й курс`);
     name.id = `year-${year}`;
     name.tabIndex = -1;
     addStop(name.id, name.textContent);
-    header.append(name, node("span", terms.length === 2 ? `Semesters ${terms[0].semester}–${terms[1].semester}` : `Semester ${terms[0].semester}`));
+    header.append(name, node("span", terms.length === 2 ? `Семестри ${terms[0].semester}–${terms[1].semester}` : `Семестр ${terms[0].semester}`));
     const lanes = node("div", "", "semester-lanes");
     lanes.append(...terms.map(renderMapSemester));
     stage.append(header, lanes, renderMapPreparation(terms));
@@ -474,7 +521,7 @@ function renderRoadmap() {
   const thesisTitle = thesis.querySelector("h3");
   thesisTitle.id = "thesis";
   thesisTitle.tabIndex = -1;
-  addStop("thesis", "Thesis ideas");
+  addStop("thesis", "Ідеї для дипломної роботи");
   route.append(thesis);
   main.append(route);
   const layout = node("div", "", "route-layout");
@@ -488,12 +535,12 @@ function renderLists() {
   const visited = new Set();
   for (const term of plan.terms) {
     for (const course of term.after_preparation) {
-      preparation.push({ ...course, when: `Semester ${term.semester}` });
+      preparation.push({ ...course, when: `Семестр ${term.semester}` });
     }
     for (const course of [...term.recommendations, ...term.other_ready, ...term.after_preparation]) {
       if (course.kind !== "elective" || visited.has(course.course_id)) continue;
       visited.add(course.course_id);
-      scheduledElectives.push({ ...course, when: `Semester ${term.semester}` });
+      scheduledElectives.push({ ...course, when: `Семестр ${term.semester}` });
     }
   }
 
@@ -501,36 +548,36 @@ function renderLists() {
     .map(item => [item.course_id, item])));
   const unscheduled = plan.unscheduled_electives.map((course) => ({
     ...(proposed.get(course.course_id) || course),
-    when: [course.year && `Year ${course.year}`, course.group && `Group ${course.group}`, proposed.has(course.course_id) ? `Suggested semester ${proposed.get(course.course_id).comparison_semester}` : "Semester open"].filter(Boolean).join(" · "),
+    when: [course.year && `${course.year}-й курс`, course.group && `Група ${course.group}`, proposed.has(course.course_id) ? `Запропонований семестр ${proposed.get(course.course_id).comparison_semester}` : "Семестр ще не визначено"].filter(Boolean).join(" · "),
   }));
   preparation.push(...unscheduled.filter((item) => item.readiness_status !== "ready"));
   byId("tab-preparation").querySelector("span").textContent = preparation.length;
   byId("tab-electives").querySelector("span").textContent = scheduledElectives.length + unscheduled.length;
   byId("view-preparation").replaceChildren(
-    listHeading("What to prepare"),
-    node("p", "Review missing skills, possible matches and the courses that could help close each gap.", "list-copy"),
+    listHeading("Що варто підготувати"),
+    node("p", "Перегляньте, яких навичок бракує, та які суміжні навички й дисципліни можуть допомогти їх опанувати.", "list-copy"),
     preparation.length ? cardList(preparation, (item) => `${item.when} · ${readinessLabels[item.readiness_status]}`)
-      : node("p", "No entry requirements to review for these candidates.", "empty"),
+      : node("p", "Для цих дисциплін немає вступних вимог, які потрібно перевірити.", "empty"),
   );
 
   const options = scheduledElectives.concat(unscheduled);
-  const filters = listHeading("Elective options");
-  const label = node("label", "Search", "filter");
+  const filters = listHeading("Вибіркові дисципліни");
+  const label = node("label", "Пошук", "filter");
   const search = node("input");
   search.type = "search";
-  search.placeholder = "Course or group";
+  search.placeholder = "Дисципліна або група";
   label.append(search);
   filters.append(label);
   const results = node("div");
   function showElectives() {
     const query = search.value.trim().toLocaleLowerCase();
-    const matches = options.filter((item) => `${courseTitle(item)} ${item.when}`.toLocaleLowerCase().includes(query));
+    const matches = options.filter((item) => `${courseTitle(item)} ${item.title} ${plan.course_titles[item.course_id]?.en || ""} ${item.when}`.toLocaleLowerCase().includes(query));
     results.replaceChildren(matches.length ? cardList(matches, (item) => `${item.when} · ${readinessLabels[item.readiness_status]}`)
-      : node("p", options.length ? "No electives match that search." : "No relevant electives were found for this starting point.", "empty"));
+      : node("p", options.length ? "За цим запитом вибіркових дисциплін не знайдено." : "Для цих початкових налаштувань відповідних вибіркових дисциплін не знайдено.", "empty"));
   }
   search.addEventListener("input", showElectives);
   byId("view-electives").replaceChildren(filters,
-    node("p", "The planner places relevant electives within their catalog year. Confirm availability when registering.", "list-copy"), results);
+    node("p", "Планувальник пропонує вибіркові дисципліни в межах курсу, зазначеного в каталозі. Уточніть доступність під час запису.", "list-copy"), results);
   showElectives();
 }
 
@@ -542,28 +589,28 @@ function listHeading(title) {
 
 function renderSkills() {
   const view = byId("all-skills");
-  const heading = listHeading("Your starting skills");
-  const label = node("label", "Search", "filter");
+  const heading = listHeading("Ваші початкові навички");
+  const label = node("label", "Пошук", "filter");
   const search = node("input");
   search.type = "search";
-  search.placeholder = "Skill or source course";
+  search.placeholder = "Навичка або дисципліна";
   label.append(search);
   heading.append(label);
   const results = node("div", "", "starting-grid");
   const updateSkills = () => {
     const query = search.value.trim().toLocaleLowerCase();
     const skills = plan.baseline_skills.filter((skill) =>
-      `${skill.label} ${skill.sources.map((source) => source.title).join(" ")}`.toLocaleLowerCase().includes(query));
+      `${skillLabel(skill.label)} ${skill.label} ${skill.sources.map(courseTitle).join(" ")}`.toLocaleLowerCase().includes(query));
     results.replaceChildren(...skills.map((skill) => {
       const card = node("article", "", "panel starting-card");
-      card.append(node("strong", skill.label), node("span", `${skill.level}/4`, "course-score"));
+      card.append(node("strong", skillLabel(skill.label)), node("span", `${skill.level}/4`, "course-score"));
       for (const source of skill.sources) card.append(node("p", sourceLabel(source)));
       return card;
     }));
-    if (!skills.length) results.append(node("p", "No starting skills match this view.", "empty"));
+    if (!skills.length) results.append(node("p", "Початкових навичок за цим запитом не знайдено.", "empty"));
   };
   search.addEventListener("input", updateSkills);
-  view.replaceChildren(heading, node("p", "These levels are estimated from earlier courses and any skills you added. Open a course to see how this starting profile compares with its entry requirements.", "list-copy"), results);
+  view.replaceChildren(heading, node("p", "Це оцінка рівнів на основі пройдених дисциплін і навичок, які ви додали. Відкрийте картку дисципліни, щоб порівняти свій рівень із вступними вимогами.", "list-copy"), results);
   updateSkills();
 }
 
@@ -580,25 +627,26 @@ function renderCompletedElectives() {
     const ids = history[term] ||= [];
     const block = node("div", "", "history-term");
     const id = "history-term-" + term;
-    const label = node("label", `Semester ${term} · ${ids.length} of ${quota(term)}`);
+    const label = node("label", `Семестр ${term} · ${ids.length} з ${quota(term)}`);
     label.htmlFor = id;
     const chooser = node("select");
     chooser.id = id;
     chooser.disabled = ids.length >= quota(term);
-    const placeholder = node("option", chooser.disabled ? "Term complete" : "Choose a course");
+    const placeholder = node("option", chooser.disabled ? "Ліміт на семестр вичерпано" : "Виберіть дисципліну");
     placeholder.value = "";
     chooser.append(placeholder);
     const list = node("ul", "", "selected-courses");
     for (const elective of plan.elective_options.filter(e => e.year === Math.ceil(term / 2))) {
+      const title = elective.titles?.uk || elective.title;
       if (!used.has(elective.id)) {
-        const option = node("option", elective.title);
+        const option = node("option", title);
         option.value = elective.id;
         chooser.append(option);
       } else if (ids.includes(elective.id)) {
-        const li = node("li", elective.title);
+        const li = node("li", title);
         const remove = node("button", "×", "remove");
         remove.type = "button";
-        remove.setAttribute("aria-label", `Remove ${elective.title} from Semester ${term}`);
+        remove.setAttribute("aria-label", `Прибрати «${title}» із ${term}-го семестру`);
         remove.onclick = () => { ids.splice(ids.indexOf(elective.id), 1); renderCompletedElectives(); byId(id).focus(); };
         li.append(remove);
         list.append(li);
@@ -637,31 +685,31 @@ for (const tab of views) {
 function render() {
   const { profile, catalog } = plan;
   const department = departmentNames[profile.department];
-  byId("catalog").textContent = `${catalog.count} courses in catalog`;
-  byId("overview-meta").textContent = [byId("specialty").selectedOptions[0].textContent, department, `Year ${profile.current_year}`].filter(Boolean).join(" · ");
-  byId("overview-heading").textContent = topicNames[profile.topic] + " roadmap";
-  byId("overview-description").textContent = `From Semester ${profile.current_semester} · ${plan.terms.length} semester${plan.terms.length === 1 ? "" : "s"} to explore`;
+  byId("catalog").textContent = `У каталозі ${countLabel(catalog.count, "дисципліна", "дисципліни", "дисциплін")}`;
+  byId("overview-meta").textContent = [byId("specialty").selectedOptions[0].textContent, department, `${profile.current_year}-й курс`].filter(Boolean).join(" · ");
+  byId("overview-heading").textContent = `Навчальний план · ${topicNames[profile.topic]}`;
+  byId("overview-description").textContent = `Від ${profile.current_semester}-го семестру · ${countLabel(plan.terms.length, "семестр", "семестри", "семестрів")}`;
   const baseline = byId("baseline-content");
   const top = node("ol", "", "top-skills");
   for (const skill of profile.top_skills) {
     const li = node("li");
     const details = node("details");
-    const summary = node("summary", skill.label);
-    summary.append(node("small", `${skill.sources.length} course${skill.sources.length === 1 ? "" : "s"} · ${skill.level ? "Level " + skill.level + "/4" : "Topic coverage"}`));
-    details.append(summary, node("p", `${skill.strength} evidence points across completed courses. Each field counts once per course.`));
-    for (const src of skill.sources) details.append(node("p", `${src.title} · Semester ${src.semester ?? "unspecified"} · ${src.fields.map(f => f.replaceAll("_", " ")).join(", ")} · +${src.strength}`));
+    const summary = node("summary", skillLabel(skill.label));
+    summary.append(node("small", `${countLabel(skill.sources.length, "дисципліна", "дисципліни", "дисциплін")} · ${skill.level ? "Рівень " + skill.level + "/4" : "Тематичне охоплення"}`));
+    details.append(summary, node("p", `${skill.strength} балів за дані з джерел за пройдені дисципліни. Кожне поле враховується один раз для кожної дисципліни.`));
+    for (const src of skill.sources) details.append(node("p", `${courseTitle(src)} · Семестр ${src.semester ?? "не вказано"} · ${src.fields.map(evidenceLabel).join(", ")} · +${src.strength}`));
     li.append(details);
     top.append(li);
   }
   baseline.replaceChildren();
   if (top.children.length) baseline.append(top);
-  else baseline.append(node("p", "No completed course keyword evidence at this starting point."));
+  else baseline.append(node("p", "Для цього початкового профілю немає ключових слів із пройдених дисциплін."));
   const messages = [];
   const expected = Array.from({length: Math.max(0, profile.current_semester - 3)}, (_, i) => quota(i + 3)).reduce((a,b) => a+b, 0);
-  if (profile.completed_electives.length < expected) messages.push(`Partial history · ${profile.completed_electives.length} of ${expected} past electives selected. Add the rest for a complete starting profile.`);
-  if (profile.missing_course_profiles.length) messages.push(`${profile.missing_course_profiles.length} completed course records lack structured skill levels.`);
-  if (profile.unknown_manual_skills.length) messages.push(`Unrecognised skills: ${profile.unknown_manual_skills.join(", ")}.`);
-  if (catalog.curriculum_last_recorded_semester < 8) messages.push(`This curriculum currently has records through Semester ${catalog.curriculum_last_recorded_semester}.`);
+  if (profile.completed_electives.length < expected) messages.push(`Неповна історія · вибрано ${profile.completed_electives.length} із ${expected} пройдених вибіркових дисциплін. Додайте решту для повного початкового профілю.`);
+  if (profile.missing_course_profiles.length) messages.push(`Пройдені дисципліни без структурованих рівнів навичок · ${profile.missing_course_profiles.length}.`);
+  if (profile.unknown_manual_skills.length) messages.push(`Нерозпізнані навички — ${profile.unknown_manual_skills.join(", ")}.`);
+  if (catalog.curriculum_last_recorded_semester < 8) messages.push(`У каталозі цієї освітньої програми є записи до ${catalog.curriculum_last_recorded_semester}-го семестру включно.`);
   byId("notice").textContent = messages.join(" ");
   byId("notice").hidden = !messages.length;
   renderRoadmap();
@@ -682,7 +730,7 @@ async function update(event) {
   const fields = new FormData(form);
   const specialty = fields.get("specialty");
   try {
-    const data = await requestRoadmap({
+    const [data] = await Promise.all([requestRoadmap({
       specialty,
       department: specialty === "121" ? fields.get("department") : null,
       year: Number(fields.get("year")),
@@ -691,7 +739,8 @@ async function update(event) {
       manual_skills: fields.get("manual_skills").split(",").map(skill => skill.trim()).filter(Boolean),
       completed_by_term: pastHistory(),
       curriculum_variant: specialty === "126" ? fields.get("variant") : null,
-    }, controller.signal);
+    }, controller.signal), loadLabels]);
+    controller.signal.throwIfAborted();
     try { localStorage.setItem("studyPath.profile.v2", JSON.stringify({fields: Object.fromEntries(fields), histories})); } catch {}
     plan = data;
     settingsDialog.close();
@@ -699,10 +748,12 @@ async function update(event) {
     if (event) byId("settings-open").focus();
   } catch (error) {
     if (error.name === "AbortError") return;
-    byId("notice").textContent = error.message || "The roadmap could not be loaded.";
+    const message = /[А-Яа-яІіЇїҐґЄє]/u.test(error.message || "")
+      ? error.message : "Не вдалося завантажити навчальний план.";
+    byId("notice").textContent = message;
     byId("notice").hidden = false;
-    byId("settings-error").textContent = error.message || "The roadmap could not be loaded.";
-    if (!plan) byId("overview-heading").textContent = "Roadmap unavailable";
+    byId("settings-error").textContent = message;
+    if (!plan) byId("overview-heading").textContent = "Навчальний план недоступний";
   } finally {
     if (requestInFlight === controller) {
       byId("submit").disabled = false;

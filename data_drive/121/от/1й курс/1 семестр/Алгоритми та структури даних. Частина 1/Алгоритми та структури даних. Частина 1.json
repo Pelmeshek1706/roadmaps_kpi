@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
+    "en": "Algorithms and Data Structures. Part 1. Fundamentals of Algorithm Design"
+  },
   "course_name": "Алгоритми та структури даних. Частина 1. Основи алгоритмізації",
   "course_profile": {
     "one_sentence_summary": "Introductory algorithms course taught in C covering the C language model, control structures, algorithm complexity, functions, arrays and matrices, and classic searching and sorting algorithms, practised in five programming labs.",
@@ -346,5 +350,18 @@
     { "claim": "Git is used for lab work", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "робота з системою контролю версій Git, а також оформлення звіту" },
     { "claim": "Windows console API is used for console output", "source_type": "syllabus", "source_title": "Алгоритми та структури даних. Частина 1, силабус 2026", "evidence_text": "Бібліотека Windows та її функції для програмування прямого доступу до буфера консолі" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_ASD_ch1.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

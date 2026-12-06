@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Аналіз даних з використанням мови Python",
+    "en": "Data Analysis using Python"
+  },
   "course_name": "Data Analysis using Python",
   "course_profile": {
     "one_sentence_summary": "A comprehensive foundational course on data preprocessing, statistical analysis, visualization, and basic machine learning using standard Python libraries.",
@@ -463,5 +467,18 @@
       "evidence_text": "Пошук найкращих гіперпараметрів за допомогою класу GridSearch. Перехресна перевірка."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_АД_Python_силабус_25-26 (очна).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

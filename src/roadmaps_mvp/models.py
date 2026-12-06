@@ -136,12 +136,18 @@ class RawCurricularRelation(StrictModel):
     reason: str
 
 
+class CourseNames(StrictModel):
+    uk: str = Field(min_length=1)
+    en: str = Field(min_length=1)
+
+
 class RawCourse(StrictModel):
     course: int | None = Field(default=None, ge=1, le=4)
     semester: int | None = Field(default=None, ge=1, le=2)
     discipline_kind: Literal["mandatory", "elective"] = "mandatory"
     status: str
     course_name: str
+    course_names: CourseNames | None = None
     course_profile: CourseProfile
     domain_scores: list[DomainScore]
     source_coverage: SourceCoverage

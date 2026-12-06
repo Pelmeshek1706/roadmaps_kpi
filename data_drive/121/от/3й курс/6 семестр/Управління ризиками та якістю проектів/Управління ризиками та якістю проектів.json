@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Управління ризиками та якістю проектів",
+    "en": "Project Risk and Quality Management"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],

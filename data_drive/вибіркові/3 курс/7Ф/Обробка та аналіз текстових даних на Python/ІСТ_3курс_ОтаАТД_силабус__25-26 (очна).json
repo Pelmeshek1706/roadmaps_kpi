@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Обробка та аналіз текстових даних на Python",
+    "en": "Text Data Processing and Analysis with Python"
+  },
   "course_name": "Text Data Processing and Analysis with Python",
   "course_profile": {
     "one_sentence_summary": "A comprehensive practical course on natural language processing and text analytics in Python covering preprocessing, classical machine learning models, topic modeling, spaCy pipelines, and transformer-based dialogue systems.",
@@ -500,5 +504,18 @@
       "evidence_text": "Лабораторні заняття: 1. Робота з текстовими даними в Python; 2. Моделі текстових даних; 3. Класифікація текстових даних; 4. Моделювання тем; 5. Аналіз настроїв; 6. Навчання моделей spaCy; 7. Синтаксичні залежності у spaCy; 8. Перетворювачі та діалогові системи."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_ОтаАТД_силабус__25-26 (очна).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

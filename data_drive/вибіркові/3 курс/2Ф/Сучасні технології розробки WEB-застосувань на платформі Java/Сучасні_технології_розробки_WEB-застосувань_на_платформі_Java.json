@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Сучасні технології розробки WEB-застосувань на платформі Java",
+    "en": "Modern Web Application Development on the Java Platform"
+  },
   "course_name": "Сучасні технології розробки WEB-застосувань на платформі Java",
   "course_profile": {
     "one_sentence_summary": "Цей курс навчає створенню сучасних, безпечних та масштабованих веб-застосунків на платформі Java з використанням екосистеми Spring, мікросервісної архітектури та передових практик тестування.",
@@ -408,5 +412,18 @@
       "evidence_text": "практ.1 / лаб. 1 Космічні Коти: Створення Інтергалактичного Ринку. Розробити бекенд для платформи Cosmo Cats Intergalactic Marketplace... Створити API для CRUD операцій з версіонуванням..."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Сучасні технології розробки WEB-застосувань на платформі Java.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи здорового способу життя",
+    "en": "Fundamentals of a Healthy Lifestyle"
+  },
   "course_name": "Fundamentals of Healthy Lifestyle",
   "course_profile": {
     "one_sentence_summary": "A mandatory first-year physical education and health course that covers theoretical foundations of health, nutrition, psychosomatic regulation, and practical motor activity programs to develop students' motivation and skills for maintaining a healthy lifestyle.",
@@ -505,5 +509,18 @@
       "evidence_text": "Лекція 4. Екологічні аспекти харчування. Забрудненість навколишнього середовища в умовах бойових дій та основні методи захисту довкілля."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус ОЗСЖ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

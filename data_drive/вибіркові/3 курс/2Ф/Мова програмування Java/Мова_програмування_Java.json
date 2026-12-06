@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Мова програмування Java", "en": "Java Programming Language"},
 "status": "ok",
 "course_name": "МОВА ПРОГРАМУВАННЯ JAVA",
 "course_profile": {
@@ -435,5 +435,18 @@
 "evidence_text": "Лабораторна робота 3. Використання ООП та шаблону МѴC... Лабораторна робота 4. Використання узагальненого програмування... Лабораторна робота 6. Java Collections Framework... Лабораторна робота 8. Multithreading."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Мова програмування Java.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

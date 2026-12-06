@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Моделювання систем",
+    "en": "Systems Modeling"
+  },
   "course_name": "Моделювання систем",
   "course_profile": {
     "one_sentence_summary": "This course focuses on mastering simulation modeling technologies for complex systems using Java and specialized software like Arena and CPN IDE.",
@@ -311,5 +315,18 @@
       "evidence_text": "Вивчення дисципліни спирається на знання, отримані студентами при вивченні дисциплін «Основи програмування. Частина 2. Модульне програмування», «Теорія ймовірності», «Технології паралельних обчислень»."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "МОДЕЛЮВАННЯ СИСТЕМ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Теорія ймовірностей і математична статистика",
+    "en": "Probability Theory and Mathematical Statistics"
+  },
   "course_name": "Probability Theory and Mathematical Statistics",
   "course_profile": {
     "one_sentence_summary": "An undergraduate foundational mathematics course in Information Control Systems and Technologies covering probability spaces, conditional and Bayesian probability, repeated independent trials, univariate and bivariate random variables, limit theorems, introductory stochastic and Markov processes, and foundational descriptive statistics.",
@@ -697,5 +701,18 @@
       "evidence_text": "Практичні заняття — 28 год (14 занять); Тести (11 тестів або домашніх завдань); МКР (1 та 2 частини); Індивідуальне розрахунково-графічне завдання (21 задача + захист); Залік / залікова контрольна робота (приклад із 12 задач включає двовимірні щільності, кореляцію, ЗВЧ)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_2курс_ТЙЙПМС_Гавриленко_26-27.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

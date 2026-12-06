@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Переддипломна практика",
+    "en": "Pre-Graduation Internship"
+  },
   "course_name": "Переддипломна практика",
   "course_profile": {
     "one_sentence_summary": "Pre-diploma practice in which the student refines the diploma topic, studies analogues and literature, collects data, prepares conference theses, completes an individual task and writes a report whose sections become part of the diploma project.",

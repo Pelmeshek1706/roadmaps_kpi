@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи розробки розподіленого програмного забезпечення мовою С++",
+    "en": "Fundamentals of Distributed Software Development in C++"
+  },
   "course_name": "Основи розробки розподіленого програмного забезпечення мовою С++",
   "course_profile": {
     "one_sentence_summary": "This course focuses on the principles of organizing distributed computing processes, emphasizing process scheduling, inter-process communication, and thread management using C++ within multitasking operating systems.",
@@ -339,5 +343,18 @@
       "evidence_text": "Види задач синхронізації паралельних процесів: Проблема виробника-споживача. Проблема читачів-письменників. Проблема обідніх філософів."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи розробки розподіленого програмного забезпечення мовою С++.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

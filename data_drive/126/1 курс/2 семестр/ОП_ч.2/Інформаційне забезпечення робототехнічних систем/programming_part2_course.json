@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування. Частина 2. Структури даних та алгоритми",
+    "en": "Programming. Part 2. Data Structures and Algorithms"
+  },
   "course_name": "Programming. Part 2. Data Structures and Algorithms",
   "course_profile": {
     "one_sentence_summary": "An application-oriented C# course covering collections, LINQ, JSON, version control, and object-oriented programming, with introductory coverage of asynchronous methods and REST APIs.",
@@ -750,7 +754,7 @@
   "confidence": "medium",
   "modified": {
     "attributes": [
-      "curricular_relations"
+      "curricular_relations", "course_names"
     ],
     "sources": [
       {
@@ -758,7 +762,7 @@
         "pages": [
           2
         ]
-      }
+      }, {"file": "ІЗРС_1курс_Програмування 2 2026 (1).pdf", "pages": [1]}
     ]
   }
 }

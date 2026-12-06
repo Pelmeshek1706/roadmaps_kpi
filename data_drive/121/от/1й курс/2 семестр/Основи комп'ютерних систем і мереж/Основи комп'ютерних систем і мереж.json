@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Основи комп’ютерних систем і мереж",
+    "en": "Fundamentals of Computer Systems and Networks"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],
@@ -50,5 +54,18 @@
     "what_student_can_apply": []
   },
   "evidence": [],
-  "confidence": "low"
+  "confidence": "low",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "121/іпі/1й курс/2 семестр/Основи комп'ютерних систем і мереж/OKSM_24_25_1_2_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

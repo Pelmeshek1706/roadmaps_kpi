@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
+    "en": "Calculus. Part 2. Differential and Integral Calculus of Multivariable Functions"
+  },
   "course_name": "Математичний аналіз. Частина 2. Диференціальне та інтегральне числення функцій багатьох змінних",
   "course_profile": {
     "one_sentence_summary": "A 5-credit second-semester course continuing mathematical analysis with indefinite and definite integrals (applications to area, volume, arc length, surface area), differential and integral calculus of multivariable functions (partial derivatives, extrema, double and triple integrals), and series theory (numerical, power, Taylor/Maclaurin, Fourier).",
@@ -582,5 +586,18 @@
       "evidence_text": "використання інструментів штучного інтелекту під час виконання робіт поточного та підсумкового контролю (МКР, РР, екзаменаційні роботи) заборонене та розглядається як порушення принципів академічної доброчесності."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Силабус_ФІОТ_F2_МА2_2025_26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи Back-end технологій",
+    "en": "Fundamentals of Back-end Technologies"
+  },
   "course_name": "Fundamentals of Back-end Technologies",
   "course_profile": {
     "one_sentence_summary": "A foundational course on designing and developing server-side web applications and APIs using PHP, Node.js, and integrating with both relational (MySQL) and document-oriented (MongoDB) databases.",
@@ -375,5 +379,18 @@
       "evidence_text": "Тема 2.5. Робота з Express. Конвеєр обробки запиту та middleware."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Backend_денна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

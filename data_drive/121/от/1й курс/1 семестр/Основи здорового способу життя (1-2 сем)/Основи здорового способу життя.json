@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи здорового способу життя",
+    "en": "Fundamentals of a Healthy Lifestyle"
+  },
   "course_name": "Основи здорового способу життя",
   "course_profile": {
     "one_sentence_summary": "Year-long general-education course that builds motivation for a healthy lifestyle and the ability to plan individual physical activity programmes.",
@@ -124,5 +128,18 @@
     { "claim": "Course goal", "source_type": "syllabus", "source_title": "Основи здорового способу життя (загальний)", "evidence_text": "формування у здобувачів вищої освіти мотивації до ведення здорового способу життя" },
     { "claim": "Spans semesters 1-2", "source_type": "syllabus", "source_title": "Основи здорового способу життя (загальний)", "evidence_text": "1-й курс (перший та другий семестри)" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S1_Osnovy_zdorovoho_sposobu_zhyttia_zahalnyi.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

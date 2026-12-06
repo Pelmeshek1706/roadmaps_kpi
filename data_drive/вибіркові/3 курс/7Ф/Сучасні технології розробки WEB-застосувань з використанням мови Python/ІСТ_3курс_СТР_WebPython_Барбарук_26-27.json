@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
+    "en": "Modern Web Application Development in Python"
+  },
   "course_name": "Сучасні технології розробки WEB-застосувань з використанням мови Python",
   "course_profile": {
     "one_sentence_summary": "Practical training in developing scalable Python backend and full-stack web applications using Django, Flask, FastAPI, alongside relational and NoSQL databases via ORMs.",
@@ -541,5 +545,18 @@
       "evidence_text": "Пререквізити: Для успішного засвоєння дисципліни здобувач освіти повинен володіти базовими знаннями з програмування, операційних систем, розроблення web-застосувань, комп’ютерних мереж, баз даних."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_СТР_WebPython_Барбарук_26-27.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -6,6 +6,6 @@ export async function requestRoadmap(profile, signal) {
     signal,
   });
   const result = await response.json();
-  if (!response.ok) throw new Error(result.error);
+  if (!response.ok) throw new Error(result.error_uk || "Не вдалося завантажити навчальний план.");
   return result;
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Технології штучного інтелекту",
+    "en": "Artificial Intelligence Technologies"
+  },
   "course_name": "Технології штучного інтелекту",
   "course_profile": {
     "one_sentence_summary": "Artificial intelligence course on rational agents, search and local search including genetic algorithms, knowledge-based agents with propositional logic and theorem proving, probabilistic reasoning under uncertainty, machine learning and deep learning with convolutional neural networks.",

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Комп’ютерні системи",
+    "en": "Computer Systems"
+  },
   "course_name": "Computer Systems",
   "course_profile": {
     "one_sentence_summary": "This course covers the architectural principles, classification, and performance optimization of high-performance parallel and distributed computer systems.",
@@ -553,5 +557,18 @@
       "evidence_text": "Тема 1.6. Основні тести (бенчмарки) для вимірювання реальної продуктивності КС."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Комп’ютерні_системи.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

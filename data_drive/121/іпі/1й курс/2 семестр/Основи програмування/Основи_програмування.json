@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи програмування. Частина 2. Методології програмування",
+    "en": "Programming Fundamentals. Part 2. Programming Methodologies"
+  },
   "course_name": "Основи програмування. Частина 2. Методології програмування",
   "discipline_tags": [
     "Object-Oriented Programming",
@@ -330,7 +334,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {

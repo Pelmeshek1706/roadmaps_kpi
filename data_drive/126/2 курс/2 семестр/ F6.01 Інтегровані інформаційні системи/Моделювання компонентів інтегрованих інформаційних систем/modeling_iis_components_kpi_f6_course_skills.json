@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Моделювання компонентів інтегрованих інформаційних систем",
+    "en": "Modeling of Integrated Information Systems Components"
+  },
   "course_name": "Modeling of Integrated Information Systems Components",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Integrated Information Systems covering mathematical and numerical modeling of physical and technological control objects, functional automation diagramming, discrete regulator and PID/SFC control synthesis in CoDeSys using ST, LD, FBD, and SFC languages, and introductory AutomationML/XML, MODBUS, IoT, and fuzzy controller modeling.",
@@ -690,5 +694,18 @@
       "evidence_text": "Семестровий рейтинг: 6 ПР по 10 балів (електронний звіт + захист) та 1 комплексна МКР у формі тесту на 40 запитань (40 балів); АвтоЗалік від 60 балів або ЗКР; Додаток 1 містить 41 питання (включно з P, PI, PD, PID, передатними функціями, псевдовипадковими числами, ST, LD, FBD, XML)."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІІС_2курс_ПО11_F6_МКІІС_Яланецький_ОП25_денна_ІІС.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

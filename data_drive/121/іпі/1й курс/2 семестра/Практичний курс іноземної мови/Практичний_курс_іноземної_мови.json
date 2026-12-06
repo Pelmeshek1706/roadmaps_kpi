@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Практичний курс іноземної мови. Частина 1 (англійська) · Тематичний кластер 3 – Інформаційні технології",
+    "en": "Practical Course of Foreign Language. Part 1 (English) — Thematic Cluster 3: Information Technologies"
+  },
   "course_name": "Practical Course of Foreign Language. Part 1 (English) — Thematic Cluster 3: Information Technologies",
   "course_profile": {
     "one_sentence_summary": "A mandatory first-year English language course for IT-related specialties that develops communicative competence (B1→B1+) through domain-specific topics including software engineering, computer science, computer engineering, system analysis, cybersecurity, and applied mathematics.",
@@ -425,5 +429,18 @@
       "evidence_text": "Використовувати англійську мову, в тому числі і спеціальну термінологію, для спілкування з фахівцями, проведення літературного пошуку та читання текстів за технічною та фаховою тематикою."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "д_англ_Б_1к_силабус_Кластер_3_ЗУ.docx.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

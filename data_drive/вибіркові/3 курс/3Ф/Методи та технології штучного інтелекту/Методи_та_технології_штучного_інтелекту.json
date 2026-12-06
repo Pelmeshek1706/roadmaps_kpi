@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Методи і технології штучного інтелекту",
+    "en": "Artificial Intelligence Methods and Technologies"
+  },
   "course_name": "Методи і технології штучного інтелекту",
   "course_profile": {
     "one_sentence_summary": "A comprehensive overview of artificial intelligence techniques, focusing on fuzzy logic, artificial neural networks, deep learning, and evolutionary algorithms.",
@@ -347,5 +351,18 @@
       "evidence_text": "Лабораторна робота 8. Застосування генетичних алгоритмів в задачах оптимізації. ... Тема 5.8 Структурний синтез нейронних мереж."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Методи та технології штучного інтелекту.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

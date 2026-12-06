@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Технології та засоби розробки комп’ютерної графіки та мультимедіа", "en": "Technologies and Tools for Computer Graphics and Multimedia Development"},
 "status": "ok",
 "course_name": "Технології та засоби розробки комп'ютерної графіки та мультимедіа",
 "course_profile": {
@@ -356,5 +356,18 @@
 "evidence_text": "Побудувати трикутник Серпінського... Побудувати геометричну фігуру та матрицю перетворень... здійснити її переміщення, обертання, відображення "
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Технології та засоби розробки комп’ютерної графіки та мультимедіа.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

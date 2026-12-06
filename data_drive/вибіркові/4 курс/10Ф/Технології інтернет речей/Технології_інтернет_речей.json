@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Технології інтернет речей",
+    "en": "Internet of Things Technologies"
+  },
   "course_name": "Internet of Things Technologies",
   "course_profile": {
     "one_sentence_summary": "This course covers the reference architectures, sensor systems, short- and long-range wireless protocols, application-layer messaging, and practical prototyping tools required to design, simulate, and monitor Internet of Things (IoT) systems.",
@@ -735,5 +739,18 @@
       "evidence_text": "Розділ 4 (Додаткова література, п. 8): 'Smart Home System Major Do Mo, 2021.'"
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Технології_інтернет_речей.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

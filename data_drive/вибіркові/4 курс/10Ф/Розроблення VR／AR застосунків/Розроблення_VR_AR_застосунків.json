@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Розроблення VR/AR застосунків",
+    "en": "Development of VR/AR Applications"
+  },
   "course_name": "Development of VR/AR Applications",
   "course_profile": {
     "one_sentence_summary": "This course teaches the design and implementation of virtual, augmented, and mixed reality applications for Meta Quest using Unity and C#, covering 3D scenes, spatial interaction, mixed reality safety, external API integration, and real-time multiplayer architecture.",
@@ -606,5 +610,18 @@
       "evidence_text": "Додаток 1 (питання 13, 20, 23, 28, 34, 41, 43, 45, 51): 'Що таке 6DOF? (6 ступеней свободи) у VR-пристроях'; 'Відстань між зіницями.'; 'Що таке FOV?'; 'Відслідковування руху очей. ... Що таке «Ямковий рендеринг»'; 'Horizon OS. Що це?'; 'Meta XR Rig'; 'User Input. Як отримати дані відслідковування положення тіла та face tracking?'; 'User Input. Голосовий ввод даних.'; 'Safety guidelines. Оклюзія, Scene та Depth API'"
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Розроблення_VR_AR_застосунків.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

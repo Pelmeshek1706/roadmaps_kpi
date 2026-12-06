@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Основи науки про дані",
+    "en": "Fundamentals of Data Science"
+  },
   "course_name": "Основи науки про дані",
   "course_profile": {
     "one_sentence_summary": "A foundational course on data science focusing on the Knowledge Discovery in Databases (KDD) process, data preparation, visualization, and building basic machine learning models using Python.",
@@ -329,5 +333,18 @@
       "evidence_text": "Для успішного захисту лабораторних робіт разом зі звітами викладачеві необхідно надати зошити з виконаними завданнями для кожної лабораторної роботи. Звіти та зошити jupyter notebook необхідно завантажувати у відповідне завдання..."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Основи науки про дані(Сертифікатна програма Data Science із Sigma Software).pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

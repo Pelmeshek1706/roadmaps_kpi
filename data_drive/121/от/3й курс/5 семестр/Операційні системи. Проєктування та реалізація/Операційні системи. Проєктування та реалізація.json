@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Операційні системи. Проєктування та реалізація",
+    "en": "Operating Systems. Design and Implementation"
+  },
   "course_name": "Операційні системи. Проєктування та реалізація",
   "course_profile": {
     "one_sentence_summary": "Third-year course on the design and implementation of general-purpose operating system kernels: kernel structure, execution modes, interrupts and system calls, context switching and signals, process management, threading models and synchronization, file systems and memory management, with labs implementing memory allocators, page replacement and a file system.",
@@ -381,5 +385,18 @@
     { "claim": "Lab choice", "source_type": "lab", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "Необхідно самостійно вибрати три лабораторні роботи із запропонованих" },
     { "claim": "Allocator labs", "source_type": "lab", "source_title": "Операційні системи. Проєктування та реалізація, силабус ОТ 2026", "evidence_text": "Алокатор пам’яті загального призначення з використанням розподілу slab" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S5_Operaciini_systemy.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

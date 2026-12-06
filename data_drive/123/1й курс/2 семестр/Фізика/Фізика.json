@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Фізика",
+    "en": "Physics"
+  },
   "course_name": "Фізика",
   "course_profile": {
     "one_sentence_summary": "A foundational undergraduate physics course covering mechanics, electromagnetism, optics, and quantum physics, specifically tailored for computer engineering students.",

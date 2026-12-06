@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Групова динаміка та комунікації",
+    "en": "Group Dynamics and Communications"
+  },
   "course_name": "Групова динаміка та комунікації",
   "course_profile": {
     "one_sentence_summary": "Second-year soft-skills course for software engineers on professional and team communication, career preparation, group dynamics and team formation, Agile/Scrum project management and planning, project documentation and public presentation of a team project.",
@@ -311,5 +315,18 @@
     { "claim": "Postrequisites", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "«Управління ризиками та якістю проектів», «Переддипломна практика», «Дипломне проєктування»" },
     { "claim": "Practical on technical specification", "source_type": "syllabus", "source_title": "Групова динаміка та комунікації, силабус ОТ 2026", "evidence_text": "Розробка технічного завдання та документації проєкту" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S4_Grupova_dynamika_ta_komunikacii.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

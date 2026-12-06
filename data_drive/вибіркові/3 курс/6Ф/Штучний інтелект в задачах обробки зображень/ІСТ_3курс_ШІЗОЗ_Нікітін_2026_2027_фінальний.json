@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Штучний інтелект в задачах обробки зображень",
+    "en": "Artificial Intelligence in Image Processing Tasks"
+  },
   "course_name": "Artificial Intelligence in Image Processing Tasks",
   "course_profile": {
     "one_sentence_summary": "A comprehensive undergraduate course covering classical digital image processing, feature engineering, and modern deep learning methods for computer vision tasks including classification, detection, segmentation, and tracking.",
@@ -551,5 +555,18 @@
       "evidence_text": "Лабораторні заняття: №1 Базові операції обробки зображень засобами OpenCV; №2 Сегментація та виділення структурних елементів; №3 Ключові точки, дескриптори та зіставлення; №4 Класифікація зображень із використанням CNN; №5 Детекція об’єктів; №6 Сегментація та інтегрований аналіз."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_ШІЗОЗ_Нікітін_2026_2027_фінальний.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

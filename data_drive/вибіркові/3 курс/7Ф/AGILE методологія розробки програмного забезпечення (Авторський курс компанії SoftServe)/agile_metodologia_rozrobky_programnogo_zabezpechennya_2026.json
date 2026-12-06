@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Agile методологія розробки програмного забезпечення",
+    "en": "Agile Software Development Methodology"
+  },
   "course_name": "Agile Software Development Methodology",
   "course_profile": {
     "one_sentence_summary": "A foundational course covering Agile principles, framework selection (Scrum, Kanban, Waterfall), requirements engineering, risk management, and software refactoring with an emphasis on backend system development.",
@@ -453,5 +457,18 @@
       "evidence_text": "Розділ 2. Методи аналізу системи... Тема 2.2. Аналіз ризиків та Trade-of аналіз... Розділ 3. Робота з вимогами... Розділ 4. Огляд найпопулярніших AGILE. Тема 4.1. Waterfall. Тема 4.2. SCRUM. Тема 4.3. CANBAN... Тема 5.2. Рефакторінг\\реінженірінг\\оптимізація."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "agile_metodologia_rozrobky_programnogo_zabezpechennya_2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

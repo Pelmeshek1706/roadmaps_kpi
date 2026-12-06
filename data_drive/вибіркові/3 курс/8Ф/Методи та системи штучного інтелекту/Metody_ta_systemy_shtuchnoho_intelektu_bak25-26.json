@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Методи та системи штучного інтелекту",
+    "en": "Methods and Systems of Artificial Intelligence"
+  },
   "course_name": "Methods and Systems of Artificial Intelligence",
   "course_profile": {
     "one_sentence_summary": "A foundational university course covering classical AI paradigms, knowledge representation, expert systems, evolutionary algorithms, classical machine learning models, and foundational neural network architectures.",
@@ -543,5 +547,18 @@
       "evidence_text": "ПРН 01 Вміння досліджувати й оцінювати програмні продукти з алгоритмами штучного інтелекту, розробляти нейромережі різної архітектури, зокрема: перцептрон, неокогнітрон, когнітрон, мережі Хопфілда та Хемінга, розробляти системи розпізнавання образів. ПРН 05 ... моделювати структуру та розробляти експертні системи."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "Metody_ta_systemy_shtuchnoho_intelektu_bak25-26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

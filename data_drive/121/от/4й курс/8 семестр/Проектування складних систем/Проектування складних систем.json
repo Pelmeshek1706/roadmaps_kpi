@@ -1,5 +1,9 @@
 {
   "status": "need_access",
+  "course_names": {
+    "uk": "Проектування складних систем",
+    "en": "Complex Systems Design"
+  },
   "course_name": null,
   "course_profile": null,
   "domain_scores": [],

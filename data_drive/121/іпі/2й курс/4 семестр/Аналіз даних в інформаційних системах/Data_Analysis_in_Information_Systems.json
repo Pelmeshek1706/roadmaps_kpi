@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Аналіз даних в інформаційних системах",
+    "en": "Data Analysis in Information Systems"
+  },
   "course_name": "Data Analysis in Information Systems ",
   "course_profile": {
     "one_sentence_summary": "A foundational course covering the data analysis pipeline, from data warehousing and ETL to statistical evaluation, visualization, and machine learning model building. ",
@@ -468,5 +472,18 @@
       "evidence_text": "Що таке Data mining. ETL- процес... Перевірка статистичних гіпотез... Дерева рішень. Випадковий ліс... Аналіз часових послідовностей... Аналіз текстів "
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ADIS_25_26_2_4_denna.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Програмування. Частина 1. Основи програмування",
+    "en": "Programming. Part 1. Fundamentals of Programming"
+  },
   "course_name": "Programming. Part 1. Fundamentals of Programming",
   "course_profile": {
     "one_sentence_summary": "An introductory C# course covering algorithm design, structured programming, arrays, text processing, debugging, file operations, and simple console applications.",
@@ -796,5 +800,18 @@
       "evidence_text": "Структура програми мовою С#. Класи String та StringBuilder. Клас Regex. Класи File та FileInfo. Класи DriveInfo та DirectoryInfo. Використання класу Console."
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІЗРС_1курс_Програмування 1 2026.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

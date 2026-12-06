@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Філософські основи наукового пізнання",
+    "en": "Philosophical Foundations of Scientific Inquiry"
+  },
   "course_name": "Філософські основи наукового пізнання",
   "course_profile": {
     "one_sentence_summary": "University-wide general-education course on the philosophy of scientific knowledge: worldview foundations, the history of rational and scientific cognition from antiquity to classical science, epistemology and methods of scientific research, and the limits of scientific knowledge.",
@@ -199,5 +203,18 @@
     { "claim": "Course goal", "source_type": "syllabus", "source_title": "Філософські основи наукового пізнання, силабус кафедри філософії", "evidence_text": "формуванні здатності виробляти нове наукове знання та вирішувати завдання інноваційного характеру" },
     { "claim": "Method topic", "source_type": "syllabus", "source_title": "Філософські основи наукового пізнання, силабус кафедри філософії", "evidence_text": "Метод сходження від абстрактного до конкретного в науково-теоретичному пізнанні" }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S3_Filosofski_osnovy_naukovoho_piznannia_zahalnyi.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

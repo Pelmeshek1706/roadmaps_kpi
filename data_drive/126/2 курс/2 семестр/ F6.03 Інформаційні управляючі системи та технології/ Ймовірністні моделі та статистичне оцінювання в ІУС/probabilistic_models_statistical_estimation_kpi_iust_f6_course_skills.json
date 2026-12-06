@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Ймовірнісні моделі та статистичне оцінювання в інформаційно-управляючих системах",
+    "en": "Probabilistic Models and Statistical Estimation in Information Control Systems"
+  },
   "course_name": "Probabilistic Models and Statistical Estimation in Information Control Systems",
   "course_profile": {
     "one_sentence_summary": "An undergraduate core course in Information Control Systems and Technologies covering mathematical statistics (empirical distributions, point and interval estimation, parametric and nonparametric hypothesis testing, ANOVA, correlation, and linear/multiple/nonlinear regression) and applied stochastic processes (autocorrelation, Markov chains, and queueing systems), reinforced by programmatic lab implementations.",
@@ -693,5 +697,18 @@
       "evidence_text": "Поточний контроль: виконання та захист 5 лабораторних робіт (30 балів), виконання 10 завдань РГР (50 балів), виконання МКР із 4 задач після розділу 1 (20 балів); семестровий контроль — залік / залікова контрольна робота."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІУСТ_2курс_ЙМтаСОвІУС_Богданова_денна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

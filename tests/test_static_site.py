@@ -11,6 +11,7 @@ from roadmaps_mvp.web_plan import RoadmapRequest, make_browser_planner, make_roa
 def test_browser_bundle_round_trips_catalog_and_roadmap(tmp_path):
     data_dir = Path(__file__).resolve().parents[1] / "data_drive"
     records = read_drive_catalog(data_dir)
+    assert all(set(record.payload["course_names"]) == {"uk", "en"} for record in records)
     elective = next(record for record in records if record.title == "Технології програмування C/Embedded")
     offering = ElectiveOffering(course_id=elective.id, specialty="123", semester=6)
     schedule = tmp_path / "schedule.json"
@@ -29,6 +30,12 @@ def test_browser_bundle_round_trips_catalog_and_roadmap(tmp_path):
     browser = make_browser_planner(tmp_path)
     plan = json.loads(browser(profile.model_dump_json()))
     assert plan == json.loads(json.dumps(native(profile)))
+    assert plan["course_titles"][elective.id] == {
+        "uk": "Технології програмування C/Embedded",
+        "en": "C/Embedded Programming Technologies",
+    }
+    assert plan["courses"][elective.id]["titles"] == plan["course_titles"][elective.id]
+    assert next(option["titles"] for option in plan["elective_options"] if option["id"] == elective.id) == plan["course_titles"][elective.id]
     sixth_term = next(term for term in plan["terms"] if term["semester"] == 6)
     assert any(course["course_id"] == elective.id and course["availability"] == "scheduled"
                for course in sixth_term["suggested_path"])

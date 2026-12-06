@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Бази даних",
+    "en": "Databases"
+  },
   "course_name": "Бази даних",
   "discipline_tags": [
     "Relational Databases",
@@ -336,7 +340,7 @@
       "practical_components",
       "learning_outcomes",
       "student_takeaway",
-      "evidence"
+      "evidence", "course_names"
     ],
     "sources": [
       {
@@ -350,7 +354,7 @@
           9,
           11
         ]
-      }
+      }, {"file": "Syllabus_bd_denna.pdf", "pages": [1]}
     ]
   }
 }

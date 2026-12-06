@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Курсова робота з компонентів програмної інженерії",
+    "en": "Software Engineering Components. Course Project"
+  },
   "course_name": "Компоненти програмної інженерії. Курсова робота",
   "course_profile": {
     "one_sentence_summary": "Coursework in which the student passes every stage of the software life cycle on one applied task: agreed technical specification, requirements analysis, design, implementation, testing and deployment, ending with a formal explanatory note and defence.",
@@ -305,5 +309,18 @@
     { "claim": "Execution stage", "source_type": "syllabus", "source_title": "Курсова робота з КПІ, силабус ІПІ (замінник)", "evidence_text": "Аналіз вимог до ПЗ, проектування ПЗ, розробка ПЗ, тестування ПЗ, розгортання ПЗ" },
     { "claim": "Prerequisites", "source_type": "syllabus", "source_title": "Курсова робота з КПІ, силабус ІПІ (замінник)", "evidence_text": "«Компоненти програмної інженерії” (ПО 07), «Бази даних” (ПО 05)" }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "KPI_121_IM_S5_KPI_KR_IPI.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

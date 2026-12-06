@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Паралельне програмування",
+    "en": "Parallel Programming"
+  },
   "course_name": "Паралельне програмування",
   "course_profile": {
     "one_sentence_summary": "A comprehensive course on designing, implementing, and synchronizing parallel programs for shared and distributed memory architectures using multiple languages and APIs.",
@@ -497,5 +501,18 @@
       "evidence_text": "Паралельні алгоритми для задач лінійної алгебри... Операція додавання векторів розміру N... Множення вектора на матрицю."
     }
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "paralelne_programuvannya.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

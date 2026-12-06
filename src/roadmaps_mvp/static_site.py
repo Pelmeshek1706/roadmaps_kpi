@@ -87,7 +87,7 @@ def build_static_site(output: Path, data_dir: Path, schedule: Path | None = None
     with tempfile.TemporaryDirectory(dir=output.parent) as temp:
         site = Path(temp) / "site"
         site.mkdir()
-        for name in ("index.html", "app.js", "style.css", "roadmap-worker.js"):
+        for name in ("index.html", "app.js", "style.css", "roadmap-worker.js", "uk_labels.json"):
             shutil.copyfile(ASSETS / name, site / name)
         shutil.copyfile(ASSETS / "roadmap-worker-client.js", site / "roadmap-client.js")
         write_planner_bundle(site / "studypath.zip", data_dir, schedule)

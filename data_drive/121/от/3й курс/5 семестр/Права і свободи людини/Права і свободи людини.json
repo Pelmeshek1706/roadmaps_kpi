@@ -1,5 +1,9 @@
 {
   "status": "ok",
+  "course_names": {
+    "uk": "Права і свободи людини",
+    "en": "Human Rights and Freedoms"
+  },
   "course_name": "Права і свободи людини",
   "course_profile": {
     "one_sentence_summary": "University-wide general-education law course on the state and civil society, law as a regulator, the legal status of the person, basics of public and private law (constitutional, administrative, criminal, civil and labour law), protection of human rights, sustainable development and anti-corruption activity.",
@@ -369,5 +373,18 @@
       "evidence_text": "Антикорупційна діяльність в Україні"
     }
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "121/іпі/4й курс/1 семестр/Права і свободи людини/ПРАВА І СВОБОДИ ЛЮДИНИ.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Розроблення застосунків з використанням Spring Framework", "en": "Application Development with Spring Framework"},
 "status": "ok",
 "course_name": "Розроблення застосунків з використанням Spring Framework",
 "course_profile": {
@@ -326,5 +326,18 @@
 "evidence_text": "Навчитися розробляти компоненти рівня доступу до даних за допомогою компонента JdbcTemplate та JdbcClient."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Розроблення_застосунків_з_використанням_Spring_Framework_Букасов_25-26.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }

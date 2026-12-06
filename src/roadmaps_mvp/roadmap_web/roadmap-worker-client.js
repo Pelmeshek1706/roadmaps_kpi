@@ -10,7 +10,7 @@ function startWorker() {
   const failed = () => {
     instance.terminate();
     worker = undefined;
-    for (const request of pending.values()) request.finish(null, new Error("The browser planner could not start."));
+    for (const request of pending.values()) request.finish(null, new Error("Не вдалося запустити планувальник у браузері."));
   };
   instance.onerror = failed;
   instance.onmessageerror = failed;

@@ -1,4 +1,4 @@
-{
+{"course_names": {"uk": "Технологія блокчейн", "en": "Blockchain Technology"},
 "status": "ok",
 "course_name": "Технологія блокчейн",
 "course_profile": {
@@ -341,5 +341,18 @@
 "evidence_text": "Необхідно реалізувати методи побудови лінійного списку, елементами якого є блоки що поєднуються хеш-посиланнями у ланцюг."
 }
 ],
-"confidence": "high"
+"confidence": "high",
+  "modified": {
+    "attributes": [
+      "course_names"
+    ],
+    "sources": [
+      {
+        "file": "ІСТ_3курс_Технологія_блокчейн_Яланецький_25-26_денна.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ]
+  }
 }
