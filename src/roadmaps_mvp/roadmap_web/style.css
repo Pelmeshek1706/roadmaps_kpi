@@ -1,29 +1,27 @@
-/* Slate backgrounds with lavender, sage and rose accents. */
+/* Warm paper, forest-green milestones and high-contrast course text. */
 :root {
-  color-scheme: dark;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: light;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--ink);
   background: var(--page);
   font-synthesis: none;
-  --page: #23232a;
-  --inset: #282830;
-  --surface: #2e2e37;
-  --surface-raised: #373641;
-  --ink: #e0dde5;
-  --muted: #b6b1bf;
-  --accent: #c4b8d5;
-  --accent-hover: #d3c7e1;
-  --on-accent: #322c3d;
-  --accent-surface: #373242;
-  --line: #46444f;
-  --edge: #565160;
-  --cool-surface: #31363d;
-  --cool-ink: #c3cdd5;
-  --sage-surface: #303a39;
-  --sage-ink: #b9cec4;
-  --rose-surface: #3a323b;
-  --rose-ink: #d9becb;
-  --rose-edge: #695663;
+  --page: #f7f7f1;
+  --inset: #fffefa;
+  --surface: #fffefa;
+  --surface-raised: #efefe7;
+  --ink: #172f29;
+  --muted: #53665e;
+  --accent: #205a47;
+  --accent-hover: #144332;
+  --on-accent: #ffffff;
+  --accent-surface: #e4eee6;
+  --line: #cfd7cb;
+  --edge: #91a599;
+  --cool-ink: #324e43;
+  --sage-surface: #e5eee4;
+  --sage-ink: #2e5940;
+  --rose-surface: #f7ecd9;
+  --rose-ink: #76501d;
 }
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 280px; }
@@ -209,205 +207,6 @@ h1 { font-family: "Baskervville", Georgia, serif; font-weight: 400; letter-spaci
 #settings-error:empty { display: none; }
 #view-skills .baseline { padding-top: 0; margin-bottom: 20px; }
 
-.map-caption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 6px 15px;
-  color: var(--muted);
-  font-size: .84rem;
-  margin-bottom: 10px;
-}
-.map-scroll {
-  --connector: #777380;
-  --map-gap: 26px;
-  --map-line: var(--line);
-  overflow-x: auto;
-  border: 1px solid var(--map-line);
-  border-radius: 5px;
-  background-color: var(--inset);
-  background-image:
-    linear-gradient(#b0a7bd13 1px, transparent 1px),
-    linear-gradient(90deg, #b0a7bd13 1px, transparent 1px),
-    linear-gradient(#b0a7bd08 1px, transparent 1px),
-    linear-gradient(90deg, #b0a7bd08 1px, transparent 1px);
-  background-size: 80px 80px, 80px 80px, 16px 16px, 16px 16px;
-  scrollbar-color: #6b6775 var(--inset);
-}
-.roadmap-map {
-  display: grid;
-  width: max-content;
-  min-width: 100%;
-  grid-template-rows: auto auto 1fr;
-  grid-auto-columns: minmax(204px, 212px);
-  grid-auto-flow: column;
-  column-gap: var(--map-gap);
-  padding: 24px 20px;
-}
-.map-stage {
-  display: grid;
-  grid-template-rows: subgrid;
-  grid-row: span 3;
-  min-width: 0;
-  position: relative;
-}
-.map-start { width: 154px; }
-.roadmap-map { grid-template-columns: 154px; }
-.map-heading {
-  position: relative;
-  grid-row: 2;
-  min-height: 65px;
-  display: grid;
-  align-content: center;
-  gap: 3px;
-  text-align: left;
-  background: var(--cool-surface);
-  border: 1px solid #565762;
-  border-radius: 5px;
-  padding: 10px 12px;
-  color: var(--ink);
-}
-.map-heading h3, .map-heading strong { font-size: 1rem; font-weight: 660; }
-.map-heading span { font-size: .76rem; color: var(--muted); }
-.map-stage:not(:last-child) .map-heading::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 100%;
-  width: calc(var(--map-gap) + 1px);
-  height: 11px;
-  transform: translateY(-50%);
-  background: var(--connector);
-  clip-path: polygon(0 43%, 75% 43%, 75% 0, 100% 50%, 75% 100%, 75% 57%, 0 57%);
-  pointer-events: none;
-}
-.map-start .map-heading { border-color: #726480; color: var(--accent); background: var(--accent-surface); }
-.map-start .map-heading:hover { background: #40394c; }
-.map-start-list {
-  grid-row: 3;
-  align-self: start;
-  display: grid;
-  gap: 6px;
-  padding-top: 12px;
-}
-.map-start-skill {
-  color: var(--cool-ink);
-  font-size: .78rem;
-  line-height: 1.35;
-  border-left: 1px solid var(--edge);
-  padding-left: 8px;
-  overflow-wrap: anywhere;
-}
-.map-preparation { grid-row: 1; align-self: end; padding-bottom: 18px; }
-.map-preparation:empty { padding: 0; }
-.map-prep-card {
-  position: relative;
-  border: 1px solid var(--rose-edge);
-  border-radius: 4px;
-  background: var(--rose-surface);
-  text-align: left;
-  font-size: .78rem;
-  color: var(--rose-ink);
-}
-.map-prep-card::after {
-  content: "";
-  position: absolute;
-  top: 100%;
-  left: 20px;
-  width: 11px;
-  height: 19px;
-  background: #9b7d90;
-  clip-path: polygon(50% 0, 100% 34%, 57% 34%, 57% 100%, 43% 100%, 43% 34%, 0 34%);
-}
-.map-prep-card summary { padding: 9px; font-weight: 620; }
-.map-prep-card summary span { display: block; margin-top: 4px; font-weight: 420; line-height: 1.4; overflow-wrap: anywhere; }
-.map-prep-card ul { margin: 0; padding: 0 9px; list-style: none; max-height: 245px; overflow: auto; }
-.map-prep-card li { border-top: 1px solid var(--rose-edge); padding-block: 7px; overflow-wrap: anywhere; }
-.map-prep-card li p { margin-block: 3px; color: var(--rose-ink); }
-.map-prep-card li button { display: block; color: var(--rose-ink); font-size: .76rem; }
-.map-branch {
-  grid-row: 3;
-  align-self: start;
-  display: grid;
-  gap: 12px;
-  margin-left: 12px;
-  padding: 13px 0 0 15px;
-  border-left: 1px solid var(--connector);
-}
-.map-semester { display: grid; gap: 8px; min-width: 0; }
-.map-semester h4 {
-  margin: 0;
-  color: var(--cool-ink);
-  font: .73rem ui-monospace, "SFMono-Regular", Consolas, monospace;
-}
-.map-item {
-  position: relative;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--surface);
-}
-.map-course:hover { background: var(--surface-raised); }
-.map-item::before {
-  content: "";
-  position: absolute;
-  top: 18px;
-  left: -16px;
-  width: 15px;
-  height: 9px;
-  background: var(--connector);
-  clip-path: polygon(0 43%, 65% 43%, 65% 0, 100% 50%, 65% 100%, 65% 57%, 0 57%);
-}
-.map-course {
-  padding: 9px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 5px;
-}
-.map-course .course-copy { display: contents; }
-.map-course .course-copy strong { grid-column: 1; font-size: .86rem; }
-.map-course .course-copy > span { grid-column: 1 / -1; line-height: 1.32; font-size: .73rem; }
-.map-course .course-score { grid-area: 1 / 2; padding: 3px 4px; font-size: .71rem; }
-.map-course .skill-tags .skill-tag { font-size: .68rem; padding: 2px 4px; }
-.map-course[data-readiness="preparation"] .course-copy > span:first-of-type { color: var(--rose-ink); }
-.map-semester .disclosure { margin-top: 0; padding-top: 6px; }
-.map-semester .disclosure summary { font-size: .75rem; }
-.map-empty { color: var(--muted); font-size: .77rem; line-height: 1.4; }
-.thesis-stage .map-heading { border-color: #596461; color: var(--sage-ink); background: var(--sage-surface); }
-.thesis-idea { padding: 9px; font-size: .86rem; line-height: 1.4; }
-.thesis-idea summary { font-weight: 610; }
-.thesis-idea p { color: var(--muted); padding-top: 7px; font-size: .79rem; }
-.thesis-idea .thesis-source { margin-top: 6px; border-top: 1px solid var(--line); }
-.thesis-idea .link-button { font-size: .78rem; }
-
-@media (max-width: 660px) {
-  .overview { align-items: flex-start; }
-  .settings-trigger { margin-top: 4px; font-size: .75rem; }
-  .roadmap-map {
-    width: 100%;
-    padding: 16px;
-    grid-auto-flow: row;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: none;
-    gap: 30px;
-  }
-  .map-stage { display: block; grid-row: auto; width: auto; }
-  .map-stage:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    top: 100%;
-    left: 13px;
-    width: 11px;
-    height: 30px;
-    background: var(--connector);
-    clip-path: polygon(43% 0, 57% 0, 57% 79%, 100% 79%, 50% 100%, 0 79%, 43% 79%);
-  }
-  .map-stage:not(:last-child) .map-heading::after { display: none; }
-  .map-start .map-heading { width: 100%; }
-  .map-start-list { grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); padding-left: 13px; }
-  .map-preparation { padding: 12px 0 0 27px; }
-  .map-prep-card::after { display: none; }
-}
-
 .semester-comparison {
   width: 100%;
   border-collapse: collapse;
@@ -425,3 +224,126 @@ h1 { font-family: "Baskervville", Georgia, serif; font-weight: 400; letter-spaci
 .semester-comparison th:nth-child(2) { width: 29%; }
 .semester-comparison .comparison-selected { background: var(--accent-surface); }
 .semester-comparison p + p { margin-top: 5px; }
+
+
+/* Planner heading and profile controls */
+.topbar { background: var(--inset); }
+.topbar-inner, .shell { max-width: 1240px; padding-inline: clamp(18px, 5vw, 64px); }
+.brand { font-family: Georgia, serif; font-size: 1.48rem; font-weight: 600; }
+.brand-mark { width: 30px; height: 30px; padding: 6px; border-radius: 6px; }
+.topbar-catalog { font-size: .75rem; }
+.workspace { margin: 0; }
+.overview { border: 0; padding: clamp(28px, 4vw, 56px) 0 24px; }
+.overview h1 { font-size: clamp(2.35rem, 5vw, 4.1rem); line-height: 1.05; }
+#overview-meta, .course-context { color: var(--accent); font-family: inherit; font-size: .8rem; font-weight: 650; letter-spacing: .025em; }
+#overview-description { margin-top: 12px; }
+.settings-trigger { padding: 11px 15px; border-radius: 6px; background: var(--accent); color: white; border-color: var(--accent); }
+.settings-trigger:hover { background: var(--accent-hover); }
+.tabs { margin: 0 0 26px; gap: clamp(10px, 3vw, 32px); }
+.tabs button { min-height: 44px; }
+.tabs button span { background: #e5e9df; }
+#notice { margin: 0 0 12px; padding: 10px 12px; background: var(--rose-surface); color: var(--rose-ink); border-radius: 5px; }
+.course-card:hover { background: var(--sage-surface); }
+.course-context { margin: 0 40px 8px 0; }
+#course-title { font-family: Georgia, serif; font-size: clamp(1.45rem, 3.5vw, 2rem); font-weight: 500; line-height: 1.12; }
+.placement-note { border-color: var(--accent); }
+.ranking-details { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 18px; }
+.ranking-details > summary { color: var(--accent); font-weight: 650; }
+.ranking-details .list-copy { margin-top: 12px; }
+.dialog-frame { overflow-wrap: anywhere; }
+.dialog-close { width: 38px; height: 38px; }
+.detail-section .skill-tags { margin-top: 8px; }
+.detail-section .skill-tag { background: var(--accent-surface); }
+.route-layout { display: grid; grid-template-columns: minmax(110px, .75fr) minmax(0, 5fr); gap: clamp(18px, 4vw, 52px); align-items: start; }
+.year-index { position: sticky; top: 24px; display: grid; gap: 1px; align-self: start; }
+.year-index h2 { font-size: .8rem; font-weight: 650; color: var(--muted); margin: 7px 0 10px; }
+.year-index a { display: block; padding: 10px 12px; border-left: 2px solid var(--line); color: var(--ink); text-decoration: none; font-size: .9rem; }
+.year-index a:hover, .year-index a:focus-visible { background: var(--accent-surface); border-color: var(--accent); }
+.route-main { min-width: 0; }
+.route-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+.route-toolbar h2, .thesis-stage h3 { font: 500 clamp(1.4rem, 2.2vw, 1.85rem)/1.15 Georgia, serif; letter-spacing: -.03em; }
+.view-switch { display: flex; border: 1px solid var(--line); background: #eaece3; border-radius: 7px; padding: 3px; }
+.view-switch button { background: transparent; padding: 7px 12px; border-radius: 4px; border: 1px solid transparent; color: var(--muted); font-size: .82rem; font-weight: 620; }
+.view-switch button[aria-pressed=true] { color: var(--ink); background: var(--surface); border-color: var(--line); box-shadow: 0 1px 3px #162b2012; }
+.route { --connector: #91a999; }
+.year-band { display: flex; justify-content: space-between; gap: 12px; align-items: center; background: #224e40; color: white; padding: 13px 22px; border-radius: 6px; }
+.year-band h3 { font: 500 1.6rem/1.1 Georgia, serif; letter-spacing: -.035em; }
+.year-band > span { color: #e0eae0; font-size: .78rem; font-variant-numeric: tabular-nums; }
+.year-band h3, #thesis { scroll-margin-top: 18px; }
+.semester-lanes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px; padding-inline: 16px; }
+.map-semester { position: relative; min-width: 0; display: flex; flex-direction: column; align-items: stretch; }
+.map-semester h4 { align-self: center; position: relative; margin: 19px 0 11px; font-size: .86rem; font-weight: 650; color: var(--cool-ink); }
+.map .map-semester h4::before, .map .map-semester h4::after { content: ""; position: absolute; left: 50%; border-left: 1px solid var(--connector); height: 19px; bottom: 100%; }
+.map .map-semester h4::after { top: 100%; height: 11px; }
+.map-course { display: grid; grid-template-columns: 1fr auto; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 15px; box-shadow: 0 2px 3px #17372806; }
+.map-course:hover { border-color: var(--accent); background: #f5faf3; }
+.map-course .course-copy { display: flex; flex-direction: column-reverse; gap: 5px; grid-column: 1 / -1; }
+.map-course .course-copy strong { font-size: 1rem; line-height: 1.28; font-weight: 650; }
+.map-course .course-copy > span { font-size: .73rem; font-weight: 620; color: var(--accent); }
+.map-course .course-score { grid-column: 2; grid-row: 2; font-family: inherit; align-self: end; padding: 3px 6px; background: var(--accent-surface); font-size: .72rem; white-space: nowrap; }
+.entry-status { grid-column: 1; grid-row: 2; align-self: center; color: var(--muted); font-size: .77rem; }
+.entry-status[data-readiness=preparation] { color: var(--rose-ink); }
+.more-courses, .map-semester .disclosure { margin: 0; border: 0; padding: 0; }
+.more-courses summary, .map-semester .disclosure summary, .map-prep-card summary { padding: 8px 5px; color: var(--accent); font-size: .82rem; font-weight: 600; line-height: 1.4; }
+.map-semester .disclosure summary { color: var(--muted); }
+.more-courses .map-course, .map-semester > .map-course + .map-course { margin-top: 7px; }
+.map-empty { padding: 15px; font-size: .9rem; color: var(--muted); border: 1px dashed var(--edge); border-radius: 6px; }
+.map-year { padding-bottom: 24px; position: relative; }
+.map .map-year::after { content: ""; position: absolute; height: 24px; bottom: 0; left: 50%; border-left: 1px solid var(--connector); }
+.map-preparation:not(:empty) { margin-top: 8px; padding: 3px 14px; border: 1px solid var(--line); border-radius: 6px; background: #efefe6; }
+.map-prep-card ul { padding: 0 5px; margin: 0; list-style: none; }
+.map-prep-card li { border-top: 1px solid var(--line); padding: 10px 0; font-size: .88rem; line-height: 1.45; }
+.map-prep-card li p { color: var(--muted); }
+.map-prep-card .link-button { display: block; }
+.thesis-stage { border-top: 2px solid var(--accent); padding-top: 14px; }
+.thesis-stage .map-heading { display: flex; align-items: baseline; gap: 12px; }
+.thesis-stage .map-heading span { font-size: .85rem; color: var(--muted); }
+.thesis-branch { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); margin-top: 12px; gap: 10px; align-items: start; }
+.thesis-idea { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 14px; font-size: .9rem; line-height: 1.45; }
+.thesis-idea summary { font-weight: 620; }
+.thesis-idea p { margin-top: 10px; color: var(--muted); }
+.list .semester-lanes { grid-template-columns: 1fr; gap: 8px; padding: 0; }
+.list .map-semester h4 { align-self: start; }
+.list .year-band { background: var(--accent-surface); color: var(--ink); }
+.list .year-band span { color: var(--muted); }
+@media (max-width: 760px) {
+  .route-layout { display: block; }
+  .year-index { position: static; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin-bottom: 16px; }
+  .year-index h2 { margin: 0 4px 0 0; }
+  .year-index a { padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; font-size: .8rem; }
+  .semester-lanes { padding-inline: 8px; gap: 12px; }
+}
+@media (max-width: 540px) {
+  .topbar-inner { height: 52px; }
+  .topbar-catalog { font-family: inherit; font-size: .73rem; }
+  .overview { align-items: flex-start; flex-direction: column; gap: 14px; padding: 24px 0 16px; }
+  .settings-trigger { margin: 0; font-size: .82rem; }
+  .tabs { gap: 3px 12px; margin-bottom: 16px; }
+  .tabs button { font-size: .83rem; }
+  .route-toolbar { margin-bottom: 12px; }
+  .view-switch button { padding: 7px 9px; }
+  .year-band { padding: 12px 14px; }
+  .semester-lanes { grid-template-columns: 1fr; padding: 0 0 0 16px; margin-left: 9px; border-left: 1px solid var(--connector); gap: 2px; }
+  .map-semester h4 { align-self: start; margin: 13px 0 6px; }
+  .map .map-semester h4::before { left: -17px; width: 12px; height: 0; border: 0; border-top: 1px solid var(--connector); bottom: 50%; }
+  .map .map-semester h4::after { display: none; }
+  .list .semester-lanes { margin: 0; border: 0; }
+  .dialog-frame { padding: 16px; }
+}
+@media (min-width: 541px) {
+  .map .map-year:has(.map-prep-card) .map-semester::after {
+    content: "";
+    align-self: center;
+    flex: 1;
+    min-height: 12px;
+    border-left: 1px solid var(--connector);
+  }
+  .map .map-preparation:not(:empty) { margin-top: 0; }
+}
+@media (max-width: 540px) {
+  .tabs { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 2px; }
+  .tabs button { padding-inline: 0; }
+}
+@media (max-width: 375px) {
+  .tabs { grid-template-columns: repeat(2, 1fr); gap: 2px 8px; }
+}

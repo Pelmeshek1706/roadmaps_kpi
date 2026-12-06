@@ -28,7 +28,7 @@ const readinessLabels = {
 
 let plan;
 let requestInFlight;
-let mapObserver;
+let roadmapLayout = "map";
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem("studyPath.profile.v2") || "{}") || {}; } catch {}
 const histories = saved.histories || {};
@@ -88,14 +88,14 @@ function courseCard(entry, caption, onMap = false) {
   if (entry.score !== undefined && !onMap) {
     copy.append(node("span", `${topicRoles[entry.topic_role]} · Topic match ${percent(entry.components.topic)} · ${readiness(entry)}`, "course-metrics"));
   }
-  if (entry.top_keywords?.length) {
+  if (entry.top_keywords?.length && !onMap) {
     const tags = node("span", "", "skill-tags");
-    for (const item of entry.top_keywords.slice(0, onMap ? 3 : 5)) tags.append(node("span", item.label, "skill-tag"));
+    for (const item of entry.top_keywords.slice(0, 5)) tags.append(node("span", item.label, "skill-tag"));
     copy.append(tags);
   }
   button.append(copy);
   if (entry.score !== undefined) {
-    const score = onMap ? percent(entry.components.topic) : `${Math.round(entry.score * 100)} / 100`;
+    const score = onMap ? `${percent(entry.components.topic)} topic match` : `${Math.round(entry.score * 100)} / 100`;
     const mark = node("span", score, "course-score");
     if (onMap) mark.title = "Topic match";
     button.append(mark);
@@ -229,12 +229,14 @@ function showCourse(entry) {
   title.id = "course-title";
   const summary = node("p", metadata?.description || "Докладний опис дисципліни в каталозі відсутній.", "course-description");
   summary.lang = "uk";
-  content.replaceChildren(title, summary, node("p", placement(entry), "placement-note"));
+  const context = [entry.kind === "mandatory" ? "Required course" : "Elective", timingLabel(entry)].filter(Boolean);
+  content.replaceChildren(node("p", context.join(" · "), "course-context"), title, summary, node("p", placement(entry), "placement-note"));
+  const evidence = node("details", "", "ranking-details");
+  evidence.append(node("summary", "Ranking and source evidence"));
 
-  if (entry.top_keywords?.length) content.append(detailBlock("Top skills and topics", entry.top_keywords.map(k =>
+  if (entry.top_keywords?.length) evidence.append(detailBlock("Top skills and topics", entry.top_keywords.map(k =>
     `${k.label} · ${k.strength} evidence points · ${k.level ? "Outcome level " + k.level + "/4" : "Course coverage"} · ${k.fields.map(field => field.replaceAll("_", " ")).join(", ")}`)));
-  if (entry.semester_comparison?.length) content.append(semesterComparison(entry));
-  if (entry.path_priority !== undefined) content.append(node("p",
+  if (entry.path_priority !== undefined) evidence.append(node("p",
     `Semester priority ${(entry.path_priority * 100).toFixed(1)} / 100 · ${(entry.readiness_penalty * 100).toFixed(1)} points deducted for entry-skill gaps · ${(entry.placement_penalty * 100).toFixed(1)} points deducted for overlapping study.`, "list-copy"));
   const outcomes = node("section", "", "detail-section");
   outcomes.append(node("h3", "Skills this course teaches"));
@@ -255,16 +257,19 @@ function showCourse(entry) {
       breakdown.append(row);
     }
     score.append(breakdown);
-    content.append(score);
+    evidence.append(score);
     const topics = entry.topic_signals.map(({ concept, role, strength, fields }) =>
       `${concept} · ${topicRoles[role]} signal ${percent(strength)} · ${fields.map((field) => field.replaceAll("_", " ")).join(", ")}`);
-    if (topics.length) content.append(detailBlock("Matched topics", topics));
+    if (topics.length) evidence.append(detailBlock("Matched topics", topics));
   }
   content.append(requirementSection(entry));
+  if (entry.semester_comparison?.length) content.append(semesterComparison(entry));
   if (metadata?.revision?.sources?.length) {
-    content.append(detailBlock("Syllabus sources", metadata.revision.sources.map(s =>
+    evidence.append(detailBlock("Syllabus sources", metadata.revision.sources.map(s =>
       [s.file, s.pages?.length && `pp. ${s.pages.join(", ")}`, s.sections?.join(" · ") || s.section].filter(Boolean).join(" · "))));
   }
+  content.append(evidence);
+  dialog.scrollTop = 0;
   if (!dialog.open) dialog.showModal();
 }
 
@@ -338,13 +343,10 @@ function renderMapPreparation(terms) {
   const section = node("div", "", "map-preparation");
   if (!skills.size && !unknown.length) return section;
   const details = node("details", "", "map-prep-card");
-  details.append(node("summary", "Prepare before these courses"));
-  if (skills.size) {
-    const [first, second] = skills.values();
-    const preview = [first, second].filter(Boolean).map(({gap}) => gap.skill);
-    details.querySelector("summary").append(node("span", preview.join(" · ") +
-      (skills.size > preview.length ? ` · +${skills.size - preview.length} more` : "")));
-  } else details.querySelector("summary").append(node("span", "Check entry requirements"));
+  const counts = [];
+  if (skills.size) counts.push(`${skills.size} skill${skills.size === 1 ? "" : "s"}`);
+  if (unknown.length) counts.push(`${unknown.length} course${unknown.length === 1 ? "" : "s"} to verify`);
+  details.append(node("summary", `Preparation for this year · ${counts.join(", ")}`));
   const list = node("ul");
   for (const {gap, courses} of skills.values()) {
     const row = node("li");
@@ -378,6 +380,25 @@ function readyLabel(course) {
   return reliesOnProjection ? "Entry skills projected" : "Entry criteria met";
 }
 
+function timingLabel(course) {
+  if (course.availability === "suggested") return `Suggested semester ${course.comparison_semester}`;
+  if (course.availability === "unconfirmed") return "Semester unconfirmed";
+  if (course.availability === "scheduled" && course.kind === "elective") return `Confirmed semester ${course.comparison_semester}`;
+  return course.comparison_semester ? `Semester ${course.comparison_semester}` : "";
+}
+
+function courseNode(course) {
+  const kind = course.kind === "mandatory" ? "Required" :
+    course.availability === "suggested" ? "Elective · Suggested term" : "Elective · Confirmed term";
+  const status = course.readiness_status === "ready" ? readyLabel(course) : readinessLabels[course.readiness_status];
+  const card = courseCard(course, kind, true);
+  card.classList.add("map-course");
+  const state = node("span", status, "entry-status");
+  state.dataset.readiness = course.readiness_status;
+  card.append(state);
+  return card;
+}
+
 function renderMapSemester(term) {
   const semester = node("section", "", "map-semester");
   const heading = node("h4", `Semester ${term.semester}`);
@@ -386,71 +407,79 @@ function renderMapSemester(term) {
   semester.append(heading);
   const courses = term.suggested_path;
   const shown = new Set(courses.map(course => course.course_id));
-  if (!courses.length) semester.append(node("p", "No recommendations", "map-empty"));
-  for (const course of courses) {
-    const kind = course.kind === "mandatory" ? "Required" : course.availability === "suggested" ? "Elective · Suggested term" : "Elective";
-    const status = course.readiness_status === "ready" ? readyLabel(course) : readinessLabels[course.readiness_status];
-    const card = courseCard(course, `${kind} · ${status}`, true);
-    card.classList.add("map-item", "map-course");
-    card.dataset.readiness = course.readiness_status;
-    semester.append(card);
-  }
+  if (!courses.length) semester.append(node("p", "No recommendations this semester.", "map-empty"));
+  if (roadmapLayout === "map" && courses.length > 1) {
+    const more = node("details", "", "more-courses");
+    const count = courses.length - 1;
+    more.append(node("summary", `${count} more recommendation${count === 1 ? "" : "s"}`), ...courses.slice(1).map(courseNode));
+    semester.append(courseNode(courses[0]), more);
+  } else semester.append(...courses.map(courseNode));
+
   const compared = new Map();
   for (const course of [...term.mandatory, ...term.other_ready, ...term.after_preparation, ...term.elective_candidates]) {
     if (!shown.has(course.course_id) && !compared.has(course.course_id)) compared.set(course.course_id, course);
   }
   if (compared.size) semester.append(disclosure("Other courses", [...compared.values()], course =>
-    course.kind === "mandatory" ? "Required course" : "Elective option"));
+    [course.kind === "mandatory" ? "Required course" : "Elective option", timingLabel(course)].filter(Boolean).join(" · ")));
   return semester;
 }
 
 function renderRoadmap() {
   const view = byId("view-roadmap");
-  const scroll = node("div", "", "map-scroll");
-  scroll.tabIndex = 0;
-  scroll.setAttribute("role", "region");
-  scroll.setAttribute("aria-label", "Academic roadmap");
-  const map = node("div", "", "roadmap-map");
-  const start = node("section", "", "map-stage map-start");
-  const heading = node("button", "", "map-heading");
-  heading.type = "button";
-  heading.append(node("strong", "Starting point"), node("span", `Year ${plan.profile.current_year} · Semester ${plan.profile.current_semester}`));
-  heading.addEventListener("click", () => settingsDialog.showModal());
-  const skills = node("div", "", "map-start-list");
-  const openSkills = node("button", "View starting skills →", "link-button");
-  openSkills.addEventListener("click", () => {
-    const tab = byId("tab-skills");
-    selectTab(tab);
-    tab.focus();
-  });
-  skills.append(openSkills);
-  for (const skill of plan.profile.top_skills) skills.append(node("span", skill.label, "map-start-skill"));
-  if (!plan.profile.top_skills.length) skills.append(node("p", "No completed courses in this profile.", "map-empty"));
-  start.append(heading, skills);
-  map.append(start);
-  for (const year of new Set(plan.terms.map(term => term.year))) {
-    const terms = plan.terms.filter(term => term.year === year);
-    const stage = node("section", "", "map-stage map-year");
-    const yearHeading = node("div", "", "map-heading");
-    yearHeading.append(node("h3", `Year ${year}`),
-      node("span", terms.length === 2 ? `Semesters ${terms[0].semester}–${terms[1].semester}` : `Semester ${terms[0].semester}`));
-    const courses = node("div", "", "map-branch");
-    courses.append(...terms.map(renderMapSemester));
-    stage.append(yearHeading, renderMapPreparation(terms), courses);
-    map.append(stage);
+  const years = [...new Set(plan.terms.map(term => term.year))];
+  const rail = node("nav", "", "year-index");
+  rail.setAttribute("aria-label", "Jump to a year or thesis");
+  rail.append(node("h2", "Jump to"));
+  function addStop(id, label) {
+    const link = node("a", label);
+    link.href = "#" + id;
+    rail.append(link);
   }
-  map.append(renderThesis());
-  scroll.append(map);
-  const caption = node("div", "", "map-caption");
-  caption.append(node("span", "Percentages show topic match. Select a course for its ranking and entry skills."),
-    node("span", "Scroll to see the full roadmap →", "map-scroll-hint"));
-  view.replaceChildren(caption, scroll);
-  const hint = caption.lastElementChild;
-  mapObserver?.disconnect();
-  mapObserver = new ResizeObserver(() => {
-    hint.hidden = scroll.scrollWidth <= scroll.clientWidth;
-  });
-  mapObserver.observe(scroll);
+  const main = node("div", "", "route-main");
+  const toolbar = node("div", "", "route-toolbar");
+  const title = node("h2", "Course sequence");
+  const switcher = node("div", "", "view-switch");
+  switcher.setAttribute("role", "group");
+  switcher.setAttribute("aria-label", "Roadmap layout");
+  for (const [mode, label] of [["map", "Year map"], ["list", "Semester list"]]) {
+    const button = node("button", label);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(mode === roadmapLayout));
+    button.onclick = () => {
+      if (roadmapLayout === mode) return;
+      roadmapLayout = mode;
+      renderRoadmap();
+      view.querySelector('[aria-pressed="true"]').focus();
+    };
+    switcher.append(button);
+  }
+  toolbar.append(title, switcher);
+  main.append(toolbar);
+  const route = node("div", "", "route " + roadmapLayout);
+  for (const year of years) {
+    const terms = plan.terms.filter(term => term.year === year);
+    const stage = node("section", "", "map-year");
+    const header = node("div", "", "year-band");
+    const name = node("h3", `Year ${year}`);
+    name.id = `year-${year}`;
+    name.tabIndex = -1;
+    addStop(name.id, name.textContent);
+    header.append(name, node("span", terms.length === 2 ? `Semesters ${terms[0].semester}–${terms[1].semester}` : `Semester ${terms[0].semester}`));
+    const lanes = node("div", "", "semester-lanes");
+    lanes.append(...terms.map(renderMapSemester));
+    stage.append(header, lanes, renderMapPreparation(terms));
+    route.append(stage);
+  }
+  const thesis = renderThesis();
+  const thesisTitle = thesis.querySelector("h3");
+  thesisTitle.id = "thesis";
+  thesisTitle.tabIndex = -1;
+  addStop("thesis", "Thesis ideas");
+  route.append(thesis);
+  main.append(route);
+  const layout = node("div", "", "route-layout");
+  layout.append(rail, main);
+  view.replaceChildren(layout);
 }
 
 function renderLists() {
@@ -609,9 +638,9 @@ function render() {
   const { profile, catalog } = plan;
   const department = departmentNames[profile.department];
   byId("catalog").textContent = `${catalog.count} courses in catalog`;
-  byId("overview-meta").textContent = [`Programme ${profile.specialty}`, department, `Year ${profile.current_year}`].filter(Boolean).join(" · ");
-  byId("overview-heading").textContent = topicNames[profile.topic];
-  byId("overview-description").textContent = `Starting at Semester ${profile.current_semester} · ${plan.terms.length} semesters in view`;
+  byId("overview-meta").textContent = [byId("specialty").selectedOptions[0].textContent, department, `Year ${profile.current_year}`].filter(Boolean).join(" · ");
+  byId("overview-heading").textContent = topicNames[profile.topic] + " roadmap";
+  byId("overview-description").textContent = `From Semester ${profile.current_semester} · ${plan.terms.length} semester${plan.terms.length === 1 ? "" : "s"} to explore`;
   const baseline = byId("baseline-content");
   const top = node("ol", "", "top-skills");
   for (const skill of profile.top_skills) {
