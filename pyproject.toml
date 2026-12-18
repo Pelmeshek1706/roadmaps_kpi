@@ -5,14 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "roadmaps-mvp"
 version = "0.1.0"
-description = "Certification program MVP built on top of raw course extraction JSON files."
+description = "StudyPath academic roadmap planner using the data_drive course catalog."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
   "jsonschema>=4.23.0",
   "pydantic>=2.7.0",
-  "typing-extensions>=4.12.0",
-  "typer>=0.12.0",
 ]
 
 [project.optional-dependencies]
@@ -22,13 +20,16 @@ dev = [
 ]
 
 [project.scripts]
-roadmaps-mvp = "roadmaps_mvp.cli:app"
+studypath = "roadmaps_mvp.web_server:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+roadmaps_mvp = ["roadmap_web/*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

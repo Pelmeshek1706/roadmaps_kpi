@@ -2,9 +2,8 @@ from __future__ import annotations
 
 from collections import defaultdict
 from dataclasses import dataclass
-from pathlib import Path
+import re
 
-from roadmaps_mvp.io import iter_raw_course_paths, load_json, load_model, write_model
 from roadmaps_mvp.models import RawCourse, SkillTaxonomy, SkillTaxonomyEntry
 
 
@@ -27,7 +26,10 @@ def prettify_skill_label(skill_id: str) -> str:
 
 
 def normalize_lookup_key(skill_id: str) -> str:
-    return skill_id.strip().lower()
+    normalized = skill_id.strip().lower()
+    normalized = re.sub(r"[\s\-/]+", "_", normalized)
+    normalized = re.sub(r"_+", "_", normalized)
+    return normalized.strip("_")
 
 
 class SkillResolver:
@@ -35,9 +37,13 @@ class SkillResolver:
         self.taxonomy = taxonomy
         self.alias_to_canonical: dict[str, str] = {}
         self.labels: dict[str, str] = {}
+        self.categories: dict[str, str] = {}
         for entry in taxonomy.skills:
             self.alias_to_canonical[normalize_lookup_key(entry.skill_id)] = entry.skill_id
             self.labels[entry.skill_id] = entry.canonical_label
+            self.categories[entry.skill_id] = entry.category
+            self.alias_to_canonical[normalize_lookup_key(entry.canonical_label)] = entry.skill_id
+            self.alias_to_canonical[normalize_lookup_key(prettify_skill_label(entry.skill_id))] = entry.skill_id
             for alias in entry.aliases:
                 self.alias_to_canonical[normalize_lookup_key(alias)] = entry.skill_id
 
@@ -52,6 +58,10 @@ class SkillResolver:
     def canonical_label(self, skill_id: str, fallback: str | None = None) -> str:
         resolved = self.resolve(skill_id)
         return self.labels.get(resolved.canonical_skill_id, fallback or prettify_skill_label(resolved.canonical_skill_id))
+
+    def category_for(self, skill_id: str) -> str | None:
+        resolved = self.resolve(skill_id)
+        return self.categories.get(resolved.canonical_skill_id)
 
 
 def _category_for_skill(skill_id: str) -> str:
@@ -98,43 +108,3 @@ def build_skill_taxonomy(raw_courses: list[RawCourse]) -> SkillTaxonomy:
         version="v1",
         skills=sorted(canonical_entries.values(), key=lambda item: item.skill_id),
     )
-
-
-def load_taxonomy(path: Path) -> SkillTaxonomy:
-    return load_model(path, SkillTaxonomy)
-
-
-def ensure_taxonomy(raw_dir: Path, taxonomy_path: Path) -> SkillTaxonomy:
-    if taxonomy_path.exists():
-        return load_taxonomy(taxonomy_path)
-    raw_courses = [RawCourse.model_validate(load_json(path)) for path in iter_raw_course_paths(raw_dir)]
-    taxonomy = build_skill_taxonomy(raw_courses)
-    write_model(taxonomy_path, taxonomy)
-    return taxonomy
-
-
-def normalization_report(raw_courses: list[RawCourse], resolver: SkillResolver) -> dict:
-    skill_occurrences: dict[str, dict] = {}
-    canonical_groups: dict[str, list[str]] = defaultdict(list)
-    unmapped: set[str] = set()
-    for course in raw_courses:
-        for item in [*course.input_skills_normalized, *course.output_skills_normalized]:
-            resolved = resolver.resolve(item.skill_id)
-            canonical_groups[resolved.canonical_skill_id].append(item.skill_id)
-            if resolved.normalization_status == "unmapped":
-                unmapped.add(item.skill_id)
-            skill_occurrences[item.skill_id] = {
-                "resolved_to": resolved.canonical_skill_id,
-                "status": resolved.normalization_status,
-            }
-
-    return {
-        "total_unique_skill_ids": len(skill_occurrences),
-        "alias_groups": {
-            canonical_id: sorted(set(ids))
-            for canonical_id, ids in sorted(canonical_groups.items())
-            if len(set(ids)) > 1
-        },
-        "skill_occurrences": dict(sorted(skill_occurrences.items())),
-        "unmapped_skill_ids": sorted(unmapped),
-    }

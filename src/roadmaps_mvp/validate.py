@@ -1,12 +1,10 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from pathlib import Path
 
 from jsonschema import Draft202012Validator
 from pydantic import ValidationError
 
-from roadmaps_mvp.io import iter_raw_course_paths, load_json
 from roadmaps_mvp.models import RawCourse
 
 
@@ -20,6 +18,12 @@ class ValidationIssue:
 
 def validate_raw_course_dict(payload: dict, path: str) -> tuple[RawCourse | None, list[ValidationIssue]]:
     issues: list[ValidationIssue] = []
+    if isinstance(payload.get("modified"), dict):
+        # Enriched Drive files retain earlier extraction formats alongside the strict
+        # teaching profile. The raw payload remains available to audit each edit.
+        audit_fields = {"modified", "legacy_recovery", "evidence_legacy", "legacy_evidence",
+                        "technology_tags_explicit", "technology_tags_inferred", "prerequisite_tags"}
+        payload = {name: value for name, value in payload.items() if name not in audit_fields}
     schema = RawCourse.model_json_schema()
     schema_errors = sorted(Draft202012Validator(schema).iter_errors(payload), key=str)
     for error in schema_errors:
@@ -94,20 +98,6 @@ def validate_raw_course_dict(payload: dict, path: str) -> tuple[RawCourse | None
 
     return course, issues
 
-
-def validate_raw_course_file(path: Path) -> tuple[RawCourse | None, list[ValidationIssue]]:
-    return validate_raw_course_dict(load_json(path), str(path))
-
-
-def validate_raw_course_dir(raw_dir: Path) -> tuple[list[RawCourse], list[ValidationIssue]]:
-    courses: list[RawCourse] = []
-    issues: list[ValidationIssue] = []
-    for path in iter_raw_course_paths(raw_dir):
-        course, course_issues = validate_raw_course_file(path)
-        issues.extend(course_issues)
-        if course is not None:
-            courses.append(course)
-    return courses, issues
 
 
 def _duplicates(items) -> list[str]:

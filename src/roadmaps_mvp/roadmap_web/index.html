@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Складіть навчальний план за семестрами з урахуванням спеціальності та ваших інтересів.">
+  <title>StudyPath · Навчальний план</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="Головна сторінка StudyPath"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>StudyPath</a>
+      <span class="topbar-label">Планувальник навчання</span>
+      <span class="topbar-catalog" id="catalog"></span>
+    </div>
+  </header>
+
+  <main class="shell">
+
+    <dialog id="settings-dialog" aria-labelledby="settings-heading">
+      <div class="dialog-frame">
+        <button id="settings-close" class="dialog-close" type="button" aria-label="Закрити налаштування">×</button>
+        <form class="settings" id="settings">
+          <h2 id="settings-heading">Початкові налаштування</h2>
+          <label for="specialty">Спеціальність</label>
+          <select id="specialty" name="specialty"><option value="121">121 · Інженерія програмного забезпечення</option><option value="123">123 · Комп’ютерна інженерія</option><option value="126">126 · Інформаційні системи та технології</option></select>
+          <div id="department-field">
+            <label for="department">Кафедра</label>
+            <select id="department" name="department"><option value="іпі">ІПІ</option><option value="от">ОТ</option></select>
+          </div>
+          <div id="variant-field" hidden>
+            <label for="variant">Освітня програма</label>
+            <select id="variant" name="variant"><option value="F6.01">F6.01 · Інтегровані інформаційні системи</option><option value="F6.02">F6.02 · Інформаційне забезпечення робототехнічних систем</option><option value="F6.03">F6.03 · Інформаційні управляючі системи та технології</option></select>
+          </div>
+          <div class="field-pair">
+            <div><label for="year">Курс</label><select id="year" name="year"><option value="1">1-й курс</option><option value="2" selected>2-й курс</option><option value="3">3-й курс</option><option value="4">4-й курс</option></select></div>
+            <div><label for="semester">Семестр курсу</label><select id="semester" name="semester"><option value="1">Перший</option><option value="2">Другий</option></select></div>
+          </div>
+          <div class="divider"></div>
+          <fieldset>
+            <legend>Напрям</legend>
+            <label class="direction"><input type="radio" name="topic" value="data-science" checked><span class="radio-mark"></span>Наука про дані</label>
+            <label class="direction"><input type="radio" name="topic" value="web-development"><span class="radio-mark"></span>Веброзробка</label>
+            <label class="direction"><input type="radio" name="topic" value="embedded"><span class="radio-mark"></span>Вбудовані системи</label>
+          </fieldset>
+          <details class="manual">
+            <summary>Додати навички, які ви вже маєте</summary>
+            <label for="manual-skills">Навички через кому</label>
+            <input id="manual-skills" name="manual_skills" placeholder="наприклад, python_basics">
+          </details>
+          <section id="elective-history" aria-labelledby="history-heading" hidden>
+            <h2 id="history-heading">Пройдені вибіркові дисципліни</h2>
+            <p class="list-copy">Виберіть дисципліни, які ви пройшли в попередніх семестрах.</p>
+            <div id="history-terms"></div>
+          </section>
+          <p id="settings-error" role="alert"></p>
+          <button type="submit" class="primary" id="submit">Оновити навчальний план</button>
+        </form>
+      </div>
+    </dialog>
+
+    <section class="workspace" aria-label="Результати планування" aria-busy="true">
+      <section class="overview" id="overview" aria-labelledby="overview-heading">
+        <div class="overview-content"><p id="overview-meta"></p><h1 id="overview-heading">Складаємо ваш навчальний план…</h1><p id="overview-description"></p></div>
+        <button type="button" id="settings-open" class="settings-trigger">Змінити початкові налаштування</button>
+      </section>
+      <p id="notice" role="status" hidden></p>
+
+      <div class="tabs" role="tablist" aria-label="Розділи навчального плану">
+        <button role="tab" id="tab-roadmap" aria-controls="view-roadmap" aria-selected="true">Навчальний план</button>
+        <button role="tab" id="tab-preparation" aria-controls="view-preparation" aria-selected="false" tabindex="-1">Підготовка <span></span></button>
+        <button role="tab" id="tab-electives" aria-controls="view-electives" aria-selected="false" tabindex="-1">Вибіркові дисципліни <span></span></button>
+        <button role="tab" id="tab-skills" aria-controls="view-skills" aria-selected="false" tabindex="-1">Початкові навички</button>
+      </div>
+      <section id="view-roadmap" role="tabpanel" aria-labelledby="tab-roadmap"></section>
+      <section id="view-preparation" role="tabpanel" aria-labelledby="tab-preparation" hidden></section>
+      <section id="view-electives" role="tabpanel" aria-labelledby="tab-electives" hidden></section>
+      <section id="view-skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
+        <section class="baseline" aria-labelledby="baseline-heading">
+          <h2 id="baseline-heading">Основні навички з пройдених дисциплін</h2>
+          <div id="baseline-content"></div>
+        </section>
+        <div id="all-skills"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="course-dialog" aria-labelledby="course-title">
+    <div class="dialog-frame">
+      <button id="dialog-close" class="dialog-close" aria-label="Закрити картку дисципліни">×</button>
+      <div id="course-details"></div>
+    </div>
+  </dialog>
+</body>
+</html>

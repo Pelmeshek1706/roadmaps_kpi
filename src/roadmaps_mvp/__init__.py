@@ -1,4 +1,4 @@
-"""Certification program MVP built around raw course extraction JSON."""
+"""StudyPath academic roadmap planner."""
 
 __all__ = ["__version__"]
 
