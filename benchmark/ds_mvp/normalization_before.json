@@ -1,0 +1,2097 @@
+{
+  "stats": {
+    "records": 199,
+    "usable": 192,
+    "raw_required_ids": 217,
+    "canonical_required_ids": 206,
+    "required_occurrences": 526,
+    "documented_output_ids": 1348,
+    "mapped_at_min": 93,
+    "mapped_occurrences": 353,
+    "unmapped_at_min": 113
+  },
+  "model": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "c007d7ef6fd86656326059b28395a7a03a7c5846",
+    "device": "mps",
+    "hits": 1551,
+    "encoded": 203,
+    "seconds": 8.238502375548705,
+    "preprocessing": "v2-bilingual-title-outcomes-practice-512-fp32",
+    "load_seconds": 2.16960908297915
+  },
+  "seconds": 37.852849125047214,
+  "rows": [
+    {
+      "skill": "academic_reading_ukrainian",
+      "raw_ids": [
+        "academic_reading_ukrainian"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithm_complexity_analysis",
+      "raw_ids": [
+        "algorithm_complexity_analysis"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 6,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "algorithm_design",
+      "raw_ids": [
+        "algorithm_design"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 3,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "algorithm_theory",
+      "raw_ids": [
+        "algorithm_theory"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithmic_thinking",
+      "raw_ids": [
+        "algorithmic_thinking"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithms_and_complexity_basics",
+      "raw_ids": [
+        "algorithms_and_complexity_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithms_and_computation",
+      "raw_ids": [
+        "algorithms_and_computation"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithms_and_data_structures",
+      "raw_ids": [
+        "algorithms_and_data_structures",
+        "algorithms_data_structures",
+        "data_structures_algorithms",
+        "data_structures_and_algorithms"
+      ],
+      "occurrences": 39,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 39
+    },
+    {
+      "skill": "algorithms_basics",
+      "raw_ids": [
+        "algorithms_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithms_complexity",
+      "raw_ids": [
+        "algorithms_complexity"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "algorithms_computation_methods",
+      "raw_ids": [
+        "algorithms_computation_methods"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "analytic_geometry",
+      "raw_ids": [
+        "analytic_geometry"
+      ],
+      "occurrences": 3,
+      "min_level": 1,
+      "provider_count": 2,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "applied_mathematics_basics",
+      "raw_ids": [
+        "applied_mathematics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "architecture_decision_making",
+      "raw_ids": [
+        "architecture_decision_making"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 3,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "arithmetic_and_control_units",
+      "raw_ids": [
+        "arithmetic_and_control_units"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "arrays_and_matrices",
+      "raw_ids": [
+        "arrays_and_matrices"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "b1_plus_foreign_language",
+      "raw_ids": [
+        "b1_plus_foreign_language"
+      ],
+      "occurrences": 2,
+      "min_level": 3,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_computer_graphics",
+      "raw_ids": [
+        "basic_computer_graphics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_computer_literacy",
+      "raw_ids": [
+        "basic_computer_literacy"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_computer_operation",
+      "raw_ids": [
+        "basic_computer_operation"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_jurisprudence",
+      "raw_ids": [
+        "basic_jurisprudence"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_sql_querying",
+      "raw_ids": [
+        "basic_sql_querying"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 5,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "basic_text_comprehension_ukrainian",
+      "raw_ids": [
+        "basic_text_comprehension_ukrainian"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "basic_writing_ukrainian",
+      "raw_ids": [
+        "basic_writing_ukrainian"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "binary_hexadecimal_arithmetic",
+      "raw_ids": [
+        "binary_hexadecimal_arithmetic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "c_pointers",
+      "raw_ids": [
+        "c_pointers"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "c_programming",
+      "raw_ids": [
+        "c_programming"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "c_programming_basics",
+      "raw_ids": [
+        "c_programming_basics"
+      ],
+      "occurrences": 5,
+      "min_level": 3,
+      "provider_count": 2,
+      "mapped_occurrences": 5
+    },
+    {
+      "skill": "calculus",
+      "raw_ids": [
+        "calculus"
+      ],
+      "occurrences": 4,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 4
+    },
+    {
+      "skill": "calculus_basics",
+      "raw_ids": [
+        "calculus_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "calculus_derivatives_gradients",
+      "raw_ids": [
+        "calculus_derivatives_gradients"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "calculus_optimization",
+      "raw_ids": [
+        "calculus_optimization"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "combinatorics_basics",
+      "raw_ids": [
+        "combinatorics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "complex_analysis",
+      "raw_ids": [
+        "complex_analysis"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "computer_architecture",
+      "raw_ids": [
+        "computer_architecture"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_architecture_basics",
+      "raw_ids": [
+        "computer_architecture_basics"
+      ],
+      "occurrences": 7,
+      "min_level": 1,
+      "provider_count": 2,
+      "mapped_occurrences": 6
+    },
+    {
+      "skill": "computer_architecture_fundamentals",
+      "raw_ids": [
+        "computer_architecture_fundamentals"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_arithmetic",
+      "raw_ids": [
+        "computer_arithmetic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "computer_electronics",
+      "raw_ids": [
+        "computer_electronics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_literacy",
+      "raw_ids": [
+        "computer_literacy"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_logic",
+      "raw_ids": [
+        "computer_logic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_networking_basics",
+      "raw_ids": [
+        "computer_networking_basics"
+      ],
+      "occurrences": 4,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_networks_basics",
+      "raw_ids": [
+        "computer_networks_basics"
+      ],
+      "occurrences": 6,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_networks_fundamentals",
+      "raw_ids": [
+        "computer_networks_fundamentals"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_systems_fundamentals",
+      "raw_ids": [
+        "computer_systems_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "computer_systems_networks_basics",
+      "raw_ids": [
+        "computer_systems_networks_basics"
+      ],
+      "occurrences": 5,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 5
+    },
+    {
+      "skill": "conditional_logic",
+      "raw_ids": [
+        "conditional_logic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "control_flow",
+      "raw_ids": [
+        "control_flow"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "cryptography_fundamentals",
+      "raw_ids": [
+        "cryptography_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "csharp_programming",
+      "raw_ids": [
+        "csharp_programming"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "data_analysis_basics",
+      "raw_ids": [
+        "data_analysis_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 3,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "data_structures",
+      "raw_ids": [
+        "data_structures"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "database_basics",
+      "raw_ids": [
+        "database_basics",
+        "database_fundamentals",
+        "databases_basics"
+      ],
+      "occurrences": 17,
+      "min_level": 1,
+      "provider_count": 5,
+      "mapped_occurrences": 17
+    },
+    {
+      "skill": "database_management",
+      "raw_ids": [
+        "database_management"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "database_normalization",
+      "raw_ids": [
+        "database_normalization"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 6,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "definite_integration_applications",
+      "raw_ids": [
+        "definite_integration_applications"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "derivative_computation",
+      "raw_ids": [
+        "derivative_computation"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "differential_and_integral_calculus",
+      "raw_ids": [
+        "differential_and_integral_calculus"
+      ],
+      "occurrences": 5,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "differential_calculus",
+      "raw_ids": [
+        "differential_calculus"
+      ],
+      "occurrences": 5,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 5
+    },
+    {
+      "skill": "differential_calculus_single_variable",
+      "raw_ids": [
+        "differential_calculus_single_variable"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "differential_equations",
+      "raw_ids": [
+        "differential_equations"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "digital_circuit_design",
+      "raw_ids": [
+        "digital_circuit_design"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "digital_electronics_fundamentals",
+      "raw_ids": [
+        "digital_electronics_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "digital_logic_design",
+      "raw_ids": [
+        "digital_logic_design"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "discrete_mathematics",
+      "raw_ids": [
+        "discrete_mathematics"
+      ],
+      "occurrences": 20,
+      "min_level": 1,
+      "provider_count": 2,
+      "mapped_occurrences": 20
+    },
+    {
+      "skill": "discrete_mathematics_and_boolean_logic",
+      "raw_ids": [
+        "discrete_mathematics_and_boolean_logic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "dynamic_memory_management_c",
+      "raw_ids": [
+        "dynamic_memory_management_c"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "electrical_engineering_and_electronics_basics",
+      "raw_ids": [
+        "electrical_engineering_and_electronics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "electricity_and_magnetism",
+      "raw_ids": [
+        "electricity_and_magnetism"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "elementary_arithmetic",
+      "raw_ids": [
+        "elementary_arithmetic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "elementary_functions",
+      "raw_ids": [
+        "elementary_functions"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "elementary_number_theory",
+      "raw_ids": [
+        "elementary_number_theory"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "english_a1",
+      "raw_ids": [
+        "english_a1"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "english_b1",
+      "raw_ids": [
+        "english_b1"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "english_b1_level",
+      "raw_ids": [
+        "english_b1_level"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "english_language_b1",
+      "raw_ids": [
+        "english_language_b1"
+      ],
+      "occurrences": 2,
+      "min_level": 3,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "english_reading_basic",
+      "raw_ids": [
+        "english_reading_basic"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "er_data_modeling",
+      "raw_ids": [
+        "er_data_modeling"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "foreign_language_b1",
+      "raw_ids": [
+        "foreign_language_b1"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "fourier_analysis",
+      "raw_ids": [
+        "fourier_analysis"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "function_definition_and_calling",
+      "raw_ids": [
+        "function_definition_and_calling"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "function_definition_and_calls",
+      "raw_ids": [
+        "function_definition_and_calls"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "function_investigation",
+      "raw_ids": [
+        "function_investigation"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "functional_programming_basics",
+      "raw_ids": [
+        "functional_programming_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "functions_and_parameter_passing",
+      "raw_ids": [
+        "functions_and_parameter_passing"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "general_physics_telecom",
+      "raw_ids": [
+        "general_physics_telecom"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "geometric_transformations_projections",
+      "raw_ids": [
+        "geometric_transformations_projections"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "geometry_and_trigonometry",
+      "raw_ids": [
+        "geometry_and_trigonometry"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "git_workflow",
+      "raw_ids": [
+        "git_workflow"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "graph_theory",
+      "raw_ids": [
+        "graph_theory"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "graph_theory_basics",
+      "raw_ids": [
+        "graph_theory_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "high_school_mathematics",
+      "raw_ids": [
+        "high_school_mathematics"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "high_school_physics",
+      "raw_ids": [
+        "high_school_physics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "higher_mathematics",
+      "raw_ids": [
+        "higher_mathematics"
+      ],
+      "occurrences": 6,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 6
+    },
+    {
+      "skill": "higher_mathematics_basics",
+      "raw_ids": [
+        "higher_mathematics_basics"
+      ],
+      "occurrences": 3,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ict_literacy",
+      "raw_ids": [
+        "ict_literacy"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ict_practical_usage",
+      "raw_ids": [
+        "ict_practical_usage"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "indefinite_integral_basic",
+      "raw_ids": [
+        "indefinite_integral_basic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "indefinite_integration",
+      "raw_ids": [
+        "indefinite_integration"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "informatics_fundamentals",
+      "raw_ids": [
+        "informatics_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "information_and_coding_theory",
+      "raw_ids": [
+        "information_and_coding_theory"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "information_security_basics",
+      "raw_ids": [
+        "information_security_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "information_systems_basics",
+      "raw_ids": [
+        "information_systems_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "information_theory",
+      "raw_ids": [
+        "information_theory"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "information_theory_and_coding",
+      "raw_ids": [
+        "information_theory_and_coding"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "integral_calculus",
+      "raw_ids": [
+        "integral_calculus"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "introductory_programming_concepts",
+      "raw_ids": [
+        "introductory_programming_concepts"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "java_programming",
+      "raw_ids": [
+        "java_programming"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 3,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "javascript_basics",
+      "raw_ids": [
+        "javascript_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "javascript_programming",
+      "raw_ids": [
+        "javascript_programming"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 4,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "laplace_transform",
+      "raw_ids": [
+        "laplace_transform"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "lighting_shading_models",
+      "raw_ids": [
+        "lighting_shading_models"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "limit_computation",
+      "raw_ids": [
+        "limit_computation"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "limits_and_continuity",
+      "raw_ids": [
+        "limits_and_continuity"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linear_algebra",
+      "raw_ids": [
+        "linear_algebra"
+      ],
+      "occurrences": 13,
+      "min_level": 1,
+      "provider_count": 3,
+      "mapped_occurrences": 13
+    },
+    {
+      "skill": "linear_systems_solving",
+      "raw_ids": [
+        "linear_systems_solving"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linked_lists",
+      "raw_ids": [
+        "linked_lists"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linux_basics",
+      "raw_ids": [
+        "linux_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linux_command_line",
+      "raw_ids": [
+        "linux_command_line"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linux_network_configuration",
+      "raw_ids": [
+        "linux_network_configuration"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "linux_package_management",
+      "raw_ids": [
+        "linux_package_management"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "literary_awareness",
+      "raw_ids": [
+        "literary_awareness"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "loop_programming",
+      "raw_ids": [
+        "loop_programming"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "mathematical_analysis",
+      "raw_ids": [
+        "mathematical_analysis"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "mathematical_logic",
+      "raw_ids": [
+        "mathematical_logic"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "mathematics_basics",
+      "raw_ids": [
+        "mathematics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "mathematics_fundamentals",
+      "raw_ids": [
+        "mathematics_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "matrix_algebra",
+      "raw_ids": [
+        "matrix_algebra"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "metrology_and_measurement_basics",
+      "raw_ids": [
+        "metrology_and_measurement_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "microprocessor_systems",
+      "raw_ids": [
+        "microprocessor_systems"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "modular_programming",
+      "raw_ids": [
+        "modular_programming"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "multiple_integrals",
+      "raw_ids": [
+        "multiple_integrals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "multithreading_basics",
+      "raw_ids": [
+        "multithreading_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "multivariable_calculus",
+      "raw_ids": [
+        "multivariable_calculus"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "numerical_methods",
+      "raw_ids": [
+        "numerical_methods"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "object_oriented_programming",
+      "raw_ids": [
+        "object_oriented_programming"
+      ],
+      "occurrences": 11,
+      "min_level": 1,
+      "provider_count": 5,
+      "mapped_occurrences": 11
+    },
+    {
+      "skill": "oop_fundamentals",
+      "raw_ids": [
+        "oop_fundamentals"
+      ],
+      "occurrences": 5,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 5
+    },
+    {
+      "skill": "opengl_es_programming",
+      "raw_ids": [
+        "opengl_es_programming"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "operating_systems_basics",
+      "raw_ids": [
+        "operating_systems_basics"
+      ],
+      "occurrences": 4,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "operating_systems_fundamentals",
+      "raw_ids": [
+        "operating_systems_fundamentals"
+      ],
+      "occurrences": 4,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "optimization_methods",
+      "raw_ids": [
+        "optimization_methods"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "os_administration",
+      "raw_ids": [
+        "os_administration"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "os_administration_basics",
+      "raw_ids": [
+        "os_administration_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "os_command_line_basics",
+      "raw_ids": [
+        "os_command_line_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "os_installation_virtualization",
+      "raw_ids": [
+        "os_installation_virtualization"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "parallel_computing",
+      "raw_ids": [
+        "parallel_computing"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "parallel_programming_basics",
+      "raw_ids": [
+        "parallel_programming_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "physics_basics",
+      "raw_ids": [
+        "physics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "physics_electricity_and_semiconductors",
+      "raw_ids": [
+        "physics_electricity_and_semiconductors"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "physics_fundamentals",
+      "raw_ids": [
+        "physics_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "physics_mechanics_hydraulics_thermodynamics",
+      "raw_ids": [
+        "physics_mechanics_hydraulics_thermodynamics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "pre_project_analysis",
+      "raw_ids": [
+        "pre_project_analysis"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "probabilistic_models_statistical_estimation",
+      "raw_ids": [
+        "probabilistic_models_statistical_estimation"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "probability_and_statistics_basics",
+      "raw_ids": [
+        "probability_and_statistics_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "probability_statistics",
+      "raw_ids": [
+        "probability_and_statistics",
+        "probability_statistics"
+      ],
+      "occurrences": 9,
+      "min_level": 1,
+      "provider_count": 4,
+      "mapped_occurrences": 9
+    },
+    {
+      "skill": "probability_theory",
+      "raw_ids": [
+        "probability_theory",
+        "probability_theory_basics",
+        "probability_theory_fundamentals"
+      ],
+      "occurrences": 7,
+      "min_level": 2,
+      "provider_count": 6,
+      "mapped_occurrences": 7
+    },
+    {
+      "skill": "procedural_programming",
+      "raw_ids": [
+        "procedural_programming"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "processor_architecture",
+      "raw_ids": [
+        "processor_architecture"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "professional_foreign_language_communication",
+      "raw_ids": [
+        "professional_foreign_language_communication"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "programming_fundamentals",
+      "raw_ids": [
+        "basic_programming",
+        "programming_basics",
+        "programming_fundamentals"
+      ],
+      "occurrences": 71,
+      "min_level": 1,
+      "provider_count": 6,
+      "mapped_occurrences": 71
+    },
+    {
+      "skill": "python_basics",
+      "raw_ids": [
+        "python_basics",
+        "python_programming_basics"
+      ],
+      "occurrences": 4,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 4
+    },
+    {
+      "skill": "python_programming",
+      "raw_ids": [
+        "python_programming"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "random_variables_and_distributions",
+      "raw_ids": [
+        "random_variables_and_distributions"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 4,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "relational_data_modeling",
+      "raw_ids": [
+        "relational_data_modeling"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 5,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "relational_database_basics",
+      "raw_ids": [
+        "relational_database_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "relational_database_design",
+      "raw_ids": [
+        "relational_database_design"
+      ],
+      "occurrences": 4,
+      "min_level": 1,
+      "provider_count": 3,
+      "mapped_occurrences": 4
+    },
+    {
+      "skill": "requirements_modeling",
+      "raw_ids": [
+        "requirements_modeling"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "requirements_specification",
+      "raw_ids": [
+        "requirements_specification"
+      ],
+      "occurrences": 4,
+      "min_level": 2,
+      "provider_count": 4,
+      "mapped_occurrences": 4
+    },
+    {
+      "skill": "school_informatics",
+      "raw_ids": [
+        "school_informatics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "school_law_basics",
+      "raw_ids": [
+        "school_law_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "school_mathematics",
+      "raw_ids": [
+        "school_mathematics"
+      ],
+      "occurrences": 5,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "school_physics",
+      "raw_ids": [
+        "school_physics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "school_science_basics",
+      "raw_ids": [
+        "school_science_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "searching_algorithms",
+      "raw_ids": [
+        "searching_algorithms"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "secondary_school_algebra",
+      "raw_ids": [
+        "secondary_school_algebra"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "secondary_school_geometry",
+      "raw_ids": [
+        "secondary_school_geometry"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "secondary_school_history_of_ukraine",
+      "raw_ids": [
+        "secondary_school_history_of_ukraine"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "secondary_school_mathematics",
+      "raw_ids": [
+        "secondary_school_mathematics"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "secondary_school_world_history",
+      "raw_ids": [
+        "secondary_school_world_history"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "series_and_operational_calculus",
+      "raw_ids": [
+        "series_and_operational_calculus"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "set_theory",
+      "raw_ids": [
+        "set_theory"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "set_theory_basics",
+      "raw_ids": [
+        "set_theory_basics"
+      ],
+      "occurrences": 5,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "single_variable_calculus",
+      "raw_ids": [
+        "single_variable_calculus"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "software_engineering_fundamentals",
+      "raw_ids": [
+        "software_engineering_fundamentals"
+      ],
+      "occurrences": 6,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 6
+    },
+    {
+      "skill": "software_project_integration",
+      "raw_ids": [
+        "software_project_integration"
+      ],
+      "occurrences": 1,
+      "min_level": 3,
+      "provider_count": 2,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "sql_ddl",
+      "raw_ids": [
+        "sql_ddl"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "structured_programming",
+      "raw_ids": [
+        "structured_programming"
+      ],
+      "occurrences": 5,
+      "min_level": 2,
+      "provider_count": 3,
+      "mapped_occurrences": 5
+    },
+    {
+      "skill": "system_programming",
+      "raw_ids": [
+        "system_programming"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "system_software_basics",
+      "raw_ids": [
+        "system_software_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "systems_programming_basics",
+      "raw_ids": [
+        "systems_programming_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "taylor_expansion",
+      "raw_ids": [
+        "taylor_expansion"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 1
+    },
+    {
+      "skill": "technical_documentation",
+      "raw_ids": [
+        "technical_documentation"
+      ],
+      "occurrences": 3,
+      "min_level": 2,
+      "provider_count": 7,
+      "mapped_occurrences": 3
+    },
+    {
+      "skill": "tree_data_structures",
+      "raw_ids": [
+        "tree_data_structures"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "ukrainian_history_basics",
+      "raw_ids": [
+        "ukrainian_history_basics"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ukrainian_history_fundamentals",
+      "raw_ids": [
+        "ukrainian_history_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ukrainian_language_proficiency",
+      "raw_ids": [
+        "ukrainian_language_proficiency"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ukrainian_language_school",
+      "raw_ids": [
+        "ukrainian_language_school"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "ukrainian_language_secondary_school",
+      "raw_ids": [
+        "ukrainian_language_secondary_school"
+      ],
+      "occurrences": 1,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "uml_modeling",
+      "raw_ids": [
+        "uml_modeling"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 4,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "use_case_modeling",
+      "raw_ids": [
+        "use_case_modeling"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 2,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "variables_and_data_types",
+      "raw_ids": [
+        "variables_and_data_types"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "vector_algebra",
+      "raw_ids": [
+        "vector_algebra"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "virtual_machine_management",
+      "raw_ids": [
+        "virtual_machine_management"
+      ],
+      "occurrences": 2,
+      "min_level": 2,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "web_development_basics",
+      "raw_ids": [
+        "web_development_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 1,
+      "mapped_occurrences": 2
+    },
+    {
+      "skill": "world_history_basics",
+      "raw_ids": [
+        "world_history_basics"
+      ],
+      "occurrences": 2,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    },
+    {
+      "skill": "world_history_fundamentals",
+      "raw_ids": [
+        "world_history_fundamentals"
+      ],
+      "occurrences": 1,
+      "min_level": 1,
+      "provider_count": 0,
+      "mapped_occurrences": 0
+    }
+  ]
+}
