@@ -31,7 +31,7 @@ LICENSE_FILES = [
 PACKAGE_DIR = ASSETS.parent
 PLANNER_MODULES = (
     "__init__.py", "course_profiles.py", "drive_catalog.py", "drive_keywords.py", "drive_roadmap.py",
-    "drive_topics.py", "models.py", "normalize.py", "scoring.py", "student_skills.py", "validate.py", "web_plan.py",
+    "drive_topics.py", "drive_vocabulary.py", "models.py", "normalize.py", "scoring.py", "student_skills.py", "validate.py", "web_plan.py",
 )
 
 

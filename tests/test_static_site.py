@@ -20,6 +20,7 @@ def test_browser_bundle_round_trips_catalog_and_roadmap(tmp_path):
     write_planner_bundle(bundle, data_dir, schedule)
 
     with ZipFile(bundle) as archive:
+        assert "roadmaps_mvp/drive_vocabulary.py" in archive.namelist()
         catalog_paths = [name for name in archive.namelist() if name.startswith("data_drive/")]
         assert len(catalog_paths) == len(records)
         assert all(name.endswith(".json") for name in catalog_paths)

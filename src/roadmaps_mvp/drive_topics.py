@@ -1,229 +1,245 @@
-"""Concept dictionaries for explainable multilingual course retrieval."""
+"""Match multilingual teaching evidence without inferring prerequisite coverage."""
 
 from collections import defaultdict
-from math import expm1, fsum
+from collections.abc import Iterator
+from math import fsum
 import re
 
 from roadmaps_mvp.drive_catalog import DriveCourse, key
+from roadmaps_mvp.drive_vocabulary import FOUNDATIONS, SUPPORT, TOPICS
 
-TOPICS = {
-    "data-science": {
-        "data science": ("data science", "наука про дані", "data mining", "інтелектуальний аналіз даних"),
-        "machine learning": ("machine learning", "машинне навчання", "машинного навчання",
-                             "deep learning", "глибоке навчання", "глибокого навчання", "statistical learning",
-                             "neural network", "neural networks", "convolutional neural", "reinforcement learning", "нейронні мережі", "нейронних мереж", "нейромережеві системи",
-                             "нейромережевих систем"),
-        "data analysis": ("data analysis", "data analytics", "аналіз даних", "business intelligence",
-                          "predictive analytics", "exploratory data analysis"),
-        "statistics": ("statistics", "probability theory", "статистика", "теорія ймовірностей"),
-        "data preparation": ("data preprocessing", "data cleaning", "pandas", "feature engineering",
-                             "feature extraction", "попередня обробка даних"),
-        "visualization": ("data visualization", "візуалізація даних", "matplotlib", "seaborn"),
-        "computer vision": ("computer vision", "комп'ютерний зір", "image recognition", "object detection"),
-        "nlp": ("natural language processing", "nlp", "обробка природної мови", "text vectorization", "lemmatization"),
-        "forecasting": ("time series", "часові ряди", "forecasting", "прогнозування"),
-    },
-    "web-development": {
-        "web development": ("web development", "web programming", "веб розробка", "веброзробка", "веб програмування",
-                            "веб застосунки", "веб застосунків", "вебзастосунків", "web applications", "web engineering",
-                            "web application development"),
-        "frontend": ("frontend", "front end", "клієнтська розробка", "клієнтської розробки",
-                     "client side development", "react", "vue", "angular"),
-        "web interface": ("html", "css", "dom", "responsive design", "адаптивний дизайн"),
-        "javascript": ("javascript", "typescript", "node js"),
-        "backend": ("backend", "back end", "серверна розробка", "django", "flask", "fastapi", "express",
-                    "spring boot", "asp net", "laravel", "php"),
-        "web api": ("rest", "restful", "graphql", "web api", "http", "websocket"),
-        "web architecture": ("web architecture", "microservices", "мікросервіси", "web services"),
-    },
-    "embedded": {
-        "embedded systems": ("embedded", "embedded systems", "вбудовані системи", "вбудованих систем",
-                             "embedded software", "вбудоване програмне забезпечення"),
-        "microcontrollers": ("microcontrollers", "microcontroller", "мікроконтролерів", "мікроконтролери",
-                             "microprocessor", "мікропроцесорні технології", "arm cortex", "stm32", "arduino", "esp32"),
-        "firmware": ("firmware", "embedded c", "bare metal", "прошивка", "embedded programming"),
-        "real time": ("real time systems", "rtos", "freertos", "системи реального часу"),
-        "hardware interfaces": ("i2c", "spi", "uart", "gpio", "can bus", "device drivers", "драйвери пристроїв"),
-        "iot": ("internet of things", "iot", "інтернет речей", "mqtt", "wireless sensor networks"),
-        "digital hardware": ("fpga", "verilog", "vhdl", "digital electronics", "цифрова схемотехніка"),
-    },
-}
-FOUNDATIONS = {
-    "embedded": {
-        "Linux foundations": ("linux", "gnu linux", "linux administration", "linux os basics",
-                             "linux command line", "linux kernel", "linux system programming"),
-        "computer architecture": ("computer architecture", "processor architecture", "instruction set architecture",
-                                  "архітектура компютерів", "архітектури компютерів", "архітектура процесорів",
-                                  "microprogramming"),
-        "electronics foundations": ("electronics", "електроніка", "електроніки", "circuit design", "digital logic design",
-                                   "boolean algebra", "цифрова логіка", "комбінаційна логіка"),
-        "systems programming": ("system programming", "systems programming", "системне програмування",
-                                "системного програмування"),
-        "operating systems": ("operating systems", "operating system", "operating systems basics", "command line basics",
-                             "операційні системи", "операційних систем", "операційної системи"),
-        "C programming": ("c programming", "c language", "програмування на c", "програмування мовою c",
-                         "програмування на с", "програмування мовою с", "поведінка вказівників"),
-    },
-    "data-science": {
-        "linear algebra": ("linear algebra", "лінійна алгебра", "лінійної алгебри", "matrix algebra"),
-        "statistical inference": ("statistical inference", "hypothesis testing", "математична статистика",
-                                  "математичної статистики", "перевірка гіпотез"),
-        "numerical optimization": ("numerical optimization", "gradient descent", "чисельна оптимізація",
-                                   "градієнтний спуск"),
-        "data engineering": ("data engineering", "data warehousing", "etl", "сховища даних"),
-    },
-    "web-development": {
-        "relational databases": ("relational databases", "relational database", "database design", "sql",
-                                  "реляційні бази даних", "проєктування баз даних"),
-        "network foundations": ("computer networks", "компютерні мережі", "application layer protocols",
-                                "tcp ip", "мережні інформаційні технології"),
-        "software design": ("software architecture", "архітектура програмного забезпечення",
-                            "software testing", "тестування програмного забезпечення"),
-    },
-}
-SUPPORT = {
-    "embedded": {
-        "signal processing": ("digital signal processing", "цифрова обробка сигналів", "цифрової обробки сигналів",
-                              "digital filters", "цифрові фільтри"),
-        "industrial robotics": ("industrial robots", "промислових роботів", "robot control", "robot sensors"),
-    },
-    "data-science": {
-        "artificial intelligence": ("artificial intelligence", "штучний інтелект", "штучного інтелекту"),
-    },
-}
 ROLE_WEIGHTS = {"core": 1.0, "foundation": 0.65, "related": 0.40}
 MIN_TOPIC_FIT = 0.15
-FIELD_WEIGHTS = {
-    "title": ("title", 0.92),
-    "summary": ("description", 0.62),
-    "discipline_tags": ("tags", 0.50),
-    "topic_tags": ("tags", 0.46),
-    "topic_tags.core_concepts": ("teaching_tags", 0.38),
-    "topic_tags.methods_models": ("teaching_tags", 0.38),
-    "technology_tags": ("tags", 0.52),
-    "technology_tags_explicit": ("tags", 0.52),
-    "output_skills": ("outcomes", 0.90),
-    "learning_outcomes": ("outcomes", 0.78),
-    "student_takeaway": ("outcomes", 0.75),
-    "implementation_tasks": ("outcomes", 0.78),
-}
+TEACHING = {"output_skills", "learning_outcomes", "implementation_tasks"}
+CONTEXT = TEACHING | {"title", "summary"}
 TOKEN = re.compile(r"[^\W_]+(?:\+\+|#)?", re.UNICODE)
+LANGUAGE_COURSE = re.compile(r"\b(англійськ\w* мов\w*|іноземн\w* мов\w*|foreign language|english language)\b")
+ANALYTICS = re.compile(
+    r"\b(data (analysis|analytics|mining|science|cleaning|preprocessing)|аналі[тз]\w* даних|статистич\w*|"
+    r"statistical|регрес\w*|regression|time series|часов\w* ряд\w*|machine learning|машинн\w* навчан\w*|"
+    r"deep learning|neural network\w*|pandas|power bi|arima|kalman|spectral analysis)\b"
+)
+BROWSER = re.compile(r"\b(html\w*|css\w*|javascript|typescript|dom|front ?end|browser|web|веб\w*|js|redux|rxjs)\b")
 
 
 def tokens(text: str) -> tuple[str, ...]:
     return tuple(TOKEN.findall(key(text).replace("’", "").replace("'", "").replace("ʼ", "")))
 
 
-def phrases(text: str, longest: int) -> set[tuple[str, ...]]:
-    words = tokens(text)
-    return {words[offset:offset + size] for offset in range(len(words)) for size in range(1, min(longest, len(words) - offset) + 1)}
+def _entries(value) -> list:
+    return value if isinstance(value, list) else []
+
+
+def _sources(course: DriveCourse, outputs: list[dict]) -> Iterator[tuple[str, str]]:
+    """Include teaching fields and metadata, excluding requirements and resource-only tools."""
+    raw = course.payload
+    yield "title", course.title
+    profile = raw.get("course_profile")
+    if isinstance(profile, dict) and isinstance(summary := profile.get("one_sentence_summary"), str):
+        yield "summary", summary
+    for field in ("discipline_tags", "topic_tags", "technology_tags", "technology_tags_explicit",
+                  "learning_outcomes", "student_takeaway"):
+        if field == "technology_tags_explicit" and raw.get("modified") and raw.get("technology_tags"):
+            continue
+        chunks = raw.get(field)
+        if not isinstance(chunks, dict):
+            chunks = {"": chunks}
+        for name, entries in chunks.items():
+            if name in {"technologies_mentioned_in_resources_only", "technologies_inferred_strong"}:
+                continue
+            tag = field
+            if field == "topic_tags" and name in {"core_concepts", "methods_models"}:
+                tag = f"{field}.{name}"
+            for text in _entries(entries):
+                if isinstance(text, str):
+                    yield tag, text
+    for output in outputs:
+        for name in ("skill_id", "skill_label"):
+            if isinstance(text := output.get(name), str):
+                yield "output_skills", text
+    practical = raw.get("practical_components")
+    if isinstance(practical, dict):
+        for text in _entries(practical.get("implementation_tasks")):
+            if isinstance(text, str):
+                yield "implementation_tasks", text
+    for domain in _entries(raw.get("domain_scores")):
+        if not isinstance(domain, dict):
+            continue
+        value = domain.get("score")
+        if isinstance(value, (int, float)) and 0 <= value <= 1:
+            for name in ("domain_id", "domain_label"):
+                if isinstance(text := domain.get(name), str):
+                    yield "domain_scores", text
+
+
+def _allowed(alias: str, concept: str, text: str, context: str) -> bool:
+    """Resolve local ambiguities first. Only teaching evidence can anchor other fields."""
+    if "data visualization description" in text:
+        return False
+    if alias == "express":
+        return bool(re.search(r"\b(node ?js|express js|routing|middleware|web server\w*|express framework)\b", text))
+    if alias == "embedded":
+        return bool(re.search(
+            r"\b(embedded (system\w*|c|software|linux|simulation|development|programming|device\w*|hardware|"
+            r"and industrial)|c embedded)\b", text))
+    if alias == "microprocessor":
+        return bool(re.search("systems|peripheral|controller|technology", text))
+    if alias == "electronics":
+        return not re.search("product|compliance|safety|regulation", text)
+    if alias == "statistics":
+        return not re.search(
+            "execution|query|optimizer|database|logging|server|usage|performance statistics|connection|"
+            "site statistics|tcp ip|udp", text)
+    if alias == "boolean algebra":
+        return bool(re.search("circuit|combinational logic|схем|digital logic", context))
+    if alias == "time series":
+        return not re.search("storage|database|nosql|distinguish statistical samples", text)
+    if alias == "backpropagation":
+        return not re.search("mcts|tree search", text)
+    if alias == "exploratory analysis":
+        return bool(re.search("data|sample|statistic", text))
+    if alias == "computer networks":
+        return not re.search("queuing|queueing", text)
+    if concept == "relational databases" and "sharedpreferences" in text:
+        return False
+    if concept == "artificial intelligence":
+        return not re.search("генеративн|generative ai integration", text)
+    if alias == "linear algebra":
+        return not re.search("parallel|projections|graphics|openmp", text)
+    if concept in {"Linux foundations", "operating systems"}:
+        return not re.search(
+            "windows linux|windows operating system|system logs|порівняльний аналіз графічного|forensic artifacts", text)
+    if concept == "visualization" or alias in {"forecasting", "прогнозування"}:
+        return bool(ANALYTICS.search(context))
+    if alias in {"react", "vue", "angular", "responsive design", "адаптивний дизайн"}:
+        return bool(BROWSER.search(context))
+    if alias == "rest":
+        return bool(re.search(r"\b(apis?|http|web|веб\w*|server|backend|mqtt)\b", text + " " + context))
+    if alias == "command line basics":
+        return bool(re.search("linux|operating system|kernel|os ", context))
+    if alias == "database design":
+        return bool(re.search("relational|sql|реляцій", context))
+    if alias == "рнр":
+        return bool(re.search("програм|php|web", context))
+    if concept == "electronics foundations" and "dc circuit analysis" in text:
+        return bool(re.search(r"ac circuit|analog circuit|електричн\w* кіл|semiconductor circuit", context))
+    if concept == "Python fundamentals":
+        return bool(re.search(r"python (programming|fundamentals|basics|collections)|основи програмування мовою python",
+                              context))
+    return True
+
+
+def _evidence_strength(fields: set[str], has_profile: bool) -> float:
+    """Grade distinct sources once, regardless of how many synonyms matched."""
+    taught = fields & TEACHING
+    if taught:
+        if "title" in fields:
+            return 0.96
+        if "summary" in fields:
+            return 0.88 if "output_skills" in fields else 0.74
+        if "output_skills" in fields:
+            return 0.72 if len(taught) >= 2 else 0.59
+        return 0.47 if "implementation_tasks" in fields else 0.31
+    if "title" in fields and has_profile:
+        return 0.54 if "summary" in fields else 0.36
+    if {"summary", "student_takeaway"} <= fields:
+        return 0.14
+    return 0.10 if fields & {"title", "summary", "student_takeaway"} else 0.06
+
+
+def _limit(concept: str, role: str, matches: dict[str, set[str]], title: str) -> float:
+    """Limit introductory mentions and applications in another discipline."""
+    fields = matches[concept]
+    if not fields & {"title", "summary"}:
+        taught = fields & TEACHING
+        if role != "core" and taught == {"learning_outcomes"}:
+            return 0.20
+        if concept == "software design" and len(taught) < 2:
+            return 0.31
+    if concept in {"web api", "javascript"} and re.search(
+            "computer networks|multiservice networks|internet of things", title):
+        return 0.29
+    if concept == "web architecture" and "title" not in fields:
+        if not any(matches.get(other, set()) & TEACHING for other in ("backend", "web development", "web api")):
+            return 0.47
+    return 1.0
 
 
 class TopicMatcher:
     def __init__(self, topic: str):
         self.roles, self.aliases = {}, {}
-        for role, dictionary in (("core", TOPICS[topic]), ("foundation", FOUNDATIONS[topic]),
-                                 ("related", SUPPORT.get(topic, {}))):
-            for concept, aliases in dictionary.items():
-                self.roles[concept] = "foundation" if topic == "data-science" and concept == "statistics" else role
-                self.aliases.update((tokens(alias), concept) for alias in aliases)
-        self.longest = max(map(len, self.aliases))
+        self._lengths = defaultdict(set)
+        for role, dictionary in (("core", TOPICS), ("foundation", FOUNDATIONS), ("related", SUPPORT)):
+            for concept, aliases in dictionary[topic].items():
+                self.roles[concept] = role
+                for alias in aliases:
+                    phrase = tokens(alias)
+                    self.aliases[phrase] = concept
+                    self._lengths[phrase[0]].add(len(phrase))
+
+    def _concepts(self, words: tuple[str, ...], text: str, context: str) -> set[str]:
+        found = set()
+        for start, word in enumerate(words):
+            for length in self._lengths.get(word, ()):
+                phrase = words[start:start + length]
+                concept = self.aliases.get(phrase)
+                if concept and concept not in found and _allowed(" ".join(phrase), concept, text, context):
+                    found.add(concept)
+        return found
 
     def concepts(self, text: str) -> set[str]:
-        return {self.aliases[phrase] for phrase in phrases(text, self.longest) if phrase in self.aliases}
+        words = tokens(text)
+        normalized = " ".join(words)
+        return self._concepts(words, normalized, normalized)
 
     def skill_weight(self, *texts: str) -> float:
-        return max((ROLE_WEIGHTS[self.roles[concept]] for text in texts for concept in self.concepts(text)), default=0.0)
+        return max((ROLE_WEIGHTS[self.roles[c]] for text in texts for c in self.concepts(text)), default=0.0)
 
     def match(self, course: DriveCourse) -> dict:
-        raw = course.payload
-        sources = defaultdict(list)
-        sources["title"].append(course.title)
-        profile = raw.get("course_profile")
-        if isinstance(profile, dict):
-            sources["summary"].append(profile.get("one_sentence_summary"))
-        for field in ("discipline_tags", "topic_tags", "technology_tags", "technology_tags_explicit", "learning_outcomes", "student_takeaway"):
-            if field == "technology_tags_explicit" and raw.get("modified") and raw.get("technology_tags"):
-                continue
-            value = raw.get(field)
-            if isinstance(value, dict):
-                for name, entries in value.items():
-                    if name not in ("technologies_mentioned_in_resources_only", "technologies_inferred_strong") and isinstance(entries, list):
-                        source = f"topic_tags.{name}" if field == "topic_tags" and name in {
-                            "core_concepts", "methods_models"} else field
-                        sources[source].extend(entries)
-            elif isinstance(value, list):
-                sources[field].extend(value)
-        output = raw.get("output_skills_normalized", [])
-        if isinstance(output, list):
-            sources["output_skills"].extend(
-                value for item in output if isinstance(item, dict)
-                for value in (item.get("skill_label"), item.get("skill_id"))
-            )
-        practical = raw.get("practical_components")
-        if isinstance(practical, dict) and isinstance(practical.get("implementation_tasks"), list):
-            sources["implementation_tasks"].extend(practical["implementation_tasks"])
-
+        title = " ".join(tokens(course.title))
+        outputs = [o for o in _entries(course.payload.get("output_skills_normalized")) if isinstance(o, dict)]
+        sources = [(field, text, tokens(text)) for field, text in _sources(course, outputs)]
+        context = " | ".join(" ".join(words) for field, _, words in sources if field in CONTEXT)
         matches = defaultdict(set)
-        strengths = defaultdict(dict)
-        for field, texts in sources.items():
-            group, strength = FIELD_WEIGHTS[field]
-            for text in texts:
-                if isinstance(text, str):
-                    for concept in self.concepts(text):
-                        matches[concept].add(field)
-                        strengths[concept][group] = max(strengths[concept].get(group, 0), strength)
-        domains = raw.get("domain_scores")
-        if isinstance(domains, list):
-            for domain in domains:
-                if not isinstance(domain, dict):
-                    continue
-                value = domain.get("score")
-                if not isinstance(value, (int, float)) or not 0 <= value <= 1:
-                    continue
-                for field in ("domain_id", "domain_label"):
-                    text = domain.get(field)
-                    if isinstance(text, str):
-                        for concept in self.concepts(text):
-                            matches[concept].add("domain_scores")
-                            strengths[concept]["domain"] = max(strengths[concept].get("domain", 0), 0.9 * value)
+        direct = set()
+        limits = {}
+        if not LANGUAGE_COURSE.search(title):
+            for field, text, words in sources:
+                normalized = " ".join(words)
+                for concept in self._concepts(words, normalized, context):
+                    matches[concept].add(field)
+                    if field == "output_skills":
+                        direct.add(text)
+                    if concept == "iot" and field == "output_skills" and "awareness" in normalized:
+                        limits[concept] = 0.24
+                    if concept == "hardware interfaces" and "modeling" in normalized and "modbus" in normalized:
+                        limits[concept] = 0.30
+                    if concept == "real time" and "simulation" in normalized:
+                        limits[concept] = 0.32
 
+        # A skill's label and ID count as a single outcome in the direction's share.
+        covered = sum(any(isinstance(o.get(k), str) and o[k] in direct for k in ("skill_id", "skill_label"))
+                      for o in outputs)
+        share = covered / max(1, len(outputs))
         evidence = []
-        for concept, signal in strengths.items():
+        for concept, fields in matches.items():
             role = self.roles[concept]
-            ranked = sorted(signal.values(), reverse=True)
-            strength = min(1.0, ranked[0] + (0.22 * ranked[1] if len(ranked) > 1 else 0))
-            if signal.keys() == {"tags"}:
-                # A discipline label itself is evidence, while an isolated tool
-                # or a domain in which students might apply it is weak evidence.
-                strength = min(strength, 0.32 if "discipline_tags" in matches[concept] else 0.12)
-            evidence.append({
-                "concept": concept, "role": role, "strength": round(ROLE_WEIGHTS[role] * strength, 4),
-                "fields": sorted(matches[concept]),
-            })
+            base = min(_evidence_strength(fields, course.raw is not None),
+                       _limit(concept, role, matches, title), limits.get(concept, 1.0))
+            if "title" not in fields and base > 0.25 and share < 0.40:
+                base *= 0.58 + share
+            evidence.append({"concept": concept, "role": role, "strength": round(base * ROLE_WEIGHTS[role], 4),
+                             "fields": sorted(fields)})
         evidence.sort(key=lambda hit: (-hit["strength"], hit["concept"]))
-        # Diminishing returns keep a long list of correlated concepts from dominating.
-        score = -expm1(-2.2 * fsum(weight * hit["strength"] for weight, hit in zip((1.0, 0.18, 0.08), evidence)))
-        strongest = evidence[0] if evidence else None
-        # An application example alone (e.g. networks in a statistics exercise)
-        # does not make the subject a useful foundation for that direction.
-        if len(evidence) == 1 and strongest["role"] != "core" and set(strongest["fields"]) <= {
-            "learning_outcomes", "student_takeaway", "implementation_tasks",
-        }:
-            score = min(score, 0.12)
-        role = strongest["role"] if strongest else "weak"
-        if evidence and all(strengths[hit["concept"]].keys() == {"tags"} and
-                            "discipline_tags" not in hit["fields"] for hit in evidence):
-            score = min(0.12, score)
-        if strongest and role == "foundation" and not {"title", "domain_scores"}.intersection(strongest["fields"]):
-            # A tool used in labs is weaker evidence than a course devoted to that foundation.
-            score *= 0.60
-            role = "related"
-        if strongest and role == "core" and strongest["strength"] < 0.55:
+        top = evidence[0]["strength"] if evidence else 0.0
+        corroboration = fsum(hit["strength"] for hit in evidence[1:3] if hit["strength"] >= MIN_TOPIC_FIT)
+        score = round(min(1.0, top + 0.26 * (1 - top) * corroboration), 4)
+        role = evidence[0]["role"] if score >= MIN_TOPIC_FIT else "weak"
+        if role == "core" and top < 0.50:
             role = "related"
         return {
-            "score": round(score, 4),
-            "role": role if score >= MIN_TOPIC_FIT else "weak",
+            "score": score,
+            "role": role,
             "signals": evidence,
             "matched_concepts": {hit["concept"]: hit["fields"] for hit in evidence},
         }
