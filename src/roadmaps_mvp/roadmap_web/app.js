@@ -61,13 +61,14 @@ let roadmapLayout = "map";
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem("studyPath.profile.v2") || "{}") || {}; } catch {}
 const histories = saved.histories || {};
+const exclusions = saved.exclusions || {};
+function scopeKey() { const specialty = byId("specialty").value; return specialty+(specialty==="126" ? byId("variant").value : specialty==="121" ? byId("department").value : ""); }
+function currentExclusions() { return [...new Set((exclusions[scopeKey()] || []).map(i=>i.normalize("NFC")))]; }
 for (const name of ["specialty", "department", "variant", "year", "semester", "topic", "manual_skills"]) {
   if (saved.fields?.[name] != null) form.elements.namedItem(name).value = saved.fields[name];
 }
 function currentHistory() {
-  const specialty = byId("specialty").value;
-  const variant = specialty === "126" ? byId("variant").value : specialty === "121" ? byId("department").value : "";
-  return histories[specialty + variant] ||= {};
+  return histories[scopeKey()] ||= {};
 }
 function startTerm() { return 2 * (Number(byId("year").value) - 1) + Number(byId("semester").value); }
 function pastHistory() {
@@ -270,6 +271,7 @@ function placement(entry) {
 }
 
 function showCourse(entry) {
+  delete dialog.dataset.planner;
   const content = byId("course-details");
   const metadata = plan.courses[entry.course_id];
   const title = node("h2", courseTitle(entry));
@@ -356,18 +358,18 @@ function renderThesis() {
   const heading = node("div", "", "map-heading");
   heading.append(node("h3", "Дипломна робота"), node("span", "Ідеї проєктів"));
   const projects = node("div", "", "map-branch thesis-branch");
-  const roadmapCourses = plan.terms.flatMap(term => term.suggested_path);
-  for (const [title, description, relevant] of thesisIdeas[plan.profile.topic]) {
+  const roadmapCourses = plan.terms.flatMap(term => isDataScience() ? term.electives : term.suggested_path);
+  for (const [title, description, relevant] of thesisIdeas[isDataScience() ? "data-science" : plan.profile.topic]) {
     const best = roadmapCourses.map(course => {
-      const match = [course.title, ...course.outcomes.filter(item => item.importance === "core").map(item => item.skill)]
+      const match = [course.title, ...course.outcomes.filter(item => isDataScience() || item.importance === "core").map(item => item.skill)]
         .filter(text => relevant.test(text)).length;
       return { course, match };
-    }).filter(item => item.match).sort((a, b) => b.match - a.match || b.course.score - a.course.score)[0]?.course;
+    }).filter(item => item.match).sort((a, b) => b.match - a.match || (b.course.term_utility?.score ?? b.course.score ?? 0) - (a.course.term_utility?.score ?? a.course.score ?? 0))[0]?.course;
     const idea = node("details", "", "map-item thesis-idea");
     idea.append(node("summary", title), node("p", description));
     if (best) {
-      const link = node("button", `${courseTitle(best)} · Семестр ${best.comparison_semester}`, "link-button");
-      link.addEventListener("click", () => showCourse(best));
+      const link = node("button", `${courseTitle(best)} · Семестр ${best.semester ?? best.comparison_semester}`, "link-button");
+      link.addEventListener("click", () => isDataScience() ? showDSCourse(best) : showCourse(best));
       idea.append(node("p", "Пов’язана дисципліна у вашому плані", "thesis-source"), link);
     }
     projects.append(idea);
@@ -471,9 +473,378 @@ function renderMapSemester(term) {
   return semester;
 }
 
+const dsStatus = {
+  ready: "Вступні вимоги виконано",
+  conditional: "Готовність за умовами прогнозу",
+  preparation: "Потрібна підготовка",
+  unknown: "Готовність невідома",
+};
+const dsFactors = {coverage:"Покриття прогалин",theme:"Тематика",unlocks:"Підготовка до наступних дисциплін",readiness:"Готовність",evidence:"Якість доказів"};
+const dsTargets = {python:"Python і програмування",linear_algebra:"Лінійна алгебра",calculus:"Математичний аналіз та оптимізація",probability:"Теорія ймовірностей",statistics:"Статистика",sql:"SQL та отримання даних",preparation:"Підготовка даних",eda:"Розвідувальний аналіз і візуалізація",ml:"Машинне навчання",evaluation:"Оцінювання моделей",reproducibility:"Відтворюваність",project:"Практичний проєкт",specialization:"Спеціалізація",engineering:"Інженерне застосування"};
+const dsReasons = {
+  "student choice":"Вибір студента", selected:"Обрано до річного набору",
+  "unknown course evidence":"Бракує документованого профілю дисципліни",
+  "no documented useful contribution":"Бракує документованого корисного внеску",
+  "documented target gap":"Документований внесок у цільові навички",
+  "verified prerequisite provider":"Підтверджене джерело вступних навичок",
+  "grounded domain":"Домен підтверджено результатами навчання",
+  "no additional goal or scoped provider contribution":"Додатковий внесок відсутній або перекривається набором",
+  "below marginal utility threshold":"Додаткова корисність нижча за поріг",
+  "annual capacity or lower utility than chosen set":"Ліміт року або нижча корисність порівняно з обраним набором",
+  "input profile is missing":"Бракує вступного профілю",
+  "excluded by student":"Вилучено студентом",
+  "no remaining scoped semester":"Немає доступного семестру в межах програми",
+  completed:"Уже пройдено",
+};
+const dsTaskExamples = {
+  python_basics:"Напишіть невеликий Python-скрипт із функціями, колекціями та читанням файлу.",
+  python_programming:"Реалізуйте й налагодьте програму Python із функціями, колекціями та введенням/виведенням.",
+  probability_theory:"Розв’яжіть задачі на умовну ймовірність, формулу Баєса та розподіли.",
+  probability_statistics:"Обчисліть ймовірності, описові статистики та виконайте базову перевірку гіпотези.",
+  programming_fundamentals:"Реалізуйте алгоритм зі змінними, розгалуженнями, циклами та функціями.",
+  linear_algebra:"Практикуйте операції з матрицями, векторами та розв’язання систем рівнянь.",
+  calculus:"Обчисліть похідні та інтеграли, поясніть градієнт.",
+  mathematical_analysis:"Розв’яжіть задачі на диференціювання та інтегрування функцій однієї й багатьох змінних.",
+  higher_mathematics:"Практикуйте операції з матрицями та векторами, диференціювання й інтегрування.",
+  database_basics:"Створіть невелику реляційну схему та виконайте SQL-запити.",
+  basic_sql_querying:"Напишіть SELECT, WHERE і ORDER BY для невеликого реляційного набору даних.",
+  algorithms_and_data_structures:"Реалізуйте пошук, сортування та базові структури даних.",
+  machine_learning_basics:"Навчіть невелику модель та поясніть метрики перевірки.",
+};
+function isDataScience() { return plan?.planner === "data-science-v1"; }
+function idTitle(id) { return plan.course_titles[id]?.uk || id; }
+function dsReason(value) { return String(value || "").split("; ").map(reason => dsReasons[reason] || reason).join(" · "); }
+function dsLevel(value) { return `${value ?? 0}/4`; }
+const dsSkillLabels = {
+  algorithms_and_computation_methods:"Алгоритми та методи обчислень",algorithms_and_computation:"Алгоритми та методи обчислень",algorithms_computation_methods:"Алгоритми та методи обчислень",algorithm_theory_basics:"Основи теорії алгоритмів",computer_networks_fundamentals:"Основи комп’ютерних мереж",operating_systems_fundamentals:"Основи операційних систем",fundamental_algorithm_structures:"Лінійні, розгалужені та циклічні алгоритми",iterative_approximate_algorithms:"Ітераційні алгоритми наближених обчислень",algorithm_complexity_analysis:"Аналіз складності алгоритмів",school_mathematics:"Шкільна математика",
+  python_programming:"Програмування мовою Python",python_basics:"Основи Python",exception_handling:"Обробка винятків",file_io_operations:"Робота з файлами",regular_expressions:"Регулярні вирази",data_structures_manipulation:"Робота зі структурами даних",programming_fundamentals:"Основи програмування",probability_statistics:"Теорія ймовірностей і статистика",data_preprocessing:"Попередня обробка даних",data_cleaning:"Очищення даних",tabular_data_processing:"Обробка табличних даних",data_manipulation_pandas:"Обробка даних у Pandas",model_hyperparameter_tuning:"Налаштування гіперпараметрів моделей",exploratory_data_analysis:"Розвідувальний аналіз даних",end_to_end_data_science_project:"Комплексний проєкт Data Science",reproducible_experiment_configuration:"Налаштування відтворюваного експерименту",sql_joins_and_aggregation:"З’єднання та агрегування в SQL",model_evaluation:"Оцінювання моделей",machine_learning_algorithms:"Алгоритми машинного навчання",
+};
+function dsSkill(value) { return dsSkillLabels[value] || skillLabel(value || ""); }
+function dsWeighted(coverage) {
+  const weights = plan.target_competencies;
+  return weights.reduce((sum,c) => sum + c.priority * (coverage[c.id] || 0),0) / weights.reduce((sum,c) => sum+c.priority,0);
+}
+function dsCondition(value) {
+  let m;
+  if ((m = value.match(/^complete-elective:(.*):S(\d+)$/))) return `Завершення «${idTitle(m[1])}» у семестрі ${m[2]}`;
+  if ((m = value.match(/^prepare:(.*):([^:]+):(\d+):before-S(\d+)$/))) return `Опанувати ${dsSkill(m[2])} до рівня ${m[3]}/4 перед семестром ${m[4]} для «${idTitle(m[1])}»`;
+  if ((m = value.match(/^verify:(.*):([^:]+)$/))) return `Перевірити вступну вимогу ${dsSkill(m[2])} для «${idTitle(m[1])}»`;
+  if (value.startsWith("verify-course:")) return `Уточнити вступний профіль «${idTitle(value.slice(14))}»`;
+  if (value.startsWith("confirm-in-progress:")) return `Підтвердити проходження «${idTitle(value.slice(20))}»`;
+  return value;
+}
+function dsAvailability(entry) {
+  if (entry.availability === "mandatory") return "Обов’язкова дисципліна";
+  const group=entry.group || plan.courses[entry.course_id]?.group;
+  const caption=group ? `Вибіркова · ${group}` : "Вибіркова";
+  if (entry.availability === "confirmed") return `${caption} · підтверджений семестр ${entry.semester}`;
+  if (entry.availability === "suggested") return `${caption} · запропонований семестр ${entry.semester}`;
+  return entry.dates?.length ? `${caption} · доступні семестри ${entry.dates.join(", ")}` : caption;
+}
+function dsActualCard(id) {
+  return plan.terms.flatMap(t => [...t.electives,...t.mandatory]).find(c => c.course_id===id);
+}
+function dsCard(entry, caption = "", map = false) {
+  const button = node("button", "", `course-card${map ? " map-course ds-map-course" : " ds-course-card"}`);
+  button.type="button";
+  button.dataset.courseId=entry.course_id;
+  const copy=node("span","","course-copy");
+  if (entry.learning_step) copy.append(node("span",`Крок ${entry.learning_step.step}`,"ds-step-number"));
+  copy.append(node("strong",courseTitle(entry)),node("span",caption || dsAvailability(entry)));
+  button.append(copy);
+  const review = entry.annual_review || (entry.retrieval ? entry : null);
+  if (review && entry.availability!=="mandatory") {
+    const score = entry.term_utility?.score ?? review.score;
+    if (typeof score === "number") button.append(node("span",`${Math.round(score*100)} / 100`,"course-score"));
+  }
+  if (entry.status) {
+    const state=node("span",dsStatus[entry.status],"entry-status");
+    state.dataset.readiness=entry.status;
+    button.append(state);
+  } else if (entry.reason) {
+    const state=node("span",dsReason(entry.reason),"entry-status ds-reason");
+    button.append(state);
+  }
+  button.addEventListener("click",()=>showDSCourse(entry));
+  return button;
+}
+function dsCardList(entries) {
+  const list=node("div","","course-list");
+  list.append(...entries.map(entry=>dsCard(entry)));
+  return list;
+}
+function dsEvidence(title,values) {
+  const box=node("details","","ranking-details ds-evidence");
+  box.append(node("summary",title));
+  const list=node("ul");
+  for (const value of values) list.append(node("li",value));
+  box.append(list);
+  return box;
+}
+function dsFactSource(fact) {
+  if (!fact) return "Джерела потрібного рівня немає";
+  return [fact.courses?.length ? fact.courses.map(idTitle).join(" + ") : "Самозвіт",`Рівень ${dsLevel(fact.level)}`,fact.term ? `Семестр ${fact.term}` : "",fact.conditions?.length ? fact.conditions.map(dsCondition).join("; ") : ""].filter(Boolean).join(" · ");
+}
+function dsRequirementSection(entry, requirements) {
+  const section=node("section","","detail-section");
+  section.append(node("h3","Вступні вимоги"));
+  if (!requirements.length) section.append(node("p","У каталозі немає підтвердженого вступного профілю."));
+  for (const r of requirements) {
+    const item=node("div","","requirement");
+    item.append(node("strong",r.label_uk || dsSkill(r.skill)),node("p",`${importanceLabels[r.importance] || r.importance} · Потрібно ${dsLevel(r.level)}${r.verified ? "" : " · Потребує перевірки"}`));
+    if (r.normalization_notes?.length) {
+      const normalized=node("details","","ds-evidence"); normalized.append(node("summary","Чому назви об’єднано"),node("p",`${(r.raw_labels || []).join(" · ")} (${(r.raw_ids || [r.raw_id]).join(", ")}) → ${r.label_uk || dsSkill(r.skill)}`));
+      for (const note of r.normalization_notes) normalized.append(node("p",note));
+      for(const src of r.source_records || []) normalized.append(node("p",`${src.label} · ${dsLevel(src.level)} · ${src.raw_mentions.join(", ")}`));
+      item.append(normalized);
+    }
+    if (r.current_level!==undefined) {
+      item.append(node("p",`Строго ${dsLevel(r.strict_level)} · За умовами ${dsLevel(r.current_level)}${r.gap ? ` · Бракує ${r.gap}` : ""}`,r.gap ? "requirement-gap" : "requirement-met"));
+      if (r.support) {
+        item.append(node("p",dsFactSource(r.support)));
+        if (r.support.rules?.length || r.support.source_levels?.length) {
+          const box=node("details","","ds-evidence"); box.append(node("summary","З яких документованих результатів визначено рівень"));
+          for (const [source,skill,level] of r.support.source_levels || []) box.append(node("p",`${source ? idTitle(source) : "Самозвіт"} · ${dsSkill(skill)} · ${dsLevel(level)}`));
+          if(r.support.rules?.length) box.append(node("p",`Правило покриття · ${r.support.rules.join(" · ")}. Рівень обмежено правилом та найнижчим потрібним вихідним результатом.`));
+          item.append(box);
+        }
+      } else if (r.importance==="required") item.append(node("p","Підтвердженого джерела потрібного рівня до цього семестру немає.","requirement-gap"));
+    }
+    if (r.review_candidates?.length) {
+      const box=node("details","","ds-evidence"); box.append(node("summary","Схожі навички для ручної перевірки"),node("p","Семантична подібність є підказкою для перевірки доказів."));
+      for (const c of r.review_candidates) box.append(node("p",`${dsSkill(c.skill_id)} · E5 ${scoreNumber(c.similarity,3)} · ${c.available_before_term ? "Є в профілі до семестру" : "Лише кандидат із каталогу"} · ${c.support ? dsFactSource(c.support) : idTitle(c.source_course)}`));
+      item.append(box);
+    }
+    if (r.evidence?.length) item.append(dsEvidence("Докази вступної вимоги",r.evidence));
+    if (r.support?.evidence?.length) item.append(dsEvidence("Докази рівня",r.support.evidence));
+    section.append(item);
+  }
+  return section;
+}
+function dsOutcomeSection(entry) {
+  const section=node("section","","detail-section");
+  section.append(node("h3","Документовані вихідні навички"));
+  const outcomes=entry.outcomes || plan.course_graph?.[entry.course_id]?.outcomes || [];
+  if (!outcomes.length) section.append(node("p","Документованих рівнів результатів навчання немає."));
+  for (const o of outcomes) {
+    const detail=node("details","","requirement ds-outcome");
+    const level=o.documented_level ?? o.level;
+    detail.append(node("summary",`${dsSkill(o.skill)} · ${dsLevel(level)}`));
+    if (o.scenario_before!==undefined) {
+      detail.append(node("p",`Строго ${dsLevel(o.strict_before)} → ${dsLevel(o.strict_after)} · За умовами ${dsLevel(o.scenario_before)} → ${dsLevel(o.scenario_after)}`));
+      detail.append(node("p",o.credited_this_term ? (o.conditional ? "Результат за умови завершення та виконання передумов." : "Результат після завершення за строгим прогнозом.") : `Результат очікується після семестру ${entry.end_term}.`));
+    } else detail.append(node("p","Документований результат доступної дисципліни."));
+    if (o.conditions?.length) detail.append(detailBlock("Умови",o.conditions.map(dsCondition)));
+    if (o.raw_ids?.length) detail.append(node("p",`ID джерела ${o.raw_ids.join(" + ")}`));
+    if (o.rules?.length) detail.append(node("p",`Правило покриття ${o.rules.join(" · ")}`));
+    if (o.evidence?.length) detail.append(detailBlock("Докази",o.evidence));
+    section.append(detail);
+  }
+  return section;
+}
+function dsRanking(entry) {
+  const annual=entry.annual_review || (entry.retrieval ? entry : null);
+  if (!annual) return null;
+  const current=entry.term_utility || annual;
+  const section=node("details","","ranking-details");
+  section.append(node("summary","Оцінка, пошук і причини вибору"),node("p",dsReason(annual.reason)),node("p",`Річна корисність ${scoreNumber(annual.score*100,1)} / 100 · За оцінкою поточного семестру ${scoreNumber(current.score*100,1)} / 100`));
+  const weights=node("dl","","weights");
+  for (const [k,v] of Object.entries(current.factors || {})) {
+    const row=node("div");
+    row.append(node("dt",`${dsFactors[k] || k} · ${percent(v)}`),node("dd",`${scoreNumber((current.weighted?.[k]||0)*100,1)} б.`));
+    weights.append(row);
+  }
+  section.append(weights);
+  const ret=current.retrieval || annual.retrieval;
+  if (ret) {
+    section.append(node("h3","Канали пошуку"),node("p",`Граф ${scoreNumber(ret.graph,3)} · Домен ${scoreNumber(ret.domain,3)} · RRF ${scoreNumber(ret.rrf,5)}`),node("p",dsReason(ret.gate_reason)));
+    const channels={graph:"Граф",domain:"Домен",dense:"E5"};
+    section.append(detailBlock("Ранги та внески RRF",Object.entries(ret.ranks).map(([k,v])=>`${channels[k]||k} · місце ${v} · внесок ${scoreNumber(ret.contributions[k],5)}`)));
+    if (ret.semantic) section.append(node("p",`E5 · косинусна подібність ${scoreNumber(ret.semantic.similarity,3)}. Семантичний збіг використовується для ранжування.`),node("p",ret.semantic.query,"list-copy"));
+  }
+  if (annual.readiness_by_date) section.append(detailBlock("Готовність за доступними датами",Object.entries(annual.readiness_by_date).map(([t,r])=>`Семестр ${t} · ${dsStatus[r.status]} · прогалин ${r.missing}`)));
+  if (current.unlocks?.length) section.append(detailBlock("Майбутні дисципліни",current.unlocks.map(([i,s,l])=>`${idTitle(i)} · ${dsSkill(s)} · ${dsLevel(l)}`)));
+  return section;
+}
+function dsPrepItem(p, includeCourse=true) {
+  const row=node("article","","ds-prep-item");
+  const deadline=p.deadline < plan.profile.start ? "До початку навчального плану" : `До кінця семестру ${p.deadline}`;
+  row.append(node("strong",`${dsSkill(p.skill)} · ${dsLevel(p.level)}`),node("p",`${deadline} · Строго ${dsLevel(p.strict_level)} · За умовами ${dsLevel(p.current_level)}`),node("p",dsTaskExamples[p.skill] || `Підтвердьте ${dsSkill(p.skill)} на рівні ${dsLevel(p.level)} практичною вправою або наявними результатами.`));
+  if (includeCourse && p.dependent_course_id) {
+    const card=dsActualCard(p.dependent_course_id);
+    const link=node("button",`Для «${idTitle(p.dependent_course_id)}» · семестр ${p.before_term}`,"link-button");
+    link.type="button";
+    link.onclick=()=>card && showDSCourse(card);
+    row.append(link);
+  }
+  if (p.providers?.length) row.append(dsEvidence("Заплановані джерела навички",p.providers.map(x=>`${idTitle(x.course_id)} · семестр ${x.term} · ${x.timely ? "до дедлайну" : "після дедлайну"}`)));
+  return row;
+}
+const dsStepReasons={prior_documented_provider:"Після документованих вступних навичок",foundation_before_specialization:"Базові навички перед спеціалізацією",independent_by_utility:"Незалежний крок за корисністю навчання",confirmed_offering:"Дата підтверджена розкладом",student_choice:"Дата за вибором студента"};
+function dsStepDetails(step) {
+  const section=node("section","","detail-section ds-step-details");
+  section.append(node("h3",`Крок ${step.step} · семестр ${step.semester}`),node("p",dsStepReasons[step.reason]));
+  if(step.previous_course_id) section.append(node("p",`Попередній навчальний крок — ${idTitle(step.previous_course_id)}.`));
+  for(const d of step.dependencies) {
+    const kind=d.kind==="prerequisite" ? (d.credit==="same_term_no_credit" ? "Той самий семестр · зарахування після завершення" : `${d.credit==="conditional"?"Умовне":"Підтверджене"} джерело вступної навички`) : "Педагогічна послідовність";
+    section.append(node("p",`${idTitle(d.course_id)} · семестр ${d.term} · ${kind}${d.skill ? ` · ${dsSkill(d.skill)} ${dsLevel(d.required_level)}` : ""}`));
+  }
+  if(step.parallel_with?.length) section.append(node("p",`Незалежні теми в цьому ж семестрі: ${step.parallel_with.map(idTitle).join(" · ")}.`));
+  return section;
+}
+function dsLearningPath(year) {
+  const record=plan.years.find(y=>y.year===year);
+  if(!record?.sequence?.length) return node("div");
+  const section=node("section","","ds-learning-path");
+  section.append(node("h4","Навчальна послідовність"),node("p","Кроки показують, що вивчати раніше. Дисципліни одного семестру можуть викладатися паралельно; результати зараховуються після його завершення.","list-copy"));
+  const list=node("ol","","ds-learning-steps");
+  for(const step of record.sequence) {
+    const li=node("li"); const button=node("button","","ds-learning-card"); button.type="button";
+    const body=node("span","","ds-learning-copy"); body.append(node("strong",idTitle(step.course_id)),node("span",`Семестр ${step.semester} · ${dsStepReasons[step.reason]}`));
+    const timely=step.dependencies.find(d=>d.kind==="prerequisite" && d.term>=year*2-1 && d.term<step.semester);
+    if(timely) body.append(node("span",`Після «${idTitle(timely.course_id)}» · семестр ${timely.term}`,"ds-learning-source"));
+    else if(step.parallel_with?.length) body.append(node("span","Незалежні теми можливі паралельно","ds-learning-source"));
+    button.append(node("span",String(step.step),"ds-step-badge"),body); button.onclick=()=>showDSCourse(dsActualCard(step.course_id)); li.append(button); list.append(li);
+  }
+  section.append(list); return section;
+}
+function showDSCourse(entry) {
+  dialog.dataset.planner="ds";
+  const content=byId("course-details");
+  const metadata=plan.courses[entry.course_id];
+  const title=node("h2",courseTitle(entry)); title.id="course-title";
+  content.replaceChildren(node("p",dsAvailability(entry),"course-context"),title,node("p",metadata?.description || "Докладний опис дисципліни в каталозі відсутній.","course-description"));
+  if (entry.status) content.append(node("p",`${dsStatus[entry.status]}${entry.entry_term!==entry.end_term ? ` · Семестри ${entry.entry_term}–${entry.end_term}` : ""}`,"placement-note"));
+  else content.append(node("p",dsReason(entry.reason),"placement-note"));
+  if (entry.availability!=="mandatory") {
+    const restore=entry.reason==="excluded by student";
+    const selected=Boolean(entry.availability==="suggested" || entry.availability==="confirmed");
+    if (restore || selected) {
+      const button=node("button",restore ? "Повернути до доступного вибору" : "Вилучити з навчального плану","ds-action");
+      button.type="button";
+      button.onclick=()=>{ const i=entry.course_id.normalize("NFC"); const values=new Set(currentExclusions()); if (restore) values.delete(i); else values.add(i); exclusions[scopeKey()]=[...values]; dialog.close(); update(); };
+      content.append(button);
+    }
+  }
+  if(entry.learning_step) content.append(dsStepDetails(entry.learning_step));
+  content.append(dsRequirementSection(entry,entry.requirements || plan.course_graph?.[entry.course_id]?.requirements || []),dsOutcomeSection(entry));
+  if (entry.conditions?.length) content.append(detailBlock("Умови прогнозу",entry.conditions.map(dsCondition)));
+  if (entry.preparation?.length) {
+    const section=node("section","","detail-section"); section.append(node("h3","Підготовка до вступу"),...entry.preparation.map(p=>dsPrepItem(p,false))); content.append(section);
+  }
+  const ranking=dsRanking(entry); if (ranking) content.append(ranking);
+  if (metadata?.revision?.sources?.length) content.append(dsEvidence("Джерела в силабусах",metadata.revision.sources.map(s=>[s.file,s.pages?.length && `с. ${s.pages.join(", ")}`,s.sections?.join(" · ")||s.section].filter(Boolean).join(" · "))));
+  dialog.scrollTop=0; if (!dialog.open) dialog.showModal();
+}
+function dsCoverageSummary(showDetails=true) {
+  const section=node("div","","ds-coverage");
+  const stats=node("div","","ds-coverage-grid");
+  for (const [label,value] of [["Початкові навички",plan.profile.strict_coverage],["Строгий прогноз до завершення",plan.final.strict_coverage],["Умовний прогноз до завершення",plan.final.scenario_coverage]]) {
+    const card=node("div","","ds-coverage-stat"); card.append(node("span",label),node("strong",percent(dsWeighted(value)))); stats.append(card);
+  }
+  section.append(stats,node("p","Строгий прогноз враховує підтверджені вступні вимоги. Умовний додає результат запланованих вибіркових дисциплін за умови їх завершення й підготовки.","list-copy"));
+  if (showDetails) {
+    const details=node("details","","disclosure ds-coverage-detail"); details.append(node("summary","Покриття цільових компетенцій Data Science"));
+    for (const c of plan.target_competencies) {
+      const row=node("div","","ds-target-row"); row.append(node("strong",dsTargets[c.id]||c.title),node("span",`Старт ${percent(plan.profile.strict_coverage[c.id])} · Строго ${percent(plan.final.strict_coverage[c.id])} · Умовно ${percent(plan.final.scenario_coverage[c.id])}`)); details.append(row);
+    }
+    section.append(details);
+  }
+  return section;
+}
+function renderDSSemester(term) {
+  const section=node("section","","map-semester ds-semester");
+  section.append(node("h4",`Семестр ${term.semester}`));
+  section.append(node("p",`Вибіркові · ${term.electives.length} з ${quota(term.semester)}`,"ds-lane-label"));
+  if (term.electives.length) section.append(...term.electives.map(c=>dsCard(c,"",true)));
+  else section.append(node("p",term.preparation_before_next.length ? "Вибіркових не заплановано. Є підготовка до наступних дисциплін." : term.empty_reason?.startsWith("No remaining") ? "У каталозі немає доступних вибіркових дисциплін для цього семестру." : "Додаткові корисні вибіркові не обрано для цього семестру.","map-empty"));
+  if (term.mandatory.length) {
+    const details=node("details","","disclosure ds-mandatory"); details.open=roadmapLayout==="list";
+    details.append(node("summary",`Обов’язкові дисципліни · ${term.mandatory.length}`),dsCardList(term.mandatory)); section.append(details);
+  }
+  section.append(node("p",`Покриття цілі після семестру · строго ${percent(dsWeighted(term.exit.strict_coverage))} · умовно ${percent(dsWeighted(term.exit.scenario_coverage))}`,"ds-term-coverage"));
+  return section;
+}
+function renderDSYearDetails(year,terms) {
+  const section=node("section","","map-preparation ds-year-details");
+  const prep=[...(terms[0].semester===plan.profile.start ? plan.profile.preparation_before_start : []),...terms.flatMap(t=>t.preparation_before_next)];
+  if (prep.length) {
+    const box=node("details","","map-prep-card"); box.append(node("summary",`Підготовка · ${prep.length} завдань`),...prep.map(p=>dsPrepItem(p))); section.append(box);
+  }
+  const record=plan.years.find(y=>y.year===year);
+  const alternatives=record.candidates.filter(c=>!c.assigned);
+  if (alternatives.length) {
+    const box=node("details","","disclosure ds-alternatives"); box.append(node("summary",`Інші доступні вибіркові · ${alternatives.length}`),dsCardList(alternatives)); section.append(box);
+  }
+  return section;
+}
+function renderDSLists() {
+  const prep=[...plan.profile.preparation_before_start,...plan.terms.flatMap(t=>t.preparation_before_next)];
+  const excluded=plan.excluded.filter(x=>x.reason==="excluded by student");
+  const options=plan.years.flatMap(y=>y.candidates.map(c=>c.assigned ? dsActualCard(c.course_id) : c));
+  byId("tab-preparation").querySelector("span").textContent=prep.length;
+  byId("tab-electives").querySelector("span").textContent=options.length+excluded.length;
+  const groups=node("div");
+  for (const deadline of [...new Set(prep.map(p=>p.deadline<plan.profile.start ? 0:p.deadline))].sort((a,b)=>a-b)) {
+    const section=node("section","","panel ds-prep-group"); section.append(node("h3",deadline ? `До кінця семестру ${deadline}` : "До початку навчального плану"),...prep.filter(p=>(p.deadline<plan.profile.start?0:p.deadline)===deadline).map(p=>dsPrepItem(p))); groups.append(section);
+  }
+  byId("view-preparation").replaceChildren(listHeading("Підготовка за дедлайнами"),node("p","Завдання потрібні для вступу до запланованих дисциплін. Підготовка залишається умовою прогнозу до підтвердження навички.","list-copy"),prep.length?groups:node("p","Немає запланованих завдань підготовки.","empty"));
+  const filters=listHeading("Вибіркові дисципліни");
+  const label=node("label","Пошук","filter"); const search=node("input"); search.type="search"; search.placeholder="Дисципліна або група"; label.append(search); filters.append(label);
+  const results=node("div");
+  function updateList() {
+    const query=search.value.trim().toLocaleLowerCase();
+    const matches=entries=>entries.filter(c=>`${courseTitle(c)} ${c.title} ${plan.course_titles[c.course_id]?.en||""} ${c.group||plan.courses[c.course_id]?.group||""} ${dsReason(c.reason)}`.toLocaleLowerCase().includes(query));
+    results.replaceChildren();
+    for (const [title,entries] of [["Обраний маршрут",options.filter(c=>c.status)],["Інші доступні дисципліни",options.filter(c=>!c.status)],["Вилучені з маршруту",excluded]]) {
+      const rows=matches(entries); if (!rows.length) continue;
+      results.append(node("h3",`${title} · ${rows.length}`,"ds-list-title"),dsCardList(rows));
+    }
+    if (!results.children.length) results.append(node("p","Дисциплін за цим запитом не знайдено.","empty"));
+  }
+  search.oninput=updateList;
+  byId("view-electives").replaceChildren(filters,node("p","Річний набір містить до трьох осінніх і чотирьох весняних вибіркових. Відкрийте картку, щоб переглянути причини вибору або повернути вилучену дисципліну.","list-copy"),results); updateList();
+}
+function renderDSSkills() {
+  const view=byId("all-skills"); const heading=listHeading("Підтверджені початкові навички"); const label=node("label","Пошук","filter"); const search=node("input"); search.type="search"; search.placeholder="Навичка або дисципліна"; label.append(search); heading.append(label);
+  const grid=node("div","","starting-grid");
+  function refresh() {
+    const query=search.value.trim().toLocaleLowerCase();
+    grid.replaceChildren();
+    for (const [skill,level] of Object.entries(plan.profile.strict)) {
+      const facts=plan.profile.sources[skill] || [];
+      if (!`${skill} ${dsSkill(skill)} ${facts.flatMap(f=>f.courses).map(idTitle).join(" ")}`.toLocaleLowerCase().includes(query)) continue;
+      const card=node("article","","panel starting-card"); card.append(node("strong",dsSkill(skill)),node("span",dsLevel(level),"course-score"));
+      for (const fact of facts) { const details=node("details"); details.append(node("summary",dsFactSource(fact))); if(fact.evidence?.length) details.append(detailBlock("Докази",fact.evidence)); card.append(details); }
+      grid.append(card);
+    }
+    if(!grid.children.length) grid.append(node("p","Навичок за цим запитом не знайдено.","empty"));
+  }
+  search.oninput=refresh; view.replaceChildren(heading,grid); refresh();
+}
+function renderDataScience() {
+  const p=plan.profile;
+  byId("catalog").textContent=`У каталозі ${countLabel(plan.catalog.count,"дисципліна","дисципліни","дисциплін")}`;
+  byId("overview-meta").textContent=[byId("specialty").selectedOptions[0].textContent,departmentNames[p.department],p.variant,`${Math.ceil(p.start/2)}-й курс`].filter(Boolean).join(" · ");
+  byId("overview-heading").textContent="Навчальний план · Наука про дані";
+  const mode=plan.mode==="hybrid_graph" ? `Граф + E5 · ${plan.semantic_source==="precomputed-index" ? "локальний індекс" : "локальна модель"}` : "Графовий режим · E5 недоступний";
+  byId("overview-description").textContent=`Від ${p.start}-го семестру · ${countLabel(plan.terms.length,"семестр","семестри","семестрів")} · ${mode}`;
+  const notices=[];
+  if(plan.mode!=="hybrid_graph") notices.push("Семантичний індекс або модель E5 недоступні. Розраховано за графом і доменами.");
+  const expected=Array.from({length:Math.max(0,p.start-3)},(_,i)=>quota(i+3)).reduce((a,b)=>a+b,0);
+  if(p.completed_electives.length<expected) notices.push(`Історія вибіркових · ${p.completed_electives.length} із ${expected}.`);
+  if(p.missing_profiles.length) notices.push(`Пройдені дисципліни без структурованого профілю · ${p.missing_profiles.length}.`);
+  if(p.unknown_manual.length) notices.push(`Нерозпізнані навички — ${p.unknown_manual.join(", ")}.`);
+  if(p.unscheduled_curriculum.length) notices.push(`Обов’язкові дисципліни без дати · ${p.unscheduled_curriculum.length}.`);
+  byId("notice").textContent=notices.join(" "); byId("notice").hidden=!notices.length;
+  byId("baseline-content").replaceChildren(dsCoverageSummary());
+  renderRoadmap(); renderDSLists(); renderDSSkills(); renderCompletedElectives(); selectTab(byId("tab-roadmap"));
+}
+
 function renderRoadmap() {
   const view = byId("view-roadmap");
-  const years = [...new Set(plan.terms.map(term => term.year))];
+  const yearOf = term => term.year || Math.ceil(term.semester/2);
+  const years = [...new Set(plan.terms.map(yearOf))];
   const rail = node("nav", "", "year-index");
   rail.setAttribute("aria-label", "Перейти до курсу або дипломної роботи");
   rail.append(node("h2", "Швидкий перехід"));
@@ -502,9 +873,10 @@ function renderRoadmap() {
   }
   toolbar.append(title, switcher);
   main.append(toolbar);
+  if (isDataScience()) main.append(dsCoverageSummary());
   const route = node("div", "", "route " + roadmapLayout);
   for (const year of years) {
-    const terms = plan.terms.filter(term => term.year === year);
+    const terms = plan.terms.filter(term => yearOf(term) === year);
     const stage = node("section", "", "map-year");
     const header = node("div", "", "year-band");
     const name = node("h3", `${year}-й курс`);
@@ -513,8 +885,10 @@ function renderRoadmap() {
     addStop(name.id, name.textContent);
     header.append(name, node("span", terms.length === 2 ? `Семестри ${terms[0].semester}–${terms[1].semester}` : `Семестр ${terms[0].semester}`));
     const lanes = node("div", "", "semester-lanes");
-    lanes.append(...terms.map(renderMapSemester));
-    stage.append(header, lanes, renderMapPreparation(terms));
+    lanes.append(...terms.map(isDataScience() ? renderDSSemester : renderMapSemester));
+    stage.append(header);
+    if(isDataScience()) stage.append(dsLearningPath(year),node("h4","Розміщення за семестрами","ds-academic-heading"));
+    stage.append(lanes, isDataScience() ? renderDSYearDetails(year, terms) : renderMapPreparation(terms));
     route.append(stage);
   }
   const thesis = renderThesis();
@@ -683,6 +1057,7 @@ for (const tab of views) {
 }
 
 function render() {
+  if (isDataScience()) return renderDataScience();
   const { profile, catalog } = plan;
   const department = departmentNames[profile.department];
   byId("catalog").textContent = `У каталозі ${countLabel(catalog.count, "дисципліна", "дисципліни", "дисциплін")}`;
@@ -729,6 +1104,9 @@ async function update(event) {
   byId("submit").disabled = true;
   const fields = new FormData(form);
   const specialty = fields.get("specialty");
+  const history = pastHistory();
+  const completed = new Set(Object.values(history).flat().map(i=>i.normalize("NFC")));
+  const excluded = currentExclusions().filter(i=>!completed.has(i));
   try {
     const [data] = await Promise.all([requestRoadmap({
       specialty,
@@ -737,11 +1115,13 @@ async function update(event) {
       semester: Number(fields.get("semester")),
       topic: fields.get("topic"),
       manual_skills: fields.get("manual_skills").split(",").map(skill => skill.trim()).filter(Boolean),
-      completed_by_term: pastHistory(),
+      completed_by_term: history,
+      ...(fields.get("topic")==="data-science" ? {excluded_electives:excluded} : {}),
       curriculum_variant: specialty === "126" ? fields.get("variant") : null,
     }, controller.signal), loadLabels]);
     controller.signal.throwIfAborted();
-    try { localStorage.setItem("studyPath.profile.v2", JSON.stringify({fields: Object.fromEntries(fields), histories})); } catch {}
+    if (fields.get("topic")==="data-science") exclusions[scopeKey()]=excluded;
+    try { localStorage.setItem("studyPath.profile.v2", JSON.stringify({fields: Object.fromEntries(fields), histories, exclusions})); } catch {}
     plan = data;
     settingsDialog.close();
     render();

@@ -12,3 +12,4 @@ __pycache__/
 /data_drive/**
 !/data_drive/**/
 !/data_drive/**/*.json
+/.studypath-cache/
