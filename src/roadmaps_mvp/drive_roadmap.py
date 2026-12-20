@@ -60,6 +60,7 @@ class ElectiveOffering(StrictModel):
     specialty: Literal["121", "123", "126"]
     department: str | None = None
     semester: int = Field(ge=1, le=8)
+    curriculum_variant: Literal["F6.01", "F6.02", "F6.03"] | None = None
 
 
 @dataclass(frozen=True)
@@ -143,6 +144,7 @@ def offering_index(
     offerings: list[ElectiveOffering],
     specialty: str,
     department: str,
+    curriculum_variant: str | None = None,
 ) -> dict[str, set[int]]:
     elective_ids = {row.id for row in records if row.specialty is None}
     index = defaultdict(set)
@@ -153,7 +155,13 @@ def offering_index(
             raise ValueError(f"Unknown elective in the schedule: {offering.course_id}")
         if scope is not None and scope not in DEPARTMENTS[offering.specialty]:
             raise ValueError(f"Unknown department in the schedule: {offering.department}")
-        if offering.specialty == specialty and scope in (None, department):
+        if offering.curriculum_variant is not None and offering.specialty != "126":
+            raise ValueError("An offering variant requires specialty 126")
+        if (
+            offering.specialty == specialty
+            and scope in (None, department)
+            and offering.curriculum_variant in (None, curriculum_variant)
+        ):
             index[identifier].add(offering.semester)
     return dict(index)
 
@@ -328,7 +336,7 @@ def plan_drive_roadmap(
     electives = [row for row in catalog.records if row.specialty is None]
     history = elective_history(electives, start, completed_by_term, completed_electives)
     prior_elective_ids = set(history)
-    schedule = offering_index(catalog.records, offerings or [], specialty, department)
+    schedule = offering_index(catalog.records, offerings or [], specialty, department, curriculum_variant)
     current_subjects = [row for row in curriculum if row.semesters and row.semesters[-1] < start]
     valid_exclusions = {row.id for row in current_subjects}
     if excluded - valid_exclusions:

@@ -17,8 +17,14 @@ dependencies = [
 dev = [
   "pytest>=8.3.0",
   "pytest-cov>=5.0.0",
+  "fastapi>=0.116,<1",
+  "httpx>=0.28,<1",
 ]
 
+server = [
+  "fastapi>=0.116,<1",
+  "uvicorn>=0.34,<1",
+]
 hybrid = [
   "torch==2.8.0",
   "transformers==4.57.6",
@@ -29,6 +35,8 @@ notebook = ["ipykernel", "nbformat", "nbclient", "pandas", "matplotlib"]
 
 [project.scripts]
 studypath = "roadmaps_mvp.web_server:main"
+studypath-api = "roadmaps_mvp.planner_api:main"
+studypath-index = "roadmaps_mvp.build_index:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

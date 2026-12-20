@@ -1,0 +1,13 @@
+**
+!pyproject.toml
+!README.md
+!src/
+!src/roadmaps_mvp/
+!src/roadmaps_mvp/**
+**/__pycache__/
+**/*.pyc
+!data_drive/
+data_drive/**
+!data_drive/**/*.json
+!integration/
+!integration/ds-e5-index.json

@@ -27,7 +27,9 @@ from roadmaps_mvp.models import StrictModel
 
 ASSETS = Path(__file__).with_name("roadmap_web")
 CYRILLIC = re.compile(r"[А-Яа-яІіЇїҐґЄє]")
-INVALID_SETTINGS = "Перевірте спеціальність, курс, семестр і список пройдених дисциплін."
+INVALID_SETTINGS = (
+    "Перевірте спеціальність, курс, семестр і список пройдених дисциплін."
+)
 
 
 def roadmap_error(message: str) -> dict[str, str]:
@@ -50,12 +52,20 @@ class RoadmapRequest(StrictModel):
 
 
 def course_cards(records) -> dict[str, dict]:
-    translations = json.loads((ASSETS / "uk_descriptions.json").read_text(encoding="utf-8"))
+    translations = json.loads(
+        (ASSETS / "uk_descriptions.json").read_text(encoding="utf-8")
+    )
     cards = {}
     for row in records:
         profile = row.payload.get("course_profile")
-        summary = profile.get("one_sentence_summary") if isinstance(profile, dict) else None
-        original = summary.strip() if isinstance(summary, str) and CYRILLIC.search(summary) else None
+        summary = (
+            profile.get("one_sentence_summary") if isinstance(profile, dict) else None
+        )
+        original = (
+            summary.strip()
+            if isinstance(summary, str) and CYRILLIC.search(summary)
+            else None
+        )
         description = original or translations.get(row.id)
         if description:
             description = re.sub(r"\s*\[cite[^\]]*\]", "", description).strip()
@@ -106,17 +116,13 @@ def resolved_history(catalog, request):
     return terms, inferred
 
 
-def make_roadmap_response(
-    catalog, offerings, *, dense_factory=None, semantic_index: Path | None = None
-):
-    cards = course_cards(catalog.records)
-    course_titles = {identifier: card["titles"] for identifier, card in cards.items()}
-    elective_options = sorted(
+def elective_cards(catalog, titles):
+    return sorted(
         (
             {
                 "id": row.id,
                 "title": row.title,
-                "titles": course_titles[row.id],
+                "titles": titles[row.id],
                 "group": row.group,
                 "year": row.year,
             }
@@ -126,34 +132,65 @@ def make_roadmap_response(
         key=lambda item: (item["title"].casefold(), item["group"] or ""),
     )
 
-    lock = RLock()
-    graph = None
-    dense = None
-    dense_error = None
-    semantic_source = "graph-only"
 
-    def data_science_response(request: RoadmapRequest) -> dict:
-        nonlocal graph, dense, dense_error, semantic_source
-        # The static worker and native API share this planning path. Native model
-        # initialization and ranking are serialized across concurrent HTTP requests.
-        with lock:
-            if graph is None:
-                graph = KnowledgeGraph(catalog)
-                if dense_factory is not None:
-                    dense, dense_error = dense_factory(graph)
-                    if dense is not None:
-                        semantic_source = "local-model"
-                elif semantic_index is not None and semantic_index.is_file():
-                    try:
-                        dense = CosineTable.load(graph, semantic_index)
-                        semantic_source = "precomputed-index"
-                    except (OSError, ValueError, TypeError, AttributeError) as error:
-                        dense_error = f"Semantic index unavailable: {error}"
-                else:
-                    dense_error = "Semantic index/model is unavailable in this build"
-            history, inferred = resolved_history(catalog, request)
+class DataSciencePlanner:
+    """One graph and ranker per process, shared by web, browser and integration API."""
+
+    def __init__(
+        self, catalog, *, dense_factory=None, semantic_index: Path | None = None
+    ):
+        self.catalog = catalog
+        self.cards = course_cards(catalog.records)
+        self.course_titles = {i: card["titles"] for i, card in self.cards.items()}
+        self.elective_options = elective_cards(catalog, self.course_titles)
+        self._lock = RLock()
+        self.graph = None
+        self.dense = None
+        self.dense_error = None
+        self.semantic_source = "graph-only"
+        self._dense_factory = dense_factory
+        self._semantic_index = semantic_index
+
+    def load(self):
+        with self._lock:
+            if self.graph is not None:
+                return
+            self.graph = KnowledgeGraph(self.catalog)
+            if self._dense_factory is not None:
+                self.dense, self.dense_error = self._dense_factory(self.graph)
+                if self.dense is not None:
+                    self.semantic_source = "local-model"
+            elif self._semantic_index is not None and self._semantic_index.is_file():
+                try:
+                    self.dense = CosineTable.load(self.graph, self._semantic_index)
+                    self.semantic_source = "precomputed-index"
+                except (OSError, ValueError, TypeError, AttributeError) as error:
+                    self.dense_error = f"Semantic index unavailable: {error}"
+            else:
+                self.dense_error = "Semantic index/model is unavailable in this build"
+
+    def documented_course(self, identifier):
+        self.load()
+        return {
+            "outcomes": [
+                asdict(self.graph.outputs[identifier].best(skill))
+                for skill in sorted(self.graph.levels[identifier])
+            ],
+            "requirements": [
+                {**asdict(requirement), "verified": requirement.verified}
+                for requirement in self.graph.requirements[identifier]
+            ],
+            "issues": self.graph.records[identifier].issues,
+        }
+
+    def plan(self, request: RoadmapRequest, offerings) -> dict:
+        # The local E5 rank cache is shared. Each independent server process has
+        # its own graph and computes one route at a time.
+        with self._lock:
+            self.load()
+            history, inferred = resolved_history(self.catalog, request)
             plan = plan_data_science(
-                graph,
+                self.graph,
                 PlanRequest(
                     specialty=request.specialty,
                     department=request.department,
@@ -167,21 +204,21 @@ def make_roadmap_response(
                     excluded_electives=frozenset(request.excluded_electives),
                     offerings=tuple(offerings),
                 ),
-                dense=dense,
-                fallback_reason=dense_error,
+                dense=self.dense,
+                fallback_reason=self.dense_error,
             )
             plan["planner"] = "data-science-v1"
-            plan["semantic_source"] = semantic_source
-            plan["courses"] = cards
-            plan["course_titles"] = course_titles
-            plan["elective_options"] = elective_options
+            plan["semantic_source"] = self.semantic_source
+            plan["courses"] = self.cards
+            plan["course_titles"] = self.course_titles
+            plan["elective_options"] = self.elective_options
             plan["target_competencies"] = [
                 {"id": c.id, "title": c.title, "kind": c.kind, "priority": c.priority}
                 for c in TARGET
             ]
             plan["catalog"] = {
-                "count": len(catalog.records),
-                "elective_count": len(elective_options),
+                "count": len(self.catalog.records),
+                "elective_count": len(self.elective_options),
             }
             plan["profile"]["completed_electives"] = [
                 i for ids in history.values() for i in ids
@@ -198,22 +235,25 @@ def make_roadmap_response(
                 if r["reason"] == "excluded by student"
             )
             for i in sorted(alternatives):
-                plan["course_graph"][i] = {
-                    "outcomes": [
-                        asdict(graph.outputs[i].best(s))
-                        for s in sorted(graph.levels[i])
-                    ],
-                    "requirements": [
-                        {**asdict(r), "verified": r.verified}
-                        for r in graph.requirements[i]
-                    ],
-                    "issues": graph.records[i].issues,
-                }
+                plan["course_graph"][i] = self.documented_course(i)
             return plan
+
+
+def make_roadmap_response(
+    catalog, offerings, *, dense_factory=None, semantic_index: Path | None = None
+):
+    ds = DataSciencePlanner(
+        catalog, dense_factory=dense_factory, semantic_index=semantic_index
+    )
+    cards, course_titles, elective_options = (
+        ds.cards,
+        ds.course_titles,
+        ds.elective_options,
+    )
 
     def roadmap_response(request: RoadmapRequest) -> dict:
         if request.topic == "data-science":
-            return data_science_response(request)
+            return ds.plan(request, offerings)
         plan = plan_drive_roadmap(
             catalog,
             **request.model_dump(exclude={"excluded_electives"}),

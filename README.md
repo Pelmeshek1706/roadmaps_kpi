@@ -69,3 +69,42 @@ The **Deploy StudyPath to GitHub Pages** workflow runs on pushes to `new-look`. 
 python3 -m pip install -e '.[dev]'
 python3 -m pytest -q
 ```
+
+## Internal Data Science API (FICE Space)
+
+The private API uses the same `DataSciencePlanner`, 14 target competencies and catalog as the standalone website and notebook. The FICE Space pilot supports 121 IPI, 121 OT, 123 and the three 126 curriculum variants (F6.01, F6.02 and F6.03).
+Build or validate the versioned E5 cosine index from the repository root.
+
+```bash
+python -m pip install -e '.[server,dev]'
+studypath-index --check
+# After changing the catalog or normalization, regenerate with optional hybrid dependencies:
+# python -m pip install -e '.[hybrid]'
+# studypath-index --download-model
+STUDYPATH_API_TOKEN=local-development-token studypath-api --port 8765
+```
+
+The server uses the index in `integration/ds-e5-index.json` by default, checks the catalog and model fingerprints,
+and reports graph-only mode if the index is missing or incompatible. Set `STUDYPATH_DATA_DIR` and
+`STUDYPATH_INDEX` to use alternative data. For containers, build `docker build -t studypath-planner:<version> .`
+and configure a service token and an internal network. Only catalog JSON files belong to the image.
+
+`GET /health` reports readiness and version fingerprints. Authenticated internal requests use
+`Authorization: Bearer <service-token>`. `GET /v1/catalog` lists programme, course and skill identities,
+`GET /v1/directions/data-science` lists the target competencies, and `POST /v1/data-science/plan`
+accepts the existing roadmap request plus per-request `offerings` and an optional `expected_version`.
+Absolute semester keys are used for previous electives and fixed choices. A semester offering can include
+`curriculum_variant` for F6 programmes.
+
+The response contains a compact map in `summary`, lazy course details in `course_details` keyed by short
+catalog keys, and initial skill evidence in `skill_sources`. FICE Space stores the settings and handles
+authentication for the student. The service receives academic inputs only.
+
+The integration projects the complete academic calculation into a career-specific student roadmap.
+
+- `summary.terms` presents recommended electives and mandatory courses that contribute to Data Science skills, provide a documented foundation or supply a verified prerequisite used on the route. `summary.course_relevance` records the reason for inclusion.
+- Documented outcomes from previous mandatory courses and completed electives are credited automatically. The starting profile also includes manually added skills and accounts for corrected elective history and unfinished courses.
+- `summary.preparation` contains missing, verified prerequisites for courses on the displayed route, grouped by the semester deadline in FICE Space. The skill and required proficiency are sufficient to describe the preparation. Student-facing readiness is available as `student_status`.
+- FICE Space uses its native roadmap design, course cards and Ukrainian proficiency labels. It shows current and expected coverage of the target competencies. The internal strict and scenario values remain available to the planning engine and integration contract.
+
+See [FICE Space integration in the architecture guide](docs/architecture.md#fice-space-integration-api). Verify the private API and its agreement with the shared planner for all six programme configurations using `python -m pytest -q tests/test_integration_api.py`.

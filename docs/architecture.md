@@ -2,7 +2,7 @@
 
 StudyPath converts a university course catalog and a student's academic history into an ordered learning roadmap with a feasible semester schedule. The Data Science direction uses an evidence-backed knowledge graph, multilingual E5 retrieval, personalized annual elective selection and exact learning-order optimization. Web Development and Embedded Development continue to use the established topic-based planner and interface.
 
-The system has three execution surfaces. A local Python API serves the website, a static site runs Python inside a browser Web Worker, and a Jupyter notebook calls the Data Science planner directly. All three consume the same catalog and planning code. The implemented Data Science target is `data-science-v1` and the skill normalization version is `ds-skills-v2`.
+The system has four execution surfaces. A local Python API serves the website, a static site runs Python inside a browser Web Worker, a Jupyter notebook calls the Data Science planner directly, and a private HTTP API integrates Data Science roadmaps into FICE Space. All four consume the same catalog and planning code. The implemented Data Science target is `data-science-v1` and the skill normalization version is `ds-skills-v2`.
 
 ## 1. System overview
 
@@ -22,9 +22,13 @@ flowchart LR
     Dispatch -->|Web or Embedded| Legacy
     Student --> NB["Notebook"]
     NB --> DS
+    FICE["FICE Space academic profile"] --> Private["Private integration API"]
+    Private --> DS
     DS --> Result["Ordered steps, semesters, evidence and projections"]
     Legacy --> Result
     Result --> View["Roadmap, course cards and comparison views"]
+    Result --> Projection["FICE Space route projection"]
+    Projection --> FICEView["Native FICE Space roadmap"]
 ```
 
 | Component | Responsibility and source |
@@ -34,6 +38,7 @@ flowchart LR
 | Data Science knowledge graph | Creates typed nodes, evidence facts, canonical requirements, provider indexes and the target competency model. [graph.py](../src/roadmaps_mvp/ds_planner/graph.py), [skill_normalization.py](../src/roadmaps_mvp/ds_planner/skill_normalization.py) |
 | Data Science retrieval and planner | Retrieves courses, calculates utility, selects each year's courses, searches learning orders and projects skills. [retrieval.py](../src/roadmaps_mvp/ds_planner/retrieval.py), [planner.py](../src/roadmaps_mvp/ds_planner/planner.py) |
 | Web entry point and presentation | Validates requests, dispatches the planner, enriches responses with display information and renders the roadmap. [web_server.py](../src/roadmaps_mvp/web_server.py), [web_plan.py](../src/roadmaps_mvp/web_plan.py), [app.js](../src/roadmaps_mvp/roadmap_web/app.js) |
+| FICE Space integration | Authenticates internal requests, publishes versioned catalog metadata, calls the shared planner and projects the result into a career-specific route with lazy details. [planner_api.py](../src/roadmaps_mvp/planner_api.py), [integration.py](../src/roadmaps_mvp/integration.py) |
 | Static build and notebook | Packages the shared Python code for client-side execution and exposes the same planner for interactive investigation. [static_site.py](../src/roadmaps_mvp/static_site.py), [student-roadmap.ipynb](../output/jupyter-notebook/student-roadmap.ipynb) |
 
 ## 2. Source catalog and knowledge graph
@@ -420,9 +425,51 @@ sequenceDiagram
 
 Both web paths use `make_roadmap_response()`. The Data Science graph and semantic source are initialized lazily once per dispatcher instance and reused. The native dispatcher serializes Data Science requests with a lock, covering local model initialization and ranking. The browser worker initializes its embedded Python runtime and callable from the static bundle. When initialization fails, the worker clears its initialization promise so a subsequent request can retry. See [native client](../src/roadmaps_mvp/roadmap_web/roadmap-client.js), [worker client](../src/roadmaps_mvp/roadmap_web/roadmap-worker-client.js), [worker](../src/roadmaps_mvp/roadmap_web/roadmap-worker.js) and [web adapter](../src/roadmaps_mvp/web_plan.py).
 
+### FICE Space integration API
+
+FICE Space owns authentication, academic identity, official elective records, student preferences and the roadmap UI. Its backend provides the academic inputs to the private Python service. The pilot uses the existing Data Science roadmap card when available. It supports `121-ipi`, `121-ot`, `123`, `126-f601`, `126-f602` and `126-f603`. When a programme cannot be derived from a student's group, the student selects one. The guest roadmap uses an explicitly selected academic profile.
+
+```mermaid
+flowchart LR
+    Academic["Group, curriculum and elective records"] --> Profile["FICE Space profile adapter"]
+    Preferences["History corrections, skills and choices"] --> Profile
+    Offerings["Confirmed semester offerings"] --> Profile
+    Profile --> Request["Academic inputs and expected version"]
+    Request --> API["Private StudyPath API"]
+    Catalog["Catalog, graph and validated E5 index"] --> Planner["Shared Data Science planner"]
+    API --> Planner
+    Planner --> Full["Full curriculum calculation and skill evidence"]
+    Full --> Projection["Career-specific route projection"]
+    Projection --> Cache["FICE Space plan and course-detail cache"]
+    Cache --> UI["Semester map, course cards, preparation and progress"]
+```
+
+| Endpoint | Contract |
+| --- | --- |
+| `GET /health` | Readiness, effective retrieval mode and version fingerprints. |
+| `GET /v1/catalog` | Six programme identities, stable course IDs and short keys, localized titles, skills and target competencies. |
+| `GET /v1/directions/data-science` | Data Science target and 14 competencies. |
+| `POST /v1/data-science/plan` | Validated `RoadmapRequest` with per-request `offerings` and optional `expected_version`. Returns `summary`, `course_details` and `skill_sources`. |
+
+The `/v1` endpoints require a service bearer token and send `Cache-Control: no-store`. The combined version incorporates algorithm, catalog, normalization, target and semantic-index fingerprints. A mismatched `expected_version` returns HTTP 409, invalid academic inputs return 422 and an occupied calculation slot returns 503. The backend can refresh the catalog and retry after a version mismatch. FICE Space handles user-specific storage, access and cached results.
+
+The shared planner always runs on the applicable full curriculum. The integration derives the student-facing route after the calculation using `direction_courses()` and the following rules.
+
+1. Retain all selected electives. For completed and mandatory academic subjects, include courses with documented outputs that contribute to one or more target competencies or have a strong Data Science domain score (`>= 0.5`) and documented outcomes.
+2. Recursively include courses that supply verified required skills for these courses or selected electives, when the provider completes before the dependent course begins. Record `competencies`, `foundation` and `prerequisite_for` in `summary.course_relevance`.
+3. Keep all completed academic courses as sources of starting skills. Credit the documented learning outcomes of prior courses directly, including previous electives taken as completed in the student's academic profile. A student can amend that history or report an unfinished course in FICE Space.
+4. Include preparation only for a displayed route course with a verified requirement and a positive entry-level gap. Past deadlines before the planning window and uncertain inferred requirements are excluded from student preparation. The integration exposes the skill, required level, current level and deadline for grouping in the UI.
+5. Provide `student_status` for course cards, the current and projected target coverage, course details and the supporting skill sources. FICE Space translates proficiency levels into Ukrainian descriptions and displays the starting knowledge and expected result of completing the route. The algorithm retains strict and scenario projections for calculation and diagnostics.
+
+For example, the IPI S3 pilot shows Databases, Algorithm Design and Probability Theory among the mandatory courses. The full academic calculation also includes the other mandatory subjects. Their unrelated entry requirements are outside the displayed Data Science preparation. The Python elective's programming requirement is satisfied by documented outcomes from Fundamentals of Programming in the earlier semester.
+
+See [IntegrationPlanner](../src/roadmaps_mvp/integration.py), [private HTTP API](../src/roadmaps_mvp/planner_api.py) and [integration tests](../tests/test_integration_api.py). The tests compare the selected electives, learning order and coverage with the shared planner for all six programmes and exercise the IPI route and actual prior-course credit.
+
 ## 9. Deployment and semantic artifacts
 
 The native server is bound to the local loopback interface. The static host publishes HTML, JavaScript, the archived catalog and planner code, and the pinned Pyodide runtime. Student inputs and planning in static mode remain within the browser. The separate notebook executes Python in the selected local kernel.
+
+For FICE Space, the [Dockerfile](../Dockerfile) packages the shared planner, JSON catalog and precomputed index in `integration/ds-e5-index.json`. It validates the index during the image build and runs the authenticated API on port 8765. The index is usable without the neural model at runtime. Regenerate it after catalog or normalization changes with `studypath-index` and verify it with `studypath-index --check`. The [planner CI](../.github/workflows/planner-ci.yml) checks the index, executes tests and builds the image.
 
 ```mermaid
 flowchart TD
@@ -534,4 +581,5 @@ The recorded validation run for this architecture passed all 37 tests. The noteb
 
 - [Data Science planner tests](../tests/test_ds_planner.py) cover exact order counts, confirmed dates, program boundaries, manual and prior skills, unfinished courses, compound rules, unknown profiles, same-term credit and exclusion replanning.
 - [Web and E5 parity tests](../tests/test_web_ds.py) cover native dispatch, history, schedule and variants, optional local inference and shared precomputed retrieval. [Static bundle tests](../tests/test_static_site.py) cover packaging and round-trip execution. [Established planner tests](../tests/test_drive_learning_path.py) exercise the other directions.
+- [FICE Space integration tests](../tests/test_integration_api.py) verify service authentication, versioning, parity with the shared planner across all six programme configurations, confirmed offerings, course relevance and preparation based on actual skill gaps.
 - [Evaluation report](../benchmark/ds_mvp/report.md), [benchmark JSON](../benchmark/ds_mvp/results.json), [normalization audit](../benchmark/ds_mvp/normalization_audit.json) and [executed notebook](../output/jupyter-notebook/student-roadmap.ipynb) contain the measured results and evidence inspection details. Reproduction commands are in the previous section.

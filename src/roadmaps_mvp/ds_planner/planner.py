@@ -899,7 +899,7 @@ def plan_data_science(
     if excluded - {r.id for r in electives} or excluded & history.keys():
         raise ValueError("Exclusions must be electives not already completed")
     schedule = offering_index(
-        graph.catalog.records, list(request.offerings), request.specialty, department
+        graph.catalog.records, list(request.offerings), request.specialty, department, variant
     )
     all_offered = {nfc(o.course_id) for o in request.offerings}
     # Offerings outside the catalog year are invalid, including for other programmes.
